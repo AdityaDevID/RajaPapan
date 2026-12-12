@@ -1,38 +1,38 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T09:17:36.422Z",
- "games": 36,
- "finished": 21,
+ "updated": "2026-12-12T09:51:21.019Z",
+ "games": 37,
+ "finished": 22,
  "abandoned": 15,
- "plies": 1856,
- "nodes": 287,
- "accSum": 1950,
- "accN": 21,
- "starsSum": 74,
- "pointsSum": 6575,
+ "plies": 1888,
+ "nodes": 298,
+ "accSum": 2039,
+ "accN": 22,
+ "starsSum": 78,
+ "pointsSum": 6788,
  "results": {
   "*": 15,
-  "0-1": 16,
+  "0-1": 17,
   "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 16,
+  "bot": 17,
   "none": 15
  },
  "colors": {
-  "w": 36,
+  "w": 37,
   "b": 0
  },
  "levels": {
   "0": {
-   "n": 5,
+   "n": 6,
    "user": 0,
    "draw": 2,
-   "bot": 2,
+   "bot": 3,
    "none": 1
   },
   "20": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 124,
-  "best": 519,
-  "excellent": 67,
-  "good": 94,
-  "inacc": 35,
+  "book": 128,
+  "best": 525,
+  "excellent": 70,
+  "good": 95,
+  "inacc": 36,
   "mistake": 23,
-  "blunder": 19,
+  "blunder": 20,
   "great": 40,
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 30,
+  "e4": 31,
   "Nf3": 1,
   "d4": 3,
   "Nc3": 1,
@@ -363,6 +363,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -1237,6 +1246,31 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "p9clgew7mxk8g4si",
+   "d": "2026-12-12T09:51:17.939Z",
+   "c": {
+    "f": 1,
+    "p": 32,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line",
+    "rt": {
+     "book": 4,
+     "blunder": 1,
+     "best": 6,
+     "inacc": 1,
+     "excellent": 3,
+     "good": 1
+    },
+    "acc": 89,
+    "stars": 4,
+    "pts": 213
    }
   }
  ]
