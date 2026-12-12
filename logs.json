@@ -1,8 +1,9 @@
 {
- "count": 3,
+ "count": 4,
  "results": {
   "0-1": 2,
-  "1-0": 1
+  "1-0": 1,
+  "*": 1
  },
  "games": [
   {
@@ -608,6 +609,55 @@
     "acc": 96,
     "opening": "Indian Defense: Devin Gambit",
     "eco": "E00"
+   }
+  },
+  {
+   "date": "2026-12-12T10:06:32.090Z",
+   "gid": "t07irs58mxk91bu8",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "d4",
+    "Nf6",
+    "Nc3",
+    "d5",
+    "e4",
+    "dxe4",
+    "d5",
+    "e6",
+    "Bb5+",
+    "c6",
+    "dxc6",
+    "Qxd1+",
+    "Kxd1",
+    "bxc6"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "inacc",
+    null,
+    "inacc",
+    null,
+    "great",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 1,
+    "stars": 2,
+    "points": 36,
+    "acc": 87,
+    "opening": "Blackmar-Diemer Gambit",
+    "eco": "D00"
    }
   }
  ]
