@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 12 Des 2026, 17.58 WIB · 53 pembukaan berbeda dari 60 pertandingan._
+_Diperbarui otomatis · 12 Des 2026, 18.00 WIB · 53 pembukaan berbeda dari 61 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -10,10 +10,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 1 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 2 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 3 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 4 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 5 | B23 | Sicilian Defense: Closed, Traditional | **2** | 2 / 0 | 0 | 0 | 2 |
-| 6 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 7 | A03 | Bird Opening: Dutch Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 4 | A03 | Bird Opening: Dutch Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 5 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 6 | B23 | Sicilian Defense: Closed, Traditional | **2** | 2 / 0 | 0 | 0 | 2 |
+| 7 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
 | 8 | A02 | Bird Opening: Lasker Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
 | 9 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 10 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
