@@ -1,40 +1,11 @@
 {
- "count": 24,
+ "count": 25,
  "results": {
-  "0-1": 12,
+  "0-1": 13,
   "*": 11,
   "1-0": 1
  },
  "games": [
-  {
-   "date": "2026-12-12T07:27:29.411Z",
-   "gid": "ff7qefvomxk3dblk",
-   "end": "resign",
-   "result": "0-1",
-   "color": "w",
-   "level": "60",
-   "moves": [
-    "e4",
-    "e5",
-    "Nf3",
-    "Nc6"
-   ],
-   "ratings": [
-    "book",
-    null,
-    "book",
-    null
-   ],
-   "stats": {
-    "hints": 3,
-    "undos": 1,
-    "stars": 0,
-    "points": 0,
-    "acc": 100,
-    "opening": "King's Knight Opening: Normal Variation",
-    "eco": "C44"
-   }
-  },
   {
    "date": "2026-12-12T07:30:24.319Z",
    "gid": "0cbkjvrgmxk3e6x1",
@@ -2014,6 +1985,83 @@
     "acc": 97,
     "opening": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
     "eco": "C55"
+   }
+  },
+  {
+   "date": "2026-12-12T08:24:12.497Z",
+   "gid": "0q9zaneumxk5dims",
+   "end": "mate",
+   "result": "0-1",
+   "color": "w",
+   "level": "0",
+   "moves": [
+    "e4",
+    "Nf6",
+    "Nc3",
+    "d5",
+    "exd5",
+    "c6",
+    "dxc6",
+    "Nxc6",
+    "Bb5",
+    "e5",
+    "Qf3",
+    "Bd7",
+    "d3",
+    "Nd4",
+    "Bxd7+",
+    "Qxd7",
+    "Qd1",
+    "Qg4",
+    "Nf3",
+    "Qxg2",
+    "Rg1",
+    "Nxf3+",
+    "Ke2",
+    "Nxg1+",
+    "Ke3",
+    "Qg5+",
+    "f4",
+    "Qxf4#"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "best",
+    null,
+    "best",
+    null,
+    "inacc",
+    null,
+    "good",
+    null,
+    "great",
+    null,
+    "great",
+    null,
+    "blunder",
+    null,
+    "good",
+    null,
+    "good",
+    null,
+    "best",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 4,
+    "points": 185,
+    "acc": 85,
+    "opening": "Alekhine Defense: Scandinavian Variation, Geschev Gambit",
+    "eco": "B02"
    }
   }
  ]
