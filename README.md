@@ -7,7 +7,7 @@ Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
 ![Pertandingan](https://img.shields.io/badge/pertandingan-42-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-342-orange)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-343-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-38-purple)
 
 </div>
@@ -32,8 +32,8 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🎮 Total pertandingan | **42** |
 | ✅ Selesai | 24 |
 | 🚪 Ditinggalkan di tengah jalan | 18 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **342** |
-| ♟️ Total langkah dimainkan (semua game) | 2.032 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **343** |
+| ♟️ Total langkah dimainkan (semua game) | 2.033 |
 | 📖 Pembukaan berbeda yang muncul | 38 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 93% |
 | ⭐ Rata-rata bintang | 3,7 / 5 |
@@ -114,7 +114,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
-| 12 Des 2026, 17.08 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 8 |
+| 12 Des 2026, 17.08 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 9 |
 | 12 Des 2026, 17.07 WIB | 🚪 Ditinggalkan | Menengah | French Defense: King's Indian Attack | 16 |
 | 12 Des 2026, 17.06 WIB | 🚪 Ditinggalkan | Menengah | Blackmar-Diemer Gambit | 14 |
 | 12 Des 2026, 16.55 WIB | 🤖 Bot menang | Jago | Petrov's Defense: Cochrane Gambit | 62 |
