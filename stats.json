@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:42:23.033Z",
- "games": 10,
+ "updated": "2026-12-12T07:44:08.578Z",
+ "games": 11,
  "finished": 7,
- "abandoned": 3,
- "plies": 398,
- "nodes": 76,
+ "abandoned": 4,
+ "plies": 458,
+ "nodes": 85,
  "accSum": 670,
  "accN": 7,
  "starsSum": 8,
  "pointsSum": 559,
  "results": {
-  "*": 3,
+  "*": 4,
   "0-1": 6,
   "1/2-1/2": 1
  },
@@ -20,10 +20,10 @@
   "user": 0,
   "draw": 1,
   "bot": 6,
-  "none": 3
+  "none": 4
  },
  "colors": {
-  "w": 10,
+  "w": 11,
   "b": 0
  },
  "levels": {
@@ -40,20 +40,28 @@
    "draw": 0,
    "bot": 6,
    "none": 3
+  },
+  "250": {
+   "n": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "ratings": {
-  "book": 32,
-  "best": 115,
-  "excellent": 8,
-  "good": 18,
-  "inacc": 4,
-  "mistake": 5,
-  "blunder": 5,
-  "great": 12
+  "book": 36,
+  "best": 121,
+  "excellent": 13,
+  "good": 23,
+  "inacc": 7,
+  "mistake": 6,
+  "blunder": 9,
+  "great": 13,
+  "brilliant": 1
  },
  "firstMoves": {
-  "e4": 9,
+  "e4": 10,
   "Nf3": 1
  },
  "openings": {
@@ -139,6 +147,15 @@
    "none": 1
   },
   "C70|Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "C42|Petrov's Defense: Karklins-Martinovsky Variation": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -375,6 +392,34 @@
      "good": 5,
      "great": 2,
      "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "isgi74ppmxk3vdn1",
+   "d": "2026-12-12T07:44:05.394Z",
+   "c": {
+    "f": 0,
+    "p": 60,
+    "r": "*",
+    "o": "none",
+    "lv": "250",
+    "col": "w",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense: Karklins-Martinovsky Variation",
+    "rt": {
+     "book": 4,
+     "best": 6,
+     "good": 5,
+     "excellent": 5,
+     "inacc": 3,
+     "mistake": 1,
+     "blunder": 4,
+     "brilliant": 1,
+     "great": 1
     },
     "acc": 0,
     "stars": 0,
