@@ -1,51 +1,51 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:30:27.553Z",
- "games": 5,
- "finished": 4,
+ "updated": "2026-12-12T07:31:50.174Z",
+ "games": 6,
+ "finished": 5,
  "abandoned": 1,
- "plies": 148,
- "nodes": 30,
- "accSum": 396,
- "accN": 4,
+ "plies": 212,
+ "nodes": 40,
+ "accSum": 487,
+ "accN": 5,
  "starsSum": 4,
- "pointsSum": 109,
+ "pointsSum": 299,
  "results": {
   "*": 1,
-  "0-1": 4
+  "0-1": 5
  },
  "out": {
   "user": 0,
   "draw": 0,
-  "bot": 4,
+  "bot": 5,
   "none": 1
  },
  "colors": {
-  "w": 5,
+  "w": 6,
   "b": 0
  },
  "levels": {
   "60": {
-   "n": 5,
+   "n": 6,
    "user": 0,
    "draw": 0,
-   "bot": 4,
+   "bot": 5,
    "none": 1
   }
  },
  "ratings": {
-  "book": 18,
-  "best": 44,
+  "book": 20,
+  "best": 66,
   "excellent": 3,
-  "good": 2,
+  "good": 8,
   "inacc": 2,
-  "mistake": 1,
-  "blunder": 2,
+  "mistake": 2,
+  "blunder": 3,
   "great": 2
  },
  "firstMoves": {
-  "e4": 5
+  "e4": 6
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -85,6 +85,15 @@
    "none": 0
   },
   "C45|Scotch Game: Romanishin Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "B23|Sicilian Defense: Closed": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -204,6 +213,30 @@
     "acc": 96,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "17i4kq8amxk3egrb",
+   "d": "2026-12-12T07:31:47.061Z",
+   "c": {
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed",
+    "rt": {
+     "book": 2,
+     "good": 6,
+     "best": 22,
+     "blunder": 1,
+     "mistake": 1
+    },
+    "acc": 91,
+    "stars": 0,
+    "pts": 190
    }
   }
  ]

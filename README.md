@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-5-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-30-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-5-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-6-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-40-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-6-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 14.30 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 14.31 WIB**. Jangan diedit manual, nanti tertimpa.
 
 ## Tentang project
 
@@ -27,14 +27,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **5** |
-| ✅ Selesai | 4 |
+| 🎮 Total pertandingan | **6** |
+| ✅ Selesai | 5 |
 | 🚪 Ditinggalkan di tengah jalan | 1 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **30** |
-| ♟️ Total langkah dimainkan (semua game) | 148 |
-| 📖 Pembukaan berbeda yang muncul | 5 |
-| 🎯 Rata-rata akurasi pemain (game selesai) | 99% |
-| ⭐ Rata-rata bintang | 1,0 / 5 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **40** |
+| ♟️ Total langkah dimainkan (semua game) | 212 |
+| 📖 Pembukaan berbeda yang muncul | 6 |
+| 🎯 Rata-rata akurasi pemain (game selesai) | 97% |
+| ⭐ Rata-rata bintang | 0,8 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
 
 
@@ -44,38 +44,38 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 |:--|--:|--:|:--|
 | 🏆 Pemain menang | 0 | 0% | `▏` |
 | 🤝 Seri | 0 | 0% | `▏` |
-| 🤖 RajaPapanBot menang | 4 | 100% | `██████████████` |
+| 🤖 RajaPapanBot menang | 5 | 100% | `██████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **5×** dan Hitam **0×**.
+Pemain memegang Putih **6×** dan Hitam **0×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
-| Menengah | 5 | 0 | 0 | 4 |
+| Menengah | 6 | 0 | 0 | 5 |
 
 ## 🧠 Kualitas langkah pemain
 
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
-| ! Great | 2 | 2,7% |
-| ★ Best | 44 | 59,5% |
-| 📖 Book | 18 | 24,3% |
-| ✓ Excellent | 3 | 4,1% |
-| ✓ Good | 2 | 2,7% |
-| ?! Inaccuracy | 2 | 2,7% |
-| ? Mistake | 1 | 1,4% |
-| ?? Blunder | 2 | 2,7% |
+| ! Great | 2 | 1,9% |
+| ★ Best | 66 | 62,3% |
+| 📖 Book | 20 | 18,9% |
+| ✓ Excellent | 3 | 2,8% |
+| ✓ Good | 8 | 7,5% |
+| ?! Inaccuracy | 2 | 1,9% |
+| ? Mistake | 2 | 1,9% |
+| ?? Blunder | 3 | 2,8% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 5× (100%)
+- `e4` — 6× (100%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 5 pembukaan →](OPENINGS.md)**
+**[Lihat semua 6 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -84,11 +84,13 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 3 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 4 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 5 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 6 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 14.31 WIB | 🤖 Bot menang | Menengah | Sicilian Defense: Closed | 64 |
 | 12 Des 2026, 14.30 WIB | 🤖 Bot menang | Menengah | Scotch Game: Romanishin Variation | 66 |
 | 12 Des 2026, 14.27 WIB | 🤖 Bot menang | Menengah | King's Knight Opening: Normal Variation | 4 |
 | 12 Des 2026, 14.26 WIB | 🤖 Bot menang | Menengah | Sicilian Defense | 6 |
