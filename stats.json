@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:56:06.463Z",
- "games": 57,
+ "updated": "2026-12-12T10:57:33.042Z",
+ "games": 58,
  "finished": 34,
- "abandoned": 23,
- "plies": 2610,
- "nodes": 475,
+ "abandoned": 24,
+ "plies": 2642,
+ "nodes": 485,
  "accSum": 3093,
  "accN": 34,
  "starsSum": 120,
  "pointsSum": 9365,
  "results": {
-  "*": 23,
+  "*": 24,
   "0-1": 28,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 29,
-  "none": 23
+  "none": 24
  },
  "colors": {
-  "w": 53,
+  "w": 54,
   "b": 4
  },
  "levels": {
@@ -50,28 +50,28 @@
    "none": 12
   },
   "250": {
-   "n": 5,
+   "n": 6,
    "user": 0,
    "draw": 0,
    "bot": 2,
-   "none": 3
+   "none": 4
   }
  },
  "ratings": {
-  "book": 176,
-  "best": 722,
-  "excellent": 112,
-  "good": 126,
-  "inacc": 54,
-  "mistake": 31,
+  "book": 177,
+  "best": 726,
+  "excellent": 113,
+  "good": 130,
+  "inacc": 58,
+  "mistake": 32,
   "blunder": 32,
-  "great": 43,
+  "great": 44,
   "brilliant": 8
  },
  "firstMoves": {
   "e4": 39,
   "Nf3": 1,
-  "d4": 10,
+  "d4": 11,
   "Nc3": 2,
   "g3": 1,
   "d3": 1,
@@ -536,6 +536,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "A45|Indian Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -1912,6 +1921,32 @@
     "acc": 90,
     "stars": 5,
     "pts": 194
+   }
+  },
+  {
+   "gid": "rap01y19mxkas1fl",
+   "d": "2026-12-12T10:57:29.893Z",
+   "c": {
+    "f": 0,
+    "p": 32,
+    "r": "*",
+    "o": "none",
+    "lv": "250",
+    "col": "w",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
+    "rt": {
+     "book": 1,
+     "good": 4,
+     "inacc": 4,
+     "great": 1,
+     "best": 4,
+     "mistake": 1,
+     "excellent": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
