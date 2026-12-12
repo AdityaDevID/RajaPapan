@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 12 Des 2026, 19.41 WIB · 73 pembukaan berbeda dari 87 pertandingan._
+_Diperbarui otomatis · 12 Des 2026, 19.48 WIB · 74 pembukaan berbeda dari 88 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -71,14 +71,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 62 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 63 | C45 | Scotch Game: Schmidt Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 64 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 65 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
-| 66 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 67 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
-| 68 | B30 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense | **1** | 1 / 0 | 0 | 1 | 0 |
-| 69 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 70 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 71 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 72 | A00 | Van Geet Opening: Twyble Attack | **1** | 1 / 0 | 0 | 0 | 1 |
-| 73 | A06 | Zukertort Opening: Tennison Gambit | **1** | 0 / 1 | 0 | 0 | 0 |
+| 65 | B20 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 66 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
+| 67 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 68 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
+| 69 | B30 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense | **1** | 1 / 0 | 0 | 1 | 0 |
+| 70 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 71 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 72 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 73 | A00 | Van Geet Opening: Twyble Attack | **1** | 1 / 0 | 0 | 0 | 1 |
+| 74 | A06 | Zukertort Opening: Tennison Gambit | **1** | 0 / 1 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)

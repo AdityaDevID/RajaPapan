@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T12:41:26.797Z",
- "games": 87,
- "finished": 48,
+ "updated": "2026-12-12T12:48:42.415Z",
+ "games": 88,
+ "finished": 49,
  "abandoned": 39,
- "plies": 3645,
- "nodes": 724,
- "accSum": 4326,
- "accN": 48,
- "starsSum": 166,
- "pointsSum": 12004,
+ "plies": 3703,
+ "nodes": 734,
+ "accSum": 4417,
+ "accN": 49,
+ "starsSum": 167,
+ "pointsSum": 12198,
  "results": {
   "*": 39,
-  "0-1": 42,
+  "0-1": 43,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 43,
+  "bot": 44,
   "none": 39
  },
  "colors": {
-  "w": 82,
+  "w": 83,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 55,
+   "n": 56,
    "user": 2,
    "draw": 0,
-   "bot": 32,
+   "bot": 33,
    "none": 21
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 247,
-  "best": 955,
-  "excellent": 163,
-  "good": 183,
-  "inacc": 107,
-  "mistake": 57,
-  "blunder": 47,
+  "book": 249,
+  "best": 974,
+  "excellent": 166,
+  "good": 185,
+  "inacc": 108,
+  "mistake": 58,
+  "blunder": 48,
   "great": 52,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 53,
+  "e4": 54,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -729,6 +729,15 @@
    "none": 0
   },
   "C34|King's Gambit Accepted: King's Knight's Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "B20|Sicilian Defense": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2853,6 +2862,32 @@
     "acc": 89,
     "stars": 3,
     "pts": 270
+   }
+  },
+  {
+   "gid": "ewmqv8l9mxkenh2z",
+   "d": "2026-12-12T12:48:39.338Z",
+   "c": {
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense",
+    "rt": {
+     "book": 2,
+     "excellent": 3,
+     "best": 19,
+     "good": 2,
+     "mistake": 1,
+     "inacc": 1,
+     "blunder": 1
+    },
+    "acc": 91,
+    "stars": 1,
+    "pts": 194
    }
   }
  ]
