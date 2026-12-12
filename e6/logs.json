@@ -1,7 +1,7 @@
 {
- "count": 1,
+ "count": 2,
  "results": {
-  "*": 1
+  "*": 2
  },
  "games": [
   {
@@ -54,6 +54,39 @@
     "points": 86,
     "acc": 99,
     "opening": "French Defense: King's Indian Attack",
+    "eco": "C00"
+   }
+  },
+  {
+   "date": "2026-12-12T10:08:25.756Z",
+   "gid": "ltx1po5lmxk94cdn",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "0",
+   "moves": [
+    "e4",
+    "e6",
+    "Qh5",
+    "Nc6",
+    "Nh3",
+    "d5"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "inacc",
+    null,
+    "mistake",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 1,
+    "points": 18,
+    "acc": 62,
+    "opening": "French Defense",
     "eco": "C00"
    }
   }
