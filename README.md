@@ -6,9 +6,9 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-64-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-537-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-55-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-65-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-547-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-56-purple)
 
 </div>
 
@@ -29,12 +29,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **64** |
+| 🎮 Total pertandingan | **65** |
 | ✅ Selesai | 38 |
-| 🚪 Ditinggalkan di tengah jalan | 26 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **537** |
-| ♟️ Total langkah dimainkan (semua game) | 2.874 |
-| 📖 Pembukaan berbeda yang muncul | 55 |
+| 🚪 Ditinggalkan di tengah jalan | 27 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **547** |
+| ♟️ Total langkah dimainkan (semua game) | 2.886 |
+| 📖 Pembukaan berbeda yang muncul | 56 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 91% |
 | ⭐ Rata-rata bintang | 3,6 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -49,14 +49,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🤖 RajaPapanBot menang | 33 | 86,8% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **60×** dan Hitam **4×**.
+Pemain memegang Putih **61×** dan Hitam **4×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 6 | 0 | 0 | 2 |
-| Menengah | 41 | 2 | 0 | 25 |
+| Menengah | 42 | 2 | 0 | 25 |
 | Jago | 3 | 0 | 1 | 1 |
 | Maksimal | 14 | 0 | 2 | 5 |
 
@@ -66,29 +66,29 @@ Pemain memegang Putih **60×** dan Hitam **4×**.
 |:--|--:|--:|
 | !! Brilliant | 9 | 0,6% |
 | ! Great | 44 | 3,1% |
-| ★ Best | 785 | 54,7% |
-| 📖 Book | 192 | 13,4% |
-| ✓ Excellent | 123 | 8,6% |
-| ✓ Good | 143 | 10% |
+| ★ Best | 786 | 54,5% |
+| 📖 Book | 193 | 13,4% |
+| ✓ Excellent | 123 | 8,5% |
+| ✓ Good | 145 | 10,1% |
 | ?! Inaccuracy | 68 | 4,7% |
-| ? Mistake | 37 | 2,6% |
+| ? Mistake | 39 | 2,7% |
 | ?? Blunder | 35 | 2,4% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 40× (62,5%)
-- `d4` — 12× (18,8%)
-- `f4` — 6× (9,4%)
+- `e4` — 40× (61,5%)
+- `d4` — 13× (20%)
+- `f4` — 6× (9,2%)
 - `Nc3` — 2× (3,1%)
-- `Nf3` — 1× (1,6%)
-- `g3` — 1× (1,6%)
-- `d3` — 1× (1,6%)
-- `c4` — 1× (1,6%)
+- `Nf3` — 1× (1,5%)
+- `g3` — 1× (1,5%)
+- `d3` — 1× (1,5%)
+- `c4` — 1× (1,5%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 55 pembukaan →](OPENINGS.md)**
+**[Lihat semua 56 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -117,6 +117,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 18.06 WIB | 🚪 Ditinggalkan | Menengah | Queen's Pawn Game | 12 |
 | 12 Des 2026, 18.05 WIB | 🚪 Ditinggalkan | Menengah | English Opening: King's English Variation | 14 |
 | 12 Des 2026, 18.05 WIB | 🤖 Bot menang | Menengah | Barnes Opening | 56 |
 | 12 Des 2026, 18.01 WIB | 🚪 Ditinggalkan | Menengah | Bird Opening: Lasker Gambit | 10 |
@@ -126,7 +127,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 17.57 WIB | 🚪 Ditinggalkan | Pemula | Indian Defense | 32 |
 | 12 Des 2026, 17.56 WIB | 🤖 Bot menang | Menengah | Bird Opening: Lasker Gambit | 40 |
 | 12 Des 2026, 17.55 WIB | 🚪 Ditinggalkan | Maksimal | Queen's Gambit Accepted: Normal Variation | 19 |
-| 12 Des 2026, 17.53 WIB | 🤖 Bot menang | Menengah | Bird Opening | 60 |
 
 ## 🗂️ Cara data disimpan
 

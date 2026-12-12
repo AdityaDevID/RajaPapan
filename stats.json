@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:06:00.563Z",
- "games": 64,
+ "updated": "2026-12-12T11:06:39.585Z",
+ "games": 65,
  "finished": 38,
- "abandoned": 26,
- "plies": 2874,
- "nodes": 537,
+ "abandoned": 27,
+ "plies": 2886,
+ "nodes": 547,
  "accSum": 3452,
  "accN": 38,
  "starsSum": 138,
  "pointsSum": 10348,
  "results": {
-  "*": 26,
+  "*": 27,
   "0-1": 32,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 33,
-  "none": 26
+  "none": 27
  },
  "colors": {
-  "w": 60,
+  "w": 61,
   "b": 4
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 41,
+   "n": 42,
    "user": 2,
    "draw": 0,
    "bot": 25,
-   "none": 14
+   "none": 15
   },
   "250": {
    "n": 6,
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 192,
-  "best": 785,
+  "book": 193,
+  "best": 786,
   "excellent": 123,
-  "good": 143,
+  "good": 145,
   "inacc": 68,
-  "mistake": 37,
+  "mistake": 39,
   "blunder": 35,
   "great": 44,
   "brilliant": 9
@@ -71,7 +71,7 @@
  "firstMoves": {
   "e4": 40,
   "Nf3": 1,
-  "d4": 12,
+  "d4": 13,
   "Nc3": 2,
   "g3": 1,
   "d3": 1,
@@ -566,6 +566,15 @@
    "none": 0
   },
   "A20|English Opening: King's English Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "D00|Queen's Pawn Game": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2122,6 +2131,29 @@
      "mistake": 1,
      "best": 1,
      "excellent": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "gsvv8hgcmxkb72wd",
+   "d": "2026-12-12T11:06:36.686Z",
+   "c": {
+    "f": 0,
+    "p": 12,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
+    "rt": {
+     "book": 1,
+     "good": 2,
+     "best": 1,
+     "mistake": 2
     },
     "acc": 0,
     "stars": 0,
