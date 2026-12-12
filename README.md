@@ -33,7 +33,7 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | ✅ Selesai | 24 |
 | 🚪 Ditinggalkan di tengah jalan | 18 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **346** |
-| ♟️ Total langkah dimainkan (semua game) | 2.036 |
+| ♟️ Total langkah dimainkan (semua game) | 2.038 |
 | 📖 Pembukaan berbeda yang muncul | 38 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 93% |
 | ⭐ Rata-rata bintang | 3,7 / 5 |
@@ -68,7 +68,7 @@ Pemain memegang Putih **42×** dan Hitam **0×**.
 | ! Great | 41 | 4% |
 | ★ Best | 568 | 55,7% |
 | 📖 Book | 139 | 13,6% |
-| ✓ Excellent | 76 | 7,5% |
+| ✓ Excellent | 77 | 7,5% |
 | ✓ Good | 98 | 9,6% |
 | ?! Inaccuracy | 42 | 4,1% |
 | ? Mistake | 25 | 2,5% |
@@ -114,7 +114,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
-| 12 Des 2026, 17.09 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 12 |
+| 12 Des 2026, 17.09 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 14 |
 | 12 Des 2026, 17.07 WIB | 🚪 Ditinggalkan | Menengah | French Defense: King's Indian Attack | 16 |
 | 12 Des 2026, 17.06 WIB | 🚪 Ditinggalkan | Menengah | Blackmar-Diemer Gambit | 14 |
 | 12 Des 2026, 16.55 WIB | 🤖 Bot menang | Jago | Petrov's Defense: Cochrane Gambit | 62 |

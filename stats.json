@@ -1,11 +1,11 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:09:13.093Z",
+ "updated": "2026-12-12T10:09:37.122Z",
  "games": 42,
  "finished": 24,
  "abandoned": 18,
- "plies": 2036,
+ "plies": 2038,
  "nodes": 346,
  "accSum": 2224,
  "accN": 24,
@@ -60,7 +60,7 @@
  "ratings": {
   "book": 139,
   "best": 568,
-  "excellent": 76,
+  "excellent": 77,
   "good": 98,
   "inacc": 42,
   "mistake": 25,
@@ -1413,10 +1413,10 @@
   },
   {
    "gid": "ltx1po5lmxk94cdn",
-   "d": "2026-12-12T10:09:08.691Z",
+   "d": "2026-12-12T10:09:34.170Z",
    "c": {
     "f": 0,
-    "p": 12,
+    "p": 14,
     "r": "*",
     "o": "none",
     "lv": "0",
@@ -1427,7 +1427,8 @@
      "book": 1,
      "inacc": 2,
      "mistake": 2,
-     "best": 1
+     "best": 1,
+     "excellent": 1
     },
     "acc": 0,
     "stars": 0,
