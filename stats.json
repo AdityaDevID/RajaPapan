@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:16:03.393Z",
- "games": 43,
+ "updated": "2026-12-12T10:23:01.371Z",
+ "games": 44,
  "finished": 25,
- "abandoned": 18,
- "plies": 2112,
- "nodes": 348,
+ "abandoned": 19,
+ "plies": 2161,
+ "nodes": 357,
  "accSum": 2315,
  "accN": 25,
  "starsSum": 89,
  "pointsSum": 7683,
  "results": {
-  "*": 18,
+  "*": 19,
   "0-1": 20,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 20,
-  "none": 18
+  "none": 19
  },
  "colors": {
   "w": 43,
-  "b": 0
+  "b": 1
  },
  "levels": {
   "0": {
-   "n": 8,
+   "n": 9,
    "user": 0,
    "draw": 2,
    "bot": 3,
-   "none": 3
+   "none": 4
   },
   "20": {
    "n": 3,
@@ -58,20 +58,20 @@
   }
  },
  "ratings": {
-  "book": 142,
-  "best": 588,
-  "excellent": 82,
-  "good": 103,
-  "inacc": 45,
-  "mistake": 25,
+  "book": 144,
+  "best": 599,
+  "excellent": 89,
+  "good": 104,
+  "inacc": 46,
+  "mistake": 26,
   "blunder": 23,
-  "great": 41,
+  "great": 42,
   "brilliant": 8
  },
  "firstMoves": {
   "e4": 35,
   "Nf3": 1,
-  "d4": 4,
+  "d4": 5,
   "Nc3": 2,
   "g3": 1
  },
@@ -426,6 +426,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "D06|Queen's Gambit Declined: Marshall Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -1465,6 +1474,32 @@
     "acc": 91,
     "stars": 1,
     "pts": 288
+   }
+  },
+  {
+   "gid": "hj86q4wlmxk9dl3c",
+   "d": "2026-12-12T10:22:58.304Z",
+   "c": {
+    "f": 0,
+    "p": 49,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "b",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Marshall Defense",
+    "rt": {
+     "book": 2,
+     "best": 11,
+     "good": 1,
+     "excellent": 7,
+     "great": 1,
+     "mistake": 1,
+     "inacc": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
