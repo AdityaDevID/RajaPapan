@@ -1,8 +1,8 @@
 {
- "count": 3,
+ "count": 4,
  "results": {
   "1-0": 2,
-  "*": 1
+  "*": 2
  },
  "games": [
   {
@@ -444,6 +444,65 @@
     "acc": 81,
     "opening": "Queen's Pawn Game: Zukertort Variation",
     "eco": "D02"
+   }
+  },
+  {
+   "date": "2026-12-12T10:55:02.158Z",
+   "gid": "7jep7ygfmxkao8di",
+   "end": "abandon",
+   "result": "*",
+   "color": "b",
+   "level": "0",
+   "moves": [
+    "d4",
+    "d5",
+    "c4",
+    "dxc4",
+    "Nf3",
+    "Bf5",
+    "e3",
+    "c6",
+    "Bxc4",
+    "b5",
+    "e4",
+    "Bxe4",
+    "Bxf7+",
+    "Kd7",
+    "O-O",
+    "Kc7",
+    "Ng5",
+    "h6",
+    "Ne6+"
+   ],
+   "ratings": [
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "excellent",
+    null,
+    "best",
+    null,
+    "inacc",
+    null,
+    "inacc",
+    null,
+    "blunder",
+    null,
+    "best",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 3,
+    "points": 96,
+    "acc": 78,
+    "opening": "Queen's Gambit Accepted: Normal Variation",
+    "eco": "D21"
    }
   }
  ]
