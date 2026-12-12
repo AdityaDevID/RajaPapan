@@ -1,31 +1,39 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:34:30.817Z",
- "games": 7,
- "finished": 6,
+ "updated": "2026-12-12T07:37:02.655Z",
+ "games": 8,
+ "finished": 7,
  "abandoned": 1,
- "plies": 234,
- "nodes": 48,
- "accSum": 571,
- "accN": 6,
+ "plies": 310,
+ "nodes": 60,
+ "accSum": 670,
+ "accN": 7,
  "starsSum": 8,
- "pointsSum": 387,
+ "pointsSum": 559,
  "results": {
   "*": 1,
-  "0-1": 6
+  "0-1": 6,
+  "1/2-1/2": 1
  },
  "out": {
   "user": 0,
-  "draw": 0,
+  "draw": 1,
   "bot": 6,
   "none": 1
  },
  "colors": {
-  "w": 7,
+  "w": 8,
   "b": 0
  },
  "levels": {
+  "0": {
+   "n": 1,
+   "user": 0,
+   "draw": 1,
+   "bot": 0,
+   "none": 0
+  },
   "60": {
    "n": 7,
    "user": 0,
@@ -35,17 +43,18 @@
   }
  },
  "ratings": {
-  "book": 22,
-  "best": 68,
+  "book": 24,
+  "best": 95,
   "excellent": 4,
-  "good": 11,
+  "good": 13,
   "inacc": 3,
   "mistake": 3,
   "blunder": 3,
-  "great": 3
+  "great": 10
  },
  "firstMoves": {
-  "e4": 7
+  "e4": 7,
+  "Nf3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -109,6 +118,15 @@
    "user": 0,
    "draw": 0,
    "bot": 1,
+   "none": 0
+  },
+  "D02|Queen's Pawn Game: Anti-Torre": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 1,
+   "bot": 0,
    "none": 0
   }
  },
@@ -272,6 +290,29 @@
     "acc": 84,
     "stars": 4,
     "pts": 88
+   }
+  },
+  {
+   "gid": "vrl5y36mmxk3lknf",
+   "d": "2026-12-12T07:36:58.150Z",
+   "c": {
+    "f": 1,
+    "p": 76,
+    "r": "1/2-1/2",
+    "o": "draw",
+    "lv": "0",
+    "col": "w",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Anti-Torre",
+    "rt": {
+     "book": 2,
+     "best": 27,
+     "great": 7,
+     "good": 2
+    },
+    "acc": 99,
+    "stars": 0,
+    "pts": 172
    }
   }
  ]
