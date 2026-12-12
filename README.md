@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-11-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-85-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-11-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-12-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-94-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-12-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 14.44 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 14.46 WIB**. Jangan diedit manual, nanti tertimpa.
 
 ## Tentang project
 
@@ -27,14 +27,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **11** |
-| ✅ Selesai | 7 |
+| 🎮 Total pertandingan | **12** |
+| ✅ Selesai | 8 |
 | 🚪 Ditinggalkan di tengah jalan | 4 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **85** |
-| ♟️ Total langkah dimainkan (semua game) | 458 |
-| 📖 Pembukaan berbeda yang muncul | 11 |
-| 🎯 Rata-rata akurasi pemain (game selesai) | 96% |
-| ⭐ Rata-rata bintang | 1,1 / 5 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **94** |
+| ♟️ Total langkah dimainkan (semua game) | 510 |
+| 📖 Pembukaan berbeda yang muncul | 12 |
+| 🎯 Rata-rata akurasi pemain (game selesai) | 95% |
+| ⭐ Rata-rata bintang | 1,6 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
 
 
@@ -43,17 +43,17 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
 | 🏆 Pemain menang | 0 | 0% | `▏` |
-| 🤝 Seri | 1 | 14,3% | `██` |
-| 🤖 RajaPapanBot menang | 6 | 85,7% | `████████████` |
+| 🤝 Seri | 1 | 12,5% | `██` |
+| 🤖 RajaPapanBot menang | 7 | 87,5% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **11×** dan Hitam **0×**.
+Pemain memegang Putih **12×** dan Hitam **0×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
-| Pemula | 1 | 0 | 0 | 0 |
+| Pemula | 2 | 0 | 0 | 1 |
 | Menengah | 9 | 0 | 0 | 6 |
 | Maksimal | 1 | 0 | 1 | 0 |
 
@@ -61,25 +61,25 @@ Pemain memegang Putih **11×** dan Hitam **0×**.
 
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
-| !! Brilliant | 1 | 0,4% |
-| ! Great | 13 | 5,7% |
-| ★ Best | 121 | 52,8% |
-| 📖 Book | 36 | 15,7% |
-| ✓ Excellent | 13 | 5,7% |
-| ✓ Good | 23 | 10% |
-| ?! Inaccuracy | 7 | 3,1% |
-| ? Mistake | 6 | 2,6% |
-| ?? Blunder | 9 | 3,9% |
+| !! Brilliant | 2 | 0,8% |
+| ! Great | 14 | 5,5% |
+| ★ Best | 135 | 52,9% |
+| 📖 Book | 38 | 14,9% |
+| ✓ Excellent | 15 | 5,9% |
+| ✓ Good | 28 | 11% |
+| ?! Inaccuracy | 7 | 2,7% |
+| ? Mistake | 6 | 2,4% |
+| ?? Blunder | 10 | 3,9% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 10× (90,9%)
-- `Nf3` — 1× (9,1%)
+- `e4` — 11× (91,7%)
+- `Nf3` — 1× (8,3%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 11 pembukaan →](OPENINGS.md)**
+**[Lihat semua 12 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -93,12 +93,14 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 8 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 9 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
 | 10 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
-| 11 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
+| 11 | B23 | Sicilian Defense: Closed, Traditional | **1** | 1 / 0 | 0 | 0 | 1 |
+| 12 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 14.46 WIB | 🤖 Bot menang | Pemula | Sicilian Defense: Closed, Traditional | 52 |
 | 12 Des 2026, 14.44 WIB | 🚪 Ditinggalkan | Pemula | Petrov's Defense: Karklins-Martinovsky Variation | 60 |
 | 12 Des 2026, 14.42 WIB | 🚪 Ditinggalkan | Menengah | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | 74 |
 | 12 Des 2026, 14.40 WIB | 🚪 Ditinggalkan | Menengah | Ponziani Opening: Ponziani Countergambit | 14 |
@@ -108,7 +110,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 14.30 WIB | 🤖 Bot menang | Menengah | Scotch Game: Romanishin Variation | 66 |
 | 12 Des 2026, 14.27 WIB | 🤖 Bot menang | Menengah | King's Knight Opening: Normal Variation | 4 |
 | 12 Des 2026, 14.26 WIB | 🤖 Bot menang | Menengah | Sicilian Defense | 6 |
-| 12 Des 2026, 14.26 WIB | 🤖 Bot menang | Menengah | Scotch Game: Fraser Variation | 24 |
 
 ## 🗂️ Cara data disimpan
 

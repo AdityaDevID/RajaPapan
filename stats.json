@@ -1,29 +1,29 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:44:08.578Z",
- "games": 11,
- "finished": 7,
+ "updated": "2026-12-12T07:46:49.585Z",
+ "games": 12,
+ "finished": 8,
  "abandoned": 4,
- "plies": 458,
- "nodes": 85,
- "accSum": 670,
- "accN": 7,
- "starsSum": 8,
- "pointsSum": 559,
+ "plies": 510,
+ "nodes": 94,
+ "accSum": 762,
+ "accN": 8,
+ "starsSum": 13,
+ "pointsSum": 772,
  "results": {
   "*": 4,
-  "0-1": 6,
+  "0-1": 7,
   "1/2-1/2": 1
  },
  "out": {
   "user": 0,
   "draw": 1,
-  "bot": 6,
+  "bot": 7,
   "none": 4
  },
  "colors": {
-  "w": 11,
+  "w": 12,
   "b": 0
  },
  "levels": {
@@ -42,26 +42,26 @@
    "none": 3
   },
   "250": {
-   "n": 1,
+   "n": 2,
    "user": 0,
    "draw": 0,
-   "bot": 0,
+   "bot": 1,
    "none": 1
   }
  },
  "ratings": {
-  "book": 36,
-  "best": 121,
-  "excellent": 13,
-  "good": 23,
+  "book": 38,
+  "best": 135,
+  "excellent": 15,
+  "good": 28,
   "inacc": 7,
   "mistake": 6,
-  "blunder": 9,
-  "great": 13,
-  "brilliant": 1
+  "blunder": 10,
+  "great": 14,
+  "brilliant": 2
  },
  "firstMoves": {
-  "e4": 10,
+  "e4": 11,
   "Nf3": 1
  },
  "openings": {
@@ -163,6 +163,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "B23|Sicilian Defense: Closed, Traditional": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -424,6 +433,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "xgn5m5m8mxk3zk4w",
+   "d": "2026-12-12T07:46:46.533Z",
+   "c": {
+    "f": 1,
+    "p": 52,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "250",
+    "col": "w",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Traditional",
+    "rt": {
+     "book": 2,
+     "excellent": 2,
+     "best": 14,
+     "great": 1,
+     "brilliant": 1,
+     "good": 5,
+     "blunder": 1
+    },
+    "acc": 92,
+    "stars": 5,
+    "pts": 213
    }
   }
  ]
