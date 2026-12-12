@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:11:05.586Z",
- "games": 20,
+ "updated": "2026-12-12T08:12:04.803Z",
+ "games": 21,
  "finished": 12,
- "abandoned": 8,
- "plies": 782,
- "nodes": 161,
+ "abandoned": 9,
+ "plies": 802,
+ "nodes": 169,
  "accSum": 1122,
  "accN": 12,
  "starsSum": 32,
  "pointsSum": 1715,
  "results": {
-  "*": 8,
+  "*": 9,
   "0-1": 11,
   "1/2-1/2": 1
  },
@@ -20,10 +20,10 @@
   "user": 0,
   "draw": 1,
   "bot": 11,
-  "none": 8
+  "none": 9
  },
  "colors": {
-  "w": 20,
+  "w": 21,
   "b": 0
  },
  "levels": {
@@ -35,11 +35,11 @@
    "none": 0
   },
   "60": {
-   "n": 16,
+   "n": 17,
    "user": 0,
    "draw": 0,
    "bot": 10,
-   "none": 6
+   "none": 7
   },
   "250": {
    "n": 3,
@@ -50,18 +50,18 @@
   }
  },
  "ratings": {
-  "book": 67,
-  "best": 197,
-  "excellent": 23,
+  "book": 69,
+  "best": 201,
+  "excellent": 24,
   "good": 42,
-  "inacc": 15,
-  "mistake": 14,
-  "blunder": 14,
+  "inacc": 16,
+  "mistake": 15,
+  "blunder": 15,
   "great": 17,
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 18,
+  "e4": 19,
   "Nf3": 1,
   "d4": 1
  },
@@ -218,6 +218,15 @@
    "draw": 0,
    "bot": 1,
    "none": 2
+  },
+  "B02|Alekhine Defense: Scandinavian Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -696,6 +705,31 @@
     "acc": 91,
     "stars": 5,
     "pts": 175
+   }
+  },
+  {
+   "gid": "927jz6xymxk4yd75",
+   "d": "2026-12-12T08:12:01.828Z",
+   "c": {
+    "f": 0,
+    "p": 20,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Scandinavian Variation",
+    "rt": {
+     "book": 2,
+     "inacc": 1,
+     "excellent": 1,
+     "mistake": 1,
+     "best": 4,
+     "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
