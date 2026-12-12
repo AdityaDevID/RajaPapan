@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T12:30:53.113Z",
- "games": 85,
- "finished": 46,
+ "updated": "2026-12-12T12:35:51.391Z",
+ "games": 86,
+ "finished": 47,
  "abandoned": 39,
- "plies": 3541,
- "nodes": 704,
- "accSum": 4149,
- "accN": 46,
- "starsSum": 161,
- "pointsSum": 11594,
+ "plies": 3581,
+ "nodes": 714,
+ "accSum": 4237,
+ "accN": 47,
+ "starsSum": 163,
+ "pointsSum": 11734,
  "results": {
   "*": 39,
-  "0-1": 40,
+  "0-1": 41,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 41,
+  "bot": 42,
   "none": 39
  },
  "colors": {
-  "w": 80,
+  "w": 81,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 53,
+   "n": 54,
    "user": 2,
    "draw": 0,
-   "bot": 30,
+   "bot": 31,
    "none": 21
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 240,
-  "best": 930,
-  "excellent": 157,
-  "good": 179,
-  "inacc": 101,
-  "mistake": 54,
+  "book": 244,
+  "best": 937,
+  "excellent": 160,
+  "good": 181,
+  "inacc": 102,
+  "mistake": 56,
   "blunder": 47,
-  "great": 51,
+  "great": 52,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 51,
+  "e4": 52,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -711,6 +711,15 @@
    "none": 1
   },
   "A45|Indian Defense: Omega Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "C20|King's Pawn Game: Weber Gambit": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2784,6 +2793,32 @@
     "acc": 85,
     "stars": 4,
     "pts": 263
+   }
+  },
+  {
+   "gid": "28fu74xcmxkeaagq",
+   "d": "2026-12-12T12:35:48.290Z",
+   "c": {
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Weber Gambit",
+    "rt": {
+     "book": 4,
+     "best": 7,
+     "inacc": 1,
+     "great": 1,
+     "mistake": 2,
+     "excellent": 3,
+     "good": 2
+    },
+    "acc": 88,
+    "stars": 2,
+    "pts": 140
    }
   }
  ]
