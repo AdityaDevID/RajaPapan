@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 12 Des 2026, 15.50 WIB · 28 pembukaan berbeda dari 32 pertandingan._
+_Diperbarui otomatis · 12 Des 2026, 15.58 WIB · 29 pembukaan berbeda dari 33 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -13,27 +13,28 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 4 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 5 | A80 | Dutch Defense | **1** | 1 / 0 | 0 | 0 | 1 |
 | 6 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **1** | 1 / 0 | 0 | 0 | 0 |
-| 7 | C55 | Italian Game: Two Knights Defense, Modern Bishop's Opening | **1** | 1 / 0 | 1 | 0 | 0 |
-| 8 | C44 | King's Knight Opening: Normal Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 9 | C20 | King's Pawn Game: MacLeod Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 10 | C40 | King's Pawn Game: McConnell Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 11 | A00 | Lasker Simul Special | **1** | 1 / 0 | 0 | 0 | 1 |
-| 12 | B07 | Modern Defense: Geller's System | **1** | 1 / 0 | 0 | 0 | 0 |
-| 13 | C42 | Petrov's Defense: Karklins-Martinovsky Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 14 | C44 | Ponziani Opening: Ponziani Countergambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 15 | D06 | Queen's Gambit Declined: Austrian Defense, Haberditz Variation | **1** | 1 / 0 | 1 | 0 | 0 |
-| 16 | D02 | Queen's Pawn Game: Anti-Torre | **1** | 1 / 0 | 0 | 1 | 0 |
-| 17 | C70 | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | **1** | 1 / 0 | 0 | 0 | 0 |
-| 18 | C78 | Ruy Lopez: Morphy Defense, Møller Variation | **1** | 1 / 0 | 0 | 1 | 0 |
-| 19 | C44 | Scotch Game | **1** | 1 / 0 | 0 | 0 | 0 |
-| 20 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 21 | C44 | Scotch Game: Lolli Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 22 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 23 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 24 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
-| 25 | B23 | Sicilian Defense: Closed, Traditional | **1** | 1 / 0 | 0 | 0 | 1 |
-| 26 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
-| 27 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 28 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 7 | E00 | Indian Defense: Devin Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 8 | C55 | Italian Game: Two Knights Defense, Modern Bishop's Opening | **1** | 1 / 0 | 1 | 0 | 0 |
+| 9 | C44 | King's Knight Opening: Normal Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 10 | C20 | King's Pawn Game: MacLeod Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 11 | C40 | King's Pawn Game: McConnell Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 12 | A00 | Lasker Simul Special | **1** | 1 / 0 | 0 | 0 | 1 |
+| 13 | B07 | Modern Defense: Geller's System | **1** | 1 / 0 | 0 | 0 | 0 |
+| 14 | C42 | Petrov's Defense: Karklins-Martinovsky Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 15 | C44 | Ponziani Opening: Ponziani Countergambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 16 | D06 | Queen's Gambit Declined: Austrian Defense, Haberditz Variation | **1** | 1 / 0 | 1 | 0 | 0 |
+| 17 | D02 | Queen's Pawn Game: Anti-Torre | **1** | 1 / 0 | 0 | 1 | 0 |
+| 18 | C70 | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | **1** | 1 / 0 | 0 | 0 | 0 |
+| 19 | C78 | Ruy Lopez: Morphy Defense, Møller Variation | **1** | 1 / 0 | 0 | 1 | 0 |
+| 20 | C44 | Scotch Game | **1** | 1 / 0 | 0 | 0 | 0 |
+| 21 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 22 | C44 | Scotch Game: Lolli Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 23 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 24 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 25 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
+| 26 | B23 | Sicilian Defense: Closed, Traditional | **1** | 1 / 0 | 0 | 0 | 1 |
+| 27 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
+| 28 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 29 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)
