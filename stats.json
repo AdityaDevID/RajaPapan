@@ -1,51 +1,51 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:31:50.174Z",
- "games": 6,
- "finished": 5,
+ "updated": "2026-12-12T07:34:30.817Z",
+ "games": 7,
+ "finished": 6,
  "abandoned": 1,
- "plies": 212,
- "nodes": 40,
- "accSum": 487,
- "accN": 5,
- "starsSum": 4,
- "pointsSum": 299,
+ "plies": 234,
+ "nodes": 48,
+ "accSum": 571,
+ "accN": 6,
+ "starsSum": 8,
+ "pointsSum": 387,
  "results": {
   "*": 1,
-  "0-1": 5
+  "0-1": 6
  },
  "out": {
   "user": 0,
   "draw": 0,
-  "bot": 5,
+  "bot": 6,
   "none": 1
  },
  "colors": {
-  "w": 6,
+  "w": 7,
   "b": 0
  },
  "levels": {
   "60": {
-   "n": 6,
+   "n": 7,
    "user": 0,
    "draw": 0,
-   "bot": 5,
+   "bot": 6,
    "none": 1
   }
  },
  "ratings": {
-  "book": 20,
-  "best": 66,
-  "excellent": 3,
-  "good": 8,
-  "inacc": 2,
-  "mistake": 2,
+  "book": 22,
+  "best": 68,
+  "excellent": 4,
+  "good": 11,
+  "inacc": 3,
+  "mistake": 3,
   "blunder": 3,
-  "great": 2
+  "great": 3
  },
  "firstMoves": {
-  "e4": 6
+  "e4": 7
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -94,6 +94,15 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "B50|Sicilian Defense: Modern Variations": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -237,6 +246,32 @@
     "acc": 91,
     "stars": 0,
     "pts": 190
+   }
+  },
+  {
+   "gid": "xa0rmyhemxk3i0hx",
+   "d": "2026-12-12T07:34:27.560Z",
+   "c": {
+    "f": 1,
+    "p": 22,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense: Modern Variations",
+    "rt": {
+     "book": 2,
+     "good": 3,
+     "best": 2,
+     "excellent": 1,
+     "inacc": 1,
+     "mistake": 1,
+     "great": 1
+    },
+    "acc": 84,
+    "stars": 4,
+    "pts": 88
    }
   }
  ]
