@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-74-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-623-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-63-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-75-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-633-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-64-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 18.41 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 18.42 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -29,13 +29,13 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **74** |
-| ✅ Selesai | 40 |
+| 🎮 Total pertandingan | **75** |
+| ✅ Selesai | 41 |
 | 🚪 Ditinggalkan di tengah jalan | 34 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **623** |
-| ♟️ Total langkah dimainkan (semua game) | 3.085 |
-| 📖 Pembukaan berbeda yang muncul | 63 |
-| 🎯 Rata-rata akurasi pemain (game selesai) | 91% |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **633** |
+| ♟️ Total langkah dimainkan (semua game) | 3.131 |
+| 📖 Pembukaan berbeda yang muncul | 64 |
+| 🎯 Rata-rata akurasi pemain (game selesai) | 90% |
 | ⭐ Rata-rata bintang | 3,5 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
 
@@ -44,18 +44,18 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 5% | `█` |
-| 🤝 Seri | 3 | 7,5% | `█` |
-| 🤖 RajaPapanBot menang | 35 | 87,5% | `████████████` |
+| 🏆 Pemain menang | 2 | 4,9% | `█` |
+| 🤝 Seri | 3 | 7,3% | `█` |
+| 🤖 RajaPapanBot menang | 36 | 87,8% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **69×** dan Hitam **5×**.
+Pemain memegang Putih **70×** dan Hitam **5×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
-| Pemula | 8 | 0 | 0 | 3 |
+| Pemula | 9 | 0 | 0 | 4 |
 | Menengah | 48 | 2 | 0 | 26 |
 | Jago | 3 | 0 | 1 | 1 |
 | Maksimal | 15 | 0 | 2 | 5 |
@@ -66,29 +66,29 @@ Pemain memegang Putih **69×** dan Hitam **5×**.
 |:--|--:|--:|
 | !! Brilliant | 9 | 0,6% |
 | ! Great | 45 | 2,9% |
-| ★ Best | 824 | 53,5% |
-| 📖 Book | 208 | 13,5% |
-| ✓ Excellent | 135 | 8,8% |
-| ✓ Good | 157 | 10,2% |
-| ?! Inaccuracy | 77 | 5% |
-| ? Mistake | 45 | 2,9% |
-| ?? Blunder | 41 | 2,7% |
+| ★ Best | 835 | 53,4% |
+| 📖 Book | 210 | 13,4% |
+| ✓ Excellent | 136 | 8,7% |
+| ✓ Good | 158 | 10,1% |
+| ?! Inaccuracy | 81 | 5,2% |
+| ? Mistake | 48 | 3,1% |
+| ?? Blunder | 42 | 2,7% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 43× (58,1%)
-- `d4` — 14× (18,9%)
-- `f4` — 7× (9,5%)
-- `Nc3` — 3× (4,1%)
-- `d3` — 3× (4,1%)
+- `e4` — 44× (58,7%)
+- `d4` — 14× (18,7%)
+- `f4` — 7× (9,3%)
+- `Nc3` — 3× (4%)
+- `d3` — 3× (4%)
 - `c4` — 2× (2,7%)
-- `Nf3` — 1× (1,4%)
-- `g3` — 1× (1,4%)
+- `Nf3` — 1× (1,3%)
+- `g3` — 1× (1,3%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 63 pembukaan →](OPENINGS.md)**
+**[Lihat semua 64 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -117,6 +117,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 18.42 WIB | 🤖 Bot menang | Pemula | King's Pawn Opening | 46 |
 | 12 Des 2026, 18.41 WIB | 🚪 Ditinggalkan | Maksimal | French Defense: Two Knights Variation | 8 |
 | 12 Des 2026, 18.39 WIB | 🤖 Bot menang | Pemula | English Opening: Agincourt Defense | 42 |
 | 12 Des 2026, 18.36 WIB | 🚪 Ditinggalkan | Menengah | Amazon Attack | 30 |
@@ -126,7 +127,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 18.10 WIB | 🚪 Ditinggalkan | Menengah | Mieses Opening: Reversed Rat | 16 |
 | 12 Des 2026, 18.09 WIB | 🚪 Ditinggalkan | Menengah | Bird Opening: Dutch Variation | 12 |
 | 12 Des 2026, 18.06 WIB | 🚪 Ditinggalkan | Menengah | Mieses Opening | 8 |
-| 12 Des 2026, 18.06 WIB | 🚪 Ditinggalkan | Menengah | Queen's Pawn Game | 12 |
 
 ## 🗂️ Cara data disimpan
 
