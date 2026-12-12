@@ -1,41 +1,41 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:26:33.286Z",
- "games": 2,
- "finished": 1,
+ "updated": "2026-12-12T07:26:52.186Z",
+ "games": 3,
+ "finished": 2,
  "abandoned": 1,
- "plies": 72,
- "nodes": 22,
- "accSum": 100,
- "accN": 1,
+ "plies": 78,
+ "nodes": 25,
+ "accSum": 200,
+ "accN": 2,
  "starsSum": 4,
  "pointsSum": 109,
  "results": {
   "*": 1,
-  "0-1": 1
+  "0-1": 2
  },
  "out": {
   "user": 0,
   "draw": 0,
-  "bot": 1,
+  "bot": 2,
   "none": 1
  },
  "colors": {
-  "w": 2,
+  "w": 3,
   "b": 0
  },
  "levels": {
   "60": {
-   "n": 2,
+   "n": 3,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 1
   }
  },
  "ratings": {
-  "book": 8,
+  "book": 11,
   "best": 20,
   "excellent": 3,
   "good": 1,
@@ -44,7 +44,7 @@
   "blunder": 1
  },
  "firstMoves": {
-  "e4": 2
+  "e4": 3
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -57,6 +57,15 @@
    "none": 1
   },
   "C45|Scotch Game: Fraser Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "B50|Sicilian Defense": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -112,6 +121,26 @@
     "acc": 100,
     "stars": 4,
     "pts": 109
+   }
+  },
+  {
+   "gid": "5gv58kxemxk3cxdv",
+   "d": "2026-12-12T07:26:48.908Z",
+   "c": {
+    "f": 1,
+    "p": 6,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense",
+    "rt": {
+     "book": 3
+    },
+    "acc": 100,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
