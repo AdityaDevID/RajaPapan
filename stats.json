@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:33:07.653Z",
- "games": 49,
- "finished": 27,
+ "updated": "2026-12-12T10:33:22.146Z",
+ "games": 50,
+ "finished": 28,
  "abandoned": 22,
- "plies": 2326,
- "nodes": 401,
- "accSum": 2477,
- "accN": 27,
- "starsSum": 96,
- "pointsSum": 8202,
+ "plies": 2378,
+ "nodes": 402,
+ "accSum": 2569,
+ "accN": 28,
+ "starsSum": 101,
+ "pointsSum": 8454,
  "results": {
   "*": 22,
-  "0-1": 22,
+  "0-1": 23,
   "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 22,
+  "bot": 23,
   "none": 22
  },
  "colors": {
-  "w": 47,
+  "w": 48,
   "b": 2
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 31,
+   "n": 32,
    "user": 2,
    "draw": 0,
-   "bot": 17,
+   "bot": 18,
    "none": 12
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 159,
-  "best": 645,
-  "excellent": 99,
-  "good": 108,
+  "book": 164,
+  "best": 659,
+  "excellent": 100,
+  "good": 113,
   "inacc": 49,
   "mistake": 28,
-  "blunder": 25,
+  "blunder": 26,
   "great": 42,
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 37,
+  "e4": 38,
   "Nf3": 1,
   "d4": 7,
   "Nc3": 2,
@@ -472,6 +472,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "C45|Scotch Game: Schmidt Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -1653,6 +1662,30 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "j7nc81g9mxk9yf9l",
+   "d": "2026-12-12T10:33:19.064Z",
+   "c": {
+    "f": 1,
+    "p": 52,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Schmidt Variation",
+    "rt": {
+     "book": 5,
+     "good": 5,
+     "best": 14,
+     "blunder": 1,
+     "excellent": 1
+    },
+    "acc": 92,
+    "stars": 5,
+    "pts": 252
    }
   }
  ]
