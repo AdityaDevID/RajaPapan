@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:16:37.880Z",
- "games": 71,
+ "updated": "2026-12-12T11:36:51.627Z",
+ "games": 72,
  "finished": 39,
- "abandoned": 32,
- "plies": 3005,
- "nodes": 598,
+ "abandoned": 33,
+ "plies": 3035,
+ "nodes": 608,
  "accSum": 3543,
  "accN": 39,
  "starsSum": 138,
  "pointsSum": 10348,
  "results": {
-  "*": 32,
+  "*": 33,
   "0-1": 33,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 34,
-  "none": 32
+  "none": 33
  },
  "colors": {
-  "w": 66,
+  "w": 67,
   "b": 5
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 47,
+   "n": 48,
    "user": 2,
    "draw": 0,
    "bot": 26,
-   "none": 19
+   "none": 20
   },
   "250": {
    "n": 7,
@@ -58,20 +58,20 @@
   }
  },
  "ratings": {
-  "book": 202,
-  "best": 805,
-  "excellent": 132,
+  "book": 204,
+  "best": 814,
+  "excellent": 133,
   "good": 155,
-  "inacc": 71,
+  "inacc": 73,
   "mistake": 44,
-  "blunder": 38,
+  "blunder": 39,
   "great": 45,
   "brilliant": 9
  },
  "firstMoves": {
   "e4": 42,
   "Nf3": 1,
-  "d4": 13,
+  "d4": 14,
   "Nc3": 3,
   "g3": 1,
   "d3": 3,
@@ -614,6 +614,15 @@
    "n": 1,
    "w": 0,
    "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "D00|Amazon Attack": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 0,
@@ -2332,6 +2341,30 @@
      "book": 1,
      "mistake": 1,
      "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "r30db48wmxkc8h8d",
+   "d": "2026-12-12T11:36:48.366Z",
+   "c": {
+    "f": 0,
+    "p": 30,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "d4",
+    "op": "D00|Amazon Attack",
+    "rt": {
+     "book": 2,
+     "inacc": 2,
+     "blunder": 1,
+     "best": 9,
+     "excellent": 1
     },
     "acc": 0,
     "stars": 0,
