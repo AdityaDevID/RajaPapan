@@ -1,7 +1,8 @@
 {
- "count": 3,
+ "count": 4,
  "results": {
-  "0-1": 3
+  "0-1": 3,
+  "*": 1
  },
  "games": [
   {
@@ -253,6 +254,55 @@
     "acc": 96,
     "opening": "Scotch Game: Romanishin Variation",
     "eco": "C45"
+   }
+  },
+  {
+   "date": "2026-12-12T07:40:17.623Z",
+   "gid": "c4qr67s6mxk3tmtl",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "c3",
+    "f5",
+    "d4",
+    "d6",
+    "Qa4",
+    "Bd7",
+    "Qd1",
+    "fxe4",
+    "dxe5",
+    "exf3"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "mistake",
+    null,
+    "mistake",
+    null,
+    "blunder",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 2,
+    "points": 35,
+    "acc": 66,
+    "opening": "Ponziani Opening: Ponziani Countergambit",
+    "eco": "C44"
    }
   }
  ]
