@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:55:05.239Z",
- "games": 56,
- "finished": 33,
+ "updated": "2026-12-12T10:56:06.463Z",
+ "games": 57,
+ "finished": 34,
  "abandoned": 23,
- "plies": 2570,
- "nodes": 464,
- "accSum": 3003,
- "accN": 33,
- "starsSum": 115,
- "pointsSum": 9171,
+ "plies": 2610,
+ "nodes": 475,
+ "accSum": 3093,
+ "accN": 34,
+ "starsSum": 120,
+ "pointsSum": 9365,
  "results": {
   "*": 23,
-  "0-1": 27,
+  "0-1": 28,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 28,
+  "bot": 29,
   "none": 23
  },
  "colors": {
-  "w": 52,
+  "w": 53,
   "b": 4
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 34,
+   "n": 35,
    "user": 2,
    "draw": 0,
-   "bot": 20,
+   "bot": 21,
    "none": 12
   },
   "250": {
@@ -58,14 +58,14 @@
   }
  },
  "ratings": {
-  "book": 174,
-  "best": 711,
-  "excellent": 110,
-  "good": 124,
-  "inacc": 53,
+  "book": 176,
+  "best": 722,
+  "excellent": 112,
+  "good": 126,
+  "inacc": 54,
   "mistake": 31,
-  "blunder": 31,
-  "great": 42,
+  "blunder": 32,
+  "great": 43,
   "brilliant": 8
  },
  "firstMoves": {
@@ -75,7 +75,7 @@
   "Nc3": 2,
   "g3": 1,
   "d3": 1,
-  "f4": 2
+  "f4": 3
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -527,6 +527,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "A02|Bird Opening: Lasker Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -1877,6 +1886,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "hcqixkahmxkarp8b",
+   "d": "2026-12-12T10:56:03.518Z",
+   "c": {
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "f4",
+    "op": "A02|Bird Opening: Lasker Gambit",
+    "rt": {
+     "book": 2,
+     "good": 2,
+     "excellent": 2,
+     "inacc": 1,
+     "great": 1,
+     "blunder": 1,
+     "best": 11
+    },
+    "acc": 90,
+    "stars": 5,
+    "pts": 194
    }
   }
  ]
