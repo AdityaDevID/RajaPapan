@@ -1,7 +1,8 @@
 {
- "count": 5,
+ "count": 6,
  "results": {
-  "0-1": 5
+  "0-1": 5,
+  "*": 1
  },
  "games": [
   {
@@ -519,6 +520,47 @@
     "acc": 87,
     "opening": "Bird Opening: Dutch Variation",
     "eco": "A03"
+   }
+  },
+  {
+   "date": "2026-12-12T11:01:25.347Z",
+   "gid": "5ix4ctiqmxkb0o6f",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "f4",
+    "e5",
+    "fxe5",
+    "f6",
+    "d4",
+    "Nc6",
+    "d5",
+    "Nxe5",
+    "g4",
+    "Bb4+"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "best",
+    null,
+    "inacc",
+    null,
+    "mistake",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 3,
+    "points": 34,
+    "acc": 77,
+    "opening": "Bird Opening: Lasker Gambit",
+    "eco": "A02"
    }
   }
  ]
