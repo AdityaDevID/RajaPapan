@@ -1,29 +1,29 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:00:26.935Z",
- "games": 14,
- "finished": 9,
+ "updated": "2026-12-12T08:03:55.628Z",
+ "games": 15,
+ "finished": 10,
  "abandoned": 5,
- "plies": 598,
- "nodes": 111,
- "accSum": 853,
- "accN": 9,
- "starsSum": 18,
- "pointsSum": 1142,
+ "plies": 646,
+ "nodes": 122,
+ "accSum": 943,
+ "accN": 10,
+ "starsSum": 23,
+ "pointsSum": 1364,
  "results": {
   "*": 5,
-  "0-1": 8,
+  "0-1": 9,
   "1/2-1/2": 1
  },
  "out": {
   "user": 0,
   "draw": 1,
-  "bot": 8,
+  "bot": 9,
   "none": 5
  },
  "colors": {
-  "w": 14,
+  "w": 15,
   "b": 0
  },
  "levels": {
@@ -35,10 +35,10 @@
    "none": 0
   },
   "60": {
-   "n": 11,
+   "n": 12,
    "user": 0,
    "draw": 0,
-   "bot": 7,
+   "bot": 8,
    "none": 4
   },
   "250": {
@@ -50,28 +50,28 @@
   }
  },
  "ratings": {
-  "book": 44,
-  "best": 159,
-  "excellent": 17,
-  "good": 29,
-  "inacc": 12,
+  "book": 47,
+  "best": 172,
+  "excellent": 18,
+  "good": 34,
+  "inacc": 13,
   "mistake": 9,
-  "blunder": 11,
+  "blunder": 12,
   "great": 16,
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 13,
+  "e4": 14,
   "Nf3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 0,
+   "bot": 1,
    "none": 1
   },
   "C45|Scotch Game: Fraser Variation": {
@@ -526,6 +526,31 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "hl05seyumxk4knob",
+   "d": "2026-12-12T08:03:52.285Z",
+   "c": {
+    "f": 1,
+    "p": 48,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit",
+    "rt": {
+     "book": 3,
+     "best": 13,
+     "good": 5,
+     "blunder": 1,
+     "inacc": 1,
+     "excellent": 1
+    },
+    "acc": 90,
+    "stars": 5,
+    "pts": 222
    }
   }
  ]
