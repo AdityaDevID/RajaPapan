@@ -1,7 +1,8 @@
 {
- "count": 2,
+ "count": 3,
  "results": {
-  "0-1": 2
+  "0-1": 2,
+  "*": 1
  },
  "games": [
   {
@@ -168,6 +169,63 @@
     "acc": 67,
     "opening": "Sicilian Defense: Closed, Traditional",
     "eco": "B23"
+   }
+  },
+  {
+   "date": "2026-12-12T11:43:01.371Z",
+   "gid": "60co46uxmxkch3i6",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "0",
+   "moves": [
+    "e4",
+    "c5",
+    "Nc3",
+    "Nc6",
+    "Nf3",
+    "e5",
+    "Bb5",
+    "d6",
+    "Bxc6+",
+    "bxc6",
+    "O-O",
+    "Ne7",
+    "Ng5",
+    "h6",
+    "Nxf7",
+    "Kxf7",
+    "Qh5+",
+    "g6"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "excellent",
+    null,
+    "good",
+    null,
+    "excellent",
+    null,
+    "good",
+    null,
+    "blunder",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 3,
+    "points": 101,
+    "acc": 83,
+    "opening": "Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+    "eco": "B30"
    }
   }
  ]
