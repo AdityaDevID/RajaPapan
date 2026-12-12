@@ -1,38 +1,38 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:40:20.848Z",
- "games": 52,
- "finished": 30,
+ "updated": "2026-12-12T10:42:59.259Z",
+ "games": 53,
+ "finished": 31,
  "abandoned": 22,
- "plies": 2450,
- "nodes": 422,
- "accSum": 2748,
- "accN": 30,
- "starsSum": 106,
- "pointsSum": 8749,
+ "plies": 2469,
+ "nodes": 432,
+ "accSum": 2829,
+ "accN": 31,
+ "starsSum": 108,
+ "pointsSum": 8820,
  "results": {
   "*": 22,
   "0-1": 25,
   "1/2-1/2": 3,
-  "1-0": 2
+  "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 25,
+  "bot": 26,
   "none": 22
  },
  "colors": {
   "w": 50,
-  "b": 2
+  "b": 3
  },
  "levels": {
   "0": {
-   "n": 12,
+   "n": 13,
    "user": 0,
    "draw": 2,
-   "bot": 4,
+   "bot": 5,
    "none": 6
   },
   "20": {
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 167,
-  "best": 678,
+  "book": 169,
+  "best": 680,
   "excellent": 105,
-  "good": 119,
-  "inacc": 49,
-  "mistake": 30,
+  "good": 122,
+  "inacc": 50,
+  "mistake": 31,
   "blunder": 27,
   "great": 42,
   "brilliant": 8
@@ -71,7 +71,7 @@
  "firstMoves": {
   "e4": 39,
   "Nf3": 1,
-  "d4": 8,
+  "d4": 9,
   "Nc3": 2,
   "g3": 1,
   "d3": 1
@@ -486,6 +486,15 @@
    "n": 1,
    "w": 1,
    "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "D02|Queen's Pawn Game: Zukertort Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
    "user": 0,
    "draw": 0,
    "bot": 1,
@@ -1743,6 +1752,30 @@
     "acc": 88,
     "stars": 4,
     "pts": 116
+   }
+  },
+  {
+   "gid": "6xlo3rcemxkaa8is",
+   "d": "2026-12-12T10:42:56.436Z",
+   "c": {
+    "f": 1,
+    "p": 19,
+    "r": "1-0",
+    "o": "bot",
+    "lv": "0",
+    "col": "b",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Zukertort Variation",
+    "rt": {
+     "book": 2,
+     "good": 3,
+     "mistake": 1,
+     "best": 2,
+     "inacc": 1
+    },
+    "acc": 81,
+    "stars": 2,
+    "pts": 71
    }
   }
  ]
