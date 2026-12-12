@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:57:36.321Z",
- "games": 81,
+ "updated": "2026-12-12T11:58:36.325Z",
+ "games": 82,
  "finished": 44,
- "abandoned": 37,
- "plies": 3353,
- "nodes": 671,
+ "abandoned": 38,
+ "plies": 3369,
+ "nodes": 680,
  "accSum": 3970,
  "accN": 44,
  "starsSum": 152,
  "pointsSum": 10973,
  "results": {
-  "*": 37,
+  "*": 38,
   "0-1": 38,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 39,
-  "none": 37
+  "none": 38
  },
  "colors": {
-  "w": 76,
+  "w": 77,
   "b": 5
  },
  "levels": {
   "0": {
-   "n": 19,
+   "n": 20,
    "user": 0,
    "draw": 2,
    "bot": 6,
-   "none": 11
+   "none": 12
   },
   "20": {
    "n": 3,
@@ -58,13 +58,13 @@
   }
  },
  "ratings": {
-  "book": 231,
-  "best": 883,
-  "excellent": 145,
-  "good": 170,
+  "book": 232,
+  "best": 885,
+  "excellent": 148,
+  "good": 171,
   "inacc": 90,
   "mistake": 53,
-  "blunder": 45,
+  "blunder": 46,
   "great": 48,
   "brilliant": 10
  },
@@ -74,7 +74,7 @@
   "d4": 14,
   "Nc3": 3,
   "g3": 1,
-  "d3": 3,
+  "d3": 4,
   "f4": 7,
   "c4": 2
  },
@@ -683,6 +683,15 @@
    "none": 0
   },
   "C40|Latvian Gambit Accepted: Foltys-Leonhardt Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "C20|King's Pawn Game: Leonardis Variation": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2651,6 +2660,30 @@
      "good": 1,
      "inacc": 2,
      "best": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "qu0wxw14mxkd1h92",
+   "d": "2026-12-12T11:58:33.332Z",
+   "c": {
+    "f": 0,
+    "p": 16,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "d3",
+    "op": "C20|King's Pawn Game: Leonardis Variation",
+    "rt": {
+     "book": 1,
+     "excellent": 3,
+     "best": 2,
+     "good": 1,
+     "blunder": 1
     },
     "acc": 0,
     "stars": 0,
