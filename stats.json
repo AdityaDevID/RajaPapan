@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T09:15:48.871Z",
- "games": 35,
+ "updated": "2026-12-12T09:17:36.422Z",
+ "games": 36,
  "finished": 21,
- "abandoned": 14,
- "plies": 1796,
- "nodes": 277,
+ "abandoned": 15,
+ "plies": 1856,
+ "nodes": 287,
  "accSum": 1950,
  "accN": 21,
  "starsSum": 74,
  "pointsSum": 6575,
  "results": {
-  "*": 14,
+  "*": 15,
   "0-1": 16,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 16,
-  "none": 14
+  "none": 15
  },
  "colors": {
-  "w": 35,
+  "w": 36,
   "b": 0
  },
  "levels": {
@@ -36,11 +36,11 @@
    "none": 1
   },
   "20": {
-   "n": 1,
+   "n": 2,
    "user": 0,
    "draw": 1,
    "bot": 0,
-   "none": 0
+   "none": 1
   },
   "60": {
    "n": 25,
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 122,
-  "best": 497,
-  "excellent": 64,
+  "book": 124,
+  "best": 519,
+  "excellent": 67,
   "good": 94,
-  "inacc": 34,
-  "mistake": 21,
+  "inacc": 35,
+  "mistake": 23,
   "blunder": 19,
   "great": 40,
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 29,
+  "e4": 30,
   "Nf3": 1,
   "d4": 3,
   "Nc3": 1,
@@ -354,6 +354,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "C20|King's Pawn Game: Wayward Queen Attack": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -1204,6 +1213,30 @@
     "acc": 91,
     "stars": 5,
     "pts": 380
+   }
+  },
+  {
+   "gid": "8uevcyydmxk73w7z",
+   "d": "2026-12-12T09:17:33.408Z",
+   "c": {
+    "f": 0,
+    "p": 60,
+    "r": "*",
+    "o": "none",
+    "lv": "20",
+    "col": "w",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Wayward Queen Attack",
+    "rt": {
+     "book": 2,
+     "mistake": 2,
+     "best": 22,
+     "inacc": 1,
+     "excellent": 3
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
