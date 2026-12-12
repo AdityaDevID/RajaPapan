@@ -1,29 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:15:47.698Z",
- "games": 24,
- "finished": 13,
+ "updated": "2026-12-12T08:20:08.477Z",
+ "games": 25,
+ "finished": 14,
  "abandoned": 11,
- "plies": 926,
- "nodes": 184,
- "accSum": 1212,
- "accN": 13,
- "starsSum": 37,
- "pointsSum": 1975,
+ "plies": 987,
+ "nodes": 192,
+ "accSum": 1309,
+ "accN": 14,
+ "starsSum": 42,
+ "pointsSum": 2389,
  "results": {
   "*": 11,
   "0-1": 12,
-  "1/2-1/2": 1
+  "1/2-1/2": 1,
+  "1-0": 1
  },
  "out": {
-  "user": 0,
+  "user": 1,
   "draw": 1,
   "bot": 12,
   "none": 11
  },
  "colors": {
-  "w": 24,
+  "w": 25,
   "b": 0
  },
  "levels": {
@@ -35,8 +36,8 @@
    "none": 0
   },
   "60": {
-   "n": 19,
-   "user": 0,
+   "n": 20,
+   "user": 1,
    "draw": 0,
    "bot": 11,
    "none": 8
@@ -50,18 +51,18 @@
   }
  },
  "ratings": {
-  "book": 82,
-  "best": 228,
+  "book": 86,
+  "best": 248,
   "excellent": 26,
-  "good": 53,
-  "inacc": 21,
+  "good": 55,
+  "inacc": 22,
   "mistake": 17,
   "blunder": 15,
-  "great": 19,
-  "brilliant": 2
+  "great": 21,
+  "brilliant": 4
  },
  "firstMoves": {
-  "e4": 22,
+  "e4": 23,
   "Nf3": 1,
   "d4": 1
  },
@@ -254,6 +255,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "C55|Italian Game: Two Knights Defense, Modern Bishop's Opening": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 1,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
@@ -826,6 +836,31 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "cx6nzkfimxk5416p",
+   "d": "2026-12-12T08:20:05.312Z",
+   "c": {
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "user",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C55|Italian Game: Two Knights Defense, Modern Bishop's Opening",
+    "rt": {
+     "book": 4,
+     "best": 20,
+     "brilliant": 2,
+     "great": 2,
+     "inacc": 1,
+     "good": 2
+    },
+    "acc": 97,
+    "stars": 5,
+    "pts": 414
    }
   }
  ]
