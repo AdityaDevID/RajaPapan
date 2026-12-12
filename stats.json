@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:10:02.856Z",
- "games": 42,
+ "updated": "2026-12-12T10:11:07.878Z",
+ "games": 43,
  "finished": 24,
- "abandoned": 18,
- "plies": 2040,
- "nodes": 346,
+ "abandoned": 19,
+ "plies": 2046,
+ "nodes": 348,
  "accSum": 2224,
  "accN": 24,
  "starsSum": 88,
  "pointsSum": 7395,
  "results": {
-  "*": 18,
+  "*": 19,
   "0-1": 19,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 19,
-  "none": 18
+  "none": 19
  },
  "colors": {
-  "w": 42,
+  "w": 43,
   "b": 0
  },
  "levels": {
   "0": {
-   "n": 7,
+   "n": 8,
    "user": 0,
    "draw": 2,
    "bot": 3,
-   "none": 2
+   "none": 3
   },
   "20": {
    "n": 3,
@@ -58,7 +58,7 @@
   }
  },
  "ratings": {
-  "book": 139,
+  "book": 142,
   "best": 568,
   "excellent": 78,
   "good": 98,
@@ -69,7 +69,7 @@
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 34,
+  "e4": 35,
   "Nf3": 1,
   "d4": 4,
   "Nc3": 2,
@@ -410,6 +410,15 @@
    "none": 1
   },
   "C00|French Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "C44|Irish Gambit": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -1429,6 +1438,26 @@
      "mistake": 2,
      "best": 1,
      "excellent": 2
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "0zu8by33mxk97yv6",
+   "d": "2026-12-12T10:11:04.799Z",
+   "c": {
+    "f": 0,
+    "p": 6,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "C44|Irish Gambit",
+    "rt": {
+     "book": 3
     },
     "acc": 0,
     "stars": 0,
