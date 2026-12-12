@@ -1,29 +1,29 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:13:09.940Z",
- "games": 22,
- "finished": 12,
+ "updated": "2026-12-12T08:15:23.381Z",
+ "games": 23,
+ "finished": 13,
  "abandoned": 10,
- "plies": 862,
- "nodes": 176,
- "accSum": 1122,
- "accN": 12,
- "starsSum": 32,
- "pointsSum": 1715,
+ "plies": 920,
+ "nodes": 184,
+ "accSum": 1212,
+ "accN": 13,
+ "starsSum": 37,
+ "pointsSum": 1975,
  "results": {
   "*": 10,
-  "0-1": 11,
+  "0-1": 12,
   "1/2-1/2": 1
  },
  "out": {
   "user": 0,
   "draw": 1,
-  "bot": 11,
+  "bot": 12,
   "none": 10
  },
  "colors": {
-  "w": 22,
+  "w": 23,
   "b": 0
  },
  "levels": {
@@ -35,10 +35,10 @@
    "none": 0
   },
   "60": {
-   "n": 18,
+   "n": 19,
    "user": 0,
    "draw": 0,
-   "bot": 10,
+   "bot": 11,
    "none": 8
   },
   "250": {
@@ -50,18 +50,18 @@
   }
  },
  "ratings": {
-  "book": 74,
-  "best": 215,
+  "book": 79,
+  "best": 228,
   "excellent": 26,
-  "good": 45,
-  "inacc": 18,
+  "good": 53,
+  "inacc": 21,
   "mistake": 17,
   "blunder": 15,
   "great": 19,
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 20,
+  "e4": 21,
   "Nf3": 1,
   "d4": 1
  },
@@ -236,6 +236,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "B80|Sicilian Defense: Scheveningen Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -765,6 +774,29 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "1nyio654mxk50uw4",
+   "d": "2026-12-12T08:15:20.039Z",
+   "c": {
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B80|Sicilian Defense: Scheveningen Variation",
+    "rt": {
+     "book": 5,
+     "good": 8,
+     "inacc": 3,
+     "best": 13
+    },
+    "acc": 90,
+    "stars": 5,
+    "pts": 260
    }
   }
  ]
