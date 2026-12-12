@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-17-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-145-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-16-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-18-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-153-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-17-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 15.06 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 15.07 WIB**. Jangan diedit manual, nanti tertimpa.
 
 ## Tentang project
 
@@ -27,12 +27,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **17** |
+| 🎮 Total pertandingan | **18** |
 | ✅ Selesai | 11 |
-| 🚪 Ditinggalkan di tengah jalan | 6 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **145** |
-| ♟️ Total langkah dimainkan (semua game) | 720 |
-| 📖 Pembukaan berbeda yang muncul | 16 |
+| 🚪 Ditinggalkan di tengah jalan | 7 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **153** |
+| ♟️ Total langkah dimainkan (semua game) | 734 |
+| 📖 Pembukaan berbeda yang muncul | 17 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 94% |
 | ⭐ Rata-rata bintang | 2,5 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -47,64 +47,66 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🤖 RajaPapanBot menang | 10 | 90,9% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **17×** dan Hitam **0×**.
+Pemain memegang Putih **18×** dan Hitam **0×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 2 | 0 | 0 | 1 |
-| Menengah | 14 | 0 | 0 | 9 |
+| Menengah | 15 | 0 | 0 | 9 |
 | Maksimal | 1 | 0 | 1 | 0 |
 
 ## 🧠 Kualitas langkah pemain
 
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
-| !! Brilliant | 2 | 0,6% |
+| !! Brilliant | 2 | 0,5% |
 | ! Great | 16 | 4,4% |
-| ★ Best | 192 | 53,3% |
-| 📖 Book | 52 | 14,4% |
-| ✓ Excellent | 19 | 5,3% |
-| ✓ Good | 40 | 11,1% |
-| ?! Inaccuracy | 14 | 3,9% |
-| ? Mistake | 12 | 3,3% |
-| ?? Blunder | 13 | 3,6% |
+| ★ Best | 192 | 52,3% |
+| 📖 Book | 57 | 15,5% |
+| ✓ Excellent | 19 | 5,2% |
+| ✓ Good | 40 | 10,9% |
+| ?! Inaccuracy | 14 | 3,8% |
+| ? Mistake | 13 | 3,5% |
+| ?? Blunder | 14 | 3,8% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 15× (88,2%)
-- `Nf3` — 1× (5,9%)
-- `d4` — 1× (5,9%)
+- `e4` — 16× (88,9%)
+- `Nf3` — 1× (5,6%)
+- `d4` — 1× (5,6%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 16 pembukaan →](OPENINGS.md)**
+**[Lihat semua 17 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
 | 1 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 2 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 3 | A80 | Dutch Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 4 | C44 | King's Knight Opening: Normal Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 5 | C40 | King's Pawn Game: McConnell Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 6 | B07 | Modern Defense: Geller's System | **1** | 1 / 0 | 0 | 0 | 0 |
-| 7 | C42 | Petrov's Defense: Karklins-Martinovsky Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 8 | C44 | Ponziani Opening: Ponziani Countergambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 9 | D02 | Queen's Pawn Game: Anti-Torre | **1** | 1 / 0 | 0 | 1 | 0 |
-| 10 | C70 | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | **1** | 1 / 0 | 0 | 0 | 0 |
-| 11 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 12 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 13 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 14 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
-| 15 | B23 | Sicilian Defense: Closed, Traditional | **1** | 1 / 0 | 0 | 0 | 1 |
-| 16 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
+| 4 | C55 | Italian Game: Two Knights Defense | **1** | 1 / 0 | 0 | 0 | 0 |
+| 5 | C44 | King's Knight Opening: Normal Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 6 | C40 | King's Pawn Game: McConnell Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 7 | B07 | Modern Defense: Geller's System | **1** | 1 / 0 | 0 | 0 | 0 |
+| 8 | C42 | Petrov's Defense: Karklins-Martinovsky Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 9 | C44 | Ponziani Opening: Ponziani Countergambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 10 | D02 | Queen's Pawn Game: Anti-Torre | **1** | 1 / 0 | 0 | 1 | 0 |
+| 11 | C70 | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | **1** | 1 / 0 | 0 | 0 | 0 |
+| 12 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 13 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 14 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 15 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
+| 16 | B23 | Sicilian Defense: Closed, Traditional | **1** | 1 / 0 | 0 | 0 | 1 |
+| 17 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 15.07 WIB | 🚪 Ditinggalkan | Menengah | Italian Game: Two Knights Defense | 14 |
 | 12 Des 2026, 15.06 WIB | 🤖 Bot menang | Menengah | Dutch Defense | 38 |
 | 12 Des 2026, 15.05 WIB | 🚪 Ditinggalkan | Menengah | Modern Defense: Geller's System | 36 |
 | 12 Des 2026, 15.03 WIB | 🤖 Bot menang | Menengah | Alekhine Defense: Scandinavian Variation, Geschev Gambit | 48 |
@@ -114,7 +116,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 14.44 WIB | 🚪 Ditinggalkan | Pemula | Petrov's Defense: Karklins-Martinovsky Variation | 60 |
 | 12 Des 2026, 14.42 WIB | 🚪 Ditinggalkan | Menengah | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | 74 |
 | 12 Des 2026, 14.40 WIB | 🚪 Ditinggalkan | Menengah | Ponziani Opening: Ponziani Countergambit | 14 |
-| 12 Des 2026, 14.36 WIB | 🤝 Seri | Maksimal | Queen's Pawn Game: Anti-Torre | 76 |
 
 ## 🗂️ Cara data disimpan
 
