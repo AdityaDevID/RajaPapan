@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T09:55:13.223Z",
- "games": 39,
+ "updated": "2026-12-12T10:06:34.929Z",
+ "games": 40,
  "finished": 24,
- "abandoned": 15,
- "plies": 1994,
- "nodes": 315,
+ "abandoned": 16,
+ "plies": 2008,
+ "nodes": 325,
  "accSum": 2224,
  "accN": 24,
  "starsSum": 88,
  "pointsSum": 7395,
  "results": {
-  "*": 15,
+  "*": 16,
   "0-1": 19,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 19,
-  "none": 15
+  "none": 16
  },
  "colors": {
-  "w": 39,
+  "w": 40,
   "b": 0
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 26,
+   "n": 27,
    "user": 2,
    "draw": 0,
    "bot": 14,
-   "none": 10
+   "none": 11
   },
   "250": {
    "n": 4,
@@ -58,20 +58,20 @@
   }
  },
  "ratings": {
-  "book": 133,
-  "best": 562,
+  "book": 136,
+  "best": 563,
   "excellent": 74,
   "good": 98,
-  "inacc": 38,
+  "inacc": 40,
   "mistake": 23,
   "blunder": 22,
-  "great": 40,
+  "great": 41,
   "brilliant": 8
  },
  "firstMoves": {
   "e4": 32,
   "Nf3": 1,
-  "d4": 3,
+  "d4": 4,
   "Nc3": 2,
   "g3": 1
  },
@@ -390,6 +390,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "D00|Blackmar-Diemer Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -1337,6 +1346,29 @@
     "acc": 95,
     "stars": 5,
     "pts": 388
+   }
+  },
+  {
+   "gid": "t07irs58mxk91bu8",
+   "d": "2026-12-12T10:06:32.090Z",
+   "c": {
+    "f": 0,
+    "p": 14,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "d4",
+    "op": "D00|Blackmar-Diemer Gambit",
+    "rt": {
+     "book": 3,
+     "inacc": 2,
+     "great": 1,
+     "best": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
