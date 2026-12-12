@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-15-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-122-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-14-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-16-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-133-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-15-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 15.03 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 15.05 WIB**. Jangan diedit manual, nanti tertimpa.
 
 ## Tentang project
 
@@ -27,12 +27,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **15** |
+| 🎮 Total pertandingan | **16** |
 | ✅ Selesai | 10 |
-| 🚪 Ditinggalkan di tengah jalan | 5 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **122** |
-| ♟️ Total langkah dimainkan (semua game) | 646 |
-| 📖 Pembukaan berbeda yang muncul | 14 |
+| 🚪 Ditinggalkan di tengah jalan | 6 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **133** |
+| ♟️ Total langkah dimainkan (semua game) | 682 |
+| 📖 Pembukaan berbeda yang muncul | 15 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 94% |
 | ⭐ Rata-rata bintang | 2,3 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -47,14 +47,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🤖 RajaPapanBot menang | 9 | 90% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **15×** dan Hitam **0×**.
+Pemain memegang Putih **16×** dan Hitam **0×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 2 | 0 | 0 | 1 |
-| Menengah | 12 | 0 | 0 | 8 |
+| Menengah | 13 | 0 | 0 | 8 |
 | Maksimal | 1 | 0 | 1 | 0 |
 
 ## 🧠 Kualitas langkah pemain
@@ -62,24 +62,24 @@ Pemain memegang Putih **15×** dan Hitam **0×**.
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
 | !! Brilliant | 2 | 0,6% |
-| ! Great | 16 | 5% |
-| ★ Best | 172 | 53,3% |
-| 📖 Book | 47 | 14,6% |
-| ✓ Excellent | 18 | 5,6% |
-| ✓ Good | 34 | 10,5% |
-| ?! Inaccuracy | 13 | 4% |
-| ? Mistake | 9 | 2,8% |
-| ?? Blunder | 12 | 3,7% |
+| ! Great | 16 | 4,7% |
+| ★ Best | 180 | 52,8% |
+| 📖 Book | 51 | 15% |
+| ✓ Excellent | 18 | 5,3% |
+| ✓ Good | 37 | 10,9% |
+| ?! Inaccuracy | 14 | 4,1% |
+| ? Mistake | 11 | 3,2% |
+| ?? Blunder | 12 | 3,5% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 14× (93,3%)
-- `Nf3` — 1× (6,7%)
+- `e4` — 15× (93,8%)
+- `Nf3` — 1× (6,3%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 14 pembukaan →](OPENINGS.md)**
+**[Lihat semua 15 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -87,21 +87,23 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 2 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 3 | C44 | King's Knight Opening: Normal Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 4 | C40 | King's Pawn Game: McConnell Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 5 | C42 | Petrov's Defense: Karklins-Martinovsky Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 6 | C44 | Ponziani Opening: Ponziani Countergambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 7 | D02 | Queen's Pawn Game: Anti-Torre | **1** | 1 / 0 | 0 | 1 | 0 |
-| 8 | C70 | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | **1** | 1 / 0 | 0 | 0 | 0 |
-| 9 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 10 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 11 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 12 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
-| 13 | B23 | Sicilian Defense: Closed, Traditional | **1** | 1 / 0 | 0 | 0 | 1 |
-| 14 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
+| 5 | B07 | Modern Defense: Geller's System | **1** | 1 / 0 | 0 | 0 | 0 |
+| 6 | C42 | Petrov's Defense: Karklins-Martinovsky Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 7 | C44 | Ponziani Opening: Ponziani Countergambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 8 | D02 | Queen's Pawn Game: Anti-Torre | **1** | 1 / 0 | 0 | 1 | 0 |
+| 9 | C70 | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | **1** | 1 / 0 | 0 | 0 | 0 |
+| 10 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 11 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 12 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 13 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
+| 14 | B23 | Sicilian Defense: Closed, Traditional | **1** | 1 / 0 | 0 | 0 | 1 |
+| 15 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 15.05 WIB | 🚪 Ditinggalkan | Menengah | Modern Defense: Geller's System | 36 |
 | 12 Des 2026, 15.03 WIB | 🤖 Bot menang | Menengah | Alekhine Defense: Scandinavian Variation, Geschev Gambit | 48 |
 | 12 Des 2026, 15.00 WIB | 🚪 Ditinggalkan | Menengah | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | 14 |
 | 12 Des 2026, 14.53 WIB | 🤖 Bot menang | Menengah | King's Pawn Game: McConnell Defense | 74 |
@@ -111,7 +113,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 14.40 WIB | 🚪 Ditinggalkan | Menengah | Ponziani Opening: Ponziani Countergambit | 14 |
 | 12 Des 2026, 14.36 WIB | 🤝 Seri | Maksimal | Queen's Pawn Game: Anti-Torre | 76 |
 | 12 Des 2026, 14.34 WIB | 🤖 Bot menang | Menengah | Sicilian Defense: Modern Variations | 22 |
-| 12 Des 2026, 14.31 WIB | 🤖 Bot menang | Menengah | Sicilian Defense: Closed | 64 |
 
 ## 🗂️ Cara data disimpan
 

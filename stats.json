@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:03:55.628Z",
- "games": 15,
+ "updated": "2026-12-12T08:05:52.799Z",
+ "games": 16,
  "finished": 10,
- "abandoned": 5,
- "plies": 646,
- "nodes": 122,
+ "abandoned": 6,
+ "plies": 682,
+ "nodes": 133,
  "accSum": 943,
  "accN": 10,
  "starsSum": 23,
  "pointsSum": 1364,
  "results": {
-  "*": 5,
+  "*": 6,
   "0-1": 9,
   "1/2-1/2": 1
  },
@@ -20,10 +20,10 @@
   "user": 0,
   "draw": 1,
   "bot": 9,
-  "none": 5
+  "none": 6
  },
  "colors": {
-  "w": 15,
+  "w": 16,
   "b": 0
  },
  "levels": {
@@ -35,11 +35,11 @@
    "none": 0
   },
   "60": {
-   "n": 12,
+   "n": 13,
    "user": 0,
    "draw": 0,
    "bot": 8,
-   "none": 4
+   "none": 5
   },
   "250": {
    "n": 2,
@@ -50,18 +50,18 @@
   }
  },
  "ratings": {
-  "book": 47,
-  "best": 172,
+  "book": 51,
+  "best": 180,
   "excellent": 18,
-  "good": 34,
-  "inacc": 13,
-  "mistake": 9,
+  "good": 37,
+  "inacc": 14,
+  "mistake": 11,
   "blunder": 12,
   "great": 16,
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 14,
+  "e4": 15,
   "Nf3": 1
  },
  "openings": {
@@ -183,6 +183,15 @@
    "none": 0
   },
   "C27|Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "B07|Modern Defense: Geller's System": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -551,6 +560,30 @@
     "acc": 90,
     "stars": 5,
     "pts": 222
+   }
+  },
+  {
+   "gid": "7g5rpxiimxk4p5wt",
+   "d": "2026-12-12T08:05:49.614Z",
+   "c": {
+    "f": 0,
+    "p": 36,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B07|Modern Defense: Geller's System",
+    "rt": {
+     "book": 4,
+     "mistake": 2,
+     "best": 8,
+     "inacc": 1,
+     "good": 3
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
