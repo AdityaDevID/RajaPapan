@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:50:02.528Z",
- "games": 54,
- "finished": 32,
+ "updated": "2026-12-12T10:54:00.147Z",
+ "games": 55,
+ "finished": 33,
  "abandoned": 22,
- "plies": 2491,
- "nodes": 444,
- "accSum": 2909,
- "accN": 32,
- "starsSum": 110,
- "pointsSum": 8855,
+ "plies": 2551,
+ "nodes": 455,
+ "accSum": 3003,
+ "accN": 33,
+ "starsSum": 115,
+ "pointsSum": 9171,
  "results": {
   "*": 22,
-  "0-1": 26,
+  "0-1": 27,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 27,
+  "bot": 28,
   "none": 22
  },
  "colors": {
-  "w": 51,
+  "w": 52,
   "b": 3
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 33,
+   "n": 34,
    "user": 2,
    "draw": 0,
-   "bot": 19,
+   "bot": 20,
    "none": 12
   },
   "250": {
@@ -58,13 +58,13 @@
   }
  },
  "ratings": {
-  "book": 171,
-  "best": 685,
-  "excellent": 106,
-  "good": 123,
-  "inacc": 50,
+  "book": 172,
+  "best": 708,
+  "excellent": 109,
+  "good": 124,
+  "inacc": 51,
   "mistake": 31,
-  "blunder": 29,
+  "blunder": 30,
   "great": 42,
   "brilliant": 8
  },
@@ -75,7 +75,7 @@
   "Nc3": 2,
   "g3": 1,
   "d3": 1,
-  "f4": 1
+  "f4": 2
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -502,6 +502,15 @@
    "none": 0
   },
   "A03|Bird Opening: Dutch Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "A02|Bird Opening": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -1810,6 +1819,31 @@
     "acc": 80,
     "stars": 2,
     "pts": 35
+   }
+  },
+  {
+   "gid": "ngdu33uemxkammkr",
+   "d": "2026-12-12T10:53:57.315Z",
+   "c": {
+    "f": 1,
+    "p": 60,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "f4",
+    "op": "A02|Bird Opening",
+    "rt": {
+     "book": 1,
+     "best": 23,
+     "inacc": 1,
+     "blunder": 1,
+     "excellent": 3,
+     "good": 1
+    },
+    "acc": 94,
+    "stars": 5,
+    "pts": 316
    }
   }
  ]
