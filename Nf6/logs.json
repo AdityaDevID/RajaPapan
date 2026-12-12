@@ -1,7 +1,8 @@
 {
- "count": 1,
+ "count": 2,
  "results": {
-  "0-1": 1
+  "0-1": 1,
+  "*": 1
  },
  "games": [
   {
@@ -118,6 +119,67 @@
     "points": 222,
     "acc": 90,
     "opening": "Alekhine Defense: Scandinavian Variation, Geschev Gambit",
+    "eco": "B02"
+   }
+  },
+  {
+   "date": "2026-12-12T08:12:01.828Z",
+   "gid": "927jz6xymxk4yd75",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "Nf6",
+    "Nc3",
+    "d5",
+    "f3",
+    "e5",
+    "exd5",
+    "Bc5",
+    "Nh3",
+    "Bxh3",
+    "gxh3",
+    "Nxd5",
+    "Bc4",
+    "Qh4+",
+    "Ke2",
+    "Nf4+",
+    "Kf1",
+    "Qxh3+",
+    "Ke1",
+    "Ng2+"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "inacc",
+    null,
+    "excellent",
+    null,
+    "mistake",
+    null,
+    "best",
+    null,
+    "blunder",
+    null,
+    "best",
+    null,
+    "best",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 3,
+    "points": 74,
+    "acc": 78,
+    "opening": "Alekhine Defense: Scandinavian Variation",
     "eco": "B02"
    }
   }
