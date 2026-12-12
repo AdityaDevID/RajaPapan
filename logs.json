@@ -2373,7 +2373,7 @@
    }
   },
   {
-   "date": "2026-12-12T10:08:51.536Z",
+   "date": "2026-12-12T10:09:05.717Z",
    "gid": "ltx1po5lmxk94cdn",
    "end": "abandon",
    "result": "*",
@@ -2389,7 +2389,8 @@
     "Ng5",
     "g6",
     "Qf3",
-    "Qxg5"
+    "Qxg5",
+    "b3"
    ],
    "ratings": [
     "book",
@@ -2401,6 +2402,7 @@
     "inacc",
     null,
     "mistake",
+    null,
     null
    ],
    "stats": {
