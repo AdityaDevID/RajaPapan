@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:58:36.325Z",
- "games": 82,
- "finished": 44,
+ "updated": "2026-12-12T11:59:05.441Z",
+ "games": 83,
+ "finished": 45,
  "abandoned": 38,
- "plies": 3369,
- "nodes": 680,
- "accSum": 3970,
- "accN": 44,
- "starsSum": 152,
- "pointsSum": 10973,
+ "plies": 3439,
+ "nodes": 682,
+ "accSum": 4064,
+ "accN": 45,
+ "starsSum": 157,
+ "pointsSum": 11331,
  "results": {
   "*": 38,
-  "0-1": 38,
+  "0-1": 39,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 39,
+  "bot": 40,
   "none": 38
  },
  "colors": {
-  "w": 77,
+  "w": 78,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 50,
+   "n": 51,
    "user": 2,
    "draw": 0,
-   "bot": 28,
+   "bot": 29,
    "none": 20
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 232,
-  "best": 885,
-  "excellent": 148,
-  "good": 171,
-  "inacc": 90,
+  "book": 237,
+  "best": 906,
+  "excellent": 151,
+  "good": 172,
+  "inacc": 94,
   "mistake": 53,
   "blunder": 46,
-  "great": 48,
+  "great": 49,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 50,
+  "e4": 51,
   "Nf3": 1,
   "d4": 14,
   "Nc3": 3,
@@ -674,12 +674,12 @@
    "none": 1
   },
   "C45|Scotch Game: Classical Variation, Intermezzo Variation": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 0
   },
   "C40|Latvian Gambit Accepted: Foltys-Leonhardt Variation": {
@@ -2688,6 +2688,31 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "qpukah8fmxkczxss",
+   "d": "2026-12-12T11:59:02.262Z",
+   "c": {
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Classical Variation, Intermezzo Variation",
+    "rt": {
+     "book": 5,
+     "inacc": 4,
+     "great": 1,
+     "best": 21,
+     "excellent": 3,
+     "good": 1
+    },
+    "acc": 94,
+    "stars": 5,
+    "pts": 358
    }
   }
  ]
