@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T12:48:42.415Z",
- "games": 88,
- "finished": 49,
+ "updated": "2026-12-12T13:25:23.948Z",
+ "games": 89,
+ "finished": 50,
  "abandoned": 39,
- "plies": 3703,
- "nodes": 734,
- "accSum": 4417,
- "accN": 49,
- "starsSum": 167,
- "pointsSum": 12198,
+ "plies": 3731,
+ "nodes": 742,
+ "accSum": 4501,
+ "accN": 50,
+ "starsSum": 171,
+ "pointsSum": 12315,
  "results": {
   "*": 39,
-  "0-1": 43,
+  "0-1": 44,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 44,
+  "bot": 45,
   "none": 39
  },
  "colors": {
-  "w": 83,
+  "w": 84,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 56,
+   "n": 57,
    "user": 2,
    "draw": 0,
-   "bot": 33,
+   "bot": 34,
    "none": 21
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 249,
-  "best": 974,
-  "excellent": 166,
+  "book": 252,
+  "best": 979,
+  "excellent": 169,
   "good": 185,
   "inacc": 108,
-  "mistake": 58,
+  "mistake": 61,
   "blunder": 48,
   "great": 52,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 54,
+  "e4": 55,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -738,6 +738,15 @@
    "none": 0
   },
   "B20|Sicilian Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "C44|King's Pawn Game: Dresden Opening": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2888,6 +2897,29 @@
     "acc": 91,
     "stars": 1,
     "pts": 194
+   }
+  },
+  {
+   "gid": "mnpof18qmxkg3cds",
+   "d": "2026-12-12T13:25:20.602Z",
+   "c": {
+    "f": 1,
+    "p": 28,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Dresden Opening",
+    "rt": {
+     "book": 3,
+     "best": 5,
+     "excellent": 3,
+     "mistake": 3
+    },
+    "acc": 84,
+    "stars": 4,
+    "pts": 117
    }
   }
  ]
