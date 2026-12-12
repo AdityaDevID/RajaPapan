@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:41:34.627Z",
- "games": 31,
- "finished": 17,
+ "updated": "2026-12-12T08:50:18.354Z",
+ "games": 32,
+ "finished": 18,
  "abandoned": 14,
- "plies": 1311,
- "nodes": 241,
- "accSum": 1569,
- "accN": 17,
- "starsSum": 54,
- "pointsSum": 3024,
+ "plies": 1432,
+ "nodes": 252,
+ "accSum": 1665,
+ "accN": 18,
+ "starsSum": 59,
+ "pointsSum": 3730,
  "results": {
   "*": 14,
   "0-1": 14,
   "1/2-1/2": 2,
-  "1-0": 1
+  "1-0": 2
  },
  "out": {
-  "user": 1,
+  "user": 2,
   "draw": 2,
   "bot": 14,
   "none": 14
  },
  "colors": {
-  "w": 31,
+  "w": 32,
   "b": 0
  },
  "levels": {
@@ -43,8 +43,8 @@
    "none": 0
   },
   "60": {
-   "n": 23,
-   "user": 1,
+   "n": 24,
+   "user": 2,
    "draw": 0,
    "bot": 12,
    "none": 10
@@ -58,20 +58,20 @@
   }
  },
  "ratings": {
-  "book": 105,
-  "best": 339,
-  "excellent": 40,
-  "good": 72,
-  "inacc": 29,
+  "book": 110,
+  "best": 375,
+  "excellent": 47,
+  "good": 79,
+  "inacc": 31,
   "mistake": 20,
   "blunder": 18,
-  "great": 28,
-  "brilliant": 5
+  "great": 31,
+  "brilliant": 6
  },
  "firstMoves": {
   "e4": 27,
   "Nf3": 1,
-  "d4": 1,
+  "d4": 2,
   "Nc3": 1,
   "g3": 1
  },
@@ -318,6 +318,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 1,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
@@ -1066,6 +1075,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "det3n0vpmxk61eew",
+   "d": "2026-12-12T08:50:15.379Z",
+   "c": {
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "user",
+    "lv": "60",
+    "col": "w",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation",
+    "rt": {
+     "book": 5,
+     "inacc": 2,
+     "excellent": 7,
+     "best": 36,
+     "good": 7,
+     "brilliant": 1,
+     "great": 3
+    },
+    "acc": 96,
+    "stars": 5,
+    "pts": 706
    }
   }
  ]
