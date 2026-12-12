@@ -1,37 +1,37 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:58:47.846Z",
- "games": 33,
- "finished": 19,
+ "updated": "2026-12-12T09:13:05.069Z",
+ "games": 34,
+ "finished": 20,
  "abandoned": 14,
- "plies": 1544,
- "nodes": 263,
- "accSum": 1761,
- "accN": 19,
- "starsSum": 64,
- "pointsSum": 4621,
+ "plies": 1718,
+ "nodes": 272,
+ "accSum": 1859,
+ "accN": 20,
+ "starsSum": 69,
+ "pointsSum": 6195,
  "results": {
   "*": 14,
   "0-1": 15,
-  "1/2-1/2": 2,
+  "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
-  "draw": 2,
+  "draw": 3,
   "bot": 15,
   "none": 14
  },
  "colors": {
-  "w": 33,
+  "w": 34,
   "b": 0
  },
  "levels": {
   "0": {
-   "n": 4,
+   "n": 5,
    "user": 0,
-   "draw": 1,
+   "draw": 2,
    "bot": 2,
    "none": 1
   },
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 113,
-  "best": 413,
-  "excellent": 53,
-  "good": 88,
-  "inacc": 31,
+  "book": 116,
+  "best": 476,
+  "excellent": 60,
+  "good": 91,
+  "inacc": 32,
   "mistake": 20,
   "blunder": 18,
-  "great": 31,
-  "brilliant": 6
+  "great": 39,
+  "brilliant": 8
  },
  "firstMoves": {
-  "e4": 27,
+  "e4": 28,
   "Nf3": 1,
   "d4": 3,
   "Nc3": 1,
@@ -335,6 +335,15 @@
    "user": 0,
    "draw": 0,
    "bot": 1,
+   "none": 0
+  },
+  "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 1,
+   "bot": 0,
    "none": 0
   }
  },
@@ -1133,6 +1142,32 @@
     "acc": 96,
     "stars": 5,
     "pts": 891
+   }
+  },
+  {
+   "gid": "y0bzfm6vmxk6obco",
+   "d": "2026-12-12T09:13:01.951Z",
+   "c": {
+    "f": 1,
+    "p": 174,
+    "r": "1/2-1/2",
+    "o": "draw",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense",
+    "rt": {
+     "book": 3,
+     "excellent": 7,
+     "best": 63,
+     "great": 8,
+     "inacc": 1,
+     "good": 3,
+     "brilliant": 2
+    },
+    "acc": 98,
+    "stars": 5,
+    "pts": 1574
    }
   }
  ]
