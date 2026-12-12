@@ -1,7 +1,7 @@
 {
- "count": 1,
+ "count": 2,
  "results": {
-  "*": 1
+  "*": 2
  },
  "games": [
   {
@@ -41,6 +41,43 @@
     "stars": 3,
     "points": 45,
     "acc": 90,
+    "opening": "Mieses Opening",
+    "eco": "A00"
+   }
+  },
+  {
+   "date": "2026-12-12T11:06:57.985Z",
+   "gid": "7a8hh1ltmxkb7xur",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "d3",
+    "c5",
+    "Qd2",
+    "g6",
+    "b4",
+    "Bg7",
+    "g4",
+    "Bxa1"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "excellent",
+    null,
+    "inacc",
+    null,
+    "blunder",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 1,
+    "points": 16,
+    "acc": 63,
     "opening": "Mieses Opening",
     "eco": "A00"
    }
