@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:06:34.929Z",
- "games": 40,
+ "updated": "2026-12-12T10:07:39.615Z",
+ "games": 41,
  "finished": 24,
- "abandoned": 16,
- "plies": 2008,
- "nodes": 325,
+ "abandoned": 17,
+ "plies": 2024,
+ "nodes": 336,
  "accSum": 2224,
  "accN": 24,
  "starsSum": 88,
  "pointsSum": 7395,
  "results": {
-  "*": 16,
+  "*": 17,
   "0-1": 19,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 19,
-  "none": 16
+  "none": 17
  },
  "colors": {
-  "w": 40,
+  "w": 41,
   "b": 0
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 27,
+   "n": 28,
    "user": 2,
    "draw": 0,
    "bot": 14,
-   "none": 11
+   "none": 12
   },
   "250": {
    "n": 4,
@@ -58,9 +58,9 @@
   }
  },
  "ratings": {
-  "book": 136,
-  "best": 563,
-  "excellent": 74,
+  "book": 138,
+  "best": 567,
+  "excellent": 76,
   "good": 98,
   "inacc": 40,
   "mistake": 23,
@@ -69,7 +69,7 @@
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 32,
+  "e4": 33,
   "Nf3": 1,
   "d4": 4,
   "Nc3": 2,
@@ -392,6 +392,15 @@
    "none": 0
   },
   "D00|Blackmar-Diemer Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "C00|French Defense: King's Indian Attack": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -1365,6 +1374,28 @@
      "inacc": 2,
      "great": 1,
      "best": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "hju7fe6imxk92nxz",
+   "d": "2026-12-12T10:07:36.450Z",
+   "c": {
+    "f": 0,
+    "p": 16,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C00|French Defense: King's Indian Attack",
+    "rt": {
+     "book": 2,
+     "best": 4,
+     "excellent": 2
     },
     "acc": 0,
     "stars": 0,
