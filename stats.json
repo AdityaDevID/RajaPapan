@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:00:51.565Z",
- "games": 61,
+ "updated": "2026-12-12T11:01:28.138Z",
+ "games": 62,
  "finished": 37,
- "abandoned": 24,
- "plies": 2794,
- "nodes": 509,
+ "abandoned": 25,
+ "plies": 2804,
+ "nodes": 515,
  "accSum": 3358,
  "accN": 37,
  "starsSum": 133,
  "pointsSum": 10059,
  "results": {
-  "*": 24,
+  "*": 25,
   "0-1": 31,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 32,
-  "none": 24
+  "none": 25
  },
  "colors": {
-  "w": 57,
+  "w": 58,
   "b": 4
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 38,
+   "n": 39,
    "user": 2,
    "draw": 0,
    "bot": 24,
-   "none": 12
+   "none": 13
   },
   "250": {
    "n": 6,
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 187,
-  "best": 764,
+  "book": 189,
+  "best": 765,
   "excellent": 119,
   "good": 140,
-  "inacc": 65,
-  "mistake": 34,
+  "inacc": 66,
+  "mistake": 35,
   "blunder": 34,
   "great": 44,
   "brilliant": 9
@@ -75,7 +75,7 @@
   "Nc3": 2,
   "g3": 1,
   "d3": 1,
-  "f4": 5
+  "f4": 6
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -529,13 +529,13 @@
    "none": 1
   },
   "A02|Bird Opening: Lasker Gambit": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 1,
-   "none": 0
+   "none": 1
   },
   "A45|Indian Defense": {
    "n": 1,
@@ -2033,6 +2033,29 @@
     "acc": 87,
     "stars": 4,
     "pts": 158
+   }
+  },
+  {
+   "gid": "5ix4ctiqmxkb0o6f",
+   "d": "2026-12-12T11:01:25.347Z",
+   "c": {
+    "f": 0,
+    "p": 10,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "f4",
+    "op": "A02|Bird Opening: Lasker Gambit",
+    "rt": {
+     "book": 2,
+     "best": 1,
+     "inacc": 1,
+     "mistake": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
