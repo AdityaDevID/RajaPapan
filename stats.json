@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T13:25:23.948Z",
- "games": 89,
+ "updated": "2026-12-12T13:36:13.896Z",
+ "games": 90,
  "finished": 50,
- "abandoned": 39,
- "plies": 3731,
- "nodes": 742,
+ "abandoned": 40,
+ "plies": 3775,
+ "nodes": 748,
  "accSum": 4501,
  "accN": 50,
  "starsSum": 171,
  "pointsSum": 12315,
  "results": {
-  "*": 39,
+  "*": 40,
   "0-1": 44,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 45,
-  "none": 39
+  "none": 40
  },
  "colors": {
-  "w": 84,
+  "w": 85,
   "b": 5
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 57,
+   "n": 58,
    "user": 2,
    "draw": 0,
    "bot": 34,
-   "none": 21
+   "none": 22
   },
   "250": {
    "n": 9,
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 252,
-  "best": 979,
+  "book": 256,
+  "best": 992,
   "excellent": 169,
-  "good": 185,
-  "inacc": 108,
-  "mistake": 61,
+  "good": 186,
+  "inacc": 111,
+  "mistake": 62,
   "blunder": 48,
   "great": 52,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 55,
+  "e4": 56,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -754,6 +754,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "C44|Scotch Game: Göring Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -2920,6 +2929,30 @@
     "acc": 84,
     "stars": 4,
     "pts": 117
+   }
+  },
+  {
+   "gid": "nw3819fhmxkgg1o6",
+   "d": "2026-12-12T13:36:10.469Z",
+   "c": {
+    "f": 0,
+    "p": 44,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C44|Scotch Game: Göring Gambit",
+    "rt": {
+     "book": 4,
+     "inacc": 3,
+     "good": 1,
+     "best": 13,
+     "mistake": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
