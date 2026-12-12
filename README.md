@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-51-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-412-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-52-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-422-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-46-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 17.36 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 17.40 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -29,11 +29,11 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **51** |
-| ✅ Selesai | 29 |
+| 🎮 Total pertandingan | **52** |
+| ✅ Selesai | 30 |
 | 🚪 Ditinggalkan di tengah jalan | 22 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **412** |
-| ♟️ Total langkah dimainkan (semua game) | 2.418 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **422** |
+| ♟️ Total langkah dimainkan (semua game) | 2.450 |
 | 📖 Pembukaan berbeda yang muncul | 46 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 92% |
 | ⭐ Rata-rata bintang | 3,5 / 5 |
@@ -44,18 +44,18 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 6,9% | `█` |
-| 🤝 Seri | 3 | 10,3% | `█` |
-| 🤖 RajaPapanBot menang | 24 | 82,8% | `████████████` |
+| 🏆 Pemain menang | 2 | 6,7% | `█` |
+| 🤝 Seri | 3 | 10% | `█` |
+| 🤖 RajaPapanBot menang | 25 | 83,3% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **49×** dan Hitam **2×**.
+Pemain memegang Putih **50×** dan Hitam **2×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
-| Pemula | 4 | 0 | 0 | 1 |
+| Pemula | 5 | 0 | 0 | 2 |
 | Menengah | 32 | 2 | 0 | 18 |
 | Jago | 3 | 0 | 1 | 1 |
 | Maksimal | 12 | 0 | 2 | 4 |
@@ -65,23 +65,23 @@ Pemain memegang Putih **49×** dan Hitam **2×**.
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
 | !! Brilliant | 8 | 0,7% |
-| ! Great | 42 | 3,5% |
-| ★ Best | 670 | 55,4% |
-| 📖 Book | 166 | 13,7% |
-| ✓ Excellent | 102 | 8,4% |
-| ✓ Good | 117 | 9,7% |
-| ?! Inaccuracy | 49 | 4,1% |
-| ? Mistake | 28 | 2,3% |
+| ! Great | 42 | 3,4% |
+| ★ Best | 678 | 55,3% |
+| 📖 Book | 167 | 13,6% |
+| ✓ Excellent | 105 | 8,6% |
+| ✓ Good | 119 | 9,7% |
+| ?! Inaccuracy | 49 | 4% |
+| ? Mistake | 30 | 2,4% |
 | ?? Blunder | 27 | 2,2% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 39× (76,5%)
-- `d4` — 7× (13,7%)
-- `Nc3` — 2× (3,9%)
-- `Nf3` — 1× (2%)
-- `g3` — 1× (2%)
-- `d3` — 1× (2%)
+- `e4` — 39× (75%)
+- `d4` — 8× (15,4%)
+- `Nc3` — 2× (3,8%)
+- `Nf3` — 1× (1,9%)
+- `g3` — 1× (1,9%)
+- `d3` — 1× (1,9%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
@@ -92,13 +92,13 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
 | 1 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 2 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 3 | B23 | Sicilian Defense: Closed, Traditional | **2** | 2 / 0 | 0 | 0 | 2 |
-| 4 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 5 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 6 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 7 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 8 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
-| 9 | A80 | Dutch Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 3 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 4 | B23 | Sicilian Defense: Closed, Traditional | **2** | 2 / 0 | 0 | 0 | 2 |
+| 5 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 6 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
+| 7 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 8 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 9 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
 | 10 | C47 | Four Knights Game: Scotch Variation Accepted | **1** | 1 / 0 | 0 | 0 | 1 |
 | 11 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **1** | 1 / 0 | 0 | 0 | 0 |
 | 12 | C00 | French Defense | **1** | 1 / 0 | 0 | 0 | 0 |
@@ -115,6 +115,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 17.40 WIB | 🤖 Bot menang | Pemula | Dutch Defense | 32 |
 | 12 Des 2026, 17.36 WIB | 🤖 Bot menang | Maksimal | French Defense: Knight Variation | 40 |
 | 12 Des 2026, 17.33 WIB | 🤖 Bot menang | Menengah | Scotch Game: Schmidt Variation | 52 |
 | 12 Des 2026, 17.33 WIB | 🚪 Ditinggalkan | Menengah | Mieses Opening | 10 |
@@ -124,7 +125,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 17.28 WIB | 🚪 Ditinggalkan | Maksimal | Nimzo-Indian Defense | 34 |
 | 12 Des 2026, 17.22 WIB | 🚪 Ditinggalkan | Maksimal | Queen's Gambit Declined: Marshall Defense | 49 |
 | 12 Des 2026, 17.16 WIB | 🤖 Bot menang | Menengah | French Defense: King's Indian Attack | 82 |
-| 12 Des 2026, 17.11 WIB | 🚪 Ditinggalkan | Maksimal | Irish Gambit | 6 |
 
 ## 🗂️ Cara data disimpan
 

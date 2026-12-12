@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:36:16.611Z",
- "games": 51,
- "finished": 29,
+ "updated": "2026-12-12T10:40:20.848Z",
+ "games": 52,
+ "finished": 30,
  "abandoned": 22,
- "plies": 2418,
- "nodes": 412,
- "accSum": 2660,
- "accN": 29,
- "starsSum": 102,
- "pointsSum": 8633,
+ "plies": 2450,
+ "nodes": 422,
+ "accSum": 2748,
+ "accN": 30,
+ "starsSum": 106,
+ "pointsSum": 8749,
  "results": {
   "*": 22,
-  "0-1": 24,
+  "0-1": 25,
   "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 24,
+  "bot": 25,
   "none": 22
  },
  "colors": {
-  "w": 49,
+  "w": 50,
   "b": 2
  },
  "levels": {
@@ -50,20 +50,20 @@
    "none": 12
   },
   "250": {
-   "n": 4,
+   "n": 5,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 3
   }
  },
  "ratings": {
-  "book": 166,
-  "best": 670,
-  "excellent": 102,
-  "good": 117,
+  "book": 167,
+  "best": 678,
+  "excellent": 105,
+  "good": 119,
   "inacc": 49,
-  "mistake": 28,
+  "mistake": 30,
   "blunder": 27,
   "great": 42,
   "brilliant": 8
@@ -71,7 +71,7 @@
  "firstMoves": {
   "e4": 39,
   "Nf3": 1,
-  "d4": 7,
+  "d4": 8,
   "Nc3": 2,
   "g3": 1,
   "d3": 1
@@ -213,12 +213,12 @@
    "none": 1
   },
   "A80|Dutch Defense": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 0
   },
   "C55|Italian Game: Two Knights Defense": {
@@ -1719,6 +1719,30 @@
     "acc": 91,
     "stars": 1,
     "pts": 179
+   }
+  },
+  {
+   "gid": "r48rsaukmxka7ug0",
+   "d": "2026-12-12T10:40:17.786Z",
+   "c": {
+    "f": 1,
+    "p": 32,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "250",
+    "col": "w",
+    "fm": "d4",
+    "op": "A80|Dutch Defense",
+    "rt": {
+     "book": 1,
+     "best": 8,
+     "excellent": 3,
+     "good": 2,
+     "mistake": 2
+    },
+    "acc": 88,
+    "stars": 4,
+    "pts": 116
    }
   }
  ]
