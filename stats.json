@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T09:54:43.042Z",
- "games": 38,
- "finished": 23,
+ "updated": "2026-12-12T09:55:13.223Z",
+ "games": 39,
+ "finished": 24,
  "abandoned": 15,
- "plies": 1932,
- "nodes": 309,
- "accSum": 2129,
- "accN": 23,
- "starsSum": 83,
- "pointsSum": 7007,
+ "plies": 1994,
+ "nodes": 315,
+ "accSum": 2224,
+ "accN": 24,
+ "starsSum": 88,
+ "pointsSum": 7395,
  "results": {
   "*": 15,
-  "0-1": 18,
+  "0-1": 19,
   "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 18,
+  "bot": 19,
   "none": 15
  },
  "colors": {
-  "w": 38,
+  "w": 39,
   "b": 0
  },
  "levels": {
@@ -36,10 +36,10 @@
    "none": 1
   },
   "20": {
-   "n": 2,
+   "n": 3,
    "user": 0,
    "draw": 1,
-   "bot": 0,
+   "bot": 1,
    "none": 1
   },
   "60": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 129,
-  "best": 542,
-  "excellent": 71,
-  "good": 96,
-  "inacc": 36,
+  "book": 133,
+  "best": 562,
+  "excellent": 74,
+  "good": 98,
+  "inacc": 38,
   "mistake": 23,
   "blunder": 22,
   "great": 40,
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 31,
+  "e4": 32,
   "Nf3": 1,
   "d4": 3,
   "Nc3": 2,
@@ -374,6 +374,15 @@
    "none": 0
   },
   "A00|Van Geet Opening": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "C42|Petrov's Defense: Cochrane Gambit": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -1304,6 +1313,30 @@
     "acc": 90,
     "stars": 5,
     "pts": 219
+   }
+  },
+  {
+   "gid": "l5wi2w9omxk8jbex",
+   "d": "2026-12-12T09:55:10.059Z",
+   "c": {
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "20",
+    "col": "w",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense: Cochrane Gambit",
+    "rt": {
+     "book": 4,
+     "best": 20,
+     "good": 2,
+     "inacc": 2,
+     "excellent": 3
+    },
+    "acc": 95,
+    "stars": 5,
+    "pts": 388
    }
   }
  ]
