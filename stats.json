@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:52:15.599Z",
- "games": 78,
- "finished": 42,
+ "updated": "2026-12-12T11:56:18.130Z",
+ "games": 79,
+ "finished": 43,
  "abandoned": 36,
- "plies": 3263,
- "nodes": 655,
- "accSum": 3791,
- "accN": 42,
- "starsSum": 145,
- "pointsSum": 10614,
+ "plies": 3299,
+ "nodes": 659,
+ "accSum": 3880,
+ "accN": 43,
+ "starsSum": 149,
+ "pointsSum": 10777,
  "results": {
   "*": 36,
-  "0-1": 36,
+  "0-1": 37,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 37,
+  "bot": 38,
   "none": 36
  },
  "colors": {
-  "w": 73,
+  "w": 74,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 49,
+   "n": 50,
    "user": 2,
    "draw": 0,
-   "bot": 27,
+   "bot": 28,
    "none": 20
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 218,
-  "best": 866,
-  "excellent": 141,
+  "book": 223,
+  "best": 874,
+  "excellent": 143,
   "good": 168,
-  "inacc": 85,
+  "inacc": 87,
   "mistake": 51,
-  "blunder": 43,
+  "blunder": 44,
   "great": 48,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 47,
+  "e4": 48,
   "Nf3": 1,
   "d4": 14,
   "Nc3": 3,
@@ -672,6 +672,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "C45|Scotch Game: Classical Variation, Intermezzo Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -2564,6 +2573,30 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "7ib2215omxkcxudb",
+   "d": "2026-12-12T11:56:15.233Z",
+   "c": {
+    "f": 1,
+    "p": 36,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Classical Variation, Intermezzo Variation",
+    "rt": {
+     "book": 5,
+     "best": 8,
+     "excellent": 2,
+     "inacc": 2,
+     "blunder": 1
+    },
+    "acc": 89,
+    "stars": 4,
+    "pts": 163
    }
   }
  ]
