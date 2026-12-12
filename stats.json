@@ -1,38 +1,38 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:56:18.130Z",
- "games": 79,
- "finished": 43,
+ "updated": "2026-12-12T11:56:22.594Z",
+ "games": 80,
+ "finished": 44,
  "abandoned": 36,
- "plies": 3299,
- "nodes": 659,
- "accSum": 3880,
- "accN": 43,
- "starsSum": 149,
- "pointsSum": 10777,
+ "plies": 3333,
+ "nodes": 662,
+ "accSum": 3970,
+ "accN": 44,
+ "starsSum": 152,
+ "pointsSum": 10973,
  "results": {
   "*": 36,
-  "0-1": 37,
+  "0-1": 38,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 38,
+  "bot": 39,
   "none": 36
  },
  "colors": {
-  "w": 74,
+  "w": 75,
   "b": 5
  },
  "levels": {
   "0": {
-   "n": 17,
+   "n": 18,
    "user": 0,
    "draw": 2,
-   "bot": 5,
+   "bot": 6,
    "none": 10
   },
   "20": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 223,
-  "best": 874,
-  "excellent": 143,
-  "good": 168,
-  "inacc": 87,
+  "book": 227,
+  "best": 882,
+  "excellent": 145,
+  "good": 169,
+  "inacc": 88,
   "mistake": 51,
-  "blunder": 44,
+  "blunder": 45,
   "great": 48,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 48,
+  "e4": 49,
   "Nf3": 1,
   "d4": 14,
   "Nc3": 3,
@@ -314,12 +314,12 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 2,
-   "w": 2,
+   "n": 3,
+   "w": 3,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 1
   },
   "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation": {
@@ -2597,6 +2597,31 @@
     "acc": 89,
     "stars": 4,
     "pts": 163
+   }
+  },
+  {
+   "gid": "cr9g5vrrmxkculwr",
+   "d": "2026-12-12T11:56:17.297Z",
+   "c": {
+    "f": 1,
+    "p": 34,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {
+     "book": 4,
+     "excellent": 2,
+     "good": 1,
+     "blunder": 1,
+     "best": 8,
+     "inacc": 1
+    },
+    "acc": 90,
+    "stars": 3,
+    "pts": 196
    }
   }
  ]
