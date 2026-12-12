@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:40:20.891Z",
- "games": 9,
+ "updated": "2026-12-12T07:42:23.033Z",
+ "games": 10,
  "finished": 7,
- "abandoned": 2,
- "plies": 324,
- "nodes": 68,
+ "abandoned": 3,
+ "plies": 398,
+ "nodes": 76,
  "accSum": 670,
  "accN": 7,
  "starsSum": 8,
  "pointsSum": 559,
  "results": {
-  "*": 2,
+  "*": 3,
   "0-1": 6,
   "1/2-1/2": 1
  },
@@ -20,10 +20,10 @@
   "user": 0,
   "draw": 1,
   "bot": 6,
-  "none": 2
+  "none": 3
  },
  "colors": {
-  "w": 9,
+  "w": 10,
   "b": 0
  },
  "levels": {
@@ -35,25 +35,25 @@
    "none": 0
   },
   "60": {
-   "n": 8,
+   "n": 9,
    "user": 0,
    "draw": 0,
    "bot": 6,
-   "none": 2
+   "none": 3
   }
  },
  "ratings": {
-  "book": 28,
-  "best": 95,
-  "excellent": 4,
-  "good": 13,
-  "inacc": 3,
+  "book": 32,
+  "best": 115,
+  "excellent": 8,
+  "good": 18,
+  "inacc": 4,
   "mistake": 5,
-  "blunder": 4,
-  "great": 10
+  "blunder": 5,
+  "great": 12
  },
  "firstMoves": {
-  "e4": 8,
+  "e4": 9,
   "Nf3": 1
  },
  "openings": {
@@ -130,6 +130,15 @@
    "none": 0
   },
   "C44|Ponziani Opening: Ponziani Countergambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "C70|Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -339,6 +348,32 @@
     "rt": {
      "book": 4,
      "mistake": 2,
+     "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "2trbpsrsmxk3n60w",
+   "d": "2026-12-12T07:42:20.106Z",
+   "c": {
+    "f": 0,
+    "p": 74,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C70|Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred",
+    "rt": {
+     "book": 4,
+     "excellent": 4,
+     "best": 20,
+     "inacc": 1,
+     "good": 5,
+     "great": 2,
      "blunder": 1
     },
     "acc": 0,
