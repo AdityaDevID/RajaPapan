@@ -1,29 +1,29 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:46:49.585Z",
- "games": 12,
- "finished": 8,
+ "updated": "2026-12-12T07:53:48.424Z",
+ "games": 13,
+ "finished": 9,
  "abandoned": 4,
- "plies": 510,
- "nodes": 94,
- "accSum": 762,
- "accN": 8,
- "starsSum": 13,
- "pointsSum": 772,
+ "plies": 584,
+ "nodes": 103,
+ "accSum": 853,
+ "accN": 9,
+ "starsSum": 18,
+ "pointsSum": 1142,
  "results": {
   "*": 4,
-  "0-1": 7,
+  "0-1": 8,
   "1/2-1/2": 1
  },
  "out": {
   "user": 0,
   "draw": 1,
-  "bot": 7,
+  "bot": 8,
   "none": 4
  },
  "colors": {
-  "w": 12,
+  "w": 13,
   "b": 0
  },
  "levels": {
@@ -35,10 +35,10 @@
    "none": 0
   },
   "60": {
-   "n": 9,
+   "n": 10,
    "user": 0,
    "draw": 0,
-   "bot": 6,
+   "bot": 7,
    "none": 3
   },
   "250": {
@@ -50,18 +50,18 @@
   }
  },
  "ratings": {
-  "book": 38,
-  "best": 135,
-  "excellent": 15,
-  "good": 28,
-  "inacc": 7,
-  "mistake": 6,
+  "book": 40,
+  "best": 159,
+  "excellent": 17,
+  "good": 29,
+  "inacc": 11,
+  "mistake": 8,
   "blunder": 10,
-  "great": 14,
+  "great": 16,
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 11,
+  "e4": 12,
   "Nf3": 1
  },
  "openings": {
@@ -165,6 +165,15 @@
    "none": 1
   },
   "B23|Sicilian Defense: Closed, Traditional": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "C40|King's Pawn Game: McConnell Defense": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -459,6 +468,32 @@
     "acc": 92,
     "stars": 5,
     "pts": 213
+   }
+  },
+  {
+   "gid": "ohpvhxtjmxk476go",
+   "d": "2026-12-12T07:53:45.125Z",
+   "c": {
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C40|King's Pawn Game: McConnell Defense",
+    "rt": {
+     "book": 2,
+     "best": 24,
+     "inacc": 4,
+     "excellent": 2,
+     "mistake": 2,
+     "great": 2,
+     "good": 1
+    },
+    "acc": 91,
+    "stars": 5,
+    "pts": 370
    }
   }
  ]
