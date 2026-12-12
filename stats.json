@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:15:23.381Z",
- "games": 23,
+ "updated": "2026-12-12T08:15:47.698Z",
+ "games": 24,
  "finished": 13,
- "abandoned": 10,
- "plies": 920,
+ "abandoned": 11,
+ "plies": 926,
  "nodes": 184,
  "accSum": 1212,
  "accN": 13,
  "starsSum": 37,
  "pointsSum": 1975,
  "results": {
-  "*": 10,
+  "*": 11,
   "0-1": 12,
   "1/2-1/2": 1
  },
@@ -20,10 +20,10 @@
   "user": 0,
   "draw": 1,
   "bot": 12,
-  "none": 10
+  "none": 11
  },
  "colors": {
-  "w": 23,
+  "w": 24,
   "b": 0
  },
  "levels": {
@@ -42,15 +42,15 @@
    "none": 8
   },
   "250": {
-   "n": 3,
+   "n": 4,
    "user": 0,
    "draw": 0,
    "bot": 1,
-   "none": 2
+   "none": 3
   }
  },
  "ratings": {
-  "book": 79,
+  "book": 82,
   "best": 228,
   "excellent": 26,
   "good": 53,
@@ -61,7 +61,7 @@
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 21,
+  "e4": 22,
   "Nf3": 1,
   "d4": 1
  },
@@ -245,6 +245,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "C44|Scotch Game": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -797,6 +806,26 @@
     "acc": 90,
     "stars": 5,
     "pts": 260
+   }
+  },
+  {
+   "gid": "b3n2c5l4mxk53x0s",
+   "d": "2026-12-12T08:15:44.716Z",
+   "c": {
+    "f": 0,
+    "p": 6,
+    "r": "*",
+    "o": "none",
+    "lv": "250",
+    "col": "w",
+    "fm": "e4",
+    "op": "C44|Scotch Game",
+    "rt": {
+     "book": 3
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
