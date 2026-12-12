@@ -1,14 +1,14 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 12 Des 2026, 15.07 WIB · 17 pembukaan berbeda dari 19 pertandingan._
+_Diperbarui otomatis · 12 Des 2026, 15.11 WIB · 17 pembukaan berbeda dari 20 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
-| 1 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 2 | C55 | Italian Game: Two Knights Defense | **2** | 2 / 0 | 0 | 0 | 0 |
+| 1 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 2 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 3 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 4 | A80 | Dutch Defense | **1** | 1 / 0 | 0 | 0 | 1 |
 | 5 | C44 | King's Knight Opening: Normal Variation | **1** | 1 / 0 | 0 | 0 | 1 |
