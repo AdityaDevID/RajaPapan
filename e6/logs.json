@@ -58,7 +58,7 @@
    }
   },
   {
-   "date": "2026-12-12T10:09:05.717Z",
+   "date": "2026-12-12T10:09:08.691Z",
    "gid": "ltx1po5lmxk94cdn",
    "end": "abandon",
    "result": "*",
@@ -75,7 +75,8 @@
     "g6",
     "Qf3",
     "Qxg5",
-    "b3"
+    "b3",
+    "Bg7"
    ],
    "ratings": [
     "book",
@@ -88,14 +89,15 @@
     null,
     "mistake",
     null,
+    "best",
     null
    ],
    "stats": {
     "hints": 0,
     "undos": 0,
-    "stars": 1,
-    "points": 21,
-    "acc": 54,
+    "stars": 2,
+    "points": 39,
+    "acc": 62,
     "opening": "French Defense",
     "eco": "C00"
    }
