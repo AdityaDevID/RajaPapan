@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:36:51.627Z",
- "games": 72,
- "finished": 39,
+ "updated": "2026-12-12T11:39:55.450Z",
+ "games": 73,
+ "finished": 40,
  "abandoned": 33,
- "plies": 3035,
- "nodes": 608,
- "accSum": 3543,
- "accN": 39,
- "starsSum": 138,
- "pointsSum": 10348,
+ "plies": 3077,
+ "nodes": 619,
+ "accSum": 3624,
+ "accN": 40,
+ "starsSum": 142,
+ "pointsSum": 10478,
  "results": {
   "*": 33,
-  "0-1": 33,
+  "0-1": 34,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 34,
+  "bot": 35,
   "none": 33
  },
  "colors": {
-  "w": 67,
+  "w": 68,
   "b": 5
  },
  "levels": {
@@ -50,21 +50,21 @@
    "none": 20
   },
   "250": {
-   "n": 7,
+   "n": 8,
    "user": 0,
    "draw": 0,
-   "bot": 2,
+   "bot": 3,
    "none": 5
   }
  },
  "ratings": {
-  "book": 204,
-  "best": 814,
-  "excellent": 133,
-  "good": 155,
-  "inacc": 73,
-  "mistake": 44,
-  "blunder": 39,
+  "book": 205,
+  "best": 824,
+  "excellent": 135,
+  "good": 157,
+  "inacc": 77,
+  "mistake": 45,
+  "blunder": 40,
   "great": 45,
   "brilliant": 9
  },
@@ -76,7 +76,7 @@
   "g3": 1,
   "d3": 3,
   "f4": 7,
-  "c4": 1
+  "c4": 2
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -627,6 +627,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "A13|English Opening: Agincourt Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -2369,6 +2378,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "sx226moomxkcbhqv",
+   "d": "2026-12-12T11:39:52.560Z",
+   "c": {
+    "f": 1,
+    "p": 42,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "250",
+    "col": "w",
+    "fm": "c4",
+    "op": "A13|English Opening: Agincourt Defense",
+    "rt": {
+     "book": 1,
+     "inacc": 4,
+     "good": 2,
+     "mistake": 1,
+     "excellent": 2,
+     "best": 10,
+     "blunder": 1
+    },
+    "acc": 81,
+    "stars": 4,
+    "pts": 130
    }
   }
  ]
