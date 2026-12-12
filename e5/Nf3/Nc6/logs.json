@@ -1,7 +1,7 @@
 {
- "count": 1,
+ "count": 2,
  "results": {
-  "0-1": 1
+  "0-1": 2
  },
  "games": [
   {
@@ -71,6 +71,35 @@
     "acc": 100,
     "opening": "Scotch Game: Fraser Variation",
     "eco": "C45"
+   }
+  },
+  {
+   "date": "2026-12-12T07:27:29.411Z",
+   "gid": "ff7qefvomxk3dblk",
+   "end": "resign",
+   "result": "0-1",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null
+   ],
+   "stats": {
+    "hints": 3,
+    "undos": 1,
+    "stars": 0,
+    "points": 0,
+    "acc": 100,
+    "opening": "King's Knight Opening: Normal Variation",
+    "eco": "C44"
    }
   }
  ]
