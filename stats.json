@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:16:18.423Z",
- "games": 70,
+ "updated": "2026-12-12T11:16:37.880Z",
+ "games": 71,
  "finished": 39,
- "abandoned": 31,
- "plies": 2998,
- "nodes": 593,
+ "abandoned": 32,
+ "plies": 3005,
+ "nodes": 598,
  "accSum": 3543,
  "accN": 39,
  "starsSum": 138,
  "pointsSum": 10348,
  "results": {
-  "*": 31,
+  "*": 32,
   "0-1": 33,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,11 +21,11 @@
   "user": 2,
   "draw": 3,
   "bot": 34,
-  "none": 31
+  "none": 32
  },
  "colors": {
   "w": 66,
-  "b": 4
+  "b": 5
  },
  "levels": {
   "0": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 46,
+   "n": 47,
    "user": 2,
    "draw": 0,
    "bot": 26,
-   "none": 18
+   "none": 19
   },
   "250": {
    "n": 7,
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 201,
+  "book": 202,
   "best": 805,
   "excellent": 132,
   "good": 155,
   "inacc": 71,
-  "mistake": 43,
-  "blunder": 37,
+  "mistake": 44,
+  "blunder": 38,
   "great": 45,
   "brilliant": 9
  },
  "firstMoves": {
-  "e4": 41,
+  "e4": 42,
   "Nf3": 1,
   "d4": 13,
   "Nc3": 3,
@@ -609,6 +609,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "A06|Zukertort Opening: Tennison Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -2303,6 +2312,28 @@
      "mistake": 1
     },
     "acc": 91,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "jicjslyjmxkbk7yp",
+   "d": "2026-12-12T11:16:34.925Z",
+   "c": {
+    "f": 0,
+    "p": 7,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "b",
+    "fm": "e4",
+    "op": "A06|Zukertort Opening: Tennison Gambit",
+    "rt": {
+     "book": 1,
+     "mistake": 1,
+     "blunder": 1
+    },
+    "acc": 0,
     "stars": 0,
     "pts": 0
    }

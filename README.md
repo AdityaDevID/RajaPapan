@@ -6,9 +6,9 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-70-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-593-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-59-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-71-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-598-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-60-purple)
 
 </div>
 
@@ -29,12 +29,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **70** |
+| 🎮 Total pertandingan | **71** |
 | ✅ Selesai | 39 |
-| 🚪 Ditinggalkan di tengah jalan | 31 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **593** |
-| ♟️ Total langkah dimainkan (semua game) | 2.998 |
-| 📖 Pembukaan berbeda yang muncul | 59 |
+| 🚪 Ditinggalkan di tengah jalan | 32 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **598** |
+| ♟️ Total langkah dimainkan (semua game) | 3.005 |
+| 📖 Pembukaan berbeda yang muncul | 60 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 91% |
 | ⭐ Rata-rata bintang | 3,5 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -49,14 +49,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🤖 RajaPapanBot menang | 34 | 87,2% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **66×** dan Hitam **4×**.
+Pemain memegang Putih **66×** dan Hitam **5×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 7 | 0 | 0 | 2 |
-| Menengah | 46 | 2 | 0 | 26 |
+| Menengah | 47 | 2 | 0 | 26 |
 | Jago | 3 | 0 | 1 | 1 |
 | Maksimal | 14 | 0 | 2 | 5 |
 
@@ -66,21 +66,21 @@ Pemain memegang Putih **66×** dan Hitam **4×**.
 |:--|--:|--:|
 | !! Brilliant | 9 | 0,6% |
 | ! Great | 45 | 3% |
-| ★ Best | 805 | 53,7% |
-| 📖 Book | 201 | 13,4% |
+| ★ Best | 805 | 53,6% |
+| 📖 Book | 202 | 13,5% |
 | ✓ Excellent | 132 | 8,8% |
 | ✓ Good | 155 | 10,3% |
 | ?! Inaccuracy | 71 | 4,7% |
-| ? Mistake | 43 | 2,9% |
-| ?? Blunder | 37 | 2,5% |
+| ? Mistake | 44 | 2,9% |
+| ?? Blunder | 38 | 2,5% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 41× (58,6%)
-- `d4` — 13× (18,6%)
-- `f4` — 7× (10%)
-- `Nc3` — 3× (4,3%)
-- `d3` — 3× (4,3%)
+- `e4` — 42× (59,2%)
+- `d4` — 13× (18,3%)
+- `f4` — 7× (9,9%)
+- `Nc3` — 3× (4,2%)
+- `d3` — 3× (4,2%)
 - `Nf3` — 1× (1,4%)
 - `g3` — 1× (1,4%)
 - `c4` — 1× (1,4%)
@@ -88,7 +88,7 @@ Pemain memegang Putih **66×** dan Hitam **4×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 59 pembukaan →](OPENINGS.md)**
+**[Lihat semua 60 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -117,6 +117,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 18.16 WIB | 🚪 Ditinggalkan | Menengah | Zukertort Opening: Tennison Gambit | 7 |
 | 12 Des 2026, 18.16 WIB | 🤖 Bot menang | Menengah | Van Geet Opening: Twyble Attack | 40 |
 | 12 Des 2026, 18.11 WIB | 🚪 Ditinggalkan | Pemula | Modern Defense: Standard Defense | 36 |
 | 12 Des 2026, 18.10 WIB | 🚪 Ditinggalkan | Menengah | Mieses Opening: Reversed Rat | 16 |
@@ -126,7 +127,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 18.05 WIB | 🚪 Ditinggalkan | Menengah | English Opening: King's English Variation | 14 |
 | 12 Des 2026, 18.05 WIB | 🤖 Bot menang | Menengah | Barnes Opening | 56 |
 | 12 Des 2026, 18.01 WIB | 🚪 Ditinggalkan | Menengah | Bird Opening: Lasker Gambit | 10 |
-| 12 Des 2026, 18.00 WIB | 🤖 Bot menang | Menengah | Bird Opening: Dutch Variation | 36 |
 
 ## 🗂️ Cara data disimpan
 
