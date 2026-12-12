@@ -1,8 +1,8 @@
 {
- "count": 18,
+ "count": 19,
  "results": {
   "0-1": 7,
-  "*": 9,
+  "*": 10,
   "1-0": 1,
   "1/2-1/2": 1
  },
@@ -2041,6 +2041,39 @@
     "acc": 95,
     "opening": "Petrov's Defense: Cochrane Gambit",
     "eco": "C42"
+   }
+  },
+  {
+   "date": "2026-12-12T10:11:04.799Z",
+   "gid": "0zu8by33mxk97yv6",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "0",
+   "moves": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nxe5",
+    "Nxe5"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 1,
+    "points": 45,
+    "acc": 100,
+    "opening": "Irish Gambit",
+    "eco": "C44"
    }
   }
  ]
