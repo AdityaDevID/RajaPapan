@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:26:01.405Z",
- "games": 28,
+ "updated": "2026-12-12T08:26:57.419Z",
+ "games": 29,
  "finished": 16,
- "abandoned": 12,
- "plies": 1081,
- "nodes": 220,
+ "abandoned": 13,
+ "plies": 1141,
+ "nodes": 230,
  "accSum": 1471,
  "accN": 16,
  "starsSum": 49,
  "pointsSum": 2676,
  "results": {
-  "*": 12,
+  "*": 13,
   "0-1": 14,
   "1/2-1/2": 1,
   "1-0": 1
@@ -21,10 +21,10 @@
   "user": 1,
   "draw": 1,
   "bot": 14,
-  "none": 12
+  "none": 13
  },
  "colors": {
-  "w": 28,
+  "w": 29,
   "b": 0
  },
  "levels": {
@@ -36,11 +36,11 @@
    "none": 0
   },
   "60": {
-   "n": 22,
+   "n": 23,
    "user": 1,
    "draw": 0,
    "bot": 12,
-   "none": 9
+   "none": 10
   },
   "250": {
    "n": 4,
@@ -51,18 +51,18 @@
   }
  },
  "ratings": {
-  "book": 93,
-  "best": 265,
-  "excellent": 29,
-  "good": 64,
-  "inacc": 25,
-  "mistake": 18,
+  "book": 95,
+  "best": 285,
+  "excellent": 32,
+  "good": 66,
+  "inacc": 26,
+  "mistake": 20,
   "blunder": 18,
   "great": 25,
   "brilliant": 4
  },
  "firstMoves": {
-  "e4": 24,
+  "e4": 25,
   "Nf3": 1,
   "d4": 1,
   "Nc3": 1,
@@ -284,6 +284,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "C20|King's Pawn Game: MacLeod Attack": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -958,6 +967,31 @@
     "acc": 77,
     "stars": 3,
     "pts": 102
+   }
+  },
+  {
+   "gid": "ub6nyfqgmxk5csl4",
+   "d": "2026-12-12T08:26:54.540Z",
+   "c": {
+    "f": 0,
+    "p": 60,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: MacLeod Attack",
+    "rt": {
+     "book": 2,
+     "inacc": 1,
+     "good": 2,
+     "best": 20,
+     "excellent": 3,
+     "mistake": 2
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
