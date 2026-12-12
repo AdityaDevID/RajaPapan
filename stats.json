@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:08:28.937Z",
+ "updated": "2026-12-12T10:08:39.975Z",
  "games": 42,
  "finished": 24,
  "abandoned": 18,
- "plies": 2030,
- "nodes": 340,
+ "plies": 2032,
+ "nodes": 342,
  "accSum": 2224,
  "accN": 24,
  "starsSum": 88,
@@ -62,7 +62,7 @@
   "best": 567,
   "excellent": 76,
   "good": 98,
-  "inacc": 41,
+  "inacc": 42,
   "mistake": 24,
   "blunder": 22,
   "great": 41,
@@ -1413,10 +1413,10 @@
   },
   {
    "gid": "ltx1po5lmxk94cdn",
-   "d": "2026-12-12T10:08:25.756Z",
+   "d": "2026-12-12T10:08:36.989Z",
    "c": {
     "f": 0,
-    "p": 6,
+    "p": 8,
     "r": "*",
     "o": "none",
     "lv": "0",
@@ -1425,7 +1425,7 @@
     "op": "C00|French Defense",
     "rt": {
      "book": 1,
-     "inacc": 1,
+     "inacc": 2,
      "mistake": 1
     },
     "acc": 0,
