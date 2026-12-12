@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:07:39.615Z",
- "games": 41,
+ "updated": "2026-12-12T10:08:28.937Z",
+ "games": 42,
  "finished": 24,
- "abandoned": 17,
- "plies": 2024,
- "nodes": 336,
+ "abandoned": 18,
+ "plies": 2030,
+ "nodes": 340,
  "accSum": 2224,
  "accN": 24,
  "starsSum": 88,
  "pointsSum": 7395,
  "results": {
-  "*": 17,
+  "*": 18,
   "0-1": 19,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 19,
-  "none": 17
+  "none": 18
  },
  "colors": {
-  "w": 41,
+  "w": 42,
   "b": 0
  },
  "levels": {
   "0": {
-   "n": 6,
+   "n": 7,
    "user": 0,
    "draw": 2,
    "bot": 3,
-   "none": 1
+   "none": 2
   },
   "20": {
    "n": 3,
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 138,
+  "book": 139,
   "best": 567,
   "excellent": 76,
   "good": 98,
-  "inacc": 40,
-  "mistake": 23,
+  "inacc": 41,
+  "mistake": 24,
   "blunder": 22,
   "great": 41,
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 33,
+  "e4": 34,
   "Nf3": 1,
   "d4": 4,
   "Nc3": 2,
@@ -401,6 +401,15 @@
    "none": 1
   },
   "C00|French Defense: King's Indian Attack": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "C00|French Defense": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -1396,6 +1405,28 @@
      "book": 2,
      "best": 4,
      "excellent": 2
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ltx1po5lmxk94cdn",
+   "d": "2026-12-12T10:08:25.756Z",
+   "c": {
+    "f": 0,
+    "p": 6,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "C00|French Defense",
+    "rt": {
+     "book": 1,
+     "inacc": 1,
+     "mistake": 1
     },
     "acc": 0,
     "stars": 0,
