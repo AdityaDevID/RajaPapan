@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T12:35:51.391Z",
- "games": 86,
- "finished": 47,
+ "updated": "2026-12-12T12:41:26.797Z",
+ "games": 87,
+ "finished": 48,
  "abandoned": 39,
- "plies": 3581,
- "nodes": 714,
- "accSum": 4237,
- "accN": 47,
- "starsSum": 163,
- "pointsSum": 11734,
+ "plies": 3645,
+ "nodes": 724,
+ "accSum": 4326,
+ "accN": 48,
+ "starsSum": 166,
+ "pointsSum": 12004,
  "results": {
   "*": 39,
-  "0-1": 41,
+  "0-1": 42,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 42,
+  "bot": 43,
   "none": 39
  },
  "colors": {
-  "w": 81,
+  "w": 82,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 54,
+   "n": 55,
    "user": 2,
    "draw": 0,
-   "bot": 31,
+   "bot": 32,
    "none": 21
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 244,
-  "best": 937,
-  "excellent": 160,
-  "good": 181,
-  "inacc": 102,
-  "mistake": 56,
+  "book": 247,
+  "best": 955,
+  "excellent": 163,
+  "good": 183,
+  "inacc": 107,
+  "mistake": 57,
   "blunder": 47,
   "great": 52,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 52,
+  "e4": 53,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -720,6 +720,15 @@
    "none": 0
   },
   "C20|King's Pawn Game: Weber Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "C34|King's Gambit Accepted: King's Knight's Gambit": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2819,6 +2828,31 @@
     "acc": 88,
     "stars": 2,
     "pts": 140
+   }
+  },
+  {
+   "gid": "vw23ccwamxkeespq",
+   "d": "2026-12-12T12:41:23.747Z",
+   "c": {
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C34|King's Gambit Accepted: King's Knight's Gambit",
+    "rt": {
+     "book": 3,
+     "inacc": 5,
+     "best": 18,
+     "excellent": 3,
+     "mistake": 1,
+     "good": 2
+    },
+    "acc": 89,
+    "stars": 3,
+    "pts": 270
    }
   }
  ]
