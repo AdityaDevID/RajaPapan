@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:31:25.439Z",
- "games": 48,
+ "updated": "2026-12-12T10:33:07.653Z",
+ "games": 49,
  "finished": 27,
- "abandoned": 21,
- "plies": 2316,
- "nodes": 391,
+ "abandoned": 22,
+ "plies": 2326,
+ "nodes": 401,
  "accSum": 2477,
  "accN": 27,
  "starsSum": 96,
  "pointsSum": 8202,
  "results": {
-  "*": 21,
+  "*": 22,
   "0-1": 22,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 22,
-  "none": 21
+  "none": 22
  },
  "colors": {
-  "w": 46,
+  "w": 47,
   "b": 2
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 30,
+   "n": 31,
    "user": 2,
    "draw": 0,
    "bot": 17,
-   "none": 11
+   "none": 12
   },
   "250": {
    "n": 4,
@@ -58,11 +58,11 @@
   }
  },
  "ratings": {
-  "book": 158,
-  "best": 643,
-  "excellent": 98,
+  "book": 159,
+  "best": 645,
+  "excellent": 99,
   "good": 108,
-  "inacc": 48,
+  "inacc": 49,
   "mistake": 28,
   "blunder": 25,
   "great": 42,
@@ -73,7 +73,8 @@
   "Nf3": 1,
   "d4": 7,
   "Nc3": 2,
-  "g3": 1
+  "g3": 1,
+  "d3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -458,6 +459,15 @@
    "n": 1,
    "w": 0,
    "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "A00|Mieses Opening": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 0,
@@ -1616,6 +1626,29 @@
      "book": 4,
      "excellent": 2,
      "best": 2
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ebqheifemxk9zk6v",
+   "d": "2026-12-12T10:33:03.326Z",
+   "c": {
+    "f": 0,
+    "p": 10,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "d3",
+    "op": "A00|Mieses Opening",
+    "rt": {
+     "book": 1,
+     "best": 2,
+     "excellent": 1,
+     "inacc": 1
     },
     "acc": 0,
     "stars": 0,
