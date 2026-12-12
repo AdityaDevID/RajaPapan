@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:23:01.371Z",
- "games": 44,
+ "updated": "2026-12-12T10:28:53.834Z",
+ "games": 45,
  "finished": 25,
- "abandoned": 19,
- "plies": 2161,
- "nodes": 357,
+ "abandoned": 20,
+ "plies": 2195,
+ "nodes": 365,
  "accSum": 2315,
  "accN": 25,
  "starsSum": 89,
  "pointsSum": 7683,
  "results": {
-  "*": 19,
+  "*": 20,
   "0-1": 20,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 20,
-  "none": 19
+  "none": 20
  },
  "colors": {
-  "w": 43,
+  "w": 44,
   "b": 1
  },
  "levels": {
   "0": {
-   "n": 9,
+   "n": 10,
    "user": 0,
    "draw": 2,
    "bot": 3,
-   "none": 4
+   "none": 5
   },
   "20": {
    "n": 3,
@@ -58,20 +58,20 @@
   }
  },
  "ratings": {
-  "book": 144,
-  "best": 599,
-  "excellent": 89,
+  "book": 147,
+  "best": 607,
+  "excellent": 94,
   "good": 104,
   "inacc": 46,
   "mistake": 26,
-  "blunder": 23,
+  "blunder": 24,
   "great": 42,
   "brilliant": 8
  },
  "firstMoves": {
   "e4": 35,
   "Nf3": 1,
-  "d4": 5,
+  "d4": 6,
   "Nc3": 2,
   "g3": 1
  },
@@ -431,6 +431,15 @@
    "n": 1,
    "w": 0,
    "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "E20|Nimzo-Indian Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 0,
@@ -1496,6 +1505,29 @@
      "great": 1,
      "mistake": 1,
      "inacc": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "gg30ojcfmxk9nuur",
+   "d": "2026-12-12T10:28:50.948Z",
+   "c": {
+    "f": 0,
+    "p": 34,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "d4",
+    "op": "E20|Nimzo-Indian Defense",
+    "rt": {
+     "book": 3,
+     "excellent": 5,
+     "best": 8,
+     "blunder": 1
     },
     "acc": 0,
     "stars": 0,
