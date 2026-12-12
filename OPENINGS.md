@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 12 Des 2026, 18.43 WIB · 65 pembukaan berbeda dari 76 pertandingan._
+_Diperbarui otomatis · 12 Des 2026, 18.48 WIB · 65 pembukaan berbeda dari 77 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -13,19 +13,19 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 4 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 5 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 6 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 7 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 8 | B23 | Sicilian Defense: Closed, Traditional | **2** | 2 / 0 | 0 | 0 | 2 |
-| 9 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 10 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 11 | A00 | Barnes Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 12 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 13 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 14 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 15 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
-| 16 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 17 | A20 | English Opening: King's English Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 18 | C47 | Four Knights Game: Scotch Variation Accepted | **1** | 1 / 0 | 0 | 0 | 1 |
-| 19 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **1** | 1 / 0 | 0 | 0 | 0 |
+| 7 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **2** | 2 / 0 | 0 | 0 | 1 |
+| 8 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 9 | B23 | Sicilian Defense: Closed, Traditional | **2** | 2 / 0 | 0 | 0 | 2 |
+| 10 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 11 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 12 | A00 | Barnes Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 13 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
+| 14 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 15 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 16 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
+| 17 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 18 | A20 | English Opening: King's English Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 19 | C47 | Four Knights Game: Scotch Variation Accepted | **1** | 1 / 0 | 0 | 0 | 1 |
 | 20 | C00 | French Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 21 | C00 | French Defense: King's Indian Attack | **1** | 1 / 0 | 0 | 0 | 1 |
 | 22 | C00 | French Defense: Knight Variation | **1** | 1 / 0 | 0 | 0 | 1 |

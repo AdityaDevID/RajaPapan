@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:43:04.237Z",
- "games": 76,
- "finished": 41,
+ "updated": "2026-12-12T11:48:03.699Z",
+ "games": 77,
+ "finished": 42,
  "abandoned": 35,
- "plies": 3149,
- "nodes": 641,
- "accSum": 3702,
- "accN": 41,
+ "plies": 3211,
+ "nodes": 645,
+ "accSum": 3791,
+ "accN": 42,
  "starsSum": 145,
  "pointsSum": 10614,
  "results": {
   "*": 35,
-  "0-1": 35,
+  "0-1": 36,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 36,
+  "bot": 37,
   "none": 35
  },
  "colors": {
-  "w": 71,
+  "w": 72,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 48,
+   "n": 49,
    "user": 2,
    "draw": 0,
-   "bot": 26,
+   "bot": 27,
    "none": 20
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 213,
-  "best": 836,
-  "excellent": 138,
-  "good": 160,
-  "inacc": 81,
-  "mistake": 48,
+  "book": 217,
+  "best": 850,
+  "excellent": 140,
+  "good": 165,
+  "inacc": 83,
+  "mistake": 50,
   "blunder": 43,
-  "great": 45,
-  "brilliant": 9
+  "great": 46,
+  "brilliant": 10
  },
  "firstMoves": {
-  "e4": 45,
+  "e4": 46,
   "Nf3": 1,
   "d4": 14,
   "Nc3": 3,
@@ -314,12 +314,12 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 0,
+   "bot": 1,
    "none": 1
   },
   "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation": {
@@ -2500,6 +2500,33 @@
      "best": 1
     },
     "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "kcru90czmxkcirn2",
+   "d": "2026-12-12T11:47:59.594Z",
+   "c": {
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {
+     "book": 4,
+     "best": 14,
+     "brilliant": 1,
+     "mistake": 2,
+     "good": 5,
+     "excellent": 2,
+     "inacc": 2,
+     "great": 1
+    },
+    "acc": 89,
     "stars": 0,
     "pts": 0
    }
