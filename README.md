@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-50-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-402-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-45-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-51-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-412-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-46-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 17.33 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 17.36 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -29,14 +29,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **50** |
-| ✅ Selesai | 28 |
+| 🎮 Total pertandingan | **51** |
+| ✅ Selesai | 29 |
 | 🚪 Ditinggalkan di tengah jalan | 22 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **402** |
-| ♟️ Total langkah dimainkan (semua game) | 2.378 |
-| 📖 Pembukaan berbeda yang muncul | 45 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **412** |
+| ♟️ Total langkah dimainkan (semua game) | 2.418 |
+| 📖 Pembukaan berbeda yang muncul | 46 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 92% |
-| ⭐ Rata-rata bintang | 3,6 / 5 |
+| ⭐ Rata-rata bintang | 3,5 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
 
 
@@ -44,12 +44,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 7,1% | `█` |
-| 🤝 Seri | 3 | 10,7% | `██` |
-| 🤖 RajaPapanBot menang | 23 | 82,1% | `████████████` |
+| 🏆 Pemain menang | 2 | 6,9% | `█` |
+| 🤝 Seri | 3 | 10,3% | `█` |
+| 🤖 RajaPapanBot menang | 24 | 82,8% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **48×** dan Hitam **2×**.
+Pemain memegang Putih **49×** dan Hitam **2×**.
 
 ### Per level bot
 
@@ -58,7 +58,7 @@ Pemain memegang Putih **48×** dan Hitam **2×**.
 | Pemula | 4 | 0 | 0 | 1 |
 | Menengah | 32 | 2 | 0 | 18 |
 | Jago | 3 | 0 | 1 | 1 |
-| Maksimal | 11 | 0 | 2 | 3 |
+| Maksimal | 12 | 0 | 2 | 4 |
 
 ## 🧠 Kualitas langkah pemain
 
@@ -66,19 +66,19 @@ Pemain memegang Putih **48×** dan Hitam **2×**.
 |:--|--:|--:|
 | !! Brilliant | 8 | 0,7% |
 | ! Great | 42 | 3,5% |
-| ★ Best | 659 | 55,4% |
-| 📖 Book | 164 | 13,8% |
-| ✓ Excellent | 100 | 8,4% |
-| ✓ Good | 113 | 9,5% |
+| ★ Best | 670 | 55,4% |
+| 📖 Book | 166 | 13,7% |
+| ✓ Excellent | 102 | 8,4% |
+| ✓ Good | 117 | 9,7% |
 | ?! Inaccuracy | 49 | 4,1% |
-| ? Mistake | 28 | 2,4% |
-| ?? Blunder | 26 | 2,2% |
+| ? Mistake | 28 | 2,3% |
+| ?? Blunder | 27 | 2,2% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 38× (76%)
-- `d4` — 7× (14%)
-- `Nc3` — 2× (4%)
+- `e4` — 39× (76,5%)
+- `d4` — 7× (13,7%)
+- `Nc3` — 2× (3,9%)
 - `Nf3` — 1× (2%)
 - `g3` — 1× (2%)
 - `d3` — 1× (2%)
@@ -86,7 +86,7 @@ Pemain memegang Putih **48×** dan Hitam **2×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 45 pembukaan →](OPENINGS.md)**
+**[Lihat semua 46 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -103,18 +103,19 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 11 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **1** | 1 / 0 | 0 | 0 | 0 |
 | 12 | C00 | French Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 13 | C00 | French Defense: King's Indian Attack | **1** | 1 / 0 | 0 | 0 | 1 |
-| 14 | E00 | Indian Defense: Devin Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 15 | C44 | Irish Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 16 | C55 | Italian Game: Two Knights Defense, Modern Bishop's Opening | **1** | 1 / 0 | 1 | 0 | 0 |
-| 17 | C44 | King's Knight Opening: Normal Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 18 | C20 | King's Pawn Game: MacLeod Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 19 | C40 | King's Pawn Game: McConnell Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 20 | C20 | King's Pawn Game: Wayward Queen Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 14 | C00 | French Defense: Knight Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 15 | E00 | Indian Defense: Devin Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 16 | C44 | Irish Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 17 | C55 | Italian Game: Two Knights Defense, Modern Bishop's Opening | **1** | 1 / 0 | 1 | 0 | 0 |
+| 18 | C44 | King's Knight Opening: Normal Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 19 | C20 | King's Pawn Game: MacLeod Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 20 | C40 | King's Pawn Game: McConnell Defense | **1** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 17.36 WIB | 🤖 Bot menang | Maksimal | French Defense: Knight Variation | 40 |
 | 12 Des 2026, 17.33 WIB | 🤖 Bot menang | Menengah | Scotch Game: Schmidt Variation | 52 |
 | 12 Des 2026, 17.33 WIB | 🚪 Ditinggalkan | Menengah | Mieses Opening | 10 |
 | 12 Des 2026, 17.31 WIB | 🚪 Ditinggalkan | Maksimal | Queen's Gambit Declined | 17 |
@@ -124,7 +125,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 17.22 WIB | 🚪 Ditinggalkan | Maksimal | Queen's Gambit Declined: Marshall Defense | 49 |
 | 12 Des 2026, 17.16 WIB | 🤖 Bot menang | Menengah | French Defense: King's Indian Attack | 82 |
 | 12 Des 2026, 17.11 WIB | 🚪 Ditinggalkan | Maksimal | Irish Gambit | 6 |
-| 12 Des 2026, 17.09 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 16 |
 
 ## 🗂️ Cara data disimpan
 

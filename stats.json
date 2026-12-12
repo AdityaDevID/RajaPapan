@@ -1,38 +1,38 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:33:22.146Z",
- "games": 50,
- "finished": 28,
+ "updated": "2026-12-12T10:36:16.611Z",
+ "games": 51,
+ "finished": 29,
  "abandoned": 22,
- "plies": 2378,
- "nodes": 402,
- "accSum": 2569,
- "accN": 28,
- "starsSum": 101,
- "pointsSum": 8454,
+ "plies": 2418,
+ "nodes": 412,
+ "accSum": 2660,
+ "accN": 29,
+ "starsSum": 102,
+ "pointsSum": 8633,
  "results": {
   "*": 22,
-  "0-1": 23,
+  "0-1": 24,
   "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 23,
+  "bot": 24,
   "none": 22
  },
  "colors": {
-  "w": 48,
+  "w": 49,
   "b": 2
  },
  "levels": {
   "0": {
-   "n": 11,
+   "n": 12,
    "user": 0,
    "draw": 2,
-   "bot": 3,
+   "bot": 4,
    "none": 6
   },
   "20": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 164,
-  "best": 659,
-  "excellent": 100,
-  "good": 113,
+  "book": 166,
+  "best": 670,
+  "excellent": 102,
+  "good": 117,
   "inacc": 49,
   "mistake": 28,
-  "blunder": 26,
+  "blunder": 27,
   "great": 42,
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 38,
+  "e4": 39,
   "Nf3": 1,
   "d4": 7,
   "Nc3": 2,
@@ -474,6 +474,15 @@
    "none": 1
   },
   "C45|Scotch Game: Schmidt Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "C00|French Defense: Knight Variation": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -1686,6 +1695,30 @@
     "acc": 92,
     "stars": 5,
     "pts": 252
+   }
+  },
+  {
+   "gid": "5p7w8flumxka0trx",
+   "d": "2026-12-12T10:36:13.399Z",
+   "c": {
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "C00|French Defense: Knight Variation",
+    "rt": {
+     "book": 2,
+     "excellent": 2,
+     "best": 11,
+     "good": 4,
+     "blunder": 1
+    },
+    "acc": 91,
+    "stars": 1,
+    "pts": 179
    }
   }
  ]
