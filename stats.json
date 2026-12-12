@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:53:48.424Z",
- "games": 13,
+ "updated": "2026-12-12T08:00:26.935Z",
+ "games": 14,
  "finished": 9,
- "abandoned": 4,
- "plies": 584,
- "nodes": 103,
+ "abandoned": 5,
+ "plies": 598,
+ "nodes": 111,
  "accSum": 853,
  "accN": 9,
  "starsSum": 18,
  "pointsSum": 1142,
  "results": {
-  "*": 4,
+  "*": 5,
   "0-1": 8,
   "1/2-1/2": 1
  },
@@ -20,10 +20,10 @@
   "user": 0,
   "draw": 1,
   "bot": 8,
-  "none": 4
+  "none": 5
  },
  "colors": {
-  "w": 13,
+  "w": 14,
   "b": 0
  },
  "levels": {
@@ -35,11 +35,11 @@
    "none": 0
   },
   "60": {
-   "n": 10,
+   "n": 11,
    "user": 0,
    "draw": 0,
    "bot": 7,
-   "none": 3
+   "none": 4
   },
   "250": {
    "n": 2,
@@ -50,18 +50,18 @@
   }
  },
  "ratings": {
-  "book": 40,
+  "book": 44,
   "best": 159,
   "excellent": 17,
   "good": 29,
-  "inacc": 11,
-  "mistake": 8,
-  "blunder": 10,
+  "inacc": 12,
+  "mistake": 9,
+  "blunder": 11,
   "great": 16,
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 12,
+  "e4": 13,
   "Nf3": 1
  },
  "openings": {
@@ -181,6 +181,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "C27|Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -494,6 +503,29 @@
     "acc": 91,
     "stars": 5,
     "pts": 370
+   }
+  },
+  {
+   "gid": "1cmg6xlqmxk4jl49",
+   "d": "2026-12-12T08:00:23.765Z",
+   "c": {
+    "f": 0,
+    "p": 14,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C27|Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense",
+    "rt": {
+     "book": 4,
+     "inacc": 1,
+     "blunder": 1,
+     "mistake": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
