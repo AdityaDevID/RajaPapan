@@ -1,45 +1,12 @@
 {
- "count": 55,
+ "count": 56,
  "results": {
-  "0-1": 30,
+  "0-1": 31,
   "*": 22,
   "1-0": 1,
   "1/2-1/2": 2
  },
  "games": [
-  {
-   "date": "2026-12-12T10:11:04.799Z",
-   "gid": "0zu8by33mxk97yv6",
-   "end": "abandon",
-   "result": "*",
-   "color": "w",
-   "level": "0",
-   "moves": [
-    "e4",
-    "e5",
-    "Nf3",
-    "Nc6",
-    "Nxe5",
-    "Nxe5"
-   ],
-   "ratings": [
-    "book",
-    null,
-    "book",
-    null,
-    "book",
-    null
-   ],
-   "stats": {
-    "hints": 0,
-    "undos": 0,
-    "stars": 1,
-    "points": 45,
-    "acc": 100,
-    "opening": "Irish Gambit",
-    "eco": "C44"
-   }
-  },
   {
    "date": "2026-12-12T10:29:35.133Z",
    "gid": "369yqsylmxk9qxhq",
@@ -2043,6 +2010,83 @@
     "acc": 91,
     "opening": "Sicilian Defense",
     "eco": "B20"
+   }
+  },
+  {
+   "date": "2026-12-12T13:25:20.602Z",
+   "gid": "mnpof18qmxkg3cds",
+   "end": "resign",
+   "result": "0-1",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "c4",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "a3",
+    "Bxc3",
+    "dxc3",
+    "Qe7",
+    "Bg5",
+    "h6",
+    "Bh4",
+    "g5",
+    "Bxg5",
+    "hxg5",
+    "Nxg5",
+    "b6",
+    "c5",
+    "Qxc5",
+    "b4",
+    "Qxc3+",
+    "Ke2",
+    "Ba6+",
+    "b5",
+    "Bxb5+"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "best",
+    null,
+    "excellent",
+    null,
+    "best",
+    null,
+    "excellent",
+    null,
+    "mistake",
+    null,
+    "mistake",
+    null,
+    "best",
+    null,
+    "excellent",
+    null,
+    "mistake",
+    null,
+    "best",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 4,
+    "points": 117,
+    "acc": 84,
+    "opening": "King's Pawn Game: Dresden Opening",
+    "eco": "C44"
    }
   }
  ]
