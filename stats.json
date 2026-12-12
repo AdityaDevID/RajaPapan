@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:09:15.099Z",
- "games": 67,
+ "updated": "2026-12-12T11:10:08.982Z",
+ "games": 68,
  "finished": 38,
- "abandoned": 29,
- "plies": 2906,
- "nodes": 563,
+ "abandoned": 30,
+ "plies": 2922,
+ "nodes": 574,
  "accSum": 3452,
  "accN": 38,
  "starsSum": 138,
  "pointsSum": 10348,
  "results": {
-  "*": 29,
+  "*": 30,
   "0-1": 32,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 33,
-  "none": 29
+  "none": 30
  },
  "colors": {
-  "w": 63,
+  "w": 64,
   "b": 4
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 44,
+   "n": 45,
    "user": 2,
    "draw": 0,
    "bot": 25,
-   "none": 17
+   "none": 18
   },
   "250": {
    "n": 6,
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 195,
+  "book": 196,
   "best": 788,
-  "excellent": 125,
-  "good": 145,
-  "inacc": 69,
-  "mistake": 40,
+  "excellent": 127,
+  "good": 147,
+  "inacc": 70,
+  "mistake": 42,
   "blunder": 37,
   "great": 44,
   "brilliant": 9
@@ -74,7 +74,7 @@
   "d4": 13,
   "Nc3": 2,
   "g3": 1,
-  "d3": 2,
+  "d3": 3,
   "f4": 7,
   "c4": 1
  },
@@ -575,6 +575,15 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "A00|Mieses Opening: Reversed Rat": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2201,6 +2210,30 @@
      "excellent": 1,
      "mistake": 1,
      "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "tikg54zgmxkbbacc",
+   "d": "2026-12-12T11:10:05.963Z",
+   "c": {
+    "f": 0,
+    "p": 16,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "d3",
+    "op": "A00|Mieses Opening: Reversed Rat",
+    "rt": {
+     "book": 1,
+     "excellent": 2,
+     "inacc": 1,
+     "good": 2,
+     "mistake": 2
     },
     "acc": 0,
     "stars": 0,
