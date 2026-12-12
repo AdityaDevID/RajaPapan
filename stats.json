@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:30:57.095Z",
- "games": 47,
+ "updated": "2026-12-12T10:31:25.439Z",
+ "games": 48,
  "finished": 27,
- "abandoned": 20,
- "plies": 2299,
- "nodes": 380,
+ "abandoned": 21,
+ "plies": 2316,
+ "nodes": 391,
  "accSum": 2477,
  "accN": 27,
  "starsSum": 96,
  "pointsSum": 8202,
  "results": {
-  "*": 20,
+  "*": 21,
   "0-1": 22,
   "1/2-1/2": 3,
   "1-0": 2
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 22,
-  "none": 20
+  "none": 21
  },
  "colors": {
   "w": 46,
-  "b": 1
+  "b": 2
  },
  "levels": {
   "0": {
-   "n": 10,
+   "n": 11,
    "user": 0,
    "draw": 2,
    "bot": 3,
-   "none": 5
+   "none": 6
   },
   "20": {
    "n": 3,
@@ -58,9 +58,9 @@
   }
  },
  "ratings": {
-  "book": 154,
-  "best": 641,
-  "excellent": 96,
+  "book": 158,
+  "best": 643,
+  "excellent": 98,
   "good": 108,
   "inacc": 48,
   "mistake": 28,
@@ -71,7 +71,7 @@
  "firstMoves": {
   "e4": 37,
   "Nf3": 1,
-  "d4": 6,
+  "d4": 7,
   "Nc3": 2,
   "g3": 1
  },
@@ -453,6 +453,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "D53|Queen's Gambit Declined": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -1589,6 +1598,28 @@
     "acc": 67,
     "stars": 2,
     "pts": 23
+   }
+  },
+  {
+   "gid": "t9hhow63mxk9vipm",
+   "d": "2026-12-12T10:31:22.311Z",
+   "c": {
+    "f": 0,
+    "p": 17,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "b",
+    "fm": "d4",
+    "op": "D53|Queen's Gambit Declined",
+    "rt": {
+     "book": 4,
+     "excellent": 2,
+     "best": 2
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
