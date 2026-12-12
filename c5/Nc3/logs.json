@@ -1,7 +1,7 @@
 {
- "count": 2,
+ "count": 3,
  "results": {
-  "0-1": 2
+  "0-1": 3
  },
  "games": [
   {
@@ -274,6 +274,47 @@
     "stars": 5,
     "points": 213,
     "acc": 92,
+    "opening": "Sicilian Defense: Closed, Traditional",
+    "eco": "B23"
+   }
+  },
+  {
+   "date": "2026-12-12T10:30:54.045Z",
+   "gid": "wut67fuwmxk9xc2q",
+   "end": "resign",
+   "result": "0-1",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "c5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "a6",
+    "Qf3",
+    "e6",
+    "Nge2",
+    "Ne5"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "good",
+    null,
+    "inacc",
+    null,
+    "blunder",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 2,
+    "points": 23,
+    "acc": 67,
     "opening": "Sicilian Defense: Closed, Traditional",
     "eco": "B23"
    }

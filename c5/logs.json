@@ -1,7 +1,7 @@
 {
- "count": 7,
+ "count": 8,
  "results": {
-  "0-1": 6,
+  "0-1": 7,
   "1/2-1/2": 1
  },
  "games": [
@@ -998,6 +998,47 @@
     "acc": 98,
     "opening": "Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense",
     "eco": "B30"
+   }
+  },
+  {
+   "date": "2026-12-12T10:30:54.045Z",
+   "gid": "wut67fuwmxk9xc2q",
+   "end": "resign",
+   "result": "0-1",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "c5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "a6",
+    "Qf3",
+    "e6",
+    "Nge2",
+    "Ne5"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "good",
+    null,
+    "inacc",
+    null,
+    "blunder",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 2,
+    "points": 23,
+    "acc": 67,
+    "opening": "Sicilian Defense: Closed, Traditional",
+    "eco": "B23"
    }
   }
  ]
