@@ -6,9 +6,9 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-58-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-485-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-52-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-59-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-493-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-53-purple)
 
 </div>
 
@@ -29,14 +29,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **58** |
-| ✅ Selesai | 34 |
+| 🎮 Total pertandingan | **59** |
+| ✅ Selesai | 35 |
 | 🚪 Ditinggalkan di tengah jalan | 24 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **485** |
-| ♟️ Total langkah dimainkan (semua game) | 2.642 |
-| 📖 Pembukaan berbeda yang muncul | 52 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **493** |
+| ♟️ Total langkah dimainkan (semua game) | 2.710 |
+| 📖 Pembukaan berbeda yang muncul | 53 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 91% |
-| ⭐ Rata-rata bintang | 3,5 / 5 |
+| ⭐ Rata-rata bintang | 3,6 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
 
 
@@ -44,19 +44,19 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 5,9% | `█` |
-| 🤝 Seri | 3 | 8,8% | `█` |
-| 🤖 RajaPapanBot menang | 29 | 85,3% | `████████████` |
+| 🏆 Pemain menang | 2 | 5,7% | `█` |
+| 🤝 Seri | 3 | 8,6% | `█` |
+| 🤖 RajaPapanBot menang | 30 | 85,7% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **54×** dan Hitam **4×**.
+Pemain memegang Putih **55×** dan Hitam **4×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 6 | 0 | 0 | 2 |
-| Menengah | 35 | 2 | 0 | 21 |
+| Menengah | 36 | 2 | 0 | 22 |
 | Jago | 3 | 0 | 1 | 1 |
 | Maksimal | 14 | 0 | 2 | 5 |
 
@@ -64,21 +64,21 @@ Pemain memegang Putih **54×** dan Hitam **4×**.
 
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
-| !! Brilliant | 8 | 0,6% |
-| ! Great | 44 | 3,3% |
-| ★ Best | 726 | 55% |
-| 📖 Book | 177 | 13,4% |
-| ✓ Excellent | 113 | 8,6% |
-| ✓ Good | 130 | 9,8% |
-| ?! Inaccuracy | 58 | 4,4% |
-| ? Mistake | 32 | 2,4% |
-| ?? Blunder | 32 | 2,4% |
+| !! Brilliant | 9 | 0,7% |
+| ! Great | 44 | 3,2% |
+| ★ Best | 742 | 54,8% |
+| 📖 Book | 184 | 13,6% |
+| ✓ Excellent | 115 | 8,5% |
+| ✓ Good | 134 | 9,9% |
+| ?! Inaccuracy | 60 | 4,4% |
+| ? Mistake | 33 | 2,4% |
+| ?? Blunder | 33 | 2,4% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 39× (67,2%)
-- `d4` — 11× (19%)
-- `f4` — 3× (5,2%)
+- `e4` — 39× (66,1%)
+- `d4` — 12× (20,3%)
+- `f4` — 3× (5,1%)
 - `Nc3` — 2× (3,4%)
 - `Nf3` — 1× (1,7%)
 - `g3` — 1× (1,7%)
@@ -87,7 +87,7 @@ Pemain memegang Putih **54×** dan Hitam **4×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 52 pembukaan →](OPENINGS.md)**
+**[Lihat semua 53 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -116,6 +116,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 17.57 WIB | 🤖 Bot menang | Menengah | Queen's Indian Defense: Spassky System3 | 68 |
 | 12 Des 2026, 17.57 WIB | 🚪 Ditinggalkan | Pemula | Indian Defense | 32 |
 | 12 Des 2026, 17.56 WIB | 🤖 Bot menang | Menengah | Bird Opening: Lasker Gambit | 40 |
 | 12 Des 2026, 17.55 WIB | 🚪 Ditinggalkan | Maksimal | Queen's Gambit Accepted: Normal Variation | 19 |
@@ -125,7 +126,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 17.40 WIB | 🤖 Bot menang | Pemula | Dutch Defense | 32 |
 | 12 Des 2026, 17.36 WIB | 🤖 Bot menang | Maksimal | French Defense: Knight Variation | 40 |
 | 12 Des 2026, 17.33 WIB | 🤖 Bot menang | Menengah | Scotch Game: Schmidt Variation | 52 |
-| 12 Des 2026, 17.33 WIB | 🚪 Ditinggalkan | Menengah | Mieses Opening | 10 |
 
 ## 🗂️ Cara data disimpan
 
