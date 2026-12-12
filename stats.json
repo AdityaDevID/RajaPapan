@@ -1,50 +1,51 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T07:27:32.304Z",
- "games": 4,
- "finished": 3,
+ "updated": "2026-12-12T07:30:27.553Z",
+ "games": 5,
+ "finished": 4,
  "abandoned": 1,
- "plies": 82,
- "nodes": 25,
- "accSum": 300,
- "accN": 3,
+ "plies": 148,
+ "nodes": 30,
+ "accSum": 396,
+ "accN": 4,
  "starsSum": 4,
  "pointsSum": 109,
  "results": {
   "*": 1,
-  "0-1": 3
+  "0-1": 4
  },
  "out": {
   "user": 0,
   "draw": 0,
-  "bot": 3,
+  "bot": 4,
   "none": 1
  },
  "colors": {
-  "w": 4,
+  "w": 5,
   "b": 0
  },
  "levels": {
   "60": {
-   "n": 4,
+   "n": 5,
    "user": 0,
    "draw": 0,
-   "bot": 3,
+   "bot": 4,
    "none": 1
   }
  },
  "ratings": {
-  "book": 13,
-  "best": 20,
+  "book": 18,
+  "best": 44,
   "excellent": 3,
-  "good": 1,
+  "good": 2,
   "inacc": 2,
   "mistake": 1,
-  "blunder": 1
+  "blunder": 2,
+  "great": 2
  },
  "firstMoves": {
-  "e4": 4
+  "e4": 5
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -75,6 +76,15 @@
    "none": 0
   },
   "C44|King's Knight Opening: Normal Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "C45|Scotch Game: Romanishin Variation": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -168,6 +178,30 @@
      "book": 2
     },
     "acc": 100,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "0cbkjvrgmxk3e6x1",
+   "d": "2026-12-12T07:30:24.319Z",
+   "c": {
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Romanishin Variation",
+    "rt": {
+     "book": 5,
+     "best": 24,
+     "good": 1,
+     "great": 2,
+     "blunder": 1
+    },
+    "acc": 96,
     "stars": 0,
     "pts": 0
    }
