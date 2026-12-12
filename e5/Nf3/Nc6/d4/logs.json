@@ -1,8 +1,8 @@
 {
- "count": 3,
+ "count": 4,
  "results": {
   "0-1": 2,
-  "*": 1
+  "*": 2
  },
  "games": [
   {
@@ -365,6 +365,39 @@
     "points": 288,
     "acc": 90,
     "opening": "Scotch Game: Lolli Variation",
+    "eco": "C44"
+   }
+  },
+  {
+   "date": "2026-12-12T08:15:44.716Z",
+   "gid": "b3n2c5l4mxk53x0s",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "250",
+   "moves": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 1,
+    "points": 24,
+    "acc": 100,
+    "opening": "Scotch Game",
     "eco": "C44"
    }
   }
