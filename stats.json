@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:24:15.506Z",
- "games": 27,
- "finished": 15,
+ "updated": "2026-12-12T08:26:01.405Z",
+ "games": 28,
+ "finished": 16,
  "abandoned": 12,
- "plies": 1051,
- "nodes": 208,
- "accSum": 1394,
- "accN": 15,
- "starsSum": 46,
- "pointsSum": 2574,
+ "plies": 1081,
+ "nodes": 220,
+ "accSum": 1471,
+ "accN": 16,
+ "starsSum": 49,
+ "pointsSum": 2676,
  "results": {
   "*": 12,
-  "0-1": 13,
+  "0-1": 14,
   "1/2-1/2": 1,
   "1-0": 1
  },
  "out": {
   "user": 1,
   "draw": 1,
-  "bot": 13,
+  "bot": 14,
   "none": 12
  },
  "colors": {
-  "w": 27,
+  "w": 28,
   "b": 0
  },
  "levels": {
@@ -36,10 +36,10 @@
    "none": 0
   },
   "60": {
-   "n": 21,
+   "n": 22,
    "user": 1,
    "draw": 0,
-   "bot": 11,
+   "bot": 12,
    "none": 9
   },
   "250": {
@@ -51,21 +51,22 @@
   }
  },
  "ratings": {
-  "book": 92,
-  "best": 262,
-  "excellent": 27,
-  "good": 60,
-  "inacc": 23,
-  "mistake": 17,
-  "blunder": 17,
-  "great": 24,
+  "book": 93,
+  "best": 265,
+  "excellent": 29,
+  "good": 64,
+  "inacc": 25,
+  "mistake": 18,
+  "blunder": 18,
+  "great": 25,
   "brilliant": 4
  },
  "firstMoves": {
   "e4": 24,
   "Nf3": 1,
   "d4": 1,
-  "Nc3": 1
+  "Nc3": 1,
+  "g3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -274,6 +275,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "A00|Lasker Simul Special": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -921,6 +931,33 @@
     "acc": 85,
     "stars": 4,
     "pts": 185
+   }
+  },
+  {
+   "gid": "kaqk5y6umxk5fnns",
+   "d": "2026-12-12T08:25:57.348Z",
+   "c": {
+    "f": 1,
+    "p": 30,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "g3",
+    "op": "A00|Lasker Simul Special",
+    "rt": {
+     "book": 1,
+     "good": 4,
+     "inacc": 2,
+     "excellent": 2,
+     "best": 3,
+     "great": 1,
+     "mistake": 1,
+     "blunder": 1
+    },
+    "acc": 77,
+    "stars": 3,
+    "pts": 102
    }
   }
  ]
