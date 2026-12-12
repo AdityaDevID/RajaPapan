@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:42:28.004Z",
- "games": 75,
+ "updated": "2026-12-12T11:43:04.237Z",
+ "games": 76,
  "finished": 41,
- "abandoned": 34,
- "plies": 3131,
- "nodes": 633,
+ "abandoned": 35,
+ "plies": 3149,
+ "nodes": 641,
  "accSum": 3702,
  "accN": 41,
  "starsSum": 145,
  "pointsSum": 10614,
  "results": {
-  "*": 34,
+  "*": 35,
   "0-1": 35,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 36,
-  "none": 34
+  "none": 35
  },
  "colors": {
-  "w": 70,
+  "w": 71,
   "b": 5
  },
  "levels": {
   "0": {
-   "n": 15,
+   "n": 16,
    "user": 0,
    "draw": 2,
    "bot": 5,
-   "none": 8
+   "none": 9
   },
   "20": {
    "n": 3,
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 210,
-  "best": 835,
-  "excellent": 136,
-  "good": 158,
+  "book": 213,
+  "best": 836,
+  "excellent": 138,
+  "good": 160,
   "inacc": 81,
   "mistake": 48,
-  "blunder": 42,
+  "blunder": 43,
   "great": 45,
   "brilliant": 9
  },
  "firstMoves": {
-  "e4": 44,
+  "e4": 45,
   "Nf3": 1,
   "d4": 14,
   "Nc3": 3,
@@ -654,6 +654,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -2469,6 +2478,30 @@
     "acc": 78,
     "stars": 3,
     "pts": 136
+   }
+  },
+  {
+   "gid": "60co46uxmxkch3i6",
+   "d": "2026-12-12T11:43:01.371Z",
+   "c": {
+    "f": 0,
+    "p": 18,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+    "rt": {
+     "book": 3,
+     "excellent": 2,
+     "good": 2,
+     "blunder": 1,
+     "best": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
