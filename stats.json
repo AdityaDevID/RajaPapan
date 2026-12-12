@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:07:10.880Z",
- "games": 18,
+ "updated": "2026-12-12T08:07:46.711Z",
+ "games": 19,
  "finished": 11,
- "abandoned": 7,
- "plies": 734,
+ "abandoned": 8,
+ "plies": 744,
  "nodes": 153,
  "accSum": 1031,
  "accN": 11,
  "starsSum": 27,
  "pointsSum": 1540,
  "results": {
-  "*": 7,
+  "*": 8,
   "0-1": 10,
   "1/2-1/2": 1
  },
@@ -20,10 +20,10 @@
   "user": 0,
   "draw": 1,
   "bot": 10,
-  "none": 7
+  "none": 8
  },
  "colors": {
-  "w": 18,
+  "w": 19,
   "b": 0
  },
  "levels": {
@@ -42,15 +42,15 @@
    "none": 6
   },
   "250": {
-   "n": 2,
+   "n": 3,
    "user": 0,
    "draw": 0,
    "bot": 1,
-   "none": 1
+   "none": 2
   }
  },
  "ratings": {
-  "book": 57,
+  "book": 62,
   "best": 192,
   "excellent": 19,
   "good": 40,
@@ -61,7 +61,7 @@
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 16,
+  "e4": 17,
   "Nf3": 1,
   "d4": 1
  },
@@ -211,13 +211,13 @@
    "none": 0
   },
   "C55|Italian Game: Two Knights Defense": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 0,
-   "none": 1
+   "none": 2
   }
  },
  "recent": [
@@ -646,6 +646,26 @@
      "book": 5,
      "mistake": 1,
      "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ef0sho9hmxk4tb4d",
+   "d": "2026-12-12T08:07:43.528Z",
+   "c": {
+    "f": 0,
+    "p": 10,
+    "r": "*",
+    "o": "none",
+    "lv": "250",
+    "col": "w",
+    "fm": "e4",
+    "op": "C55|Italian Game: Two Knights Defense",
+    "rt": {
+     "book": 5
     },
     "acc": 0,
     "stars": 0,
