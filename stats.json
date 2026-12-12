@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:28:53.834Z",
- "games": 45,
- "finished": 25,
+ "updated": "2026-12-12T10:29:38.044Z",
+ "games": 46,
+ "finished": 26,
  "abandoned": 20,
- "plies": 2195,
- "nodes": 365,
- "accSum": 2315,
- "accN": 25,
- "starsSum": 89,
- "pointsSum": 7683,
+ "plies": 2289,
+ "nodes": 375,
+ "accSum": 2410,
+ "accN": 26,
+ "starsSum": 94,
+ "pointsSum": 8179,
  "results": {
   "*": 20,
-  "0-1": 20,
+  "0-1": 21,
   "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 20,
+  "bot": 21,
   "none": 20
  },
  "colors": {
-  "w": 44,
+  "w": 45,
   "b": 1
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 28,
+   "n": 29,
    "user": 2,
    "draw": 0,
-   "bot": 15,
+   "bot": 16,
    "none": 11
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 147,
-  "best": 607,
-  "excellent": 94,
-  "good": 104,
-  "inacc": 46,
-  "mistake": 26,
+  "book": 152,
+  "best": 641,
+  "excellent": 96,
+  "good": 107,
+  "inacc": 47,
+  "mistake": 28,
   "blunder": 24,
   "great": 42,
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 35,
+  "e4": 36,
   "Nf3": 1,
   "d4": 6,
   "Nc3": 2,
@@ -444,6 +444,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "B17|Caro-Kann Defense: Karpov Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -1532,6 +1541,31 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "369yqsylmxk9qxhq",
+   "d": "2026-12-12T10:29:35.133Z",
+   "c": {
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B17|Caro-Kann Defense: Karpov Variation",
+    "rt": {
+     "book": 5,
+     "inacc": 1,
+     "mistake": 2,
+     "good": 3,
+     "best": 34,
+     "excellent": 2
+    },
+    "acc": 95,
+    "stars": 5,
+    "pts": 496
    }
   }
  ]
