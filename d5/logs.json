@@ -1,7 +1,7 @@
 {
- "count": 1,
+ "count": 2,
  "results": {
-  "*": 1
+  "*": 2
  },
  "games": [
   {
@@ -119,6 +119,41 @@
     "acc": 88,
     "opening": "Alekhine Defense: Scandinavian Variation, Geschev Gambit",
     "eco": "B02"
+   }
+  },
+  {
+   "date": "2026-12-12T11:16:34.925Z",
+   "gid": "jicjslyjmxkbk7yp",
+   "end": "abandon",
+   "result": "*",
+   "color": "b",
+   "level": "60",
+   "moves": [
+    "e4",
+    "d5",
+    "Nf3",
+    "Nc6",
+    "exd5",
+    "e6",
+    "dxc6"
+   ],
+   "ratings": [
+    null,
+    "book",
+    null,
+    "mistake",
+    null,
+    "blunder",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 1,
+    "points": 5,
+    "acc": 43,
+    "opening": "Zukertort Opening: Tennison Gambit",
+    "eco": "A06"
    }
   }
  ]

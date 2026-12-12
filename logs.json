@@ -1,45 +1,12 @@
 {
- "count": 42,
+ "count": 43,
  "results": {
   "0-1": 22,
-  "*": 17,
+  "*": 18,
   "1-0": 1,
   "1/2-1/2": 2
  },
  "games": [
-  {
-   "date": "2026-12-12T08:15:44.716Z",
-   "gid": "b3n2c5l4mxk53x0s",
-   "end": "abandon",
-   "result": "*",
-   "color": "w",
-   "level": "250",
-   "moves": [
-    "e4",
-    "e5",
-    "Nf3",
-    "Nc6",
-    "d4",
-    "exd4"
-   ],
-   "ratings": [
-    "book",
-    null,
-    "book",
-    null,
-    "book",
-    null
-   ],
-   "stats": {
-    "hints": 0,
-    "undos": 0,
-    "stars": 1,
-    "points": 24,
-    "acc": 100,
-    "opening": "Scotch Game",
-    "eco": "C44"
-   }
-  },
   {
    "date": "2026-12-12T08:20:05.312Z",
    "gid": "cx6nzkfimxk5416p",
@@ -2671,6 +2638,41 @@
     "acc": 93,
     "opening": "Modern Defense: Standard Defense",
     "eco": "B06"
+   }
+  },
+  {
+   "date": "2026-12-12T11:16:34.925Z",
+   "gid": "jicjslyjmxkbk7yp",
+   "end": "abandon",
+   "result": "*",
+   "color": "b",
+   "level": "60",
+   "moves": [
+    "e4",
+    "d5",
+    "Nf3",
+    "Nc6",
+    "exd5",
+    "e6",
+    "dxc6"
+   ],
+   "ratings": [
+    null,
+    "book",
+    null,
+    "mistake",
+    null,
+    "blunder",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 1,
+    "points": 5,
+    "acc": 43,
+    "opening": "Zukertort Opening: Tennison Gambit",
+    "eco": "A06"
    }
   }
  ]
