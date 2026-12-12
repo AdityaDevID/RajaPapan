@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T12:02:07.310Z",
- "games": 84,
- "finished": 45,
+ "updated": "2026-12-12T12:30:53.113Z",
+ "games": 85,
+ "finished": 46,
  "abandoned": 39,
- "plies": 3479,
- "nodes": 694,
- "accSum": 4064,
- "accN": 45,
- "starsSum": 157,
- "pointsSum": 11331,
+ "plies": 3541,
+ "nodes": 704,
+ "accSum": 4149,
+ "accN": 46,
+ "starsSum": 161,
+ "pointsSum": 11594,
  "results": {
   "*": 39,
-  "0-1": 39,
+  "0-1": 40,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 40,
+  "bot": 41,
   "none": 39
  },
  "colors": {
-  "w": 79,
+  "w": 80,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 52,
+   "n": 53,
    "user": 2,
    "draw": 0,
-   "bot": 29,
+   "bot": 30,
    "none": 21
   },
   "250": {
@@ -58,20 +58,20 @@
   }
  },
  "ratings": {
-  "book": 238,
-  "best": 916,
-  "excellent": 154,
-  "good": 174,
-  "inacc": 97,
-  "mistake": 53,
-  "blunder": 46,
-  "great": 50,
+  "book": 240,
+  "best": 930,
+  "excellent": 157,
+  "good": 179,
+  "inacc": 101,
+  "mistake": 54,
+  "blunder": 47,
+  "great": 51,
   "brilliant": 10
  },
  "firstMoves": {
   "e4": 51,
   "Nf3": 1,
-  "d4": 14,
+  "d4": 15,
   "Nc3": 3,
   "g3": 1,
   "d3": 4,
@@ -709,6 +709,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "A45|Indian Defense: Omega Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -2748,6 +2757,33 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "hx9catwumxkdwz6m",
+   "d": "2026-12-12T12:30:50.070Z",
+   "c": {
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Omega Gambit",
+    "rt": {
+     "book": 2,
+     "inacc": 4,
+     "good": 5,
+     "best": 14,
+     "excellent": 3,
+     "mistake": 1,
+     "blunder": 1,
+     "great": 1
+    },
+    "acc": 85,
+    "stars": 4,
+    "pts": 263
    }
   }
  ]
