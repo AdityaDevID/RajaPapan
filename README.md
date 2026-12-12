@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-29-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-230-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-25-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-30-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-235-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-26-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 15.26 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 15.27 WIB**. Jangan diedit manual, nanti tertimpa.
 
 ## Tentang project
 
@@ -27,14 +27,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **29** |
-| ✅ Selesai | 16 |
+| 🎮 Total pertandingan | **30** |
+| ✅ Selesai | 17 |
 | 🚪 Ditinggalkan di tengah jalan | 13 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **230** |
-| ♟️ Total langkah dimainkan (semua game) | 1.141 |
-| 📖 Pembukaan berbeda yang muncul | 25 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **235** |
+| ♟️ Total langkah dimainkan (semua game) | 1.187 |
+| 📖 Pembukaan berbeda yang muncul | 26 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 92% |
-| ⭐ Rata-rata bintang | 3,1 / 5 |
+| ⭐ Rata-rata bintang | 3,2 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
 
 
@@ -42,12 +42,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 1 | 6,3% | `█` |
-| 🤝 Seri | 1 | 6,3% | `█` |
-| 🤖 RajaPapanBot menang | 14 | 87,5% | `████████████` |
+| 🏆 Pemain menang | 1 | 5,9% | `█` |
+| 🤝 Seri | 2 | 11,8% | `██` |
+| 🤖 RajaPapanBot menang | 14 | 82,4% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **29×** dan Hitam **0×**.
+Pemain memegang Putih **30×** dan Hitam **0×**.
 
 ### Per level bot
 
@@ -55,34 +55,35 @@ Pemain memegang Putih **29×** dan Hitam **0×**.
 |:--|--:|--:|--:|--:|
 | Pemula | 4 | 0 | 0 | 1 |
 | Menengah | 23 | 1 | 0 | 12 |
+| Jago | 1 | 0 | 1 | 0 |
 | Maksimal | 2 | 0 | 1 | 1 |
 
 ## 🧠 Kualitas langkah pemain
 
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
-| !! Brilliant | 4 | 0,7% |
-| ! Great | 25 | 4,4% |
-| ★ Best | 285 | 49,9% |
-| 📖 Book | 95 | 16,6% |
-| ✓ Excellent | 32 | 5,6% |
-| ✓ Good | 66 | 11,6% |
-| ?! Inaccuracy | 26 | 4,6% |
-| ? Mistake | 20 | 3,5% |
-| ?? Blunder | 18 | 3,2% |
+| !! Brilliant | 5 | 0,8% |
+| ! Great | 28 | 4,7% |
+| ★ Best | 297 | 50% |
+| 📖 Book | 100 | 16,8% |
+| ✓ Excellent | 33 | 5,6% |
+| ✓ Good | 66 | 11,1% |
+| ?! Inaccuracy | 27 | 4,5% |
+| ? Mistake | 20 | 3,4% |
+| ?? Blunder | 18 | 3% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 25× (86,2%)
-- `Nf3` — 1× (3,4%)
-- `d4` — 1× (3,4%)
-- `Nc3` — 1× (3,4%)
-- `g3` — 1× (3,4%)
+- `e4` — 26× (86,7%)
+- `Nf3` — 1× (3,3%)
+- `d4` — 1× (3,3%)
+- `Nc3` — 1× (3,3%)
+- `g3` — 1× (3,3%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 25 pembukaan →](OPENINGS.md)**
+**[Lihat semua 26 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -101,16 +102,17 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 | C44 | Ponziani Opening: Ponziani Countergambit | **1** | 1 / 0 | 0 | 0 | 0 |
 | 14 | D02 | Queen's Pawn Game: Anti-Torre | **1** | 1 / 0 | 0 | 1 | 0 |
 | 15 | C70 | Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred | **1** | 1 / 0 | 0 | 0 | 0 |
-| 16 | C44 | Scotch Game | **1** | 1 / 0 | 0 | 0 | 0 |
-| 17 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 18 | C44 | Scotch Game: Lolli Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 19 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 20 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 16 | C78 | Ruy Lopez: Morphy Defense, Møller Variation | **1** | 1 / 0 | 0 | 1 | 0 |
+| 17 | C44 | Scotch Game | **1** | 1 / 0 | 0 | 0 | 0 |
+| 18 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 19 | C44 | Scotch Game: Lolli Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 20 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 15.27 WIB | 🤝 Seri | Jago | Ruy Lopez: Morphy Defense, Møller Variation | 46 |
 | 12 Des 2026, 15.26 WIB | 🚪 Ditinggalkan | Menengah | King's Pawn Game: MacLeod Attack | 60 |
 | 12 Des 2026, 15.25 WIB | 🤖 Bot menang | Menengah | Lasker Simul Special | 30 |
 | 12 Des 2026, 15.24 WIB | 🤖 Bot menang | Maksimal | Alekhine Defense: Scandinavian Variation, Geschev Gambit | 28 |
@@ -120,7 +122,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 15.15 WIB | 🤖 Bot menang | Menengah | Sicilian Defense: Scheveningen Variation | 58 |
 | 12 Des 2026, 15.13 WIB | 🚪 Ditinggalkan | Menengah | Scotch Game: Lolli Variation | 60 |
 | 12 Des 2026, 15.12 WIB | 🚪 Ditinggalkan | Menengah | Alekhine Defense: Scandinavian Variation | 20 |
-| 12 Des 2026, 15.11 WIB | 🤖 Bot menang | Menengah | Italian Game: Two Knights Defense | 38 |
 
 ## 🗂️ Cara data disimpan
 
