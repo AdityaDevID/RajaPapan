@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:12:04.803Z",
- "games": 21,
+ "updated": "2026-12-12T08:13:09.940Z",
+ "games": 22,
  "finished": 12,
- "abandoned": 9,
- "plies": 802,
- "nodes": 169,
+ "abandoned": 10,
+ "plies": 862,
+ "nodes": 176,
  "accSum": 1122,
  "accN": 12,
  "starsSum": 32,
  "pointsSum": 1715,
  "results": {
-  "*": 9,
+  "*": 10,
   "0-1": 11,
   "1/2-1/2": 1
  },
@@ -20,10 +20,10 @@
   "user": 0,
   "draw": 1,
   "bot": 11,
-  "none": 9
+  "none": 10
  },
  "colors": {
-  "w": 21,
+  "w": 22,
   "b": 0
  },
  "levels": {
@@ -35,11 +35,11 @@
    "none": 0
   },
   "60": {
-   "n": 17,
+   "n": 18,
    "user": 0,
    "draw": 0,
    "bot": 10,
-   "none": 7
+   "none": 8
   },
   "250": {
    "n": 3,
@@ -50,18 +50,18 @@
   }
  },
  "ratings": {
-  "book": 69,
-  "best": 201,
-  "excellent": 24,
-  "good": 42,
-  "inacc": 16,
-  "mistake": 15,
+  "book": 74,
+  "best": 215,
+  "excellent": 26,
+  "good": 45,
+  "inacc": 18,
+  "mistake": 17,
   "blunder": 15,
-  "great": 17,
+  "great": 19,
   "brilliant": 2
  },
  "firstMoves": {
-  "e4": 19,
+  "e4": 20,
   "Nf3": 1,
   "d4": 1
  },
@@ -220,6 +220,15 @@
    "none": 2
   },
   "B02|Alekhine Defense: Scandinavian Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "C44|Scotch Game: Lolli Variation": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -726,6 +735,32 @@
      "mistake": 1,
      "best": 4,
      "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "95d63c38mxk4xput",
+   "d": "2026-12-12T08:13:06.670Z",
+   "c": {
+    "f": 0,
+    "p": 60,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C44|Scotch Game: Lolli Variation",
+    "rt": {
+     "book": 5,
+     "good": 3,
+     "mistake": 2,
+     "excellent": 2,
+     "best": 14,
+     "inacc": 2,
+     "great": 2
     },
     "acc": 0,
     "stars": 0,
