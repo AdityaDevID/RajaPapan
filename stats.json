@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T08:20:08.477Z",
- "games": 25,
+ "updated": "2026-12-12T08:21:22.184Z",
+ "games": 26,
  "finished": 14,
- "abandoned": 11,
- "plies": 987,
- "nodes": 192,
+ "abandoned": 12,
+ "plies": 1023,
+ "nodes": 204,
  "accSum": 1309,
  "accN": 14,
  "starsSum": 42,
  "pointsSum": 2389,
  "results": {
-  "*": 11,
+  "*": 12,
   "0-1": 12,
   "1/2-1/2": 1,
   "1-0": 1
@@ -21,10 +21,10 @@
   "user": 1,
   "draw": 1,
   "bot": 12,
-  "none": 11
+  "none": 12
  },
  "colors": {
-  "w": 25,
+  "w": 26,
   "b": 0
  },
  "levels": {
@@ -36,11 +36,11 @@
    "none": 0
   },
   "60": {
-   "n": 20,
+   "n": 21,
    "user": 1,
    "draw": 0,
    "bot": 11,
-   "none": 8
+   "none": 9
   },
   "250": {
    "n": 4,
@@ -51,20 +51,21 @@
   }
  },
  "ratings": {
-  "book": 86,
-  "best": 248,
-  "excellent": 26,
-  "good": 55,
+  "book": 89,
+  "best": 258,
+  "excellent": 27,
+  "good": 57,
   "inacc": 22,
   "mistake": 17,
-  "blunder": 15,
-  "great": 21,
+  "blunder": 16,
+  "great": 22,
   "brilliant": 4
  },
  "firstMoves": {
   "e4": 23,
   "Nf3": 1,
-  "d4": 1
+  "d4": 1,
+  "Nc3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -264,6 +265,15 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Napoleon Attack": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -861,6 +871,31 @@
     "acc": 97,
     "stars": 5,
     "pts": 414
+   }
+  },
+  {
+   "gid": "i2khidoomxk58zm7",
+   "d": "2026-12-12T08:21:17.776Z",
+   "c": {
+    "f": 0,
+    "p": 36,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Napoleon Attack",
+    "rt": {
+     "book": 3,
+     "best": 10,
+     "great": 1,
+     "excellent": 1,
+     "good": 2,
+     "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
