@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:57:37.320Z",
- "games": 59,
- "finished": 35,
+ "updated": "2026-12-12T10:58:58.623Z",
+ "games": 60,
+ "finished": 36,
  "abandoned": 24,
- "plies": 2710,
- "nodes": 493,
- "accSum": 3183,
- "accN": 35,
- "starsSum": 125,
- "pointsSum": 9688,
+ "plies": 2758,
+ "nodes": 502,
+ "accSum": 3271,
+ "accN": 36,
+ "starsSum": 129,
+ "pointsSum": 9901,
  "results": {
   "*": 24,
-  "0-1": 29,
+  "0-1": 30,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 30,
+  "bot": 31,
   "none": 24
  },
  "colors": {
-  "w": 55,
+  "w": 56,
   "b": 4
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 36,
+   "n": 37,
    "user": 2,
    "draw": 0,
-   "bot": 22,
+   "bot": 23,
    "none": 12
   },
   "250": {
@@ -58,13 +58,13 @@
   }
  },
  "ratings": {
-  "book": 184,
-  "best": 742,
-  "excellent": 115,
-  "good": 134,
-  "inacc": 60,
+  "book": 185,
+  "best": 755,
+  "excellent": 117,
+  "good": 139,
+  "inacc": 62,
   "mistake": 33,
-  "blunder": 33,
+  "blunder": 34,
   "great": 44,
   "brilliant": 9
  },
@@ -75,7 +75,7 @@
   "Nc3": 2,
   "g3": 1,
   "d3": 1,
-  "f4": 3
+  "f4": 4
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -511,12 +511,12 @@
    "none": 0
   },
   "A02|Bird Opening": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 0
   },
   "D21|Queen's Gambit Accepted: Normal Variation": {
@@ -1983,6 +1983,31 @@
     "acc": 90,
     "stars": 5,
     "pts": 323
+   }
+  },
+  {
+   "gid": "1f7udlwomxkaugb3",
+   "d": "2026-12-12T10:58:55.588Z",
+   "c": {
+    "f": 1,
+    "p": 48,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "f4",
+    "op": "A02|Bird Opening",
+    "rt": {
+     "book": 1,
+     "best": 13,
+     "excellent": 2,
+     "good": 5,
+     "inacc": 2,
+     "blunder": 1
+    },
+    "acc": 88,
+    "stars": 4,
+    "pts": 213
    }
   }
  ]
