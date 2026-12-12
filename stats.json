@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T09:13:05.069Z",
- "games": 34,
- "finished": 20,
+ "updated": "2026-12-12T09:15:48.871Z",
+ "games": 35,
+ "finished": 21,
  "abandoned": 14,
- "plies": 1718,
- "nodes": 272,
- "accSum": 1859,
- "accN": 20,
- "starsSum": 69,
- "pointsSum": 6195,
+ "plies": 1796,
+ "nodes": 277,
+ "accSum": 1950,
+ "accN": 21,
+ "starsSum": 74,
+ "pointsSum": 6575,
  "results": {
   "*": 14,
-  "0-1": 15,
+  "0-1": 16,
   "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 15,
+  "bot": 16,
   "none": 14
  },
  "colors": {
-  "w": 34,
+  "w": 35,
   "b": 0
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 0
   },
   "60": {
-   "n": 24,
+   "n": 25,
    "user": 2,
    "draw": 0,
-   "bot": 12,
+   "bot": 13,
    "none": 10
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 116,
-  "best": 476,
-  "excellent": 60,
-  "good": 91,
-  "inacc": 32,
-  "mistake": 20,
-  "blunder": 18,
-  "great": 39,
+  "book": 122,
+  "best": 497,
+  "excellent": 64,
+  "good": 94,
+  "inacc": 34,
+  "mistake": 21,
+  "blunder": 19,
+  "great": 40,
   "brilliant": 8
  },
  "firstMoves": {
-  "e4": 28,
+  "e4": 29,
   "Nf3": 1,
   "d4": 3,
   "Nc3": 1,
@@ -344,6 +344,15 @@
    "user": 0,
    "draw": 1,
    "bot": 0,
+   "none": 0
+  },
+  "C47|Four Knights Game: Scotch Variation Accepted": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
    "none": 0
   }
  },
@@ -1168,6 +1177,33 @@
     "acc": 98,
     "stars": 5,
     "pts": 1574
+   }
+  },
+  {
+   "gid": "jqu70gy2mxk75as2",
+   "d": "2026-12-12T09:15:45.006Z",
+   "c": {
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Scotch Variation Accepted",
+    "rt": {
+     "book": 6,
+     "excellent": 4,
+     "good": 3,
+     "best": 21,
+     "mistake": 1,
+     "great": 1,
+     "inacc": 2,
+     "blunder": 1
+    },
+    "acc": 91,
+    "stars": 5,
+    "pts": 380
    }
   }
  ]
