@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:05:22.226Z",
- "games": 63,
+ "updated": "2026-12-12T11:06:00.563Z",
+ "games": 64,
  "finished": 38,
- "abandoned": 25,
- "plies": 2860,
- "nodes": 525,
+ "abandoned": 26,
+ "plies": 2874,
+ "nodes": 537,
  "accSum": 3452,
  "accN": 38,
  "starsSum": 138,
  "pointsSum": 10348,
  "results": {
-  "*": 25,
+  "*": 26,
   "0-1": 32,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 33,
-  "none": 25
+  "none": 26
  },
  "colors": {
-  "w": 59,
+  "w": 60,
   "b": 4
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 40,
+   "n": 41,
    "user": 2,
    "draw": 0,
    "bot": 25,
-   "none": 13
+   "none": 14
   },
   "250": {
    "n": 6,
@@ -58,13 +58,13 @@
   }
  },
  "ratings": {
-  "book": 191,
-  "best": 784,
-  "excellent": 122,
-  "good": 142,
-  "inacc": 67,
-  "mistake": 36,
-  "blunder": 34,
+  "book": 192,
+  "best": 785,
+  "excellent": 123,
+  "good": 143,
+  "inacc": 68,
+  "mistake": 37,
+  "blunder": 35,
   "great": 44,
   "brilliant": 9
  },
@@ -75,7 +75,8 @@
   "Nc3": 2,
   "g3": 1,
   "d3": 1,
-  "f4": 6
+  "f4": 6,
+  "c4": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -563,6 +564,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "A20|English Opening: King's English Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -2090,6 +2100,32 @@
     "acc": 94,
     "stars": 5,
     "pts": 289
+   }
+  },
+  {
+   "gid": "o7q1lxpnmxkb6bxm",
+   "d": "2026-12-12T11:05:56.377Z",
+   "c": {
+    "f": 0,
+    "p": 14,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
+    "rt": {
+     "book": 1,
+     "good": 1,
+     "inacc": 1,
+     "blunder": 1,
+     "mistake": 1,
+     "best": 1,
+     "excellent": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
