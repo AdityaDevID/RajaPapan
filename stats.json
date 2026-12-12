@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:10:08.982Z",
- "games": 68,
+ "updated": "2026-12-12T11:11:41.153Z",
+ "games": 69,
  "finished": 38,
- "abandoned": 30,
- "plies": 2922,
- "nodes": 574,
+ "abandoned": 31,
+ "plies": 2958,
+ "nodes": 582,
  "accSum": 3452,
  "accN": 38,
  "starsSum": 138,
  "pointsSum": 10348,
  "results": {
-  "*": 30,
+  "*": 31,
   "0-1": 32,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 33,
-  "none": 30
+  "none": 31
  },
  "colors": {
-  "w": 64,
+  "w": 65,
   "b": 4
  },
  "levels": {
@@ -50,26 +50,26 @@
    "none": 18
   },
   "250": {
-   "n": 6,
+   "n": 7,
    "user": 0,
    "draw": 0,
    "bot": 2,
-   "none": 4
+   "none": 5
   }
  },
  "ratings": {
-  "book": 196,
-  "best": 788,
-  "excellent": 127,
-  "good": 147,
-  "inacc": 70,
+  "book": 199,
+  "best": 796,
+  "excellent": 130,
+  "good": 150,
+  "inacc": 71,
   "mistake": 42,
   "blunder": 37,
   "great": 44,
   "brilliant": 9
  },
  "firstMoves": {
-  "e4": 40,
+  "e4": 41,
   "Nf3": 1,
   "d4": 13,
   "Nc3": 2,
@@ -584,6 +584,15 @@
    "none": 1
   },
   "A00|Mieses Opening: Reversed Rat": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "B06|Modern Defense: Standard Defense": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2234,6 +2243,30 @@
      "inacc": 1,
      "good": 2,
      "mistake": 2
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "pbbkpfkgmxkb97ka",
+   "d": "2026-12-12T11:11:37.996Z",
+   "c": {
+    "f": 0,
+    "p": 36,
+    "r": "*",
+    "o": "none",
+    "lv": "250",
+    "col": "w",
+    "fm": "e4",
+    "op": "B06|Modern Defense: Standard Defense",
+    "rt": {
+     "book": 3,
+     "best": 8,
+     "good": 3,
+     "excellent": 3,
+     "inacc": 1
     },
     "acc": 0,
     "stars": 0,
