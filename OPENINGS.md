@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 12 Des 2026, 18.07 WIB · 56 pembukaan berbeda dari 66 pertandingan._
+_Diperbarui otomatis · 12 Des 2026, 18.09 WIB · 56 pembukaan berbeda dari 67 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -8,9 +8,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
 | 1 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 2 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 3 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 4 | A03 | Bird Opening: Dutch Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 2 | A03 | Bird Opening: Dutch Variation | **3** | 3 / 0 | 0 | 0 | 2 |
+| 3 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 4 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 5 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 6 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
 | 7 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
