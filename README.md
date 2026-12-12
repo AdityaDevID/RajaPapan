@@ -13,7 +13,7 @@ Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 17.09 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 17.10 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -33,7 +33,7 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | ✅ Selesai | 24 |
 | 🚪 Ditinggalkan di tengah jalan | 18 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **346** |
-| ♟️ Total langkah dimainkan (semua game) | 2.038 |
+| ♟️ Total langkah dimainkan (semua game) | 2.040 |
 | 📖 Pembukaan berbeda yang muncul | 38 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 93% |
 | ⭐ Rata-rata bintang | 3,7 / 5 |
@@ -66,12 +66,12 @@ Pemain memegang Putih **42×** dan Hitam **0×**.
 |:--|--:|--:|
 | !! Brilliant | 8 | 0,8% |
 | ! Great | 41 | 4% |
-| ★ Best | 568 | 55,7% |
+| ★ Best | 568 | 55,6% |
 | 📖 Book | 139 | 13,6% |
-| ✓ Excellent | 77 | 7,5% |
+| ✓ Excellent | 78 | 7,6% |
 | ✓ Good | 98 | 9,6% |
 | ?! Inaccuracy | 42 | 4,1% |
-| ? Mistake | 25 | 2,5% |
+| ? Mistake | 25 | 2,4% |
 | ?? Blunder | 22 | 2,2% |
 
 ## ♟️ Langkah pertama (Putih)
@@ -114,7 +114,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
-| 12 Des 2026, 17.09 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 14 |
+| 12 Des 2026, 17.09 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 16 |
 | 12 Des 2026, 17.07 WIB | 🚪 Ditinggalkan | Menengah | French Defense: King's Indian Attack | 16 |
 | 12 Des 2026, 17.06 WIB | 🚪 Ditinggalkan | Menengah | Blackmar-Diemer Gambit | 14 |
 | 12 Des 2026, 16.55 WIB | 🤖 Bot menang | Jago | Petrov's Defense: Cochrane Gambit | 62 |
