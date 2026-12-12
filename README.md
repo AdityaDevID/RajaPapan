@@ -7,13 +7,13 @@ Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
 ![Pertandingan](https://img.shields.io/badge/pertandingan-42-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-344-orange)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-345-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-38-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 17.08 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 17.09 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -32,8 +32,8 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🎮 Total pertandingan | **42** |
 | ✅ Selesai | 24 |
 | 🚪 Ditinggalkan di tengah jalan | 18 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **344** |
-| ♟️ Total langkah dimainkan (semua game) | 2.034 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **345** |
+| ♟️ Total langkah dimainkan (semua game) | 2.035 |
 | 📖 Pembukaan berbeda yang muncul | 38 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 93% |
 | ⭐ Rata-rata bintang | 3,7 / 5 |
@@ -114,7 +114,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
-| 12 Des 2026, 17.08 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 10 |
+| 12 Des 2026, 17.09 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 11 |
 | 12 Des 2026, 17.07 WIB | 🚪 Ditinggalkan | Menengah | French Defense: King's Indian Attack | 16 |
 | 12 Des 2026, 17.06 WIB | 🚪 Ditinggalkan | Menengah | Blackmar-Diemer Gambit | 14 |
 | 12 Des 2026, 16.55 WIB | 🤖 Bot menang | Jago | Petrov's Defense: Cochrane Gambit | 62 |
