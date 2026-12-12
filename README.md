@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-77-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-645-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-65-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-78-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-655-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-66-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 18.48 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 18.52 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -29,12 +29,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **77** |
+| 🎮 Total pertandingan | **78** |
 | ✅ Selesai | 42 |
-| 🚪 Ditinggalkan di tengah jalan | 35 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **645** |
-| ♟️ Total langkah dimainkan (semua game) | 3.211 |
-| 📖 Pembukaan berbeda yang muncul | 65 |
+| 🚪 Ditinggalkan di tengah jalan | 36 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **655** |
+| ♟️ Total langkah dimainkan (semua game) | 3.263 |
+| 📖 Pembukaan berbeda yang muncul | 66 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 90% |
 | ⭐ Rata-rata bintang | 3,5 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -49,7 +49,7 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🤖 RajaPapanBot menang | 37 | 88,1% | `████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **72×** dan Hitam **5×**.
+Pemain memegang Putih **73×** dan Hitam **5×**.
 
 ### Per level bot
 
@@ -58,29 +58,29 @@ Pemain memegang Putih **72×** dan Hitam **5×**.
 | Pemula | 9 | 0 | 0 | 4 |
 | Menengah | 49 | 2 | 0 | 27 |
 | Jago | 3 | 0 | 1 | 1 |
-| Maksimal | 16 | 0 | 2 | 5 |
+| Maksimal | 17 | 0 | 2 | 5 |
 
 ## 🧠 Kualitas langkah pemain
 
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,6% |
-| ! Great | 46 | 2,9% |
-| ★ Best | 850 | 53% |
-| 📖 Book | 217 | 13,5% |
-| ✓ Excellent | 140 | 8,7% |
-| ✓ Good | 165 | 10,3% |
-| ?! Inaccuracy | 83 | 5,2% |
-| ? Mistake | 50 | 3,1% |
-| ?? Blunder | 43 | 2,7% |
+| ! Great | 48 | 2,9% |
+| ★ Best | 866 | 53,1% |
+| 📖 Book | 218 | 13,4% |
+| ✓ Excellent | 141 | 8,7% |
+| ✓ Good | 168 | 10,3% |
+| ?! Inaccuracy | 85 | 5,2% |
+| ? Mistake | 51 | 3,1% |
+| ?? Blunder | 43 | 2,6% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 46× (59,7%)
-- `d4` — 14× (18,2%)
-- `f4` — 7× (9,1%)
-- `Nc3` — 3× (3,9%)
-- `d3` — 3× (3,9%)
+- `e4` — 47× (60,3%)
+- `d4` — 14× (17,9%)
+- `f4` — 7× (9%)
+- `Nc3` — 3× (3,8%)
+- `d3` — 3× (3,8%)
 - `c4` — 2× (2,6%)
 - `Nf3` — 1× (1,3%)
 - `g3` — 1× (1,3%)
@@ -88,7 +88,7 @@ Pemain memegang Putih **72×** dan Hitam **5×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 65 pembukaan →](OPENINGS.md)**
+**[Lihat semua 66 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -117,6 +117,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 18.52 WIB | 🚪 Ditinggalkan | Maksimal | Scandinavian Defense | 52 |
 | 12 Des 2026, 18.47 WIB | 🤖 Bot menang | Menengah | Four Knights Game: Spanish Variation, Double Spanish | 62 |
 | 12 Des 2026, 18.43 WIB | 🚪 Ditinggalkan | Maksimal | Sicilian Defense: Closed, Anti-Sveshnikov Variation | 18 |
 | 12 Des 2026, 18.42 WIB | 🤖 Bot menang | Pemula | King's Pawn Opening | 46 |
@@ -126,7 +127,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 18.16 WIB | 🚪 Ditinggalkan | Menengah | Zukertort Opening: Tennison Gambit | 7 |
 | 12 Des 2026, 18.16 WIB | 🤖 Bot menang | Menengah | Van Geet Opening: Twyble Attack | 40 |
 | 12 Des 2026, 18.11 WIB | 🚪 Ditinggalkan | Pemula | Modern Defense: Standard Defense | 36 |
-| 12 Des 2026, 18.10 WIB | 🚪 Ditinggalkan | Menengah | Mieses Opening: Reversed Rat | 16 |
 
 ## 🗂️ Cara data disimpan
 

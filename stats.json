@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:48:03.699Z",
- "games": 77,
+ "updated": "2026-12-12T11:52:15.599Z",
+ "games": 78,
  "finished": 42,
- "abandoned": 35,
- "plies": 3211,
- "nodes": 645,
+ "abandoned": 36,
+ "plies": 3263,
+ "nodes": 655,
  "accSum": 3791,
  "accN": 42,
  "starsSum": 145,
  "pointsSum": 10614,
  "results": {
-  "*": 35,
+  "*": 36,
   "0-1": 36,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 37,
-  "none": 35
+  "none": 36
  },
  "colors": {
-  "w": 72,
+  "w": 73,
   "b": 5
  },
  "levels": {
   "0": {
-   "n": 16,
+   "n": 17,
    "user": 0,
    "draw": 2,
    "bot": 5,
-   "none": 9
+   "none": 10
   },
   "20": {
    "n": 3,
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 217,
-  "best": 850,
-  "excellent": 140,
-  "good": 165,
-  "inacc": 83,
-  "mistake": 50,
+  "book": 218,
+  "best": 866,
+  "excellent": 141,
+  "good": 168,
+  "inacc": 85,
+  "mistake": 51,
   "blunder": 43,
-  "great": 46,
+  "great": 48,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 46,
+  "e4": 47,
   "Nf3": 1,
   "d4": 14,
   "Nc3": 3,
@@ -656,6 +656,15 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "B01|Scandinavian Defense": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2527,6 +2536,32 @@
      "great": 1
     },
     "acc": 89,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "29a9qrx0mxkcpbfo",
+   "d": "2026-12-12T11:52:12.674Z",
+   "c": {
+    "f": 0,
+    "p": 52,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense",
+    "rt": {
+     "book": 1,
+     "inacc": 2,
+     "best": 16,
+     "good": 3,
+     "great": 2,
+     "mistake": 1,
+     "excellent": 1
+    },
+    "acc": 0,
     "stars": 0,
     "pts": 0
    }
