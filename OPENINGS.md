@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 12 Des 2026, 18.11 WIB · 58 pembukaan berbeda dari 69 pertandingan._
+_Diperbarui otomatis · 12 Des 2026, 18.16 WIB · 59 pembukaan berbeda dari 70 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -65,5 +65,6 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 56 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 57 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
 | 58 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 59 | A00 | Van Geet Opening: Twyble Attack | **1** | 1 / 0 | 0 | 0 | 1 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)

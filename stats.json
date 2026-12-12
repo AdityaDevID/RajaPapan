@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:11:41.153Z",
- "games": 69,
- "finished": 38,
+ "updated": "2026-12-12T11:16:18.423Z",
+ "games": 70,
+ "finished": 39,
  "abandoned": 31,
- "plies": 2958,
- "nodes": 582,
- "accSum": 3452,
- "accN": 38,
+ "plies": 2998,
+ "nodes": 593,
+ "accSum": 3543,
+ "accN": 39,
  "starsSum": 138,
  "pointsSum": 10348,
  "results": {
   "*": 31,
-  "0-1": 32,
+  "0-1": 33,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 33,
+  "bot": 34,
   "none": 31
  },
  "colors": {
-  "w": 65,
+  "w": 66,
   "b": 4
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 45,
+   "n": 46,
    "user": 2,
    "draw": 0,
-   "bot": 25,
+   "bot": 26,
    "none": 18
   },
   "250": {
@@ -58,21 +58,21 @@
   }
  },
  "ratings": {
-  "book": 199,
-  "best": 796,
-  "excellent": 130,
-  "good": 150,
+  "book": 201,
+  "best": 805,
+  "excellent": 132,
+  "good": 155,
   "inacc": 71,
-  "mistake": 42,
+  "mistake": 43,
   "blunder": 37,
-  "great": 44,
+  "great": 45,
   "brilliant": 9
  },
  "firstMoves": {
   "e4": 41,
   "Nf3": 1,
   "d4": 13,
-  "Nc3": 2,
+  "Nc3": 3,
   "g3": 1,
   "d3": 3,
   "f4": 7,
@@ -600,6 +600,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "A00|Van Geet Opening: Twyble Attack": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -2269,6 +2278,31 @@
      "inacc": 1
     },
     "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "m35xb3ezmxkbcfie",
+   "d": "2026-12-12T11:16:15.416Z",
+   "c": {
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Twyble Attack",
+    "rt": {
+     "book": 2,
+     "best": 9,
+     "good": 5,
+     "excellent": 2,
+     "great": 1,
+     "mistake": 1
+    },
+    "acc": 91,
     "stars": 0,
     "pts": 0
    }
