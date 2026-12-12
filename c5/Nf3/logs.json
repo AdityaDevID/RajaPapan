@@ -1,7 +1,7 @@
 {
- "count": 1,
+ "count": 2,
  "results": {
-  "0-1": 1
+  "0-1": 2
  },
  "games": [
   {
@@ -119,6 +119,39 @@
     "acc": 77,
     "opening": "Sicilian Defense: Kan Variation, Wing Attack",
     "eco": "B43"
+   }
+  },
+  {
+   "date": "2026-12-12T07:26:48.908Z",
+   "gid": "5gv58kxemxk3cxdv",
+   "end": "resign",
+   "result": "0-1",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "c5",
+    "Nf3",
+    "d6",
+    "d4",
+    "cxd4"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null
+   ],
+   "stats": {
+    "hints": 3,
+    "undos": 0,
+    "stars": 0,
+    "points": 0,
+    "acc": 100,
+    "opening": "Sicilian Defense",
+    "eco": "B50"
    }
   }
  ]
