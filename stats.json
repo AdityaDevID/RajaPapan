@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:54:00.147Z",
- "games": 55,
+ "updated": "2026-12-12T10:55:05.239Z",
+ "games": 56,
  "finished": 33,
- "abandoned": 22,
- "plies": 2551,
- "nodes": 455,
+ "abandoned": 23,
+ "plies": 2570,
+ "nodes": 464,
  "accSum": 3003,
  "accN": 33,
  "starsSum": 115,
  "pointsSum": 9171,
  "results": {
-  "*": 22,
+  "*": 23,
   "0-1": 27,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 28,
-  "none": 22
+  "none": 23
  },
  "colors": {
   "w": 52,
-  "b": 3
+  "b": 4
  },
  "levels": {
   "0": {
-   "n": 13,
+   "n": 14,
    "user": 0,
    "draw": 2,
    "bot": 5,
-   "none": 6
+   "none": 7
   },
   "20": {
    "n": 3,
@@ -58,20 +58,20 @@
   }
  },
  "ratings": {
-  "book": 172,
-  "best": 708,
-  "excellent": 109,
+  "book": 174,
+  "best": 711,
+  "excellent": 110,
   "good": 124,
-  "inacc": 51,
+  "inacc": 53,
   "mistake": 31,
-  "blunder": 30,
+  "blunder": 31,
   "great": 42,
   "brilliant": 8
  },
  "firstMoves": {
   "e4": 39,
   "Nf3": 1,
-  "d4": 9,
+  "d4": 10,
   "Nc3": 2,
   "g3": 1,
   "d3": 1,
@@ -518,6 +518,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "D21|Queen's Gambit Accepted: Normal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -1844,6 +1853,30 @@
     "acc": 94,
     "stars": 5,
     "pts": 316
+   }
+  },
+  {
+   "gid": "7jep7ygfmxkao8di",
+   "d": "2026-12-12T10:55:02.158Z",
+   "c": {
+    "f": 0,
+    "p": 19,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "b",
+    "fm": "d4",
+    "op": "D21|Queen's Gambit Accepted: Normal Variation",
+    "rt": {
+     "book": 2,
+     "excellent": 1,
+     "best": 3,
+     "inacc": 2,
+     "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
