@@ -1,61 +1,12 @@
 {
- "count": 23,
+ "count": 24,
  "results": {
   "0-1": 11,
-  "*": 10,
+  "*": 11,
   "1-0": 1,
   "1/2-1/2": 1
  },
  "games": [
-  {
-   "date": "2026-12-12T07:40:17.623Z",
-   "gid": "c4qr67s6mxk3tmtl",
-   "end": "abandon",
-   "result": "*",
-   "color": "w",
-   "level": "60",
-   "moves": [
-    "e4",
-    "e5",
-    "Nf3",
-    "Nc6",
-    "c3",
-    "f5",
-    "d4",
-    "d6",
-    "Qa4",
-    "Bd7",
-    "Qd1",
-    "fxe4",
-    "dxe5",
-    "exf3"
-   ],
-   "ratings": [
-    "book",
-    null,
-    "book",
-    null,
-    "book",
-    null,
-    "book",
-    null,
-    "mistake",
-    null,
-    "mistake",
-    null,
-    "blunder",
-    null
-   ],
-   "stats": {
-    "hints": 0,
-    "undos": 0,
-    "stars": 2,
-    "points": 35,
-    "acc": 66,
-    "opening": "Ponziani Opening: Ponziani Countergambit",
-    "eco": "C44"
-   }
-  },
   {
    "date": "2026-12-12T07:42:20.106Z",
    "gid": "2trbpsrsmxk3n60w",
@@ -2275,6 +2226,67 @@
     "acc": 90,
     "opening": "Four Knights Game: Spanish Variation, Double Spanish",
     "eco": "C49"
+   }
+  },
+  {
+   "date": "2026-12-12T11:57:33.428Z",
+   "gid": "xrpezp74mxkczzgo",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "0",
+   "moves": [
+    "e4",
+    "e5",
+    "Nf3",
+    "f5",
+    "Nxe5",
+    "Qf6",
+    "Nc4",
+    "fxe4",
+    "Na5",
+    "Qg6",
+    "Qe2",
+    "b6",
+    "Nc4",
+    "Nc6",
+    "f3",
+    "Nd4",
+    "Qxe4+",
+    "Qxe4+",
+    "fxe4",
+    "Nxc2+"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "mistake",
+    null,
+    "good",
+    null,
+    "inacc",
+    null,
+    "mistake",
+    null,
+    "inacc",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 3,
+    "points": 93,
+    "acc": 75,
+    "opening": "Latvian Gambit Accepted: Foltys-Leonhardt Variation",
+    "eco": "C40"
    }
   }
  ]
