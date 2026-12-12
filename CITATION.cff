@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Kalau kamu memakai dataset ini, boleh dikutip dengan format di bawah (tidak wajib, lisensi CC0)."
+title: "RajaPapan Chess Games"
+type: dataset
+authors:
+  - alias: "AdityaDevID"
+repository-code: "https://github.com/AdityaDevID/RajaPapan"
+license: CC0-1.0

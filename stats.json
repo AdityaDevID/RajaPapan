@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "since": "2026-12-12T07:08:29.142Z",
+ "updated": "2026-12-12T07:08:29.142Z",
+ "games": 1,
+ "finished": 0,
+ "abandoned": 1,
+ "plies": 48,
+ "nodes": 11,
+ "accSum": 0,
+ "accN": 0,
+ "starsSum": 0,
+ "pointsSum": 0,
+ "results": {
+  "*": 1
+ },
+ "out": {
+  "user": 0,
+  "draw": 0,
+  "bot": 0,
+  "none": 1
+ },
+ "colors": {
+  "w": 1,
+  "b": 0
+ },
+ "levels": {
+  "60": {
+   "n": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  }
+ },
+ "ratings": {
+  "book": 3,
+  "best": 13,
+  "excellent": 3,
+  "good": 1,
+  "inacc": 2,
+  "mistake": 1,
+  "blunder": 1
+ },
+ "firstMoves": {
+  "e4": 1
+ },
+ "openings": {
+  "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  }
+ },
+ "recent": [
+  {
+   "gid": "0dqjqt68mxk2mflm",
+   "d": "2026-12-12T07:08:25.878Z",
+   "c": {
+    "f": 0,
+    "p": 48,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit",
+    "rt": {
+     "book": 3,
+     "best": 13,
+     "excellent": 3,
+     "good": 1,
+     "inacc": 2,
+     "mistake": 1,
+     "blunder": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  }
+ ]
+}
