@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-1-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-22-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-2-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 14.08 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 14.26 WIB**. Jangan diedit manual, nanti tertimpa.
 
 ## Tentang project
 
@@ -27,14 +27,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1** |
-| ✅ Selesai | 0 |
+| 🎮 Total pertandingan | **2** |
+| ✅ Selesai | 1 |
 | 🚪 Ditinggalkan di tengah jalan | 1 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11** |
-| ♟️ Total langkah dimainkan (semua game) | 48 |
-| 📖 Pembukaan berbeda yang muncul | 1 |
-| 🎯 Rata-rata akurasi pemain (game selesai) | – |
-| ⭐ Rata-rata bintang | – |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **22** |
+| ♟️ Total langkah dimainkan (semua game) | 72 |
+| 📖 Pembukaan berbeda yang muncul | 2 |
+| 🎯 Rata-rata akurasi pemain (game selesai) | 100% |
+| ⭐ Rata-rata bintang | 4,0 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
 
 
@@ -44,46 +44,48 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 |:--|--:|--:|:--|
 | 🏆 Pemain menang | 0 | 0% | `▏` |
 | 🤝 Seri | 0 | 0% | `▏` |
-| 🤖 RajaPapanBot menang | 0 | 0% | `▏` |
+| 🤖 RajaPapanBot menang | 1 | 100% | `██████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **1×** dan Hitam **0×**.
+Pemain memegang Putih **2×** dan Hitam **0×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
-| Menengah | 1 | 0 | 0 | 0 |
+| Menengah | 2 | 0 | 0 | 1 |
 
 ## 🧠 Kualitas langkah pemain
 
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
-| ★ Best | 13 | 54,2% |
-| 📖 Book | 3 | 12,5% |
-| ✓ Excellent | 3 | 12,5% |
-| ✓ Good | 1 | 4,2% |
-| ?! Inaccuracy | 2 | 8,3% |
-| ? Mistake | 1 | 4,2% |
-| ?? Blunder | 1 | 4,2% |
+| ★ Best | 20 | 55,6% |
+| 📖 Book | 8 | 22,2% |
+| ✓ Excellent | 3 | 8,3% |
+| ✓ Good | 1 | 2,8% |
+| ?! Inaccuracy | 2 | 5,6% |
+| ? Mistake | 1 | 2,8% |
+| ?? Blunder | 1 | 2,8% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1× (100%)
+- `e4` — 2× (100%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 1 pembukaan →](OPENINGS.md)**
+**[Lihat semua 2 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
 | 1 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 2 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 14.26 WIB | 🤖 Bot menang | Menengah | Scotch Game: Fraser Variation | 24 |
 | 12 Des 2026, 14.08 WIB | 🚪 Ditinggalkan | Menengah | Alekhine Defense: Scandinavian Variation, Geschev Gambit | 48 |
 
 ## 🗂️ Cara data disimpan
