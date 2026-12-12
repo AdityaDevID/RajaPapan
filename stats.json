@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T11:59:05.441Z",
- "games": 83,
+ "updated": "2026-12-12T12:02:07.310Z",
+ "games": 84,
  "finished": 45,
- "abandoned": 38,
- "plies": 3439,
- "nodes": 682,
+ "abandoned": 39,
+ "plies": 3479,
+ "nodes": 694,
  "accSum": 4064,
  "accN": 45,
  "starsSum": 157,
  "pointsSum": 11331,
  "results": {
-  "*": 38,
+  "*": 39,
   "0-1": 39,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 40,
-  "none": 38
+  "none": 39
  },
  "colors": {
-  "w": 78,
+  "w": 79,
   "b": 5
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 51,
+   "n": 52,
    "user": 2,
    "draw": 0,
    "bot": 29,
-   "none": 20
+   "none": 21
   },
   "250": {
    "n": 9,
@@ -58,14 +58,14 @@
   }
  },
  "ratings": {
-  "book": 237,
-  "best": 906,
-  "excellent": 151,
-  "good": 172,
-  "inacc": 94,
+  "book": 238,
+  "best": 916,
+  "excellent": 154,
+  "good": 174,
+  "inacc": 97,
   "mistake": 53,
   "blunder": 46,
-  "great": 49,
+  "great": 50,
   "brilliant": 10
  },
  "firstMoves": {
@@ -76,7 +76,8 @@
   "g3": 1,
   "d3": 4,
   "f4": 7,
-  "c4": 2
+  "c4": 2,
+  "Nh3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -692,6 +693,15 @@
    "none": 1
   },
   "C20|King's Pawn Game: Leonardis Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "A00|Amar Opening": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -2713,6 +2723,31 @@
     "acc": 94,
     "stars": 5,
     "pts": 358
+   }
+  },
+  {
+   "gid": "d36mvrlgmxkd59zh",
+   "d": "2026-12-12T12:02:02.917Z",
+   "c": {
+    "f": 0,
+    "p": 40,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "Nh3",
+    "op": "A00|Amar Opening",
+    "rt": {
+     "book": 1,
+     "inacc": 3,
+     "excellent": 3,
+     "best": 10,
+     "great": 1,
+     "good": 2
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
