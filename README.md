@@ -13,7 +13,7 @@ Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **12 Des 2026, 17.11 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **12 Des 2026, 17.16 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,13 +30,13 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | | |
 |:--|--:|
 | 🎮 Total pertandingan | **43** |
-| ✅ Selesai | 24 |
-| 🚪 Ditinggalkan di tengah jalan | 19 |
+| ✅ Selesai | 25 |
+| 🚪 Ditinggalkan di tengah jalan | 18 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **348** |
-| ♟️ Total langkah dimainkan (semua game) | 2.046 |
+| ♟️ Total langkah dimainkan (semua game) | 2.112 |
 | 📖 Pembukaan berbeda yang muncul | 39 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 93% |
-| ⭐ Rata-rata bintang | 3,7 / 5 |
+| ⭐ Rata-rata bintang | 3,6 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
 
 
@@ -44,9 +44,9 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 8,3% | `█` |
-| 🤝 Seri | 3 | 12,5% | `██` |
-| 🤖 RajaPapanBot menang | 19 | 79,2% | `███████████` |
+| 🏆 Pemain menang | 2 | 8% | `█` |
+| 🤝 Seri | 3 | 12% | `██` |
+| 🤖 RajaPapanBot menang | 20 | 80% | `███████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
 Pemain memegang Putih **43×** dan Hitam **0×**.
@@ -56,7 +56,7 @@ Pemain memegang Putih **43×** dan Hitam **0×**.
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 4 | 0 | 0 | 1 |
-| Menengah | 28 | 2 | 0 | 14 |
+| Menengah | 28 | 2 | 0 | 15 |
 | Jago | 3 | 0 | 1 | 1 |
 | Maksimal | 8 | 0 | 2 | 3 |
 
@@ -65,14 +65,14 @@ Pemain memegang Putih **43×** dan Hitam **0×**.
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
 | !! Brilliant | 8 | 0,8% |
-| ! Great | 41 | 4% |
-| ★ Best | 568 | 55,5% |
-| 📖 Book | 142 | 13,9% |
-| ✓ Excellent | 78 | 7,6% |
-| ✓ Good | 98 | 9,6% |
-| ?! Inaccuracy | 42 | 4,1% |
+| ! Great | 41 | 3,9% |
+| ★ Best | 588 | 55,6% |
+| 📖 Book | 142 | 13,4% |
+| ✓ Excellent | 82 | 7,8% |
+| ✓ Good | 103 | 9,7% |
+| ?! Inaccuracy | 45 | 4,3% |
 | ? Mistake | 25 | 2,4% |
-| ?? Blunder | 22 | 2,1% |
+| ?? Blunder | 23 | 2,2% |
 
 ## ♟️ Langkah pertama (Putih)
 
@@ -99,7 +99,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 8 | C47 | Four Knights Game: Scotch Variation Accepted | **1** | 1 / 0 | 0 | 0 | 1 |
 | 9 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **1** | 1 / 0 | 0 | 0 | 0 |
 | 10 | C00 | French Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 11 | C00 | French Defense: King's Indian Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 11 | C00 | French Defense: King's Indian Attack | **1** | 1 / 0 | 0 | 0 | 1 |
 | 12 | E00 | Indian Defense: Devin Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
 | 13 | C44 | Irish Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
 | 14 | C55 | Italian Game: Two Knights Defense, Modern Bishop's Opening | **1** | 1 / 0 | 1 | 0 | 0 |
@@ -114,9 +114,9 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 12 Des 2026, 17.16 WIB | 🤖 Bot menang | Menengah | French Defense: King's Indian Attack | 82 |
 | 12 Des 2026, 17.11 WIB | 🚪 Ditinggalkan | Maksimal | Irish Gambit | 6 |
 | 12 Des 2026, 17.09 WIB | 🚪 Ditinggalkan | Maksimal | French Defense | 16 |
-| 12 Des 2026, 17.07 WIB | 🚪 Ditinggalkan | Menengah | French Defense: King's Indian Attack | 16 |
 | 12 Des 2026, 17.06 WIB | 🚪 Ditinggalkan | Menengah | Blackmar-Diemer Gambit | 14 |
 | 12 Des 2026, 16.55 WIB | 🤖 Bot menang | Jago | Petrov's Defense: Cochrane Gambit | 62 |
 | 12 Des 2026, 16.54 WIB | 🤖 Bot menang | Menengah | Van Geet Opening | 44 |

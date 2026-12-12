@@ -1,27 +1,27 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T10:11:07.878Z",
+ "updated": "2026-12-12T10:16:03.393Z",
  "games": 43,
- "finished": 24,
- "abandoned": 19,
- "plies": 2046,
+ "finished": 25,
+ "abandoned": 18,
+ "plies": 2112,
  "nodes": 348,
- "accSum": 2224,
- "accN": 24,
- "starsSum": 88,
- "pointsSum": 7395,
+ "accSum": 2315,
+ "accN": 25,
+ "starsSum": 89,
+ "pointsSum": 7683,
  "results": {
-  "*": 19,
-  "0-1": 19,
+  "*": 18,
+  "0-1": 20,
   "1/2-1/2": 3,
   "1-0": 2
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 19,
-  "none": 19
+  "bot": 20,
+  "none": 18
  },
  "colors": {
   "w": 43,
@@ -46,8 +46,8 @@
    "n": 28,
    "user": 2,
    "draw": 0,
-   "bot": 14,
-   "none": 12
+   "bot": 15,
+   "none": 11
   },
   "250": {
    "n": 4,
@@ -59,12 +59,12 @@
  },
  "ratings": {
   "book": 142,
-  "best": 568,
-  "excellent": 78,
-  "good": 98,
-  "inacc": 42,
+  "best": 588,
+  "excellent": 82,
+  "good": 103,
+  "inacc": 45,
   "mistake": 25,
-  "blunder": 22,
+  "blunder": 23,
   "great": 41,
   "brilliant": 8
  },
@@ -400,15 +400,6 @@
    "bot": 0,
    "none": 1
   },
-  "C00|French Defense: King's Indian Attack": {
-   "n": 1,
-   "w": 1,
-   "b": 0,
-   "user": 0,
-   "draw": 0,
-   "bot": 0,
-   "none": 1
-  },
   "C00|French Defense": {
    "n": 1,
    "w": 1,
@@ -426,6 +417,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "C00|French Defense: King's Indian Attack": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -1399,28 +1399,6 @@
    }
   },
   {
-   "gid": "hju7fe6imxk92nxz",
-   "d": "2026-12-12T10:07:36.450Z",
-   "c": {
-    "f": 0,
-    "p": 16,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C00|French Defense: King's Indian Attack",
-    "rt": {
-     "book": 2,
-     "best": 4,
-     "excellent": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ltx1po5lmxk94cdn",
    "d": "2026-12-12T10:09:59.792Z",
    "c": {
@@ -1462,6 +1440,31 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "hju7fe6imxk92nxz",
+   "d": "2026-12-12T10:16:00.168Z",
+   "c": {
+    "f": 1,
+    "p": 82,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C00|French Defense: King's Indian Attack",
+    "rt": {
+     "book": 2,
+     "best": 24,
+     "excellent": 6,
+     "inacc": 3,
+     "good": 5,
+     "blunder": 1
+    },
+    "acc": 91,
+    "stars": 1,
+    "pts": 288
    }
   }
  ]
