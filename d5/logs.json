@@ -1,8 +1,9 @@
 {
- "count": 6,
+ "count": 7,
  "results": {
   "1-0": 2,
-  "*": 4
+  "*": 4,
+  "0-1": 1
  },
  "games": [
   {
@@ -628,6 +629,83 @@
     "points": 136,
     "acc": 87,
     "opening": "Amazon Attack",
+    "eco": "D00"
+   }
+  },
+  {
+   "date": "2026-12-13T06:41:18.611Z",
+   "gid": "0z95w88umxlh2i35",
+   "end": "mate",
+   "result": "0-1",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "d4",
+    "d5",
+    "b4",
+    "e5",
+    "dxe5",
+    "f6",
+    "exf6",
+    "Qxf6",
+    "c3",
+    "Bxb4",
+    "e3",
+    "Bf5",
+    "Nf3",
+    "Nc6",
+    "Rg1",
+    "Ba5",
+    "g4",
+    "Bd7",
+    "Rg3",
+    "O-O-O",
+    "Rh3",
+    "Bxg4",
+    "Rg3",
+    "Nh6",
+    "Rxg4",
+    "Nxg4",
+    "Nfd2",
+    "Qxf2#"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "good",
+    null,
+    "best",
+    null,
+    "best",
+    null,
+    "great",
+    null,
+    "good",
+    null,
+    "best",
+    null,
+    "mistake",
+    null,
+    "excellent",
+    null,
+    "inacc",
+    null,
+    "mistake",
+    null,
+    "best",
+    null,
+    "excellent",
+    null,
+    "good",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 6,
+    "stars": 0,
+    "points": 0,
+    "acc": 82,
+    "opening": "Queen's Pawn Game",
     "eco": "D00"
    }
   }
