@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:25:01.688Z",
- "games": 94,
+ "updated": "2026-12-13T06:25:53.780Z",
+ "games": 95,
  "finished": 52,
- "abandoned": 42,
- "plies": 3933,
- "nodes": 780,
+ "abandoned": 43,
+ "plies": 3945,
+ "nodes": 792,
  "accSum": 4670,
  "accN": 52,
  "starsSum": 179,
  "pointsSum": 12793,
  "results": {
-  "*": 42,
+  "*": 43,
   "0-1": 46,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,19 +21,19 @@
   "user": 2,
   "draw": 3,
   "bot": 47,
-  "none": 42
+  "none": 43
  },
  "colors": {
-  "w": 89,
+  "w": 90,
   "b": 5
  },
  "levels": {
   "0": {
-   "n": 20,
+   "n": 21,
    "user": 0,
    "draw": 2,
    "bot": 6,
-   "none": 12
+   "none": 13
   },
   "20": {
    "n": 3,
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 264,
+  "book": 265,
   "best": 1025,
-  "excellent": 177,
-  "good": 197,
-  "inacc": 121,
-  "mistake": 68,
+  "excellent": 178,
+  "good": 199,
+  "inacc": 122,
+  "mistake": 69,
   "blunder": 49,
   "great": 54,
   "brilliant": 10
@@ -78,7 +78,8 @@
   "f4": 7,
   "c4": 2,
   "Nh3": 1,
-  "b4": 1
+  "b4": 1,
+  "c3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -775,6 +776,15 @@
    "none": 0
   },
   "A00|Polish Opening: Outflank Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "A00|Saragossa Opening": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -3068,6 +3078,30 @@
      "best": 1,
      "inacc": 1,
      "blunder": 1,
+     "excellent": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "pf7r0385mxlglm9h",
+   "d": "2026-12-13T06:25:49.884Z",
+   "c": {
+    "f": 0,
+    "p": 12,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "c3",
+    "op": "A00|Saragossa Opening",
+    "rt": {
+     "book": 1,
+     "inacc": 1,
+     "mistake": 1,
+     "good": 2,
      "excellent": 1
     },
     "acc": 0,

@@ -6,9 +6,9 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-94-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-780-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-78-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-95-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-792-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-79-purple)
 
 </div>
 
@@ -29,12 +29,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **94** |
+| 🎮 Total pertandingan | **95** |
 | ✅ Selesai | 52 |
-| 🚪 Ditinggalkan di tengah jalan | 42 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **780** |
-| ♟️ Total langkah dimainkan (semua game) | 3.933 |
-| 📖 Pembukaan berbeda yang muncul | 78 |
+| 🚪 Ditinggalkan di tengah jalan | 43 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **792** |
+| ♟️ Total langkah dimainkan (semua game) | 3.945 |
+| 📖 Pembukaan berbeda yang muncul | 79 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 90% |
 | ⭐ Rata-rata bintang | 3,4 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -49,7 +49,7 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🤖 RajaPapanBot menang | 47 | 90,4% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **89×** dan Hitam **5×**.
+Pemain memegang Putih **90×** dan Hitam **5×**.
 
 ### Per level bot
 
@@ -58,7 +58,7 @@ Pemain memegang Putih **89×** dan Hitam **5×**.
 | Pemula | 10 | 0 | 0 | 4 |
 | Menengah | 61 | 2 | 0 | 36 |
 | Jago | 3 | 0 | 1 | 1 |
-| Maksimal | 20 | 0 | 2 | 6 |
+| Maksimal | 21 | 0 | 2 | 6 |
 
 ## 🧠 Kualitas langkah pemain
 
@@ -66,20 +66,20 @@ Pemain memegang Putih **89×** dan Hitam **5×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,5% |
 | ! Great | 54 | 2,7% |
-| ★ Best | 1.025 | 52,2% |
-| 📖 Book | 264 | 13,4% |
-| ✓ Excellent | 177 | 9% |
-| ✓ Good | 197 | 10% |
-| ?! Inaccuracy | 121 | 6,2% |
-| ? Mistake | 68 | 3,5% |
+| ★ Best | 1.025 | 52% |
+| 📖 Book | 265 | 13,4% |
+| ✓ Excellent | 178 | 9% |
+| ✓ Good | 199 | 10,1% |
+| ?! Inaccuracy | 122 | 6,2% |
+| ? Mistake | 69 | 3,5% |
 | ?? Blunder | 49 | 2,5% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 59× (62,8%)
-- `d4` — 15× (16%)
+- `e4` — 59× (62,1%)
+- `d4` — 15× (15,8%)
 - `f4` — 7× (7,4%)
-- `d3` — 4× (4,3%)
+- `d3` — 4× (4,2%)
 - `Nc3` — 3× (3,2%)
 - `c4` — 2× (2,1%)
 - `Nf3` — 1× (1,1%)
@@ -90,7 +90,7 @@ Pemain memegang Putih **89×** dan Hitam **5×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 78 pembukaan →](OPENINGS.md)**
+**[Lihat semua 79 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -119,6 +119,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 13.25 WIB | 🚪 Ditinggalkan | Maksimal | Saragossa Opening | 12 |
 | 13 Des 2026, 13.24 WIB | 🚪 Ditinggalkan | Pemula | Polish Opening: Outflank Variation | 10 |
 | 13 Des 2026, 13.16 WIB | 🚪 Ditinggalkan | Menengah | Barnes Opening | 34 |
 | 13 Des 2026, 07.34 WIB | 🤖 Bot menang | Menengah | Caro-Kann Defense: Gurgenidze System | 64 |
@@ -128,7 +129,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 19.48 WIB | 🤖 Bot menang | Menengah | Sicilian Defense | 58 |
 | 12 Des 2026, 19.41 WIB | 🤖 Bot menang | Menengah | King's Gambit Accepted: King's Knight's Gambit | 64 |
 | 12 Des 2026, 19.35 WIB | 🤖 Bot menang | Menengah | King's Pawn Game: Weber Gambit | 40 |
-| 12 Des 2026, 19.30 WIB | 🤖 Bot menang | Menengah | Indian Defense: Omega Gambit | 62 |
 
 ## 🗂️ Cara data disimpan
 
