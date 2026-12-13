@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-343-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2166-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-344-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2170-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-169-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 05.47 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 05.50 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **343** |
-| 🔌 Di antaranya dari API publik | 209 |
-| ✅ Selesai | 289 |
+| 🎮 Total pertandingan | **344** |
+| 🔌 Di antaranya dari API publik | 210 |
+| ✅ Selesai | 290 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.166** |
-| ♟️ Total langkah dimainkan (semua game) | 36.150 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.170** |
+| ♟️ Total langkah dimainkan (semua game) | 36.313 |
 | 📖 Pembukaan berbeda yang muncul | 169 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 151× (44%)
-- `d4` — 97× (28,3%)
+- `e4` — 151× (43,9%)
+- `d4` — 98× (28,5%)
 - `c4` — 37× (10,8%)
-- `Nf3` — 29× (8,5%)
+- `Nf3` — 29× (8,4%)
 - `f4` — 9× (2,6%)
 - `d3` — 4× (1,2%)
 - `Nc3` — 3× (0,9%)
@@ -104,15 +104,15 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 6 | A20 | English Opening: King's English Variation | **6** | 2 / 0 | 0 | 0 | 1 |
 | 7 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 8 | A28 | English Opening: King's English Variation, Four Knights Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 9 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 10 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 11 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 12 | C45 | Scotch Game: Romanishin Variation | **5** | 1 / 0 | 0 | 0 | 1 |
-| 13 | A05 | Zukertort Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 14 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 15 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 16 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 17 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
+| 9 | E10 | Indian Defense: Anti-Nimzo-Indian | **5** | 0 / 0 | 0 | 0 | 0 |
+| 10 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 11 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 12 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 13 | C45 | Scotch Game: Romanishin Variation | **5** | 1 / 0 | 0 | 0 | 1 |
+| 14 | A05 | Zukertort Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 15 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 16 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
+| 17 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 18 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 19 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 20 | B01 | Scandinavian Defense: Kiel Variation | **4** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 05.50 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 163 |
 | 14 Des 2026, 05.47 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 261 |
 | 14 Des 2026, 05.42 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Zilbermints Gambit | 211 |
 | 14 Des 2026, 05.38 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 190 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 05.26 WIB | ⚫ Hitam menang | 🔌 API | Scotch Game: Romanishin Variation | 214 |
 | 14 Des 2026, 05.22 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 217 |
 | 14 Des 2026, 05.18 WIB | ⚫ Hitam menang | 🔌 API | Alekhine Defense: Normal Variation | 184 |
-| 14 Des 2026, 05.14 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 97 |
 
 ## 🗂️ Cara data disimpan
 
