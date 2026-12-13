@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:57:10.220Z",
- "games": 236,
- "api": 104,
- "finished": 182,
+ "updated": "2026-12-13T18:01:15.738Z",
+ "games": 237,
+ "api": 105,
+ "finished": 183,
  "abandoned": 54,
- "plies": 21575,
- "nodes": 1676,
+ "plies": 21790,
+ "nodes": 1680,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 103,
   "1/2-1/2": 32,
-  "1-0": 47
+  "1-0": 48
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 108,
+  "e4": 109,
   "Nf3": 11,
   "d4": 72,
   "Nc3": 3,
@@ -1358,7 +1358,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Kiel Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1431,31 +1431,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "vw23ccwamxkeespq",
-   "d": "2026-12-12T12:41:23.747Z",
-   "c": {
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C34|King's Gambit Accepted: King's Knight's Gambit",
-    "rt": {
-     "book": 3,
-     "inacc": 5,
-     "best": 18,
-     "excellent": 3,
-     "mistake": 1,
-     "good": 2
-    },
-    "acc": 89,
-    "stars": 3,
-    "pts": 270
-   }
-  },
   {
    "gid": "ewmqv8l9mxkenh2z",
    "d": "2026-12-12T12:48:39.338Z",
@@ -4556,6 +4531,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Main Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1s33bd6cg9g",
+   "d": "2026-12-13T18:01:05.344Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 215,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Kiel Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
