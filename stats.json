@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-12T21:12:18.331Z",
- "games": 91,
- "finished": 51,
+ "updated": "2026-12-13T00:34:39.615Z",
+ "games": 92,
+ "finished": 52,
  "abandoned": 40,
- "plies": 3825,
- "nodes": 755,
- "accSum": 4584,
- "accN": 51,
- "starsSum": 175,
- "pointsSum": 12526,
+ "plies": 3889,
+ "nodes": 762,
+ "accSum": 4670,
+ "accN": 52,
+ "starsSum": 179,
+ "pointsSum": 12793,
  "results": {
   "*": 40,
-  "0-1": 45,
+  "0-1": 46,
   "1/2-1/2": 3,
   "1-0": 3
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 46,
+  "bot": 47,
   "none": 40
  },
  "colors": {
-  "w": 86,
+  "w": 87,
   "b": 5
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 59,
+   "n": 60,
    "user": 2,
    "draw": 0,
-   "bot": 35,
+   "bot": 36,
    "none": 22
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 258,
-  "best": 1003,
-  "excellent": 171,
-  "good": 190,
-  "inacc": 112,
-  "mistake": 66,
+  "book": 261,
+  "best": 1015,
+  "excellent": 175,
+  "good": 195,
+  "inacc": 118,
+  "mistake": 67,
   "blunder": 48,
-  "great": 53,
+  "great": 54,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 57,
+  "e4": 58,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -763,6 +763,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "B15|Caro-Kann Defense: Gurgenidze System": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -2979,6 +2988,32 @@
     "acc": 83,
     "stars": 4,
     "pts": 211
+   }
+  },
+  {
+   "gid": "x2gyh46qmxl3zia8",
+   "d": "2026-12-13T00:34:36.385Z",
+   "c": {
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B15|Caro-Kann Defense: Gurgenidze System",
+    "rt": {
+     "book": 3,
+     "good": 5,
+     "excellent": 4,
+     "best": 12,
+     "inacc": 6,
+     "great": 1,
+     "mistake": 1
+    },
+    "acc": 86,
+    "stars": 4,
+    "pts": 267
    }
   }
  ]
