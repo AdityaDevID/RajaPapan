@@ -1,9 +1,9 @@
 {
- "count": 10,
+ "count": 11,
  "results": {
   "*": 4,
   "1-0": 4,
-  "0-1": 2
+  "0-1": 3
  },
  "games": [
   {
@@ -1831,6 +1831,87 @@
     "acc": 0,
     "opening": "Scandinavian Defense: Modern Variation, Gipslis Variation",
     "eco": "B01"
+   }
+  },
+  {
+   "date": "2026-12-13T14:56:19.404Z",
+   "gid": "z09lmkyjmxlyry1z",
+   "end": "mate",
+   "result": "0-1",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "d5",
+    "Nf3",
+    "dxe4",
+    "Ng5",
+    "Nf6",
+    "Bc4",
+    "e6",
+    "d3",
+    "exd3",
+    "Qxd3",
+    "Qxd3",
+    "cxd3",
+    "a6",
+    "f4",
+    "Be7",
+    "f5",
+    "h6",
+    "fxe6",
+    "hxg5",
+    "exf7+",
+    "Kf8",
+    "O-O",
+    "Bc5+",
+    "Kh1",
+    "b5",
+    "Bb3",
+    "Ng4",
+    "Bxg5",
+    "Rxh2#"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "best",
+    null,
+    "mistake",
+    null,
+    "inacc",
+    null,
+    "inacc",
+    null,
+    "good",
+    null,
+    "good",
+    null,
+    "excellent",
+    null,
+    "best",
+    null,
+    "good",
+    null,
+    "best",
+    null,
+    "inacc",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 4,
+    "points": 111,
+    "acc": 82,
+    "opening": "Zukertort Opening: Tennison Gambit",
+    "eco": "A06"
    }
   }
  ]
