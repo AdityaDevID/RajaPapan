@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:39:57.533Z",
- "games": 254,
- "api": 122,
- "finished": 200,
+ "updated": "2026-12-13T18:49:28.766Z",
+ "games": 255,
+ "api": 123,
+ "finished": 201,
  "abandoned": 54,
- "plies": 23910,
- "nodes": 1758,
+ "plies": 24096,
+ "nodes": 1767,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 111,
-  "1/2-1/2": 33,
+  "1/2-1/2": 34,
   "1-0": 56
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 118,
   "Nf3": 12,
-  "d4": 74,
+  "d4": 75,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1455,34 +1455,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A48|Queen's Pawn Game: Barry Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "lnaea9hzmxlh6udz",
-   "d": "2026-12-13T06:44:08.460Z",
-   "c": {
-    "f": 1,
-    "p": 24,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "h4",
-    "op": "A00|Kádas Opening",
-    "rt": {
-     "book": 1,
-     "mistake": 1,
-     "inacc": 3,
-     "excellent": 1,
-     "good": 1,
-     "best": 5
-    },
-    "acc": 81,
-    "stars": 2,
-    "pts": 41
-   }
-  },
   {
    "gid": "z7z4r34vmxlhbkmq",
    "d": "2026-12-13T06:49:38.015Z",
@@ -4482,6 +4466,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Great Snake Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "asnjkk5h7k",
+   "d": "2026-12-13T18:49:19.917Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 186,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|Queen's Pawn Game: Barry Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
