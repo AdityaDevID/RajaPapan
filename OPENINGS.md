@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 02.01 WIB · 155 pembukaan berbeda dari 260 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 02.03 WIB · 155 pembukaan berbeda dari 261 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -20,21 +20,21 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 11 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **3** | 0 / 0 | 0 | 0 | 0 |
 | 12 | A20 | English Opening: King's English Variation | **3** | 2 / 0 | 0 | 0 | 1 |
 | 13 | A28 | English Opening: King's English Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 14 | E10 | Indian Defense: Anti-Nimzo-Indian | **3** | 0 / 0 | 0 | 0 | 0 |
-| 15 | A46 | Indian Defense: Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 16 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 17 | A50 | Mexican Defense: Horsefly Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
-| 18 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 19 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 20 | B01 | Scandinavian Defense: Kiel Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 21 | C45 | Scotch Game: Romanishin Variation | **3** | 1 / 0 | 0 | 0 | 1 |
-| 22 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
-| 23 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 24 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 25 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 26 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 27 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 28 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 14 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 15 | E10 | Indian Defense: Anti-Nimzo-Indian | **3** | 0 / 0 | 0 | 0 | 0 |
+| 16 | A46 | Indian Defense: Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 17 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 18 | A50 | Mexican Defense: Horsefly Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
+| 19 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 20 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 21 | B01 | Scandinavian Defense: Kiel Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 22 | C45 | Scotch Game: Romanishin Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 23 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
+| 24 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
+| 25 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 26 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 27 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 28 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
 | 29 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
 | 30 | C00 | French Defense: Queen's Knight | **2** | 0 / 0 | 0 | 0 | 0 |
 | 31 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |

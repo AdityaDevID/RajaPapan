@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:01:34.838Z",
- "games": 260,
- "api": 128,
- "finished": 206,
+ "updated": "2026-12-13T19:03:03.366Z",
+ "games": 261,
+ "api": 129,
+ "finished": 207,
  "abandoned": 54,
- "plies": 24745,
+ "plies": 24827,
  "nodes": 1799,
  "accSum": 7015,
  "accN": 79,
@@ -14,7 +14,7 @@
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 112,
+  "0-1": 113,
   "1/2-1/2": 35,
   "1-0": 59
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 22,
+  "c4": 23,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1439,7 +1439,7 @@
    "none": 0
   },
   "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1485,31 +1485,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "cq7am243mxlhytyo",
-   "d": "2026-12-13T07:06:09.364Z",
-   "c": {
-    "f": 0,
-    "p": 45,
-    "r": "*",
-    "o": "none",
-    "lv": "20",
-    "col": "b",
-    "fm": "d4",
-    "op": "A41|Old Indian Defense",
-    "rt": {
-     "book": 1,
-     "excellent": 1,
-     "blunder": 1,
-     "good": 3,
-     "inacc": 1,
-     "best": 15
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "yxii1y8qmxlhzduu",
    "d": "2026-12-13T07:08:29.820Z",
@@ -4472,6 +4447,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a233q14panr6",
+   "d": "2026-12-13T19:02:53.105Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 82,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
