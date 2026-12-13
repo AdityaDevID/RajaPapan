@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:12:54.175Z",
- "games": 243,
- "api": 111,
- "finished": 189,
+ "updated": "2026-12-13T18:15:28.171Z",
+ "games": 244,
+ "api": 112,
+ "finished": 190,
  "abandoned": 54,
- "plies": 22443,
- "nodes": 1702,
+ "plies": 22583,
+ "nodes": 1707,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 106,
+  "0-1": 107,
   "1/2-1/2": 32,
   "1-0": 51
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 113,
   "Nf3": 12,
-  "d4": 73,
+  "d4": 74,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1187,7 +1187,7 @@
    "none": 0
   },
   "A46|Indian Defense: Knights Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1440,30 +1440,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "6sftftrpmxlgkr9d",
-   "d": "2026-12-13T06:24:57.739Z",
-   "c": {
-    "f": 0,
-    "p": 10,
-    "r": "*",
-    "o": "none",
-    "lv": "250",
-    "col": "w",
-    "fm": "b4",
-    "op": "A00|Polish Opening: Outflank Variation",
-    "rt": {
-     "book": 1,
-     "best": 1,
-     "inacc": 1,
-     "blunder": 1,
-     "excellent": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "pf7r0385mxlglm9h",
    "d": "2026-12-13T06:25:49.884Z",
@@ -4523,6 +4499,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aswxbqy6w0",
+   "d": "2026-12-13T18:15:17.801Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 140,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
