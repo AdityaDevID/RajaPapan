@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:48:38.709Z",
- "games": 196,
- "api": 64,
- "finished": 142,
+ "updated": "2026-12-13T15:51:03.623Z",
+ "games": 197,
+ "api": 65,
+ "finished": 143,
  "abandoned": 54,
- "plies": 15651,
- "nodes": 1441,
+ "plies": 15790,
+ "nodes": 1447,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 84,
   "1/2-1/2": 31,
-  "1-0": 27
+  "1-0": 28
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 93,
   "Nf3": 4,
-  "d4": 59,
+  "d4": 60,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1257,32 +1257,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "wut67fuwmxk9xc2q",
-   "d": "2026-12-12T10:30:54.045Z",
-   "c": {
-    "f": 1,
-    "p": 10,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed, Traditional",
-    "rt": {
-     "book": 2,
-     "good": 1,
-     "inacc": 1,
-     "blunder": 1
-    },
-    "acc": 67,
-    "stars": 2,
-    "pts": 23
-   }
-  },
   {
    "gid": "t9hhow63mxk9vipm",
    "d": "2026-12-12T10:31:22.311Z",
@@ -4604,6 +4590,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Nimzo-English",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adhx0uvn5zk",
+   "d": "2026-12-13T15:50:55.751Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 139,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
