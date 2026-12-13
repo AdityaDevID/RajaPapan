@@ -1,38 +1,38 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T07:06:12.186Z",
- "games": 111,
- "finished": 66,
+ "updated": "2026-12-13T07:08:32.980Z",
+ "games": 112,
+ "finished": 67,
  "abandoned": 45,
- "plies": 4617,
- "nodes": 948,
- "accSum": 5894,
- "accN": 66,
+ "plies": 4646,
+ "nodes": 955,
+ "accSum": 5985,
+ "accN": 67,
  "starsSum": 211,
  "pointsSum": 14694,
  "results": {
   "*": 45,
   "0-1": 59,
   "1/2-1/2": 3,
-  "1-0": 4
+  "1-0": 5
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 61,
+  "bot": 62,
   "none": 45
  },
  "colors": {
   "w": 104,
-  "b": 7
+  "b": 8
  },
  "levels": {
   "0": {
-   "n": 24,
+   "n": 25,
    "user": 0,
    "draw": 2,
-   "bot": 9,
+   "bot": 10,
    "none": 13
   },
   "20": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 292,
-  "best": 1218,
+  "book": 296,
+  "best": 1224,
   "excellent": 209,
-  "good": 234,
+  "good": 237,
   "inacc": 143,
-  "mistake": 86,
+  "mistake": 87,
   "blunder": 57,
   "great": 57,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 65,
+  "e4": 66,
   "Nf3": 2,
   "d4": 20,
   "Nc3": 3,
@@ -892,6 +892,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "C42|Petrov's Defense: Damiano Variation, Kholmov Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -3601,6 +3610,29 @@
      "best": 15
     },
     "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "yxii1y8qmxlhzduu",
+   "d": "2026-12-13T07:08:29.820Z",
+   "c": {
+    "f": 1,
+    "p": 29,
+    "r": "1-0",
+    "o": "bot",
+    "lv": "0",
+    "col": "b",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense: Damiano Variation, Kholmov Gambit",
+    "rt": {
+     "book": 4,
+     "best": 6,
+     "good": 3,
+     "mistake": 1
+    },
+    "acc": 91,
     "stars": 0,
     "pts": 0
    }
