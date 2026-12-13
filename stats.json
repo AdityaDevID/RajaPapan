@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:10:13.413Z",
- "games": 156,
- "api": 30,
- "finished": 106,
+ "updated": "2026-12-13T14:11:23.107Z",
+ "games": 157,
+ "api": 31,
+ "finished": 107,
  "abandoned": 50,
- "plies": 10813,
- "nodes": 1150,
+ "plies": 10894,
+ "nodes": 1160,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
@@ -16,7 +16,7 @@
   "*": 50,
   "0-1": 69,
   "1/2-1/2": 29,
-  "1-0": 8
+  "1-0": 9
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 78,
+  "e4": 79,
   "Nf3": 2,
   "d4": 47,
   "Nc3": 3,
@@ -1049,35 +1049,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C11|French Defense: Classical Variation, Steinitz Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "xa0rmyhemxk3i0hx",
-   "d": "2026-12-12T07:34:27.560Z",
-   "c": {
-    "f": 1,
-    "p": 22,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense: Modern Variations",
-    "rt": {
-     "book": 2,
-     "good": 3,
-     "best": 2,
-     "excellent": 1,
-     "inacc": 1,
-     "mistake": 1,
-     "great": 1
-    },
-    "acc": 84,
-    "stars": 4,
-    "pts": 88
-   }
-  },
   {
    "gid": "vrl5y36mmxk3lknf",
    "d": "2026-12-12T07:36:58.150Z",
@@ -4570,6 +4553,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Panov Transfer",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azn7wf784ic",
+   "d": "2026-12-13T14:11:13.411Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C11|French Defense: Classical Variation, Steinitz Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
