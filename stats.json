@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:27:08.922Z",
- "games": 231,
- "api": 99,
- "finished": 177,
+ "updated": "2026-12-13T17:34:13.519Z",
+ "games": 232,
+ "api": 100,
+ "finished": 178,
  "abandoned": 54,
- "plies": 20855,
- "nodes": 1639,
+ "plies": 20935,
+ "nodes": 1645,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 100,
+  "0-1": 101,
   "1/2-1/2": 32,
   "1-0": 45
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 105,
+  "e4": 106,
   "Nf3": 10,
   "d4": 72,
   "Nc3": 3,
@@ -665,7 +665,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1413,30 +1413,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "qu0wxw14mxkd1h92",
-   "d": "2026-12-12T11:58:33.332Z",
-   "c": {
-    "f": 0,
-    "p": 16,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "d3",
-    "op": "C20|King's Pawn Game: Leonardis Variation",
-    "rt": {
-     "book": 1,
-     "excellent": 3,
-     "best": 2,
-     "good": 1,
-     "blunder": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "qpukah8fmxkczxss",
    "d": "2026-12-12T11:59:02.262Z",
@@ -4570,6 +4546,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Anti-Torre",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xp725sl639",
+   "d": "2026-12-13T17:34:05.216Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
