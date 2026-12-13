@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:07:47.578Z",
- "games": 281,
- "api": 149,
- "finished": 227,
+ "updated": "2026-12-13T20:10:10.506Z",
+ "games": 282,
+ "api": 150,
+ "finished": 228,
  "abandoned": 54,
- "plies": 27521,
- "nodes": 1898,
+ "plies": 27641,
+ "nodes": 1909,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 123,
+  "0-1": 124,
   "1/2-1/2": 35,
   "1-0": 69
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 125,
-  "Nf3": 18,
+  "Nf3": 19,
   "d4": 81,
   "Nc3": 3,
   "g3": 3,
@@ -143,7 +143,7 @@
    "none": 0
   },
   "B50|Sicilian Defense: Modern Variations": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1503,25 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aydmjrsz73k",
-   "d": "2026-12-13T10:20:40.837Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 204,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a28s9dy6hc9z",
    "d": "2026-12-13T10:19:39.302Z",
@@ -4424,6 +4405,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18it5hiyl9m",
+   "d": "2026-12-13T20:09:59.612Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "B50|Sicilian Defense: Modern Variations",
     "rt": {},
     "acc": 0,
     "stars": 0,
