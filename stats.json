@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:11:10.690Z",
- "games": 306,
- "api": 174,
- "finished": 252,
+ "updated": "2026-12-13T21:13:48.297Z",
+ "games": 307,
+ "api": 175,
+ "finished": 253,
  "abandoned": 54,
- "plies": 30827,
- "nodes": 1995,
+ "plies": 30999,
+ "nodes": 2001,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 132,
+  "0-1": 133,
   "1/2-1/2": 39,
   "1-0": 81
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 136,
+  "e4": 137,
   "Nf3": 22,
   "d4": 87,
   "Nc3": 3,
@@ -1412,7 +1412,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Icelandic-Palme Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1530,25 +1530,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "azn7wf784ic",
-   "d": "2026-12-13T14:11:13.411Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C11|French Defense: Classical Variation, Steinitz Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ezibs4nj5p",
    "d": "2026-12-13T14:12:26.830Z",
@@ -4417,6 +4398,25 @@
     "col": "",
     "fm": "c4",
     "op": "A28|English Opening: King's English Variation, Four Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26dj15g6aza",
+   "d": "2026-12-13T21:13:39.259Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 172,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
