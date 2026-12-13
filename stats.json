@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:59:40.974Z",
- "games": 259,
- "api": 127,
- "finished": 205,
+ "updated": "2026-12-13T19:01:34.838Z",
+ "games": 260,
+ "api": 128,
+ "finished": 206,
  "abandoned": 54,
- "plies": 24640,
- "nodes": 1797,
+ "plies": 24745,
+ "nodes": 1799,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 112,
   "1/2-1/2": 35,
-  "1-0": 58
+  "1-0": 59
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 119,
+  "e4": 120,
   "Nf3": 13,
   "d4": 76,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1485,31 +1485,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "8o6gocdbmxlhpxb2",
-   "d": "2026-12-13T07:03:32.528Z",
-   "c": {
-    "f": 1,
-    "p": 34,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "0",
-    "col": "w",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {
-     "book": 1,
-     "mistake": 1,
-     "inacc": 2,
-     "good": 2,
-     "best": 10,
-     "excellent": 1
-    },
-    "acc": 88,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "cq7am243mxlhytyo",
    "d": "2026-12-13T07:06:09.364Z",
@@ -4478,6 +4453,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Myers Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vbe0q6d7jp",
+   "d": "2026-12-13T19:01:26.492Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
