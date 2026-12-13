@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 13.35 WIB · 83 pembukaan berbeda dari 101 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 13.36 WIB · 83 pembukaan berbeda dari 101 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -16,7 +16,7 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 7 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 8 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 9 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 10 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 0 |
+| 10 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
 | 11 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 12 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
 | 13 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
