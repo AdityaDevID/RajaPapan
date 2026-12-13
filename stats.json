@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:43:33.959Z",
- "games": 194,
- "api": 62,
- "finished": 140,
+ "updated": "2026-12-13T15:45:24.892Z",
+ "games": 195,
+ "api": 63,
+ "finished": 141,
  "abandoned": 54,
- "plies": 15366,
- "nodes": 1430,
+ "plies": 15475,
+ "nodes": 1434,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 83,
   "1/2-1/2": 31,
-  "1-0": 26
+  "1-0": 27
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 92,
+  "e4": 93,
   "Nf3": 4,
   "d4": 59,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1251,29 +1251,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "gg30ojcfmxk9nuur",
-   "d": "2026-12-12T10:28:50.948Z",
-   "c": {
-    "f": 0,
-    "p": 34,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "d4",
-    "op": "E20|Nimzo-Indian Defense",
-    "rt": {
-     "book": 3,
-     "excellent": 5,
-     "best": 8,
-     "blunder": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "369yqsylmxk9qxhq",
    "d": "2026-12-12T10:29:35.133Z",
@@ -4605,6 +4582,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5i38oa4pt2",
+   "d": "2026-12-13T15:45:15.934Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
