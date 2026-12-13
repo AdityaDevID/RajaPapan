@@ -1,52 +1,12 @@
 {
- "count": 91,
+ "count": 92,
  "results": {
   "0-1": 43,
-  "*": 34,
+  "*": 35,
   "1-0": 10,
   "1/2-1/2": 4
  },
  "games": [
-  {
-   "date": "2026-12-13T10:06:31.468Z",
-   "gid": "as57fwpoewu",
-   "src": "api",
-   "end": "abandon",
-   "result": "*",
-   "moves": [
-    "e4",
-    "Nc6",
-    "Nf3",
-    "f5",
-    "exf5",
-    "d5",
-    "Bb5",
-    "Qd6",
-    "d4",
-    "Bxf5"
-   ],
-   "ratings": [
-    "book",
-    "book",
-    "book",
-    "book",
-    "book",
-    "best",
-    "best",
-    "good",
-    "best",
-    "best"
-   ],
-   "stats": {
-    "hints": 0,
-    "undos": 0,
-    "stars": 0,
-    "points": 0,
-    "acc": 0,
-    "opening": "Nimzowitsch Defense: Colorado Countergambit Accepted",
-    "eco": "B00"
-   }
-  },
   {
    "date": "2026-12-13T10:10:30.120Z",
    "gid": "aa8m98v62m",
@@ -2919,6 +2879,63 @@
     "stars": 2,
     "points": 44,
     "acc": 82,
+    "opening": "Sicilian Defense",
+    "eco": "B20"
+   }
+  },
+  {
+   "date": "2026-12-13T15:08:14.551Z",
+   "gid": "98nfg8qwmxlz7dy4",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "0",
+   "moves": [
+    "e4",
+    "c5",
+    "d3",
+    "Nc6",
+    "Qh5",
+    "Nf6",
+    "Qxc5",
+    "d5",
+    "Qc3",
+    "e5",
+    "a3",
+    "dxe4",
+    "Nd2",
+    "Nd5",
+    "Qc4",
+    "e3",
+    "fxe3",
+    "Nxe3"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "good",
+    null,
+    "excellent",
+    null,
+    "good",
+    null,
+    "good",
+    null,
+    "mistake",
+    null,
+    "best",
+    null,
+    "inacc",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 7,
+    "stars": 0,
+    "points": 0,
+    "acc": 80,
     "opening": "Sicilian Defense",
     "eco": "B20"
    }
