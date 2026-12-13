@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:44:12.578Z",
- "games": 105,
- "finished": 62,
+ "updated": "2026-12-13T06:49:40.830Z",
+ "games": 106,
+ "finished": 63,
  "abandoned": 43,
- "plies": 4354,
- "nodes": 887,
- "accSum": 5543,
- "accN": 62,
- "starsSum": 206,
- "pointsSum": 14396,
+ "plies": 4412,
+ "nodes": 898,
+ "accSum": 5636,
+ "accN": 63,
+ "starsSum": 211,
+ "pointsSum": 14694,
  "results": {
   "*": 43,
-  "0-1": 55,
+  "0-1": 56,
   "1/2-1/2": 3,
   "1-0": 4
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 57,
+  "bot": 58,
   "none": 43
  },
  "colors": {
-  "w": 99,
+  "w": 100,
   "b": 6
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 67,
+   "n": 68,
    "user": 2,
    "draw": 0,
-   "bot": 42,
+   "bot": 43,
    "none": 23
   },
   "250": {
@@ -58,14 +58,14 @@
   }
  },
  "ratings": {
-  "book": 283,
-  "best": 1144,
-  "excellent": 199,
-  "good": 216,
-  "inacc": 136,
+  "book": 284,
+  "best": 1163,
+  "excellent": 203,
+  "good": 218,
+  "inacc": 137,
   "mistake": 77,
-  "blunder": 55,
-  "great": 55,
+  "blunder": 56,
+  "great": 56,
   "brilliant": 10
  },
  "firstMoves": {
@@ -78,7 +78,7 @@
   "f4": 7,
   "c4": 2,
   "Nh3": 1,
-  "b4": 1,
+  "b4": 2,
   "c3": 1,
   "h4": 1
  },
@@ -849,6 +849,15 @@
    "none": 0
   },
   "A00|Kádas Opening": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "A00|Polish Opening: Dutch Defense": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -3416,6 +3425,32 @@
     "acc": 81,
     "stars": 2,
     "pts": 41
+   }
+  },
+  {
+   "gid": "z7z4r34vmxlhbkmq",
+   "d": "2026-12-13T06:49:38.015Z",
+   "c": {
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "b4",
+    "op": "A00|Polish Opening: Dutch Defense",
+    "rt": {
+     "book": 1,
+     "good": 2,
+     "best": 19,
+     "blunder": 1,
+     "inacc": 1,
+     "great": 1,
+     "excellent": 4
+    },
+    "acc": 93,
+    "stars": 5,
+    "pts": 298
    }
   }
  ]
