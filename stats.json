@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:41:37.963Z",
- "games": 294,
- "api": 162,
- "finished": 240,
+ "updated": "2026-12-13T20:43:15.822Z",
+ "games": 295,
+ "api": 163,
+ "finished": 241,
  "abandoned": 54,
- "plies": 29350,
- "nodes": 1956,
+ "plies": 29459,
+ "nodes": 1962,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 128,
   "1/2-1/2": 38,
-  "1-0": 74
+  "1-0": 75
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 131,
   "Nf3": 21,
-  "d4": 84,
+  "d4": 85,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1178,7 +1178,7 @@
    "none": 0
   },
   "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1521,25 +1521,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aojehsmzwct",
-   "d": "2026-12-13T10:22:50.023Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 222,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "an1el1sj8dq",
    "d": "2026-12-13T10:22:45.346Z",
@@ -4435,6 +4416,25 @@
     "col": "",
     "fm": "e4",
     "op": "C48|Four Knights Game: Spanish Variation, Ranken Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ci8poaacn",
+   "d": "2026-12-13T20:43:06.623Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
