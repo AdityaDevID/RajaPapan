@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:55:35.588Z",
- "games": 301,
- "api": 169,
- "finished": 247,
+ "updated": "2026-12-13T20:58:02.290Z",
+ "games": 302,
+ "api": 170,
+ "finished": 248,
  "abandoned": 54,
- "plies": 30146,
- "nodes": 1983,
+ "plies": 30282,
+ "nodes": 1984,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 131,
+  "0-1": 132,
   "1/2-1/2": 38,
   "1-0": 78
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 133,
+  "e4": 134,
   "Nf3": 21,
   "d4": 87,
   "Nc3": 3,
@@ -125,7 +125,7 @@
    "none": 0
   },
   "C45|Scotch Game: Romanishin Variation": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1530,32 +1530,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "u53yubkjmxlthsy7",
-   "d": "2026-12-13T12:29:21.206Z",
-   "c": {
-    "api": 0,
-    "f": 0,
-    "p": 38,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "C46|Three Knights Opening: Steinitz Defense",
-    "rt": {
-     "book": 3,
-     "inacc": 2,
-     "best": 6,
-     "good": 3,
-     "excellent": 4,
-     "mistake": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a69rym1r2qo",
    "d": "2026-12-13T14:04:44.617Z",
@@ -4424,6 +4398,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ljinnqivz7",
+   "d": "2026-12-13T20:57:53.250Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
