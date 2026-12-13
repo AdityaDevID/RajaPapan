@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:15:05.139Z",
- "games": 186,
- "api": 54,
- "finished": 132,
+ "updated": "2026-12-13T15:22:03.863Z",
+ "games": 187,
+ "api": 55,
+ "finished": 133,
  "abandoned": 54,
- "plies": 14142,
- "nodes": 1378,
+ "plies": 14199,
+ "nodes": 1382,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 80,
   "1/2-1/2": 30,
-  "1-0": 22
+  "1-0": 23
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 91,
   "Nf3": 4,
-  "d4": 56,
+  "d4": 57,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1142,7 +1142,7 @@
    "none": 0
   },
   "A50|Mexican Defense: Horsefly Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1224,31 +1224,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "p9clgew7mxk8g4si",
-   "d": "2026-12-12T09:51:17.939Z",
-   "c": {
-    "f": 1,
-    "p": 32,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line",
-    "rt": {
-     "book": 4,
-     "blunder": 1,
-     "best": 6,
-     "inacc": 1,
-     "excellent": 3,
-     "good": 1
-    },
-    "acc": 89,
-    "stars": 4,
-    "pts": 213
-   }
-  },
   {
    "gid": "2e2nllxwmxk8jvoh",
    "d": "2026-12-12T09:54:40.158Z",
@@ -4617,6 +4592,25 @@
     "col": "",
     "fm": "d4",
     "op": "E04|Catalan Opening: Open Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20xa0v3zb0g",
+   "d": "2026-12-13T15:21:54.327Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Mexican Defense: Horsefly Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

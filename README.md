@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-186-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1378-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-187-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1382-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-126-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **13 Des 2026, 22.15 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **13 Des 2026, 22.22 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **186** |
-| 🔌 Di antaranya dari API publik | 54 |
-| ✅ Selesai | 132 |
+| 🎮 Total pertandingan | **187** |
+| 🔌 Di antaranya dari API publik | 55 |
+| ✅ Selesai | 133 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.378** |
-| ♟️ Total langkah dimainkan (semua game) | 14.142 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.382** |
+| ♟️ Total langkah dimainkan (semua game) | 14.199 |
 | 📖 Pembukaan berbeda yang muncul | 126 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,12 +78,12 @@ Pemain memegang Putih **122×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 91× (48,9%)
-- `d4` — 56× (30,1%)
+- `e4` — 91× (48,7%)
+- `d4` — 57× (30,5%)
 - `f4` — 8× (4,3%)
 - `c4` — 8× (4,3%)
-- `Nf3` — 4× (2,2%)
-- `d3` — 4× (2,2%)
+- `Nf3` — 4× (2,1%)
+- `d3` — 4× (2,1%)
 - `Nc3` — 3× (1,6%)
 - `g3` — 2× (1,1%)
 - `b4` — 2× (1,1%)
@@ -102,25 +102,26 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 4 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
 | 5 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **3** | 3 / 0 | 0 | 0 | 2 |
 | 6 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 7 | B01 | Scandinavian Defense: Marshall Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 8 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
-| 9 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 10 | A06 | Zukertort Opening: Tennison Gambit | **3** | 1 / 1 | 0 | 0 | 1 |
-| 11 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 12 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 13 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 14 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 15 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
-| 16 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 17 | A46 | Indian Defense: Knights Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 18 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 19 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 20 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 7 | A50 | Mexican Defense: Horsefly Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
+| 8 | B01 | Scandinavian Defense: Marshall Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 9 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
+| 10 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
+| 11 | A06 | Zukertort Opening: Tennison Gambit | **3** | 1 / 1 | 0 | 0 | 1 |
+| 12 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 13 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 14 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 15 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 16 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
+| 17 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 18 | A46 | Indian Defense: Knights Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 19 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 20 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 22.21 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense: Horsefly Gambit | 57 |
 | 13 Des 2026, 22.14 WIB | ⚪ Putih menang | 🔌 API | Catalan Opening: Open Defense | 107 |
 | 13 Des 2026, 22.13 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense: Lizard Defense, Mittenberger Gambit | 126 |
 | 13 Des 2026, 22.10 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 119 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 22.05 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 63 |
 | 13 Des 2026, 22.04 WIB | 🤝 Seri | 🔌 API | Scotch Game: Romanishin Variation | 272 |
 | 13 Des 2026, 21.58 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense: Horsefly Gambit | 161 |
-| 13 Des 2026, 21.56 WIB | 🚪 Ditinggalkan | Menengah | Latvian Gambit Accepted: Bilguer Variation | 74 |
 
 ## 🗂️ Cara data disimpan
 
