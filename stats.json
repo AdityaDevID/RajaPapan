@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:59:13.293Z",
- "games": 219,
- "api": 87,
- "finished": 165,
+ "updated": "2026-12-13T17:01:15.185Z",
+ "games": 220,
+ "api": 88,
+ "finished": 166,
  "abandoned": 54,
- "plies": 19259,
- "nodes": 1574,
+ "plies": 19368,
+ "nodes": 1580,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 94,
   "1/2-1/2": 32,
-  "1-0": 39
+  "1-0": 40
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 101,
   "Nf3": 9,
-  "d4": 67,
+  "d4": 68,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1286,7 +1286,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1368,31 +1368,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "m35xb3ezmxkbcfie",
-   "d": "2026-12-12T11:16:15.416Z",
-   "c": {
-    "f": 1,
-    "p": 40,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Twyble Attack",
-    "rt": {
-     "book": 2,
-     "best": 9,
-     "good": 5,
-     "excellent": 2,
-     "great": 1,
-     "mistake": 1
-    },
-    "acc": 91,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "jicjslyjmxkbk7yp",
    "d": "2026-12-12T11:16:34.925Z",
@@ -4591,6 +4566,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9nqtu1lztx",
+   "d": "2026-12-13T17:01:06.057Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
