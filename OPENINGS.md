@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 22.05 WIB · 124 pembukaan berbeda dari 181 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 22.08 WIB · 124 pembukaan berbeda dari 182 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -13,27 +13,27 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 4 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
 | 5 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **3** | 3 / 0 | 0 | 0 | 2 |
 | 6 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 7 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 8 | A06 | Zukertort Opening: Tennison Gambit | **3** | 1 / 1 | 0 | 0 | 1 |
-| 9 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 10 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 11 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 12 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 13 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
-| 14 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 15 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 16 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 17 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 18 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 19 | A50 | Mexican Defense: Horsefly Gambit | **2** | 0 / 0 | 0 | 0 | 0 |
-| 20 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 21 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 22 | B01 | Scandinavian Defense: Marshall Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 23 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 24 | B01 | Scandinavian Defense: Panov Transfer | **2** | 1 / 0 | 0 | 0 | 0 |
-| 25 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 26 | C45 | Scotch Game: Romanishin Variation | **2** | 1 / 0 | 0 | 0 | 1 |
-| 27 | B20 | Sicilian Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 7 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
+| 8 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
+| 9 | A06 | Zukertort Opening: Tennison Gambit | **3** | 1 / 1 | 0 | 0 | 1 |
+| 10 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 11 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 12 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 13 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 14 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
+| 15 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 16 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 17 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 18 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 19 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 20 | A50 | Mexican Defense: Horsefly Gambit | **2** | 0 / 0 | 0 | 0 | 0 |
+| 21 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 22 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
+| 23 | B01 | Scandinavian Defense: Marshall Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 24 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 25 | B01 | Scandinavian Defense: Panov Transfer | **2** | 1 / 0 | 0 | 0 | 0 |
+| 26 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 27 | C45 | Scotch Game: Romanishin Variation | **2** | 1 / 0 | 0 | 0 | 1 |
 | 28 | C46 | Three Knights Opening: Steinitz Defense | **2** | 1 / 0 | 0 | 0 | 0 |
 | 29 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
 | 30 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |

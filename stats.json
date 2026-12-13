@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:05:37.218Z",
- "games": 181,
+ "updated": "2026-12-13T15:08:17.762Z",
+ "games": 182,
  "api": 50,
  "finished": 128,
- "abandoned": 53,
- "plies": 13586,
- "nodes": 1342,
+ "abandoned": 54,
+ "plies": 13604,
+ "nodes": 1350,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
-  "*": 53,
+  "*": 54,
   "0-1": 78,
   "1/2-1/2": 30,
   "1-0": 20
@@ -22,19 +22,19 @@
   "user": 2,
   "draw": 4,
   "bot": 73,
-  "none": 52
+  "none": 53
  },
  "colors": {
-  "w": 121,
+  "w": 122,
   "b": 10
  },
  "levels": {
   "0": {
-   "n": 29,
+   "n": 30,
    "user": 0,
    "draw": 2,
    "bot": 12,
-   "none": 15
+   "none": 16
   },
   "20": {
    "n": 5,
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 339,
-  "best": 1411,
-  "excellent": 258,
-  "good": 280,
-  "inacc": 171,
-  "mistake": 115,
+  "book": 341,
+  "best": 1412,
+  "excellent": 259,
+  "good": 283,
+  "inacc": 172,
+  "mistake": 116,
   "blunder": 61,
   "great": 64,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 89,
+  "e4": 90,
   "Nf3": 4,
   "d4": 53,
   "Nc3": 3,
@@ -746,13 +746,13 @@
    "none": 0
   },
   "B20|Sicilian Defense": {
-   "n": 2,
-   "w": 2,
+   "n": 3,
+   "w": 3,
    "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 2,
-   "none": 0
+   "none": 1
   },
   "C44|King's Pawn Game: Dresden Opening": {
    "n": 1,
@@ -1206,32 +1206,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "det3n0vpmxk61eew",
-   "d": "2026-12-12T08:50:15.379Z",
-   "c": {
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "user",
-    "lv": "60",
-    "col": "w",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation",
-    "rt": {
-     "book": 5,
-     "inacc": 2,
-     "excellent": 7,
-     "best": 36,
-     "good": 7,
-     "brilliant": 1,
-     "great": 3
-    },
-    "acc": 96,
-    "stars": 5,
-    "pts": 706
-   }
-  },
   {
    "gid": "l48oikffmxk6d6a3",
    "d": "2026-12-12T08:58:44.858Z",
@@ -4627,6 +4601,32 @@
     "acc": 82,
     "stars": 2,
     "pts": 44
+   }
+  },
+  {
+   "gid": "98nfg8qwmxlz7dy4",
+   "d": "2026-12-13T15:08:14.551Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 18,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense",
+    "rt": {
+     "book": 2,
+     "good": 3,
+     "excellent": 1,
+     "mistake": 1,
+     "best": 1,
+     "inacc": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
