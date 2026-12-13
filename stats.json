@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:26:58.824Z",
- "games": 248,
- "api": 116,
- "finished": 194,
+ "updated": "2026-12-13T18:28:07.575Z",
+ "games": 249,
+ "api": 117,
+ "finished": 195,
  "abandoned": 54,
- "plies": 23207,
- "nodes": 1727,
+ "plies": 23270,
+ "nodes": 1738,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 108,
   "1/2-1/2": 33,
-  "1-0": 53
+  "1-0": 54
  },
  "out": {
   "user": 2,
@@ -76,7 +76,7 @@
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
-  "f4": 8,
+  "f4": 9,
   "c4": 18,
   "Nh3": 1,
   "b4": 2,
@@ -521,7 +521,7 @@
    "none": 1
   },
   "A02|Bird Opening": {
-   "n": 2,
+   "n": 3,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -1449,31 +1449,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ubwf6k77mxlguvzs",
-   "d": "2026-12-13T06:34:13.956Z",
-   "c": {
-    "f": 1,
-    "p": 28,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening",
-    "rt": {
-     "book": 1,
-     "excellent": 2,
-     "inacc": 2,
-     "good": 3,
-     "blunder": 1,
-     "best": 5
-    },
-    "acc": 81,
-    "stars": 4,
-    "pts": 105
-   }
-  },
   {
    "gid": "vczqhtvlmxlgwk1o",
    "d": "2026-12-13T06:35:17.378Z",
@@ -4510,6 +4485,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Queen's Knight",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ayni88s6k5i",
+   "d": "2026-12-13T18:27:57.280Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
