@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:29:07.273Z",
- "games": 207,
- "api": 75,
- "finished": 153,
+ "updated": "2026-12-13T16:30:51.500Z",
+ "games": 208,
+ "api": 76,
+ "finished": 154,
  "abandoned": 54,
- "plies": 17569,
- "nodes": 1516,
+ "plies": 17668,
+ "nodes": 1526,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 89,
   "1/2-1/2": 31,
-  "1-0": 33
+  "1-0": 34
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 94,
-  "Nf3": 7,
+  "Nf3": 8,
   "d4": 66,
   "Nc3": 3,
   "g3": 3,
@@ -1320,35 +1320,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A05|King's Indian Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "rap01y19mxkas1fl",
-   "d": "2026-12-12T10:57:29.893Z",
-   "c": {
-    "f": 0,
-    "p": 32,
-    "r": "*",
-    "o": "none",
-    "lv": "250",
-    "col": "w",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {
-     "book": 1,
-     "good": 4,
-     "inacc": 4,
-     "great": 1,
-     "best": 4,
-     "mistake": 1,
-     "excellent": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ljfplmdimxkal1e7",
    "d": "2026-12-12T10:57:32.765Z",
@@ -4613,6 +4596,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "B28|Sicilian Defense: O'Kelly Variation, Yerevan System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aofsuf2fi9e",
+   "d": "2026-12-13T16:30:41.876Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
