@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:33:12.780Z",
- "games": 99,
- "finished": 55,
+ "updated": "2026-12-13T06:34:16.831Z",
+ "games": 100,
+ "finished": 56,
  "abandoned": 44,
- "plies": 4102,
- "nodes": 824,
- "accSum": 4944,
- "accN": 55,
- "starsSum": 192,
- "pointsSum": 13535,
+ "plies": 4130,
+ "nodes": 835,
+ "accSum": 5025,
+ "accN": 56,
+ "starsSum": 196,
+ "pointsSum": 13640,
  "results": {
   "*": 44,
-  "0-1": 48,
+  "0-1": 49,
   "1/2-1/2": 3,
   "1-0": 4
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 50,
+  "bot": 51,
   "none": 44
  },
  "colors": {
-  "w": 93,
+  "w": 94,
   "b": 6
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 63,
+   "n": 64,
    "user": 2,
    "draw": 0,
-   "bot": 37,
+   "bot": 38,
    "none": 24
   },
   "250": {
@@ -58,13 +58,13 @@
   }
  },
  "ratings": {
-  "book": 275,
-  "best": 1074,
-  "excellent": 184,
-  "good": 205,
-  "inacc": 123,
+  "book": 276,
+  "best": 1079,
+  "excellent": 186,
+  "good": 208,
+  "inacc": 125,
   "mistake": 73,
-  "blunder": 51,
+  "blunder": 52,
   "great": 54,
   "brilliant": 10
  },
@@ -73,7 +73,7 @@
   "Nf3": 1,
   "d4": 16,
   "Nc3": 3,
-  "g3": 1,
+  "g3": 2,
   "d3": 4,
   "f4": 7,
   "c4": 2,
@@ -803,6 +803,15 @@
    "none": 0
   },
   "C47|Four Knights Game: Halloween Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "A00|Hungarian Opening": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -3219,6 +3228,31 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "ubwf6k77mxlguvzs",
+   "d": "2026-12-13T06:34:13.956Z",
+   "c": {
+    "f": 1,
+    "p": 28,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening",
+    "rt": {
+     "book": 1,
+     "excellent": 2,
+     "inacc": 2,
+     "good": 3,
+     "blunder": 1,
+     "best": 5
+    },
+    "acc": 81,
+    "stars": 4,
+    "pts": 105
    }
   }
  ]
