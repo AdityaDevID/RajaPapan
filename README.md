@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-108-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-916-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-88-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-109-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-927-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-89-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **13 Des 2026, 13.56 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **13 Des 2026, 14.01 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -29,12 +29,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **108** |
+| 🎮 Total pertandingan | **109** |
 | ✅ Selesai | 65 |
-| 🚪 Ditinggalkan di tengah jalan | 43 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **916** |
-| ♟️ Total langkah dimainkan (semua game) | 4.500 |
-| 📖 Pembukaan berbeda yang muncul | 88 |
+| 🚪 Ditinggalkan di tengah jalan | 44 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **927** |
+| ♟️ Total langkah dimainkan (semua game) | 4.538 |
+| 📖 Pembukaan berbeda yang muncul | 89 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,2 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -49,14 +49,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🤖 RajaPapanBot menang | 60 | 92,3% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **102×** dan Hitam **6×**.
+Pemain memegang Putih **103×** dan Hitam **6×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 13 | 0 | 0 | 7 |
-| Menengah | 68 | 2 | 0 | 43 |
+| Menengah | 69 | 2 | 0 | 43 |
 | Jago | 4 | 0 | 1 | 2 |
 | Maksimal | 23 | 0 | 2 | 8 |
 
@@ -66,31 +66,31 @@ Pemain memegang Putih **102×** dan Hitam **6×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,4% |
 | ! Great | 57 | 2,5% |
-| ★ Best | 1.181 | 52,5% |
-| 📖 Book | 289 | 12,9% |
-| ✓ Excellent | 206 | 9,2% |
-| ✓ Good | 228 | 10,1% |
-| ?! Inaccuracy | 139 | 6,2% |
-| ? Mistake | 82 | 3,6% |
+| ★ Best | 1.193 | 52,6% |
+| 📖 Book | 290 | 12,8% |
+| ✓ Excellent | 207 | 9,1% |
+| ✓ Good | 229 | 10,1% |
+| ?! Inaccuracy | 140 | 6,2% |
+| ? Mistake | 85 | 3,7% |
 | ?? Blunder | 56 | 2,5% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 64× (59,3%)
-- `d4` — 19× (17,6%)
-- `f4` — 7× (6,5%)
+- `e4` — 65× (59,6%)
+- `d4` — 19× (17,4%)
+- `f4` — 7× (6,4%)
 - `d3` — 4× (3,7%)
 - `Nc3` — 3× (2,8%)
-- `Nf3` — 2× (1,9%)
-- `g3` — 2× (1,9%)
-- `c4` — 2× (1,9%)
-- `b4` — 2× (1,9%)
+- `Nf3` — 2× (1,8%)
+- `g3` — 2× (1,8%)
+- `c4` — 2× (1,8%)
+- `b4` — 2× (1,8%)
 - `Nh3` — 1× (0,9%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 88 pembukaan →](OPENINGS.md)**
+**[Lihat semua 89 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -119,6 +119,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 14.01 WIB | 🚪 Ditinggalkan | Menengah | Duras Gambit | 38 |
 | 13 Des 2026, 13.56 WIB | 🤖 Bot menang | Pemula | Indian Defense: Omega Gambit | 46 |
 | 13 Des 2026, 13.50 WIB | 🤖 Bot menang | Jago | Blackmar-Diemer Gambit: Blackmar Gambit | 42 |
 | 13 Des 2026, 13.49 WIB | 🤖 Bot menang | Menengah | Polish Opening: Dutch Defense | 58 |
@@ -128,7 +129,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 13.37 WIB | 🤖 Bot menang | Pemula | Sicilian Defense: Hyperaccelerated Dragon | 62 |
 | 13 Des 2026, 13.36 WIB | 🤖 Bot menang | Menengah | Indian Defense | 52 |
 | 13 Des 2026, 13.35 WIB | 🤖 Bot menang | Maksimal | St. George Defense: Zilbermints Gambit | 40 |
-| 13 Des 2026, 13.34 WIB | 🤖 Bot menang | Menengah | Hungarian Opening | 28 |
 
 ## 🗂️ Cara data disimpan
 

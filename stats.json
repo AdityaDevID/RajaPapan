@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:56:08.617Z",
- "games": 108,
+ "updated": "2026-12-13T07:01:44.989Z",
+ "games": 109,
  "finished": 65,
- "abandoned": 43,
- "plies": 4500,
- "nodes": 916,
+ "abandoned": 44,
+ "plies": 4538,
+ "nodes": 927,
  "accSum": 5806,
  "accN": 65,
  "starsSum": 211,
  "pointsSum": 14694,
  "results": {
-  "*": 43,
+  "*": 44,
   "0-1": 58,
   "1/2-1/2": 3,
   "1-0": 4
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 60,
-  "none": 43
+  "none": 44
  },
  "colors": {
-  "w": 102,
+  "w": 103,
   "b": 6
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 68,
+   "n": 69,
    "user": 2,
    "draw": 0,
    "bot": 43,
-   "none": 23
+   "none": 24
   },
   "250": {
    "n": 13,
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 289,
-  "best": 1181,
-  "excellent": 206,
-  "good": 228,
-  "inacc": 139,
-  "mistake": 82,
+  "book": 290,
+  "best": 1193,
+  "excellent": 207,
+  "good": 229,
+  "inacc": 140,
+  "mistake": 85,
   "blunder": 56,
   "great": 57,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 64,
+  "e4": 65,
   "Nf3": 2,
   "d4": 19,
   "Nc3": 3,
@@ -874,6 +874,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "B00|Duras Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -3508,6 +3517,31 @@
      "inacc": 2
     },
     "acc": 78,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "dqu48dcnmxlhteui",
+   "d": "2026-12-13T07:01:41.927Z",
+   "c": {
+    "f": 0,
+    "p": 38,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B00|Duras Gambit",
+    "rt": {
+     "book": 1,
+     "best": 12,
+     "mistake": 3,
+     "excellent": 1,
+     "good": 1,
+     "inacc": 1
+    },
+    "acc": 0,
     "stars": 0,
     "pts": 0
    }
