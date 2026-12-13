@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:49:28.766Z",
- "games": 255,
- "api": 123,
- "finished": 201,
+ "updated": "2026-12-13T18:51:50.716Z",
+ "games": 256,
+ "api": 124,
+ "finished": 202,
  "abandoned": 54,
- "plies": 24096,
- "nodes": 1767,
+ "plies": 24225,
+ "nodes": 1771,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 111,
   "1/2-1/2": 34,
-  "1-0": 56
+  "1-0": 57
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 118,
   "Nf3": 12,
-  "d4": 75,
+  "d4": 76,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1464,35 +1464,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D07|Queen's Gambit Declined: Chigorin Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "z7z4r34vmxlhbkmq",
-   "d": "2026-12-13T06:49:38.015Z",
-   "c": {
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "b4",
-    "op": "A00|Polish Opening: Dutch Defense",
-    "rt": {
-     "book": 1,
-     "good": 2,
-     "best": 19,
-     "blunder": 1,
-     "inacc": 1,
-     "great": 1,
-     "excellent": 4
-    },
-    "acc": 93,
-    "stars": 5,
-    "pts": 298
-   }
-  },
   {
    "gid": "pipybzsymxlhc1jc",
    "d": "2026-12-13T06:50:23.162Z",
@@ -4485,6 +4468,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ugthcx6zz2",
+   "d": "2026-12-13T18:51:42.714Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 129,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
