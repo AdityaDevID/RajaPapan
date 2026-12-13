@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T22:00:50.063Z",
- "games": 327,
- "api": 193,
- "finished": 273,
+ "updated": "2026-12-13T22:02:07.933Z",
+ "games": 328,
+ "api": 194,
+ "finished": 274,
  "abandoned": 54,
- "plies": 33616,
- "nodes": 2094,
+ "plies": 33689,
+ "nodes": 2097,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 142,
   "1/2-1/2": 39,
-  "1-0": 92
+  "1-0": 93
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 144,
   "Nf3": 24,
-  "d4": 93,
+  "d4": 94,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1259,7 +1259,7 @@
    "none": 0
   },
   "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1584,25 +1584,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2e3gyamga9g",
-   "d": "2026-12-13T14:58:50.638Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Mexican Defense: Horsefly Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1sm3gxcpgkh",
    "d": "2026-12-13T15:04:13.457Z",
@@ -4455,6 +4436,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a31ftdigjmi",
+   "d": "2026-12-13T22:01:59.221Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
