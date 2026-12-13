@@ -1,31 +1,32 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T08:41:59.276Z",
- "games": 116,
- "finished": 71,
+ "updated": "2026-12-13T08:46:27.011Z",
+ "games": 117,
+ "api": 0,
+ "finished": 72,
  "abandoned": 45,
- "plies": 4798,
- "nodes": 999,
- "accSum": 6319,
- "accN": 71,
+ "plies": 4847,
+ "nodes": 1008,
+ "accSum": 6407,
+ "accN": 72,
  "starsSum": 214,
- "pointsSum": 14886,
+ "pointsSum": 14913,
  "results": {
   "*": 45,
   "0-1": 62,
   "1/2-1/2": 4,
-  "1-0": 5
+  "1-0": 6
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 65,
+  "bot": 66,
   "none": 45
  },
  "colors": {
   "w": 108,
-  "b": 8
+  "b": 9
  },
  "levels": {
   "0": {
@@ -43,10 +44,10 @@
    "none": 2
   },
   "60": {
-   "n": 71,
+   "n": 72,
    "user": 2,
    "draw": 0,
-   "bot": 45,
+   "bot": 46,
    "none": 24
   },
   "250": {
@@ -58,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 301,
-  "best": 1259,
-  "excellent": 218,
-  "good": 249,
-  "inacc": 149,
+  "book": 303,
+  "best": 1268,
+  "excellent": 222,
+  "good": 254,
+  "inacc": 153,
   "mistake": 96,
   "blunder": 57,
   "great": 57,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 66,
+  "e4": 67,
   "Nf3": 2,
   "d4": 21,
   "Nc3": 3,
@@ -926,6 +927,15 @@
    "n": 1,
    "w": 1,
    "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "B01|Scandinavian Defense: Blackburne-Kloosterboer Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
    "user": 0,
    "draw": 0,
    "bot": 1,
@@ -3761,6 +3771,31 @@
     "acc": 73,
     "stars": 2,
     "pts": 56
+   }
+  },
+  {
+   "gid": "ut85yqo6mxllhuy0",
+   "d": "2026-12-13T08:46:23.662Z",
+   "c": {
+    "api": 0,
+    "f": 1,
+    "p": 49,
+    "r": "1-0",
+    "o": "bot",
+    "lv": "60",
+    "col": "b",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Blackburne-Kloosterboer Gambit",
+    "rt": {
+     "book": 2,
+     "inacc": 4,
+     "good": 5,
+     "best": 9,
+     "excellent": 4
+    },
+    "acc": 88,
+    "stars": 0,
+    "pts": 27
    }
   }
  ]

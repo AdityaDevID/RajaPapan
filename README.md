@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-116-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-999-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-94-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-117-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1008-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-95-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **13 Des 2026, 15.41 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **13 Des 2026, 15.46 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -23,18 +23,20 @@ RajaPapan Chess adalah website catur di mana pemain melawan **RajaPapanBot**. Ti
 engine Stockfish (Brilliant, Great, Best, Book, Excellent, Good, Inaccuracy, Mistake, Blunder).
 Setiap pertandingan yang disimpan masuk ke repo ini sebagai data terbuka berlisensi **CC0 (domain publik)**:
 pakai untuk belajar, riset, bikin bot, atau dataset latihan, tanpa perlu izin.
-Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **Tidak ada nama, IP, atau identitas pemain.**
+Selain dari website, game lengkap yang dikirim lewat **API publik** (`/review`, atau `/analyze` dan `/move` saat game berakhir) juga ikut tercatat, ditandai `src: "api"`; pengirim bisa menolak dengan `record: false`.
+Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **Tidak ada nama, IP, API key, atau identitas pemain.**
 
 ## Ringkasan
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **116** |
-| ✅ Selesai | 71 |
+| 🎮 Total pertandingan | **117** |
+| 🔌 Di antaranya dari API publik | 0 |
+| ✅ Selesai | 72 |
 | 🚪 Ditinggalkan di tengah jalan | 45 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **999** |
-| ♟️ Total langkah dimainkan (semua game) | 4.798 |
-| 📖 Pembukaan berbeda yang muncul | 94 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.008** |
+| ♟️ Total langkah dimainkan (semua game) | 4.847 |
+| 📖 Pembukaan berbeda yang muncul | 95 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -46,17 +48,17 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 |:--|--:|--:|:--|
 | 🏆 Pemain menang | 2 | 2,8% | `▏` |
 | 🤝 Seri | 4 | 5,6% | `█` |
-| 🤖 RajaPapanBot menang | 65 | 91,5% | `█████████████` |
+| 🤖 RajaPapanBot menang | 66 | 91,7% | `█████████████` |
 
-_Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **108×** dan Hitam **8×**.
+_Porsi dihitung dari pertandingan yang selesai di website. Menyerah dihitung sebagai kemenangan bot. Game dari API tidak punya sisi pemain, jadi tidak ikut tabel hasil, level, dan kualitas langkah._
+Pemain memegang Putih **108×** dan Hitam **9×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 14 | 0 | 1 | 7 |
-| Menengah | 71 | 2 | 0 | 45 |
+| Menengah | 72 | 2 | 0 | 46 |
 | Jago | 5 | 0 | 1 | 2 |
 | Maksimal | 26 | 0 | 2 | 11 |
 
@@ -66,19 +68,19 @@ Pemain memegang Putih **108×** dan Hitam **8×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,4% |
 | ! Great | 57 | 2,4% |
-| ★ Best | 1.259 | 52,5% |
-| 📖 Book | 301 | 12,6% |
-| ✓ Excellent | 218 | 9,1% |
-| ✓ Good | 249 | 10,4% |
-| ?! Inaccuracy | 149 | 6,2% |
+| ★ Best | 1.268 | 52,4% |
+| 📖 Book | 303 | 12,5% |
+| ✓ Excellent | 222 | 9,2% |
+| ✓ Good | 254 | 10,5% |
+| ?! Inaccuracy | 153 | 6,3% |
 | ? Mistake | 96 | 4% |
 | ?? Blunder | 57 | 2,4% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 66× (56,9%)
-- `d4` — 21× (18,1%)
-- `f4` — 8× (6,9%)
+- `e4` — 67× (57,3%)
+- `d4` — 21× (17,9%)
+- `f4` — 8× (6,8%)
 - `d3` — 4× (3,4%)
 - `Nc3` — 3× (2,6%)
 - `c4` — 3× (2,6%)
@@ -90,7 +92,7 @@ Pemain memegang Putih **108×** dan Hitam **8×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 94 pembukaan →](OPENINGS.md)**
+**[Lihat semua 95 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -119,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 15.46 WIB | 🤖 Bot menang | Menengah | Scandinavian Defense: Blackburne-Kloosterboer Gambit | 49 |
 | 13 Des 2026, 15.41 WIB | 🤖 Bot menang | Maksimal | Clemenz Opening | 18 |
 | 13 Des 2026, 15.39 WIB | 🤖 Bot menang | Menengah | Grob Opening | 32 |
 | 13 Des 2026, 15.36 WIB | 🤖 Bot menang | Menengah | Bird Opening: Dutch Variation | 40 |
@@ -128,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 14.03 WIB | 🤖 Bot menang | Maksimal | English Opening: King's English Variation | 34 |
 | 13 Des 2026, 14.01 WIB | 🚪 Ditinggalkan | Menengah | Duras Gambit | 38 |
 | 13 Des 2026, 13.56 WIB | 🤖 Bot menang | Pemula | Indian Defense: Omega Gambit | 46 |
-| 13 Des 2026, 13.50 WIB | 🤖 Bot menang | Jago | Blackmar-Diemer Gambit: Blackmar Gambit | 42 |
 
 ## 🗂️ Cara data disimpan
 
