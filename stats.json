@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:04:41.951Z",
- "games": 304,
- "api": 172,
- "finished": 250,
+ "updated": "2026-12-13T21:06:17.135Z",
+ "games": 305,
+ "api": 173,
+ "finished": 251,
  "abandoned": 54,
- "plies": 30639,
- "nodes": 1990,
+ "plies": 30730,
+ "nodes": 1994,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 132,
   "1/2-1/2": 39,
-  "1-0": 79
+  "1-0": 80
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 135,
+  "e4": 136,
   "Nf3": 22,
   "d4": 87,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1530,25 +1530,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2c2skkp83hb",
-   "d": "2026-12-13T14:08:06.802Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 149,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "arv4c9ecaeh",
    "d": "2026-12-13T14:10:02.534Z",
@@ -4417,6 +4398,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agc71zzjj59",
+   "d": "2026-12-13T21:06:09.502Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
