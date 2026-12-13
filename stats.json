@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T10:30:09.515Z",
- "games": 149,
+ "updated": "2026-12-13T10:34:54.313Z",
+ "games": 150,
  "api": 26,
  "finished": 101,
- "abandoned": 48,
- "plies": 10277,
- "nodes": 1090,
+ "abandoned": 49,
+ "plies": 10313,
+ "nodes": 1097,
  "accSum": 6760,
  "accN": 76,
  "starsSum": 223,
  "pointsSum": 15654,
  "results": {
-  "*": 48,
+  "*": 49,
   "0-1": 66,
   "1/2-1/2": 29,
   "1-0": 6
@@ -22,19 +22,19 @@
   "user": 2,
   "draw": 4,
   "bot": 70,
-  "none": 47
+  "none": 48
  },
  "colors": {
-  "w": 114,
+  "w": 115,
   "b": 9
  },
  "levels": {
   "0": {
-   "n": 27,
+   "n": 28,
    "user": 0,
    "draw": 2,
    "bot": 12,
-   "none": 13
+   "none": 14
   },
   "20": {
    "n": 5,
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 314,
-  "best": 1336,
-  "excellent": 241,
-  "good": 264,
+  "book": 318,
+  "best": 1343,
+  "excellent": 243,
+  "good": 266,
   "inacc": 161,
-  "mistake": 107,
+  "mistake": 110,
   "blunder": 58,
   "great": 58,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 73,
+  "e4": 74,
   "Nf3": 2,
   "d4": 45,
   "Nc3": 3,
@@ -1004,6 +1004,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "C34|King's Gambit Accepted: Fischer Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -4508,6 +4517,31 @@
     "fm": "d4",
     "op": "D56|Queen's Gambit Declined: Lasker Defense",
     "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "93rx4qbimxlpcxkf",
+   "d": "2026-12-13T10:34:51.272Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 36,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "C34|King's Gambit Accepted: Fischer Defense",
+    "rt": {
+     "book": 4,
+     "best": 7,
+     "good": 2,
+     "excellent": 2,
+     "mistake": 3
+    },
     "acc": 0,
     "stars": 0,
     "pts": 0
