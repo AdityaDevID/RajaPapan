@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:49:39.322Z",
- "games": 298,
- "api": 166,
- "finished": 244,
+ "updated": "2026-12-13T20:51:10.800Z",
+ "games": 299,
+ "api": 167,
+ "finished": 245,
  "abandoned": 54,
- "plies": 29818,
- "nodes": 1972,
+ "plies": 29907,
+ "nodes": 1974,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 130,
   "1/2-1/2": 38,
-  "1-0": 76
+  "1-0": 77
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 132,
+  "e4": 133,
   "Nf3": 21,
   "d4": 86,
   "Nc3": 3,
@@ -1115,7 +1115,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1521,25 +1521,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1g17u422u8z",
-   "d": "2026-12-13T10:25:57.149Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 239,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "93rx4qbimxlpcxkf",
    "d": "2026-12-13T10:34:51.272Z",
@@ -4428,6 +4409,25 @@
     "col": "",
     "fm": "c4",
     "op": "A27|English Opening: King's English Variation, Three Knights System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amhdh1czdrp",
+   "d": "2026-12-13T20:51:04.093Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
