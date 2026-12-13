@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:32:57.273Z",
- "games": 252,
- "api": 120,
- "finished": 198,
+ "updated": "2026-12-13T18:34:35.824Z",
+ "games": 253,
+ "api": 121,
+ "finished": 199,
  "abandoned": 54,
- "plies": 23539,
- "nodes": 1745,
+ "plies": 23634,
+ "nodes": 1747,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 110,
   "1/2-1/2": 33,
-  "1-0": 55
+  "1-0": 56
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 117,
+  "e4": 118,
   "Nf3": 12,
   "d4": 74,
   "Nc3": 3,
@@ -1115,7 +1115,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1449,31 +1449,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "nqrqrd2amxlgxo9p",
-   "d": "2026-12-13T06:37:50.039Z",
-   "c": {
-    "f": 1,
-    "p": 40,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {
-     "book": 1,
-     "inacc": 1,
-     "best": 10,
-     "good": 3,
-     "blunder": 1,
-     "excellent": 4
-    },
-    "acc": 89,
-    "stars": 1,
-    "pts": 106
-   }
-  },
   {
    "gid": "0z95w88umxlh2i35",
    "d": "2026-12-13T06:41:18.611Z",
@@ -4486,6 +4461,25 @@
     "col": "",
     "fm": "c4",
     "op": "A28|English Opening: King's English Variation, Four Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24rpty75btw",
+   "d": "2026-12-13T18:34:29.067Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
