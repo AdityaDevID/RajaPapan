@@ -1,31 +1,31 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T08:54:12.352Z",
- "games": 119,
+ "updated": "2026-12-13T08:57:35.165Z",
+ "games": 120,
  "api": 0,
- "finished": 74,
+ "finished": 75,
  "abandoned": 45,
- "plies": 4957,
- "nodes": 1027,
- "accSum": 6586,
- "accN": 74,
- "starsSum": 218,
- "pointsSum": 15254,
+ "plies": 5003,
+ "nodes": 1038,
+ "accSum": 6674,
+ "accN": 75,
+ "starsSum": 219,
+ "pointsSum": 15397,
  "results": {
   "*": 45,
-  "0-1": 64,
+  "0-1": 65,
   "1/2-1/2": 4,
   "1-0": 6
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 68,
+  "bot": 69,
   "none": 45
  },
  "colors": {
-  "w": 110,
+  "w": 111,
   "b": 9
  },
  "levels": {
@@ -44,10 +44,10 @@
    "none": 2
   },
   "60": {
-   "n": 73,
+   "n": 74,
    "user": 2,
    "draw": 0,
-   "bot": 47,
+   "bot": 48,
    "none": 24
   },
   "250": {
@@ -59,14 +59,14 @@
   }
  },
  "ratings": {
-  "book": 307,
-  "best": 1300,
-  "excellent": 231,
-  "good": 258,
-  "inacc": 155,
-  "mistake": 99,
+  "book": 308,
+  "best": 1313,
+  "excellent": 234,
+  "good": 259,
+  "inacc": 157,
+  "mistake": 101,
   "blunder": 58,
-  "great": 57,
+  "great": 58,
   "brilliant": 10
  },
  "firstMoves": {
@@ -81,7 +81,7 @@
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
-  "h4": 1,
+  "h4": 2,
   "g4": 1,
   "h3": 1,
   "a4": 1
@@ -853,12 +853,12 @@
    "none": 0
   },
   "A00|Kádas Opening": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 0
   },
   "A00|Polish Opening: Dutch Defense": {
@@ -3858,6 +3858,33 @@
     "acc": 86,
     "stars": 4,
     "pts": 148
+   }
+  },
+  {
+   "gid": "cf98ewwnmxllxpks",
+   "d": "2026-12-13T08:57:32.329Z",
+   "c": {
+    "api": 0,
+    "f": 1,
+    "p": 46,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "h4",
+    "op": "A00|Kádas Opening",
+    "rt": {
+     "book": 1,
+     "inacc": 2,
+     "excellent": 3,
+     "mistake": 2,
+     "great": 1,
+     "best": 13,
+     "good": 1
+    },
+    "acc": 88,
+    "stars": 1,
+    "pts": 143
    }
   }
  ]
