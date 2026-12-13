@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:20:18.572Z",
- "games": 311,
- "api": 179,
- "finished": 257,
+ "updated": "2026-12-13T21:21:38.774Z",
+ "games": 312,
+ "api": 180,
+ "finished": 258,
  "abandoned": 54,
- "plies": 31461,
- "nodes": 2019,
+ "plies": 31554,
+ "nodes": 2026,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 133,
   "1/2-1/2": 39,
-  "1-0": 85
+  "1-0": 86
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 138,
+  "e4": 139,
   "Nf3": 22,
   "d4": 89,
   "Nc3": 3,
@@ -1349,7 +1349,7 @@
    "none": 0
   },
   "B02|Alekhine Defense: Normal Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1530,25 +1530,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27ctjivybwo",
-   "d": "2026-12-13T14:18:17.579Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f3",
-    "op": "A00|Barnes Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a23nvtortl82",
    "d": "2026-12-13T14:22:24.200Z",
@@ -4417,6 +4398,25 @@
     "col": "",
     "fm": "c4",
     "op": "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aungv88u2dh",
+   "d": "2026-12-13T21:21:27.854Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 93,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
