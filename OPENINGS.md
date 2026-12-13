@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 04.56 WIB · 165 pembukaan berbeda dari 325 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 04.59 WIB · 165 pembukaan berbeda dari 326 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -8,7 +8,7 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
 | 1 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
-| 2 | B01 | Scandinavian Defense: Marshall Variation | **19** | 0 / 0 | 0 | 0 | 0 |
+| 2 | B01 | Scandinavian Defense: Marshall Variation | **20** | 0 / 0 | 0 | 0 | 0 |
 | 3 | D02 | Queen's Pawn Game: London System | **9** | 0 / 0 | 0 | 0 | 0 |
 | 4 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **8** | 3 / 0 | 0 | 0 | 2 |
 | 5 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **8** | 0 / 0 | 0 | 0 | 0 |

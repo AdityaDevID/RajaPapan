@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:56:34.048Z",
- "games": 325,
- "api": 191,
- "finished": 271,
+ "updated": "2026-12-13T21:59:36.115Z",
+ "games": 326,
+ "api": 192,
+ "finished": 272,
  "abandoned": 54,
- "plies": 33379,
- "nodes": 2085,
+ "plies": 33546,
+ "nodes": 2087,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 141,
   "1/2-1/2": 39,
-  "1-0": 91
+  "1-0": 92
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 143,
+  "e4": 144,
   "Nf3": 24,
   "d4": 93,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 19,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1575,32 +1575,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "z09lmkyjmxlyry1z",
-   "d": "2026-12-13T14:56:19.404Z",
-   "c": {
-    "api": 0,
-    "f": 1,
-    "p": 30,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "A06|Zukertort Opening: Tennison Gambit",
-    "rt": {
-     "book": 3,
-     "best": 4,
-     "mistake": 1,
-     "inacc": 3,
-     "good": 3,
-     "excellent": 1
-    },
-    "acc": 82,
-    "stars": 4,
-    "pts": 111
-   }
-  },
   {
    "gid": "n7c5pujxmxlyl2kw",
    "d": "2026-12-13T14:56:51.749Z",
@@ -4459,6 +4433,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1bk4qa3v2tw",
+   "d": "2026-12-13T21:59:27.780Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 167,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
