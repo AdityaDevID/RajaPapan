@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:47:26.330Z",
- "games": 171,
- "api": 43,
- "finished": 119,
+ "updated": "2026-12-13T14:48:13.651Z",
+ "games": 172,
+ "api": 44,
+ "finished": 120,
  "abandoned": 52,
- "plies": 12422,
- "nodes": 1274,
+ "plies": 12499,
+ "nodes": 1280,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
@@ -16,7 +16,7 @@
   "*": 52,
   "0-1": 74,
   "1/2-1/2": 29,
-  "1-0": 16
+  "1-0": 17
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 2,
   "d3": 4,
   "f4": 8,
-  "c4": 7,
+  "c4": 8,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1158,35 +1158,18 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "95d63c38mxk4xput",
-   "d": "2026-12-12T08:13:06.670Z",
-   "c": {
-    "f": 0,
-    "p": 60,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C44|Scotch Game: Lolli Variation",
-    "rt": {
-     "book": 5,
-     "good": 3,
-     "mistake": 2,
-     "excellent": 2,
-     "best": 14,
-     "inacc": 2,
-     "great": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "1nyio654mxk50uw4",
    "d": "2026-12-12T08:15:20.039Z",
@@ -4614,6 +4597,25 @@
      "great": 3,
      "mistake": 2
     },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b9043jmgvo",
+   "d": "2026-12-13T14:48:06.963Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line",
+    "rt": {},
     "acc": 0,
     "stars": 0,
     "pts": 0
