@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T11:09:37.866Z",
- "games": 151,
+ "updated": "2026-12-13T12:29:24.409Z",
+ "games": 152,
  "api": 26,
  "finished": 102,
- "abandoned": 49,
- "plies": 10359,
- "nodes": 1107,
+ "abandoned": 50,
+ "plies": 10397,
+ "nodes": 1114,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
-  "*": 49,
+  "*": 50,
   "0-1": 67,
   "1/2-1/2": 29,
   "1-0": 6
@@ -22,19 +22,19 @@
   "user": 2,
   "draw": 4,
   "bot": 71,
-  "none": 48
+  "none": 49
  },
  "colors": {
-  "w": 116,
+  "w": 117,
   "b": 9
  },
  "levels": {
   "0": {
-   "n": 28,
+   "n": 29,
    "user": 0,
    "draw": 2,
    "bot": 12,
-   "none": 14
+   "none": 15
   },
   "20": {
    "n": 5,
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 321,
-  "best": 1357,
-  "excellent": 245,
-  "good": 266,
-  "inacc": 163,
-  "mistake": 110,
+  "book": 324,
+  "best": 1363,
+  "excellent": 249,
+  "good": 269,
+  "inacc": 165,
+  "mistake": 111,
   "blunder": 59,
   "great": 59,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 75,
+  "e4": 76,
   "Nf3": 2,
   "d4": 45,
   "Nc3": 3,
@@ -1022,30 +1022,18 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "C46|Three Knights Opening: Steinitz Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
-  {
-   "gid": "kga4ri23mxk3at73",
-   "d": "2026-12-12T07:26:30.320Z",
-   "c": {
-    "f": 1,
-    "p": 24,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Fraser Variation",
-    "rt": {
-     "book": 5,
-     "best": 7
-    },
-    "acc": 100,
-    "stars": 4,
-    "pts": 109
-   }
-  },
   {
    "gid": "5gv58kxemxk3cxdv",
    "d": "2026-12-12T07:26:48.908Z",
@@ -4554,6 +4542,32 @@
     "acc": 91,
     "stars": 5,
     "pts": 230
+   }
+  },
+  {
+   "gid": "u53yubkjmxlthsy7",
+   "d": "2026-12-13T12:29:21.206Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 38,
+    "r": "*",
+    "o": "none",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "C46|Three Knights Opening: Steinitz Defense",
+    "rt": {
+     "book": 3,
+     "inacc": 2,
+     "best": 6,
+     "good": 3,
+     "excellent": 4,
+     "mistake": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
