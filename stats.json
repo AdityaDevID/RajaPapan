@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:20:43.878Z",
- "games": 229,
- "api": 97,
- "finished": 175,
+ "updated": "2026-12-13T17:23:26.607Z",
+ "games": 230,
+ "api": 98,
+ "finished": 176,
  "abandoned": 54,
- "plies": 20522,
- "nodes": 1628,
+ "plies": 20667,
+ "nodes": 1632,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 99,
   "1/2-1/2": 32,
-  "1-0": 44
+  "1-0": 45
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 105,
   "Nf3": 9,
-  "d4": 71,
+  "d4": 72,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1401,34 +1401,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E01|Catalan Opening: Open Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "cr9g5vrrmxkculwr",
-   "d": "2026-12-12T11:56:17.297Z",
-   "c": {
-    "f": 1,
-    "p": 34,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {
-     "book": 4,
-     "excellent": 2,
-     "good": 1,
-     "blunder": 1,
-     "best": 8,
-     "inacc": 1
-    },
-    "acc": 90,
-    "stars": 3,
-    "pts": 196
-   }
-  },
   {
    "gid": "xrpezp74mxkczzgo",
    "d": "2026-12-12T11:57:33.428Z",
@@ -4572,6 +4556,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aro40y8osae",
+   "d": "2026-12-13T17:23:18.814Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 145,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E01|Catalan Opening: Open Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
