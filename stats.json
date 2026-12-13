@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:33:34.449Z",
- "games": 291,
- "api": 159,
- "finished": 237,
+ "updated": "2026-12-13T20:36:27.436Z",
+ "games": 292,
+ "api": 160,
+ "finished": 238,
  "abandoned": 54,
- "plies": 28897,
- "nodes": 1939,
+ "plies": 29057,
+ "nodes": 1949,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 127,
+  "0-1": 128,
   "1/2-1/2": 37,
   "1-0": 73
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 129,
   "Nf3": 21,
-  "d4": 83,
+  "d4": 84,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1500,28 +1500,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A41|Queen's Pawn Game": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a16kg51vwv2g",
-   "d": "2026-12-13T10:23:43.340Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 225,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ah639w9t7h",
    "d": "2026-12-13T10:24:51.618Z",
@@ -4424,6 +4414,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apq3487sysd",
+   "d": "2026-12-13T20:36:17.292Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 160,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A41|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
