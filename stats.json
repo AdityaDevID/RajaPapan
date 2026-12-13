@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:18:27.023Z",
- "games": 162,
- "api": 36,
- "finished": 112,
+ "updated": "2026-12-13T14:22:32.583Z",
+ "games": 163,
+ "api": 37,
+ "finished": 113,
  "abandoned": 50,
- "plies": 11375,
- "nodes": 1204,
+ "plies": 11603,
+ "nodes": 1211,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
   "*": 50,
-  "0-1": 71,
+  "0-1": 72,
   "1/2-1/2": 29,
   "1-0": 12
  },
@@ -77,7 +77,7 @@
   "g3": 2,
   "d3": 4,
   "f4": 8,
-  "c4": 4,
+  "c4": 5,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1086,35 +1086,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A35|English Opening: Symmetrical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ohpvhxtjmxk476go",
-   "d": "2026-12-12T07:53:45.125Z",
-   "c": {
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C40|King's Pawn Game: McConnell Defense",
-    "rt": {
-     "book": 2,
-     "best": 24,
-     "inacc": 4,
-     "excellent": 2,
-     "mistake": 2,
-     "great": 2,
-     "good": 1
-    },
-    "acc": 91,
-    "stars": 5,
-    "pts": 370
-   }
-  },
   {
    "gid": "1cmg6xlqmxk4jl49",
    "d": "2026-12-12T08:00:23.765Z",
@@ -4570,6 +4553,25 @@
     "col": "",
     "fm": "f3",
     "op": "A00|Barnes Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23nvtortl82",
+   "d": "2026-12-13T14:22:24.200Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 228,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A35|English Opening: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
