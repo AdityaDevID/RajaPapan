@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:09:56.185Z",
- "games": 241,
- "api": 109,
- "finished": 187,
+ "updated": "2026-12-13T18:11:58.900Z",
+ "games": 242,
+ "api": 110,
+ "finished": 188,
  "abandoned": 54,
- "plies": 22270,
- "nodes": 1691,
+ "plies": 22378,
+ "nodes": 1699,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 105,
+  "0-1": 106,
   "1/2-1/2": 32,
   "1-0": 50
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 112,
-  "Nf3": 11,
+  "Nf3": 12,
   "d4": 73,
   "Nc3": 3,
   "g3": 3,
@@ -1428,35 +1428,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D02|Queen's Pawn Game: Symmetrical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "x2gyh46qmxl3zia8",
-   "d": "2026-12-13T00:34:36.385Z",
-   "c": {
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B15|Caro-Kann Defense: Gurgenidze System",
-    "rt": {
-     "book": 3,
-     "good": 5,
-     "excellent": 4,
-     "best": 12,
-     "inacc": 6,
-     "great": 1,
-     "mistake": 1
-    },
-    "acc": 86,
-    "stars": 4,
-    "pts": 267
-   }
-  },
   {
    "gid": "0qarfczkmxlg7xe8",
    "d": "2026-12-13T06:16:15.883Z",
@@ -4527,6 +4510,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4qgpf0tmwr",
+   "d": "2026-12-13T18:11:50.330Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
