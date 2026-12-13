@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:03:29.184Z",
- "games": 221,
- "api": 89,
- "finished": 167,
+ "updated": "2026-12-13T17:05:23.920Z",
+ "games": 222,
+ "api": 90,
+ "finished": 168,
  "abandoned": 54,
- "plies": 19494,
- "nodes": 1585,
+ "plies": 19607,
+ "nodes": 1591,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 95,
   "1/2-1/2": 32,
-  "1-0": 40
+  "1-0": 41
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 101,
   "Nf3": 9,
-  "d4": 68,
+  "d4": 69,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1365,33 +1365,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E20|Nimzo-Indian Defense: Kmoch Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "r30db48wmxkc8h8d",
-   "d": "2026-12-12T11:36:48.366Z",
-   "c": {
-    "f": 0,
-    "p": 30,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "d4",
-    "op": "D00|Amazon Attack",
-    "rt": {
-     "book": 2,
-     "inacc": 2,
-     "blunder": 1,
-     "best": 9,
-     "excellent": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "sx226moomxkcbhqv",
    "d": "2026-12-12T11:39:52.560Z",
@@ -4582,6 +4567,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20kwjazjvc1",
+   "d": "2026-12-13T17:05:15.907Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E20|Nimzo-Indian Defense: Kmoch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
