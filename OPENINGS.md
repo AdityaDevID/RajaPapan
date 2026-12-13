@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 22.25 WIB · 127 pembukaan berbeda dari 189 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 22.31 WIB · 127 pembukaan berbeda dari 190 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -23,38 +23,38 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 14 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
 | 15 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
 | 16 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
-| 17 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
-| 18 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 19 | A46 | Indian Defense: Knights Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 20 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 21 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 22 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 23 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 24 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 25 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 26 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 27 | B01 | Scandinavian Defense: Panov Transfer | **2** | 1 / 0 | 0 | 0 | 0 |
-| 28 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 29 | C45 | Scotch Game: Romanishin Variation | **2** | 1 / 0 | 0 | 0 | 1 |
-| 30 | C46 | Three Knights Opening: Steinitz Defense | **2** | 1 / 0 | 0 | 0 | 0 |
-| 31 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 32 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
-| 33 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 34 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 35 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 36 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |
-| 37 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 38 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
-| 39 | E04 | Catalan Opening: Open Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 40 | A00 | Clemenz Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 41 | A46 | Döry Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B00 | Duras Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 43 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 44 | A11 | English Opening: Caro-Kann Defensive System | **1** | 0 / 0 | 0 | 0 | 0 |
-| 45 | A28 | English Opening: Four Knights System, Nimzowitsch Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 46 | A28 | English Opening: King's English Variation, Four Knights Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 47 | A29 | English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | **1** | 0 / 0 | 0 | 0 | 0 |
-| 48 | A35 | English Opening: Symmetrical Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 17 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 18 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
+| 19 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 20 | A46 | Indian Defense: Knights Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 21 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 22 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 23 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 24 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 25 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 26 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
+| 27 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 28 | B01 | Scandinavian Defense: Panov Transfer | **2** | 1 / 0 | 0 | 0 | 0 |
+| 29 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 30 | C45 | Scotch Game: Romanishin Variation | **2** | 1 / 0 | 0 | 0 | 1 |
+| 31 | C46 | Three Knights Opening: Steinitz Defense | **2** | 1 / 0 | 0 | 0 | 0 |
+| 32 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 33 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
+| 34 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 35 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
+| 36 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 37 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |
+| 38 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 39 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
+| 40 | E04 | Catalan Opening: Open Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 41 | A00 | Clemenz Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 42 | A46 | Döry Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B00 | Duras Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 44 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 45 | A11 | English Opening: Caro-Kann Defensive System | **1** | 0 / 0 | 0 | 0 | 0 |
+| 46 | A28 | English Opening: Four Knights System, Nimzowitsch Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 47 | A28 | English Opening: King's English Variation, Four Knights Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A29 | English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | **1** | 0 / 0 | 0 | 0 | 0 |
 | 49 | A34 | English Opening: Symmetrical Variation, Three Knights Variation | **1** | 0 / 0 | 0 | 0 | 0 |
 | 50 | C47 | Four Knights Game: Halloween Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
 | 51 | C47 | Four Knights Game: Scotch Variation Accepted | **1** | 1 / 0 | 0 | 0 | 1 |
