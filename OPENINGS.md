@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 05.26 WIB · 168 pembukaan berbeda dari 337 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 05.28 WIB · 168 pembukaan berbeda dari 338 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -23,18 +23,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 14 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
 | 15 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 16 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
-| 17 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 18 | B01 | Scandinavian Defense: Kiel Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 19 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 20 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 21 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 22 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
-| 23 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 24 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 25 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 26 | A46 | Indian Defense: Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 27 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 28 | A50 | Mexican Defense: Horsefly Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
+| 17 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 18 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 19 | B01 | Scandinavian Defense: Kiel Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 20 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
+| 21 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 22 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 23 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
+| 24 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 25 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 26 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 27 | A46 | Indian Defense: Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 28 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 29 | D02 | Queen's Pawn Game: Anti-Torre | **3** | 1 / 0 | 0 | 1 | 0 |
 | 30 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
 | 31 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |

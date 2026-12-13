@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-337-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-338-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2141-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-168-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 05.26 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 05.28 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **337** |
-| 🔌 Di antaranya dari API publik | 203 |
-| ✅ Selesai | 283 |
+| 🎮 Total pertandingan | **338** |
+| 🔌 Di antaranya dari API publik | 204 |
+| ✅ Selesai | 284 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.141** |
-| ♟️ Total langkah dimainkan (semua game) | 35.016 |
+| ♟️ Total langkah dimainkan (semua game) | 35.123 |
 | 📖 Pembukaan berbeda yang muncul | 168 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 150× (44,5%)
-- `d4` — 95× (28,2%)
-- `c4` — 37× (11%)
+- `e4` — 150× (44,4%)
+- `d4` — 96× (28,4%)
+- `c4` — 37× (10,9%)
 - `Nf3` — 26× (7,7%)
 - `f4` — 9× (2,7%)
 - `d3` — 4× (1,2%)
@@ -112,15 +112,16 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
 | 15 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 16 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
-| 17 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 18 | B01 | Scandinavian Defense: Kiel Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 19 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 20 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 17 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 18 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 19 | B01 | Scandinavian Defense: Kiel Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 20 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 05.28 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense: Horsefly Gambit | 107 |
 | 14 Des 2026, 05.26 WIB | ⚫ Hitam menang | 🔌 API | Scotch Game: Romanishin Variation | 214 |
 | 14 Des 2026, 05.22 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 217 |
 | 14 Des 2026, 05.18 WIB | ⚫ Hitam menang | 🔌 API | Alekhine Defense: Normal Variation | 184 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 05.08 WIB | ⚪ Putih menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 51 |
 | 14 Des 2026, 05.07 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Romanishin Variation | 77 |
 | 14 Des 2026, 05.05 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Kan Variation, Wing Attack, Spraggett Attack | 206 |
-| 14 Des 2026, 05.01 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | 73 |
 
 ## 🗂️ Cara data disimpan
 
