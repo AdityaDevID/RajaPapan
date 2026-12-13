@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 23.30 WIB · 138 pembukaan berbeda dari 208 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 23.33 WIB · 138 pembukaan berbeda dari 209 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -8,9 +8,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
 | 1 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
-| 2 | B01 | Scandinavian Defense: Marshall Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 3 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 4 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **4** | 3 / 0 | 0 | 0 | 2 |
+| 2 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **5** | 3 / 0 | 0 | 0 | 2 |
+| 3 | B01 | Scandinavian Defense: Marshall Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 4 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
 | 5 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 6 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
 | 7 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
