@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:35:36.719Z",
- "games": 167,
+ "updated": "2026-12-13T14:37:49.443Z",
+ "games": 168,
  "api": 41,
  "finished": 117,
- "abandoned": 50,
- "plies": 12032,
- "nodes": 1240,
+ "abandoned": 51,
+ "plies": 12057,
+ "nodes": 1247,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
-  "*": 50,
+  "*": 51,
   "0-1": 73,
   "1/2-1/2": 29,
   "1-0": 15
@@ -22,11 +22,11 @@
   "user": 2,
   "draw": 4,
   "bot": 71,
-  "none": 49
+  "none": 50
  },
  "colors": {
   "w": 117,
-  "b": 9
+  "b": 10
  },
  "levels": {
   "0": {
@@ -44,11 +44,11 @@
    "none": 2
   },
   "60": {
-   "n": 77,
+   "n": 78,
    "user": 2,
    "draw": 0,
    "bot": 49,
-   "none": 26
+   "none": 27
   },
   "250": {
    "n": 15,
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 324,
-  "best": 1363,
-  "excellent": 249,
-  "good": 269,
-  "inacc": 165,
-  "mistake": 111,
-  "blunder": 59,
-  "great": 59,
+  "book": 327,
+  "best": 1364,
+  "excellent": 250,
+  "good": 272,
+  "inacc": 166,
+  "mistake": 112,
+  "blunder": 60,
+  "great": 60,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 83,
+  "e4": 84,
   "Nf3": 2,
   "d4": 49,
   "Nc3": 3,
@@ -1122,31 +1122,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C36|King's Gambit Accepted: Modern Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
-  {
-   "gid": "c2zyhvohmxk4rhyb",
-   "d": "2026-12-12T08:07:07.432Z",
-   "c": {
-    "f": 0,
-    "p": 14,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C55|Italian Game: Two Knights Defense",
-    "rt": {
-     "book": 5,
-     "mistake": 1,
-     "blunder": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ef0sho9hmxk4tb4d",
    "d": "2026-12-12T08:07:43.528Z",
@@ -4579,6 +4566,34 @@
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "qtq2f6jwmxly5w33",
+   "d": "2026-12-13T14:37:46.227Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 25,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "b",
+    "fm": "e4",
+    "op": "C36|King's Gambit Accepted: Modern Defense",
+    "rt": {
+     "book": 3,
+     "inacc": 1,
+     "good": 3,
+     "best": 1,
+     "excellent": 1,
+     "mistake": 1,
+     "great": 1,
+     "blunder": 1
+    },
     "acc": 0,
     "stars": 0,
     "pts": 0
