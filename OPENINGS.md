@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 02.52 WIB · 157 pembukaan berbeda dari 277 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 03.00 WIB · 157 pembukaan berbeda dari 278 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -14,15 +14,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 5 | D02 | Queen's Pawn Game: London System | **5** | 0 / 0 | 0 | 0 | 0 |
 | 6 | A06 | Zukertort Opening: Tennison Gambit | **5** | 1 / 1 | 0 | 0 | 1 |
 | 7 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 8 | A28 | English Opening: King's English Variation, Four Knights Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 9 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
-| 10 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 11 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 12 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 13 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 14 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 15 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
-| 16 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 8 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 9 | A28 | English Opening: King's English Variation, Four Knights Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 10 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
+| 11 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 12 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 13 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
+| 14 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 15 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 16 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
 | 17 | A20 | English Opening: King's English Variation | **3** | 2 / 0 | 0 | 0 | 1 |
 | 18 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **3** | 0 / 0 | 0 | 0 | 0 |
 | 19 | A46 | Indian Defense: Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
