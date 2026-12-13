@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T09:14:45.103Z",
- "games": 121,
- "api": 0,
- "finished": 75,
+ "updated": "2026-12-13T09:58:18.267Z",
+ "games": 122,
+ "api": 1,
+ "finished": 76,
  "abandoned": 46,
- "plies": 5045,
- "nodes": 1049,
+ "plies": 5210,
+ "nodes": 1057,
  "accSum": 6674,
  "accN": 75,
  "starsSum": 219,
@@ -15,7 +15,7 @@
  "results": {
   "*": 46,
   "0-1": 65,
-  "1/2-1/2": 4,
+  "1/2-1/2": 5,
   "1-0": 6
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 68,
+  "e4": 69,
   "Nf3": 2,
   "d4": 22,
   "Nc3": 3,
@@ -959,6 +959,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "C33|King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
@@ -3917,6 +3926,25 @@
      "best": 12,
      "mistake": 2
     },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6bjlwvybql",
+   "d": "2026-12-13T09:58:13.587Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 165,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C33|King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense",
+    "rt": {},
     "acc": 0,
     "stars": 0,
     "pts": 0
