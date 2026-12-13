@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:10:44.637Z",
- "games": 264,
- "api": 132,
- "finished": 210,
+ "updated": "2026-12-13T19:18:11.372Z",
+ "games": 265,
+ "api": 133,
+ "finished": 211,
  "abandoned": 54,
- "plies": 25325,
- "nodes": 1814,
+ "plies": 25406,
+ "nodes": 1820,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 114,
   "1/2-1/2": 35,
-  "1-0": 61
+  "1-0": 62
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 121,
   "Nf3": 13,
-  "d4": 77,
+  "d4": 78,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1491,33 +1491,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A50|Indian Defense: Normal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "myv61g84mxllawoq",
-   "d": "2026-12-13T08:39:24.300Z",
-   "c": {
-    "f": 1,
-    "p": 32,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "g4",
-    "op": "A00|Grob Opening",
-    "rt": {
-     "book": 1,
-     "excellent": 3,
-     "good": 4,
-     "inacc": 2,
-     "best": 6
-    },
-    "acc": 88,
-    "stars": 0,
-    "pts": 37
-   }
-  },
   {
    "gid": "ujumgocrmxllfmm5",
    "d": "2026-12-13T08:41:55.172Z",
@@ -4460,6 +4445,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahydyfhw0t",
+   "d": "2026-12-13T19:18:02.162Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
