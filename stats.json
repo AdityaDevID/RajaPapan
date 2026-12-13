@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:13:48.297Z",
- "games": 307,
- "api": 175,
- "finished": 253,
+ "updated": "2026-12-13T21:15:22.825Z",
+ "games": 308,
+ "api": 176,
+ "finished": 254,
  "abandoned": 54,
- "plies": 30999,
- "nodes": 2001,
+ "plies": 31104,
+ "nodes": 2010,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 133,
   "1/2-1/2": 39,
-  "1-0": 81
+  "1-0": 82
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 137,
   "Nf3": 22,
-  "d4": 87,
+  "d4": 88,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1502,7 +1502,7 @@
    "none": 0
   },
   "A41|Queen's Pawn Game": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1530,25 +1530,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ezibs4nj5p",
-   "d": "2026-12-13T14:12:26.830Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Hübsch Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7w022ecxl7",
    "d": "2026-12-13T14:13:18.160Z",
@@ -4417,6 +4398,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1zjeftl6odt",
+   "d": "2026-12-13T21:15:11.998Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A41|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
