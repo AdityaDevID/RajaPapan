@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 07.34 WIB · 77 pembukaan berbeda dari 92 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 13.16 WIB · 77 pembukaan berbeda dari 93 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -12,15 +12,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 3 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **3** | 3 / 0 | 0 | 0 | 2 |
 | 4 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 5 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 6 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 7 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 8 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 9 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 10 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 11 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 12 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
-| 13 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 14 | A00 | Barnes Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 6 | A00 | Barnes Opening | **2** | 2 / 0 | 0 | 0 | 1 |
+| 7 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 8 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 9 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 10 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 11 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 12 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 13 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
+| 14 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
 | 15 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 16 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
 | 17 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |

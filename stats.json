@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T00:34:39.615Z",
- "games": 92,
+ "updated": "2026-12-13T06:16:19.202Z",
+ "games": 93,
  "finished": 52,
- "abandoned": 40,
- "plies": 3889,
- "nodes": 762,
+ "abandoned": 41,
+ "plies": 3923,
+ "nodes": 770,
  "accSum": 4670,
  "accN": 52,
  "starsSum": 179,
  "pointsSum": 12793,
  "results": {
-  "*": 40,
+  "*": 41,
   "0-1": 46,
   "1/2-1/2": 3,
   "1-0": 3
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 47,
-  "none": 40
+  "none": 41
  },
  "colors": {
-  "w": 87,
+  "w": 88,
   "b": 5
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 60,
+   "n": 61,
    "user": 2,
    "draw": 0,
    "bot": 36,
-   "none": 22
+   "none": 23
   },
   "250": {
    "n": 9,
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 261,
-  "best": 1015,
-  "excellent": 175,
-  "good": 195,
-  "inacc": 118,
-  "mistake": 67,
+  "book": 263,
+  "best": 1024,
+  "excellent": 176,
+  "good": 197,
+  "inacc": 120,
+  "mistake": 68,
   "blunder": 48,
   "great": 54,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 58,
+  "e4": 59,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -558,13 +558,13 @@
    "none": 0
   },
   "A00|Barnes Opening": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 1,
-   "none": 0
+   "none": 1
   },
   "A20|English Opening: King's English Variation": {
    "n": 1,
@@ -3014,6 +3014,31 @@
     "acc": 86,
     "stars": 4,
     "pts": 267
+   }
+  },
+  {
+   "gid": "0qarfczkmxlg7xe8",
+   "d": "2026-12-13T06:16:15.883Z",
+   "c": {
+    "f": 0,
+    "p": 34,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "A00|Barnes Opening",
+    "rt": {
+     "book": 2,
+     "good": 2,
+     "best": 9,
+     "inacc": 2,
+     "excellent": 1,
+     "mistake": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
