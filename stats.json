@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T23:20:05.925Z",
- "games": 353,
- "api": 219,
- "finished": 299,
+ "updated": "2026-12-13T23:21:03.767Z",
+ "games": 354,
+ "api": 220,
+ "finished": 300,
  "abandoned": 54,
- "plies": 37621,
- "nodes": 2198,
+ "plies": 37677,
+ "nodes": 2204,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 153,
+  "0-1": 154,
   "1/2-1/2": 39,
   "1-0": 107
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 154,
   "Nf3": 29,
-  "d4": 102,
+  "d4": 103,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1205,7 +1205,7 @@
    "none": 1
   },
   "B06|Modern Defense: Lizard Defense, Mittenberger Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1620,25 +1620,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a14vnrrl3pj1",
-   "d": "2026-12-13T16:19:54.789Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 157,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a297wflcwavh",
    "d": "2026-12-13T16:22:20.334Z",
@@ -4477,6 +4458,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ayi1h7od2lt",
+   "d": "2026-12-13T23:20:54.241Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B06|Modern Defense: Lizard Defense, Mittenberger Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
