@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T22:52:27.509Z",
- "games": 345,
- "api": 211,
- "finished": 291,
+ "updated": "2026-12-13T22:55:27.289Z",
+ "games": 346,
+ "api": 212,
+ "finished": 292,
  "abandoned": 54,
- "plies": 36409,
- "nodes": 2170,
+ "plies": 36576,
+ "nodes": 2172,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 149,
   "1/2-1/2": 39,
-  "1-0": 103
+  "1-0": 104
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 151,
+  "e4": 152,
   "Nf3": 29,
   "d4": 98,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1611,25 +1611,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "adeb9qbtm5l",
-   "d": "2026-12-13T15:48:28.472Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 176,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense, Nimzo-English",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "adhx0uvn5zk",
    "d": "2026-12-13T15:50:55.751Z",
@@ -4468,6 +4449,25 @@
     "col": "",
     "fm": "c4",
     "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gow3on79xo",
+   "d": "2026-12-13T22:55:19.262Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 167,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
