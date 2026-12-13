@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:28:07.575Z",
- "games": 249,
- "api": 117,
- "finished": 195,
+ "updated": "2026-12-13T18:30:36.471Z",
+ "games": 250,
+ "api": 118,
+ "finished": 196,
  "abandoned": 54,
- "plies": 23270,
- "nodes": 1738,
+ "plies": 23408,
+ "nodes": 1739,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 108,
+  "0-1": 109,
   "1/2-1/2": 33,
   "1-0": 54
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 18,
+  "c4": 19,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1439,7 +1439,7 @@
    "none": 0
   },
   "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1449,31 +1449,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "vczqhtvlmxlgwk1o",
-   "d": "2026-12-13T06:35:17.378Z",
-   "c": {
-    "f": 1,
-    "p": 40,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "B00|St. George Defense: Zilbermints Gambit",
-    "rt": {
-     "book": 2,
-     "inacc": 2,
-     "best": 11,
-     "excellent": 3,
-     "blunder": 1,
-     "good": 1
-    },
-    "acc": 89,
-    "stars": 4,
-    "pts": 276
-   }
-  },
   {
    "gid": "dsmesz7mmxlgsto0",
    "d": "2026-12-13T06:36:30.834Z",
@@ -4504,6 +4479,25 @@
     "col": "",
     "fm": "f4",
     "op": "A02|Bird Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af19guyiczb",
+   "d": "2026-12-13T18:30:27.489Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 138,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
