@@ -1,0 +1,49 @@
+{
+ "count": 1,
+ "results": {
+  "*": 1
+ },
+ "games": [
+  {
+   "date": "2026-12-13T06:24:57.739Z",
+   "gid": "6sftftrpmxlgkr9d",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "250",
+   "moves": [
+    "b4",
+    "c6",
+    "e3",
+    "e6",
+    "d4",
+    "Nf6",
+    "Qg4",
+    "Bxb4+",
+    "Ke2",
+    "Nxg4"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "best",
+    null,
+    "inacc",
+    null,
+    "blunder",
+    null,
+    "excellent",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 3,
+    "points": 22,
+    "acc": 70,
+    "opening": "Polish Opening: Outflank Variation",
+    "eco": "A00"
+   }
+  }
+ ]
+}
