@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:32:28.116Z",
- "games": 96,
- "finished": 53,
+ "updated": "2026-12-13T06:32:51.449Z",
+ "games": 97,
+ "finished": 54,
  "abandoned": 43,
- "plies": 3968,
- "nodes": 800,
- "accSum": 4760,
- "accN": 53,
- "starsSum": 184,
- "pointsSum": 12948,
+ "plies": 3984,
+ "nodes": 806,
+ "accSum": 4848,
+ "accN": 54,
+ "starsSum": 187,
+ "pointsSum": 13005,
  "results": {
   "*": 43,
-  "0-1": 46,
+  "0-1": 47,
   "1/2-1/2": 3,
   "1-0": 4
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 48,
+  "bot": 49,
   "none": 43
  },
  "colors": {
-  "w": 90,
+  "w": 91,
   "b": 6
  },
  "levels": {
@@ -50,26 +50,26 @@
    "none": 23
   },
   "250": {
-   "n": 10,
+   "n": 11,
    "user": 0,
    "draw": 0,
-   "bot": 4,
+   "bot": 5,
    "none": 6
   }
  },
  "ratings": {
-  "book": 268,
-  "best": 1030,
+  "book": 272,
+  "best": 1033,
   "excellent": 180,
   "good": 199,
   "inacc": 122,
   "mistake": 69,
-  "blunder": 50,
+  "blunder": 51,
   "great": 54,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 60,
+  "e4": 61,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -797,6 +797,15 @@
    "n": 1,
    "w": 0,
    "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "C47|Four Knights Game: Halloween Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 1,
@@ -3139,6 +3148,28 @@
     "acc": 90,
     "stars": 5,
     "pts": 155
+   }
+  },
+  {
+   "gid": "otuqxpp4mxlgu81l",
+   "d": "2026-12-13T06:32:48.545Z",
+   "c": {
+    "f": 1,
+    "p": 16,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "250",
+    "col": "w",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Halloween Gambit",
+    "rt": {
+     "book": 4,
+     "blunder": 1,
+     "best": 3
+    },
+    "acc": 88,
+    "stars": 3,
+    "pts": 57
    }
   }
  ]

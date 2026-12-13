@@ -6,9 +6,9 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-96-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-800-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-80-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-97-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-806-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-81-purple)
 
 </div>
 
@@ -29,12 +29,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **96** |
-| ✅ Selesai | 53 |
+| 🎮 Total pertandingan | **97** |
+| ✅ Selesai | 54 |
 | 🚪 Ditinggalkan di tengah jalan | 43 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **800** |
-| ♟️ Total langkah dimainkan (semua game) | 3.968 |
-| 📖 Pembukaan berbeda yang muncul | 80 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **806** |
+| ♟️ Total langkah dimainkan (semua game) | 3.984 |
+| 📖 Pembukaan berbeda yang muncul | 81 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 90% |
 | ⭐ Rata-rata bintang | 3,5 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -44,18 +44,18 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 3,8% | `█` |
-| 🤝 Seri | 3 | 5,7% | `█` |
-| 🤖 RajaPapanBot menang | 48 | 90,6% | `█████████████` |
+| 🏆 Pemain menang | 2 | 3,7% | `█` |
+| 🤝 Seri | 3 | 5,6% | `█` |
+| 🤖 RajaPapanBot menang | 49 | 90,7% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **90×** dan Hitam **6×**.
+Pemain memegang Putih **91×** dan Hitam **6×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
-| Pemula | 10 | 0 | 0 | 4 |
+| Pemula | 11 | 0 | 0 | 5 |
 | Menengah | 61 | 2 | 0 | 36 |
 | Jago | 3 | 0 | 1 | 1 |
 | Maksimal | 22 | 0 | 2 | 7 |
@@ -66,20 +66,20 @@ Pemain memegang Putih **90×** dan Hitam **6×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,5% |
 | ! Great | 54 | 2,7% |
-| ★ Best | 1.030 | 52% |
-| 📖 Book | 268 | 13,5% |
-| ✓ Excellent | 180 | 9,1% |
+| ★ Best | 1.033 | 51,9% |
+| 📖 Book | 272 | 13,7% |
+| ✓ Excellent | 180 | 9% |
 | ✓ Good | 199 | 10% |
-| ?! Inaccuracy | 122 | 6,2% |
+| ?! Inaccuracy | 122 | 6,1% |
 | ? Mistake | 69 | 3,5% |
-| ?? Blunder | 50 | 2,5% |
+| ?? Blunder | 51 | 2,6% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 60× (62,5%)
-- `d4` — 15× (15,6%)
-- `f4` — 7× (7,3%)
-- `d3` — 4× (4,2%)
+- `e4` — 61× (62,9%)
+- `d4` — 15× (15,5%)
+- `f4` — 7× (7,2%)
+- `d3` — 4× (4,1%)
 - `Nc3` — 3× (3,1%)
 - `c4` — 2× (2,1%)
 - `Nf3` — 1× (1%)
@@ -90,7 +90,7 @@ Pemain memegang Putih **90×** dan Hitam **6×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 80 pembukaan →](OPENINGS.md)**
+**[Lihat semua 81 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -119,6 +119,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 13.32 WIB | 🤖 Bot menang | Pemula | Four Knights Game: Halloween Gambit | 16 |
 | 13 Des 2026, 13.32 WIB | 🤖 Bot menang | Maksimal | Latvian Gambit: Mayet Attack, Strautins Gambit | 23 |
 | 13 Des 2026, 13.25 WIB | 🚪 Ditinggalkan | Maksimal | Saragossa Opening | 12 |
 | 13 Des 2026, 13.24 WIB | 🚪 Ditinggalkan | Pemula | Polish Opening: Outflank Variation | 10 |
@@ -128,7 +129,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 Des 2026, 20.36 WIB | 🚪 Ditinggalkan | Menengah | Scotch Game: Göring Gambit | 44 |
 | 12 Des 2026, 20.25 WIB | 🤖 Bot menang | Menengah | King's Pawn Game: Dresden Opening | 28 |
 | 12 Des 2026, 19.48 WIB | 🤖 Bot menang | Menengah | Sicilian Defense | 58 |
-| 12 Des 2026, 19.41 WIB | 🤖 Bot menang | Menengah | King's Gambit Accepted: King's Knight's Gambit | 64 |
 
 ## 🗂️ Cara data disimpan
 
