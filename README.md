@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-362-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2257-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-363-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2260-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-173-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 06.50 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 06.54 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **362** |
-| 🔌 Di antaranya dari API publik | 228 |
-| ✅ Selesai | 308 |
+| 🎮 Total pertandingan | **363** |
+| 🔌 Di antaranya dari API publik | 229 |
+| ✅ Selesai | 309 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.257** |
-| ♟️ Total langkah dimainkan (semua game) | 38.744 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.260** |
+| ♟️ Total langkah dimainkan (semua game) | 38.937 |
 | 📖 Pembukaan berbeda yang muncul | 173 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 154× (42,5%)
-- `d4` — 107× (29,6%)
-- `c4` — 41× (11,3%)
-- `Nf3` — 31× (8,6%)
+- `e4` — 154× (42,4%)
+- `d4` — 107× (29,5%)
+- `c4` — 42× (11,6%)
+- `Nf3` — 31× (8,5%)
 - `f4` — 9× (2,5%)
 - `d3` — 4× (1,1%)
 - `Nc3` — 3× (0,8%)
@@ -100,8 +100,8 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 2 | B01 | Scandinavian Defense: Marshall Variation | **22** | 0 / 0 | 0 | 0 | 0 |
 | 3 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **10** | 3 / 0 | 0 | 0 | 2 |
 | 4 | D02 | Queen's Pawn Game: London System | **10** | 0 / 0 | 0 | 0 | 0 |
-| 5 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 6 | A20 | English Opening: King's English Variation | **7** | 2 / 0 | 0 | 0 | 1 |
+| 5 | A20 | English Opening: King's English Variation | **8** | 2 / 0 | 0 | 0 | 1 |
+| 6 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 7 | E10 | Indian Defense: Anti-Nimzo-Indian | **7** | 0 / 0 | 0 | 0 | 0 |
 | 8 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 9 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **6** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 06.54 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 193 |
 | 14 Des 2026, 06.50 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 190 |
 | 14 Des 2026, 06.48 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Classical Variation, Zurich Variation | 119 |
 | 14 Des 2026, 06.46 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Wade Defense | 88 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 06.30 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 103 |
 | 14 Des 2026, 06.29 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation, Bellon Gambit | 128 |
 | 14 Des 2026, 06.20 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense: Lizard Defense, Mittenberger Gambit | 56 |
-| 14 Des 2026, 06.19 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 193 |
 
 ## 🗂️ Cara data disimpan
 
