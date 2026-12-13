@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:34:35.824Z",
- "games": 253,
- "api": 121,
- "finished": 199,
+ "updated": "2026-12-13T18:39:57.533Z",
+ "games": 254,
+ "api": 122,
+ "finished": 200,
  "abandoned": 54,
- "plies": 23634,
- "nodes": 1747,
+ "plies": 23910,
+ "nodes": 1758,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 110,
+  "0-1": 111,
   "1/2-1/2": 33,
   "1-0": 56
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 20,
+  "c4": 21,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1446,35 +1446,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A10|English Opening: Great Snake Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "0z95w88umxlh2i35",
-   "d": "2026-12-13T06:41:18.611Z",
-   "c": {
-    "f": 1,
-    "p": 28,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {
-     "book": 1,
-     "good": 3,
-     "best": 4,
-     "great": 1,
-     "mistake": 2,
-     "excellent": 2,
-     "inacc": 1
-    },
-    "acc": 82,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "lnaea9hzmxlh6udz",
    "d": "2026-12-13T06:44:08.460Z",
@@ -4480,6 +4463,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a153nr24js79",
+   "d": "2026-12-13T18:39:47.182Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 276,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A10|English Opening: Great Snake Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
