@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 13.50 WIB · 88 pembukaan berbeda dari 107 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 13.56 WIB · 88 pembukaan berbeda dari 108 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -17,30 +17,30 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 8 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 9 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
 | 10 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 11 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 12 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 13 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 14 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 15 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 16 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
-| 17 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 18 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 19 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 20 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 21 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |
-| 22 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 23 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
-| 24 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 25 | A20 | English Opening: King's English Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 26 | C47 | Four Knights Game: Halloween Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 27 | C47 | Four Knights Game: Scotch Variation Accepted | **1** | 1 / 0 | 0 | 0 | 1 |
-| 28 | C00 | French Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 29 | C00 | French Defense: King's Indian Attack | **1** | 1 / 0 | 0 | 0 | 1 |
-| 30 | C00 | French Defense: Knight Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 31 | C00 | French Defense: Two Knights Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 32 | A00 | Hungarian Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 33 | E00 | Indian Defense: Devin Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 34 | A45 | Indian Defense: Omega Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 11 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 12 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 13 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 14 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
+| 15 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 16 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 17 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
+| 18 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 19 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
+| 20 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 21 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 22 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |
+| 23 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 24 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
+| 25 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 26 | A20 | English Opening: King's English Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 27 | C47 | Four Knights Game: Halloween Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 28 | C47 | Four Knights Game: Scotch Variation Accepted | **1** | 1 / 0 | 0 | 0 | 1 |
+| 29 | C00 | French Defense | **1** | 1 / 0 | 0 | 0 | 0 |
+| 30 | C00 | French Defense: King's Indian Attack | **1** | 1 / 0 | 0 | 0 | 1 |
+| 31 | C00 | French Defense: Knight Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 32 | C00 | French Defense: Two Knights Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 33 | A00 | Hungarian Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 34 | E00 | Indian Defense: Devin Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
 | 35 | C44 | Irish Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
 | 36 | C55 | Italian Game: Two Knights Defense, Modern Bishop's Opening | **1** | 1 / 0 | 1 | 0 | 0 |
 | 37 | A00 | Kádas Opening | **1** | 1 / 0 | 0 | 0 | 1 |
