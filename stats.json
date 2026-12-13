@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:42:26.404Z",
- "games": 320,
+ "updated": "2026-12-13T21:42:42.202Z",
+ "games": 321,
  "api": 187,
  "finished": 266,
- "abandoned": 54,
- "plies": 32547,
- "nodes": 2060,
+ "abandoned": 55,
+ "plies": 32573,
+ "nodes": 2068,
  "accSum": 7107,
  "accN": 80,
  "starsSum": 239,
  "pointsSum": 16339,
  "results": {
-  "*": 54,
+  "*": 55,
   "0-1": 138,
   "1/2-1/2": 39,
   "1-0": 89
@@ -22,10 +22,10 @@
   "user": 2,
   "draw": 4,
   "bot": 74,
-  "none": 53
+  "none": 54
  },
  "colors": {
-  "w": 123,
+  "w": 124,
   "b": 10
  },
  "levels": {
@@ -44,11 +44,11 @@
    "none": 2
   },
   "60": {
-   "n": 83,
+   "n": 84,
    "user": 2,
    "draw": 0,
    "bot": 52,
-   "none": 29
+   "none": 30
   },
   "250": {
    "n": 15,
@@ -59,10 +59,10 @@
   }
  },
  "ratings": {
-  "book": 346,
-  "best": 1426,
-  "excellent": 265,
-  "good": 287,
+  "book": 350,
+  "best": 1431,
+  "excellent": 268,
+  "good": 288,
   "inacc": 174,
   "mistake": 117,
   "blunder": 61,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 141,
-  "Nf3": 22,
+  "Nf3": 23,
   "d4": 92,
   "Nc3": 3,
   "g3": 3,
@@ -1563,35 +1563,18 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "A46|Queen's Pawn Game: Veresov Attack, Classical Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
-  {
-   "gid": "0kyto1udmxly8ljj",
-   "d": "2026-12-13T14:47:23.322Z",
-   "c": {
-    "api": 0,
-    "f": 0,
-    "p": 48,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Old Sicilian",
-    "rt": {
-     "book": 2,
-     "good": 2,
-     "excellent": 5,
-     "best": 10,
-     "great": 3,
-     "mistake": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2b9043jmgvo",
    "d": "2026-12-13T14:48:06.963Z",
@@ -4452,6 +4435,30 @@
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "g6fmqk5tmxmdbb3c",
+   "d": "2026-12-13T21:42:39.101Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 26,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "Nf3",
+    "op": "A46|Queen's Pawn Game: Veresov Attack, Classical Defense",
+    "rt": {
+     "book": 4,
+     "best": 5,
+     "good": 1,
+     "excellent": 3
+    },
     "acc": 0,
     "stars": 0,
     "pts": 0
