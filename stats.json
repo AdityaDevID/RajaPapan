@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:51:03.623Z",
- "games": 197,
- "api": 65,
- "finished": 143,
+ "updated": "2026-12-13T15:56:45.280Z",
+ "games": 198,
+ "api": 66,
+ "finished": 144,
  "abandoned": 54,
- "plies": 15790,
- "nodes": 1447,
+ "plies": 16082,
+ "nodes": 1458,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 84,
+  "0-1": 85,
   "1/2-1/2": 31,
   "1-0": 28
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 93,
-  "Nf3": 4,
+  "Nf3": 5,
   "d4": 60,
   "Nc3": 3,
   "g3": 3,
@@ -1266,31 +1266,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A05|Zukertort Opening": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "t9hhow63mxk9vipm",
-   "d": "2026-12-12T10:31:22.311Z",
-   "c": {
-    "f": 0,
-    "p": 17,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "b",
-    "fm": "d4",
-    "op": "D53|Queen's Gambit Declined",
-    "rt": {
-     "book": 4,
-     "excellent": 2,
-     "best": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ebqheifemxk9zk6v",
    "d": "2026-12-12T10:33:03.326Z",
@@ -4609,6 +4596,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wxukopmy4p",
+   "d": "2026-12-13T15:56:36.832Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 292,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
