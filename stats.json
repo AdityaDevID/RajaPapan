@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:31:31.642Z",
- "games": 165,
- "api": 39,
- "finished": 115,
+ "updated": "2026-12-13T14:33:02.438Z",
+ "games": 166,
+ "api": 40,
+ "finished": 116,
  "abandoned": 50,
- "plies": 11799,
- "nodes": 1224,
+ "plies": 11887,
+ "nodes": 1235,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
   "*": 50,
-  "0-1": 72,
+  "0-1": 73,
   "1/2-1/2": 29,
   "1-0": 14
  },
@@ -77,7 +77,7 @@
   "g3": 2,
   "d3": 4,
   "f4": 8,
-  "c4": 5,
+  "c4": 6,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1104,33 +1104,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A11|English Opening: Caro-Kann Defensive System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "7g5rpxiimxk4p5wt",
-   "d": "2026-12-12T08:05:49.614Z",
-   "c": {
-    "f": 0,
-    "p": 36,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B07|Modern Defense: Geller's System",
-    "rt": {
-     "book": 4,
-     "mistake": 2,
-     "best": 8,
-     "inacc": 1,
-     "good": 3
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "l0v6ovnzmxk4pow0",
    "d": "2026-12-12T08:06:16.870Z",
@@ -4571,6 +4556,25 @@
     "col": "",
     "fm": "d4",
     "op": "D25|Queen's Gambit Accepted: Winawer Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q3lgxmm6ss",
+   "d": "2026-12-13T14:32:54.143Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A11|English Opening: Caro-Kann Defensive System",
     "rt": {},
     "acc": 0,
     "stars": 0,
