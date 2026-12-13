@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:03:03.366Z",
- "games": 261,
- "api": 129,
- "finished": 207,
+ "updated": "2026-12-13T19:05:52.789Z",
+ "games": 262,
+ "api": 130,
+ "finished": 208,
  "abandoned": 54,
- "plies": 24827,
- "nodes": 1799,
+ "plies": 25018,
+ "nodes": 1803,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 113,
   "1/2-1/2": 35,
-  "1-0": 59
+  "1-0": 60
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 120,
   "Nf3": 13,
-  "d4": 76,
+  "d4": 77,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1259,7 +1259,7 @@
    "none": 0
   },
   "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1485,29 +1485,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "yxii1y8qmxlhzduu",
-   "d": "2026-12-13T07:08:29.820Z",
-   "c": {
-    "f": 1,
-    "p": 29,
-    "r": "1-0",
-    "o": "bot",
-    "lv": "0",
-    "col": "b",
-    "fm": "e4",
-    "op": "C42|Petrov's Defense: Damiano Variation, Kholmov Gambit",
-    "rt": {
-     "book": 4,
-     "best": 6,
-     "good": 3,
-     "mistake": 1
-    },
-    "acc": 91,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "8btaomt6mxli5uco",
    "d": "2026-12-13T07:14:35.671Z",
@@ -4466,6 +4443,25 @@
     "col": "",
     "fm": "c4",
     "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25ls0qg49zt",
+   "d": "2026-12-13T19:05:44.382Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
