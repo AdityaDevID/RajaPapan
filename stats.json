@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T10:19:43.936Z",
- "games": 127,
- "api": 6,
- "finished": 80,
+ "updated": "2026-12-13T10:19:48.771Z",
+ "games": 128,
+ "api": 7,
+ "finished": 81,
  "abandoned": 47,
- "plies": 5967,
+ "plies": 6160,
  "nodes": 1073,
  "accSum": 6674,
  "accN": 75,
@@ -15,7 +15,7 @@
  "results": {
   "*": 47,
   "0-1": 65,
-  "1/2-1/2": 9,
+  "1/2-1/2": 10,
   "1-0": 6
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 71,
   "Nf3": 2,
-  "d4": 25,
+  "d4": 26,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -979,7 +979,7 @@
    "none": 0
   },
   "D56|Queen's Gambit Declined: Lasker Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4051,6 +4051,25 @@
     "api": 1,
     "f": 1,
     "p": 194,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D56|Queen's Gambit Declined: Lasker Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17nosled57h",
+   "d": "2026-12-13T10:18:37.061Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 193,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
