@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:51:25.051Z",
- "games": 324,
- "api": 190,
- "finished": 270,
+ "updated": "2026-12-13T21:56:34.048Z",
+ "games": 325,
+ "api": 191,
+ "finished": 271,
  "abandoned": 54,
- "plies": 33089,
- "nodes": 2083,
+ "plies": 33379,
+ "nodes": 2085,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 140,
+  "0-1": 141,
   "1/2-1/2": 39,
   "1-0": 91
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 142,
+  "e4": 143,
   "Nf3": 24,
   "d4": 93,
   "Nc3": 3,
@@ -323,7 +323,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 7,
+   "n": 8,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -1575,25 +1575,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a65hzuf6tyw",
-   "d": "2026-12-13T14:56:05.098Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 170,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "z09lmkyjmxlyry1z",
    "d": "2026-12-13T14:56:19.404Z",
@@ -4459,6 +4440,25 @@
     "col": "",
     "fm": "d4",
     "op": "D30|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26colrxaoqf",
+   "d": "2026-12-13T21:56:23.737Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 290,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
     "rt": {},
     "acc": 0,
     "stars": 0,
