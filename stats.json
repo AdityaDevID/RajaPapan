@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:40:41.370Z",
- "games": 319,
- "api": 186,
- "finished": 265,
+ "updated": "2026-12-13T21:42:26.404Z",
+ "games": 320,
+ "api": 187,
+ "finished": 266,
  "abandoned": 54,
- "plies": 32439,
- "nodes": 2058,
+ "plies": 32547,
+ "nodes": 2060,
  "accSum": 7107,
  "accN": 80,
  "starsSum": 239,
  "pointsSum": 16339,
  "results": {
   "*": 54,
-  "0-1": 137,
+  "0-1": 138,
   "1/2-1/2": 39,
   "1-0": 89
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 141,
   "Nf3": 22,
-  "d4": 91,
+  "d4": 92,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1566,25 +1566,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "afbz9dz17o4",
-   "d": "2026-12-13T14:40:53.148Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 149,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Mexican Defense: Horsefly Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "0kyto1udmxly8ljj",
    "d": "2026-12-13T14:47:23.322Z",
@@ -4455,6 +4436,25 @@
     "acc": 92,
     "stars": 5,
     "pts": 300
+   }
+  },
+  {
+   "gid": "a19sqgfk1uke",
+   "d": "2026-12-13T21:42:17.903Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
