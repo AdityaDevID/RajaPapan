@@ -1,38 +1,38 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:34:16.831Z",
- "games": 100,
- "finished": 56,
+ "updated": "2026-12-13T06:35:20.573Z",
+ "games": 101,
+ "finished": 57,
  "abandoned": 44,
- "plies": 4130,
- "nodes": 835,
- "accSum": 5025,
- "accN": 56,
- "starsSum": 196,
- "pointsSum": 13640,
+ "plies": 4170,
+ "nodes": 846,
+ "accSum": 5114,
+ "accN": 57,
+ "starsSum": 200,
+ "pointsSum": 13916,
  "results": {
   "*": 44,
-  "0-1": 49,
+  "0-1": 50,
   "1/2-1/2": 3,
   "1-0": 4
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 51,
+  "bot": 52,
   "none": 44
  },
  "colors": {
-  "w": 94,
+  "w": 95,
   "b": 6
  },
  "levels": {
   "0": {
-   "n": 22,
+   "n": 23,
    "user": 0,
    "draw": 2,
-   "bot": 7,
+   "bot": 8,
    "none": 13
   },
   "20": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 276,
-  "best": 1079,
-  "excellent": 186,
-  "good": 208,
-  "inacc": 125,
+  "book": 278,
+  "best": 1090,
+  "excellent": 189,
+  "good": 209,
+  "inacc": 127,
   "mistake": 73,
-  "blunder": 52,
+  "blunder": 53,
   "great": 54,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 62,
+  "e4": 63,
   "Nf3": 1,
   "d4": 16,
   "Nc3": 3,
@@ -812,6 +812,15 @@
    "none": 0
   },
   "A00|Hungarian Opening": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "B00|St. George Defense: Zilbermints Gambit": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -3253,6 +3262,31 @@
     "acc": 81,
     "stars": 4,
     "pts": 105
+   }
+  },
+  {
+   "gid": "vczqhtvlmxlgwk1o",
+   "d": "2026-12-13T06:35:17.378Z",
+   "c": {
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "B00|St. George Defense: Zilbermints Gambit",
+    "rt": {
+     "book": 2,
+     "inacc": 2,
+     "best": 11,
+     "excellent": 3,
+     "blunder": 1,
+     "good": 1
+    },
+    "acc": 89,
+    "stars": 4,
+    "pts": 276
    }
   }
  ]
