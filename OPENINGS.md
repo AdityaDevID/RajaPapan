@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 21.33 WIB · 114 pembukaan berbeda dari 166 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 21.35 WIB · 115 pembukaan berbeda dari 167 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -100,26 +100,27 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 91 | A00 | Saragossa Opening | **1** | 1 / 0 | 0 | 0 | 0 |
 | 92 | B01 | Scandinavian Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 | 93 | B01 | Scandinavian Defense: Blackburne-Kloosterboer Gambit | **1** | 0 / 1 | 0 | 0 | 1 |
-| 94 | C44 | Scotch Game | **1** | 1 / 0 | 0 | 0 | 0 |
-| 95 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 96 | C44 | Scotch Game: Göring Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 97 | C44 | Scotch Game: Lolli Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 98 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 99 | C45 | Scotch Game: Schmidt Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 100 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 101 | B20 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 102 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
-| 103 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 104 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **1** | 1 / 0 | 0 | 0 | 1 |
-| 105 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
-| 106 | B30 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense | **1** | 1 / 0 | 0 | 1 | 0 |
-| 107 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 108 | B21 | Sicilian Defense: Smith-Morra Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 109 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 110 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 111 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 112 | A00 | Van Geet Opening: Twyble Attack | **1** | 1 / 0 | 0 | 0 | 1 |
-| 113 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 114 | A06 | Zukertort Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 94 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 95 | C44 | Scotch Game | **1** | 1 / 0 | 0 | 0 | 0 |
+| 96 | C45 | Scotch Game: Fraser Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 97 | C44 | Scotch Game: Göring Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 98 | C44 | Scotch Game: Lolli Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 99 | C45 | Scotch Game: Romanishin Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 100 | C45 | Scotch Game: Schmidt Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 101 | B50 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 102 | B20 | Sicilian Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 103 | B23 | Sicilian Defense: Closed | **1** | 1 / 0 | 0 | 0 | 1 |
+| 104 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 105 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **1** | 1 / 0 | 0 | 0 | 1 |
+| 106 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
+| 107 | B30 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense | **1** | 1 / 0 | 0 | 1 | 0 |
+| 108 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 109 | B21 | Sicilian Defense: Smith-Morra Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 110 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 111 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 112 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 113 | A00 | Van Geet Opening: Twyble Attack | **1** | 1 / 0 | 0 | 0 | 1 |
+| 114 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 115 | A06 | Zukertort Opening | **1** | 1 / 0 | 0 | 0 | 1 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)
