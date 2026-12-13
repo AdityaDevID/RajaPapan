@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:16:29.372Z",
- "games": 160,
- "api": 34,
- "finished": 110,
+ "updated": "2026-12-13T14:17:30.072Z",
+ "games": 161,
+ "api": 35,
+ "finished": 111,
  "abandoned": 50,
- "plies": 11234,
- "nodes": 1181,
+ "plies": 11309,
+ "nodes": 1192,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
@@ -16,7 +16,7 @@
   "*": 50,
   "0-1": 70,
   "1/2-1/2": 29,
-  "1-0": 11
+  "1-0": 12
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 2,
   "d3": 4,
   "f4": 8,
-  "c4": 3,
+  "c4": 4,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1076,37 +1076,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A34|English Opening: Symmetrical Variation, Three Knights Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "isgi74ppmxk3vdn1",
-   "d": "2026-12-12T07:44:05.394Z",
-   "c": {
-    "f": 0,
-    "p": 60,
-    "r": "*",
-    "o": "none",
-    "lv": "250",
-    "col": "w",
-    "fm": "e4",
-    "op": "C42|Petrov's Defense: Karklins-Martinovsky Variation",
-    "rt": {
-     "book": 4,
-     "best": 6,
-     "good": 5,
-     "excellent": 5,
-     "inacc": 3,
-     "mistake": 1,
-     "blunder": 4,
-     "brilliant": 1,
-     "great": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "xgn5m5m8mxk3zk4w",
    "d": "2026-12-12T07:46:46.533Z",
@@ -4576,6 +4557,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17dnmmcpu9i",
+   "d": "2026-12-13T14:17:21.789Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A34|English Opening: Symmetrical Variation, Three Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
