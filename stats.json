@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:56:22.497Z",
- "games": 176,
+ "updated": "2026-12-13T14:56:54.833Z",
+ "games": 177,
  "api": 47,
  "finished": 124,
- "abandoned": 52,
- "plies": 12992,
- "nodes": 1314,
+ "abandoned": 53,
+ "plies": 13066,
+ "nodes": 1320,
  "accSum": 6933,
  "accN": 78,
  "starsSum": 232,
  "pointsSum": 15995,
  "results": {
-  "*": 52,
+  "*": 53,
   "0-1": 77,
   "1/2-1/2": 29,
   "1-0": 18
@@ -22,10 +22,10 @@
   "user": 2,
   "draw": 4,
   "bot": 72,
-  "none": 51
+  "none": 52
  },
  "colors": {
-  "w": 119,
+  "w": 120,
   "b": 10
  },
  "levels": {
@@ -44,11 +44,11 @@
    "none": 2
   },
   "60": {
-   "n": 80,
+   "n": 81,
    "user": 2,
    "draw": 0,
    "bot": 50,
-   "none": 28
+   "none": 29
   },
   "250": {
    "n": 15,
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 332,
-  "best": 1378,
-  "excellent": 256,
-  "good": 277,
+  "book": 337,
+  "best": 1406,
+  "excellent": 257,
+  "good": 279,
   "inacc": 169,
   "mistake": 115,
   "blunder": 60,
-  "great": 63,
+  "great": 64,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 86,
+  "e4": 87,
   "Nf3": 3,
   "d4": 52,
   "Nc3": 3,
@@ -1194,34 +1194,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C40|Latvian Gambit Accepted: Bilguer Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
-  {
-   "gid": "0q9zaneumxk5dims",
-   "d": "2026-12-12T08:24:12.497Z",
-   "c": {
-    "f": 1,
-    "p": 28,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit",
-    "rt": {
-     "book": 3,
-     "best": 4,
-     "inacc": 1,
-     "good": 3,
-     "great": 2,
-     "blunder": 1
-    },
-    "acc": 85,
-    "stars": 4,
-    "pts": 185
-   }
-  },
   {
    "gid": "kaqk5y6umxk5fnns",
    "d": "2026-12-12T08:25:57.348Z",
@@ -4636,6 +4620,31 @@
     "acc": 82,
     "stars": 4,
     "pts": 111
+   }
+  },
+  {
+   "gid": "n7c5pujxmxlyl2kw",
+   "d": "2026-12-13T14:56:51.749Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 74,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C40|Latvian Gambit Accepted: Bilguer Variation",
+    "rt": {
+     "book": 5,
+     "best": 28,
+     "good": 2,
+     "excellent": 1,
+     "great": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
