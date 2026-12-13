@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:31:11.406Z",
- "games": 190,
- "api": 58,
- "finished": 136,
+ "updated": "2026-12-13T15:32:24.082Z",
+ "games": 191,
+ "api": 59,
+ "finished": 137,
  "abandoned": 54,
- "plies": 14686,
- "nodes": 1407,
+ "plies": 14763,
+ "nodes": 1411,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 81,
   "1/2-1/2": 31,
-  "1-0": 24
+  "1-0": 25
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 91,
+  "e4": 92,
   "Nf3": 4,
   "d4": 57,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1233,30 +1233,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ltx1po5lmxk94cdn",
-   "d": "2026-12-12T10:09:59.792Z",
-   "c": {
-    "f": 0,
-    "p": 16,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "C00|French Defense",
-    "rt": {
-     "book": 1,
-     "inacc": 2,
-     "mistake": 2,
-     "best": 1,
-     "excellent": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "0zu8by33mxk97yv6",
    "d": "2026-12-12T10:11:04.799Z",
@@ -4606,6 +4582,25 @@
     "col": "",
     "fm": "c4",
     "op": "A35|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fu6bb0un59",
+   "d": "2026-12-13T15:32:14.898Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
