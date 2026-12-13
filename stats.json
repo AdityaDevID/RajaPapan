@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:31:42.933Z",
- "games": 251,
- "api": 119,
- "finished": 197,
+ "updated": "2026-12-13T18:32:57.273Z",
+ "games": 252,
+ "api": 120,
+ "finished": 198,
  "abandoned": 54,
- "plies": 23467,
+ "plies": 23539,
  "nodes": 1745,
  "accSum": 7015,
  "accN": 79,
@@ -14,7 +14,7 @@
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 109,
+  "0-1": 110,
   "1/2-1/2": 33,
   "1-0": 55
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 19,
+  "c4": 20,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1223,7 +1223,7 @@
    "none": 0
   },
   "A28|English Opening: King's English Variation, Four Knights Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1449,31 +1449,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "x7c574izmxlgw0wp",
-   "d": "2026-12-13T06:37:11.882Z",
-   "c": {
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "250",
-    "col": "w",
-    "fm": "e4",
-    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
-    "rt": {
-     "book": 2,
-     "excellent": 3,
-     "inacc": 4,
-     "best": 20,
-     "blunder": 1,
-     "mistake": 1
-    },
-    "acc": 88,
-    "stars": 3,
-    "pts": 217
-   }
-  },
   {
    "gid": "nqrqrd2amxlgxo9p",
    "d": "2026-12-13T06:37:50.039Z",
@@ -4492,6 +4467,25 @@
     "col": "",
     "fm": "e4",
     "op": "A06|Zukertort Opening: Tennison Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a37ue43pizk",
+   "d": "2026-12-13T18:32:48.889Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
