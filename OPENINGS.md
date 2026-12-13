@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 05.42 WIB · 169 pembukaan berbeda dari 342 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 05.47 WIB · 169 pembukaan berbeda dari 343 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -19,15 +19,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 10 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 11 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 12 | C45 | Scotch Game: Romanishin Variation | **5** | 1 / 0 | 0 | 0 | 1 |
-| 13 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 14 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 15 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 16 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
-| 17 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 18 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 19 | B01 | Scandinavian Defense: Kiel Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 20 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 21 | A05 | Zukertort Opening | **4** | 0 / 0 | 0 | 0 | 0 |
+| 13 | A05 | Zukertort Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 14 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 15 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
+| 16 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 17 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
+| 18 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 19 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 20 | B01 | Scandinavian Defense: Kiel Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 21 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
 | 22 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 23 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
 | 24 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |

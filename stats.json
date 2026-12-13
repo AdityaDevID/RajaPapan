@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T22:42:44.669Z",
- "games": 342,
- "api": 208,
- "finished": 288,
+ "updated": "2026-12-13T22:47:51.894Z",
+ "games": 343,
+ "api": 209,
+ "finished": 289,
  "abandoned": 54,
- "plies": 35889,
- "nodes": 2164,
+ "plies": 36150,
+ "nodes": 2166,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 148,
   "1/2-1/2": 39,
-  "1-0": 101
+  "1-0": 102
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 151,
-  "Nf3": 28,
+  "Nf3": 29,
   "d4": 97,
   "Nc3": 3,
   "g3": 3,
@@ -1268,7 +1268,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1611,25 +1611,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a23ulks1fhlw",
-   "d": "2026-12-13T15:39:49.751Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 225,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2d0iqgdu4gf",
    "d": "2026-12-13T15:43:25.626Z",
@@ -4468,6 +4449,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Zilbermints Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a33qkqitnss",
+   "d": "2026-12-13T22:47:43.029Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 261,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
