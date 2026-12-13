@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:48:50.580Z",
- "games": 214,
- "api": 82,
- "finished": 160,
+ "updated": "2026-12-13T16:53:49.598Z",
+ "games": 215,
+ "api": 83,
+ "finished": 161,
  "abandoned": 54,
- "plies": 18687,
+ "plies": 18943,
  "nodes": 1552,
  "accSum": 7015,
  "accN": 79,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 92,
-  "1/2-1/2": 31,
+  "1/2-1/2": 32,
   "1-0": 37
  },
  "out": {
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 8,
-  "c4": 12,
+  "c4": 13,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1223,7 +1223,7 @@
    "none": 0
   },
   "A28|English Opening: King's English Variation, Four Knights Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1350,29 +1350,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "gsvv8hgcmxkb72wd",
-   "d": "2026-12-12T11:06:36.686Z",
-   "c": {
-    "f": 0,
-    "p": 12,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {
-     "book": 1,
-     "good": 2,
-     "best": 1,
-     "mistake": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "7a8hh1ltmxkb7xur",
    "d": "2026-12-12T11:06:57.985Z",
@@ -4596,6 +4573,25 @@
     "col": "",
     "fm": "d4",
     "op": "D30|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2akosz85b2h",
+   "d": "2026-12-13T16:53:41.212Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 256,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
