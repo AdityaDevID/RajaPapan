@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-109-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-927-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-110-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-937-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-89-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **13 Des 2026, 14.01 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **13 Des 2026, 14.03 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -29,11 +29,11 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **109** |
-| ✅ Selesai | 65 |
+| 🎮 Total pertandingan | **110** |
+| ✅ Selesai | 66 |
 | 🚪 Ditinggalkan di tengah jalan | 44 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **927** |
-| ♟️ Total langkah dimainkan (semua game) | 4.538 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **937** |
+| ♟️ Total langkah dimainkan (semua game) | 4.572 |
 | 📖 Pembukaan berbeda yang muncul | 89 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,2 / 5 |
@@ -44,12 +44,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 3,1% | `▏` |
-| 🤝 Seri | 3 | 4,6% | `█` |
-| 🤖 RajaPapanBot menang | 60 | 92,3% | `█████████████` |
+| 🏆 Pemain menang | 2 | 3% | `▏` |
+| 🤝 Seri | 3 | 4,5% | `█` |
+| 🤖 RajaPapanBot menang | 61 | 92,4% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **103×** dan Hitam **6×**.
+Pemain memegang Putih **104×** dan Hitam **6×**.
 
 ### Per level bot
 
@@ -58,7 +58,7 @@ Pemain memegang Putih **103×** dan Hitam **6×**.
 | Pemula | 13 | 0 | 0 | 7 |
 | Menengah | 69 | 2 | 0 | 43 |
 | Jago | 4 | 0 | 1 | 2 |
-| Maksimal | 23 | 0 | 2 | 8 |
+| Maksimal | 24 | 0 | 2 | 9 |
 
 ## 🧠 Kualitas langkah pemain
 
@@ -66,24 +66,24 @@ Pemain memegang Putih **103×** dan Hitam **6×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,4% |
 | ! Great | 57 | 2,5% |
-| ★ Best | 1.193 | 52,6% |
-| 📖 Book | 290 | 12,8% |
-| ✓ Excellent | 207 | 9,1% |
-| ✓ Good | 229 | 10,1% |
-| ?! Inaccuracy | 140 | 6,2% |
-| ? Mistake | 85 | 3,7% |
+| ★ Best | 1.203 | 52,7% |
+| 📖 Book | 291 | 12,7% |
+| ✓ Excellent | 208 | 9,1% |
+| ✓ Good | 231 | 10,1% |
+| ?! Inaccuracy | 142 | 6,2% |
+| ? Mistake | 86 | 3,8% |
 | ?? Blunder | 56 | 2,5% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 65× (59,6%)
-- `d4` — 19× (17,4%)
+- `e4` — 65× (59,1%)
+- `d4` — 19× (17,3%)
 - `f4` — 7× (6,4%)
-- `d3` — 4× (3,7%)
-- `Nc3` — 3× (2,8%)
+- `d3` — 4× (3,6%)
+- `Nc3` — 3× (2,7%)
+- `c4` — 3× (2,7%)
 - `Nf3` — 2× (1,8%)
 - `g3` — 2× (1,8%)
-- `c4` — 2× (1,8%)
 - `b4` — 2× (1,8%)
 - `Nh3` — 1× (0,9%)
 
@@ -103,22 +103,23 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 7 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 8 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 9 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 10 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 11 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 12 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 13 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 14 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 15 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 16 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 17 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
-| 18 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 19 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 20 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 10 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
+| 11 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 12 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 13 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 14 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 15 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
+| 16 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 17 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 18 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
+| 19 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 20 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 14.03 WIB | 🤖 Bot menang | Maksimal | English Opening: King's English Variation | 34 |
 | 13 Des 2026, 14.01 WIB | 🚪 Ditinggalkan | Menengah | Duras Gambit | 38 |
 | 13 Des 2026, 13.56 WIB | 🤖 Bot menang | Pemula | Indian Defense: Omega Gambit | 46 |
 | 13 Des 2026, 13.50 WIB | 🤖 Bot menang | Jago | Blackmar-Diemer Gambit: Blackmar Gambit | 42 |
@@ -128,7 +129,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 13.37 WIB | 🤖 Bot menang | Menengah | Zukertort Opening | 40 |
 | 13 Des 2026, 13.37 WIB | 🤖 Bot menang | Pemula | Sicilian Defense: Hyperaccelerated Dragon | 62 |
 | 13 Des 2026, 13.36 WIB | 🤖 Bot menang | Menengah | Indian Defense | 52 |
-| 13 Des 2026, 13.35 WIB | 🤖 Bot menang | Maksimal | St. George Defense: Zilbermints Gambit | 40 |
 
 ## 🗂️ Cara data disimpan
 

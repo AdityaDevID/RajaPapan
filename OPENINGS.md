@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 14.01 WIB · 89 pembukaan berbeda dari 109 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 14.03 WIB · 89 pembukaan berbeda dari 110 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -16,24 +16,24 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 7 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 8 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 9 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 10 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 11 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 12 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 13 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 14 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 15 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 16 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 17 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
-| 18 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 19 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 20 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 21 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 22 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |
-| 23 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 24 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
-| 25 | B00 | Duras Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 26 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
-| 27 | A20 | English Opening: King's English Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 10 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
+| 11 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 12 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 13 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 14 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 15 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
+| 16 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 17 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 18 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
+| 19 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 20 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
+| 21 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 22 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 23 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |
+| 24 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 25 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
+| 26 | B00 | Duras Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 27 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
 | 28 | C47 | Four Knights Game: Halloween Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
 | 29 | C47 | Four Knights Game: Scotch Variation Accepted | **1** | 1 / 0 | 0 | 0 | 1 |
 | 30 | C00 | French Defense | **1** | 1 / 0 | 0 | 0 | 0 |
