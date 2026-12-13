@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:16:46.783Z",
- "games": 309,
- "api": 177,
- "finished": 255,
+ "updated": "2026-12-13T21:17:31.575Z",
+ "games": 310,
+ "api": 178,
+ "finished": 256,
  "abandoned": 54,
- "plies": 31217,
- "nodes": 2012,
+ "plies": 31268,
+ "nodes": 2019,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 133,
   "1/2-1/2": 39,
-  "1-0": 83
+  "1-0": 84
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 137,
+  "e4": 138,
   "Nf3": 22,
   "d4": 89,
   "Nc3": 3,
@@ -1349,7 +1349,7 @@
    "none": 0
   },
   "B02|Alekhine Defense: Normal Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1530,25 +1530,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aukqkw8ffpj",
-   "d": "2026-12-13T14:16:18.288Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 193,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a17dnmmcpu9i",
    "d": "2026-12-13T14:17:21.789Z",
@@ -4417,6 +4398,25 @@
     "col": "",
     "fm": "d4",
     "op": "E01|Catalan Opening: Open Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28qixg6nz1l",
+   "d": "2026-12-13T21:17:19.584Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

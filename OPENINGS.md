@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 04.16 WIB · 160 pembukaan berbeda dari 309 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 04.17 WIB · 160 pembukaan berbeda dari 310 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -37,31 +37,31 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 28 | B01 | Scandinavian Defense: Kiel Variation | **3** | 0 / 0 | 0 | 0 | 0 |
 | 29 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
 | 30 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 31 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 32 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 33 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 34 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 35 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 36 | C00 | French Defense: Queen's Knight | **2** | 0 / 0 | 0 | 0 | 0 |
-| 37 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
-| 38 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 39 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 40 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 41 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 42 | A05 | King's Indian Attack | **2** | 0 / 0 | 0 | 0 | 0 |
-| 43 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 44 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 45 | D07 | Queen's Gambit Declined: Chigorin Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 46 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 47 | A41 | Queen's Pawn Game | **2** | 0 / 0 | 0 | 0 | 0 |
-| 48 | A48 | Queen's Pawn Game: Barry Attack | **2** | 0 / 0 | 0 | 0 | 0 |
-| 49 | B01 | Scandinavian Defense | **2** | 1 / 0 | 0 | 0 | 0 |
-| 50 | B01 | Scandinavian Defense: Panov Transfer | **2** | 1 / 0 | 0 | 0 | 0 |
-| 51 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 52 | B50 | Sicilian Defense: Modern Variations | **2** | 1 / 0 | 0 | 0 | 1 |
-| 53 | C46 | Three Knights Opening: Steinitz Defense | **2** | 1 / 0 | 0 | 0 | 0 |
-| 54 | A05 | Zukertort Opening | **2** | 0 / 0 | 0 | 0 | 0 |
-| 55 | B02 | Alekhine Defense: Normal Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 31 | B02 | Alekhine Defense: Normal Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 32 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 33 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 34 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 35 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 36 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 37 | C00 | French Defense: Queen's Knight | **2** | 0 / 0 | 0 | 0 | 0 |
+| 38 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
+| 39 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 40 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 41 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 42 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 43 | A05 | King's Indian Attack | **2** | 0 / 0 | 0 | 0 | 0 |
+| 44 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 45 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 46 | D07 | Queen's Gambit Declined: Chigorin Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 47 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
+| 48 | A41 | Queen's Pawn Game | **2** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A48 | Queen's Pawn Game: Barry Attack | **2** | 0 / 0 | 0 | 0 | 0 |
+| 50 | B01 | Scandinavian Defense | **2** | 1 / 0 | 0 | 0 | 0 |
+| 51 | B01 | Scandinavian Defense: Panov Transfer | **2** | 1 / 0 | 0 | 0 | 0 |
+| 52 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 53 | B50 | Sicilian Defense: Modern Variations | **2** | 1 / 0 | 0 | 0 | 1 |
+| 54 | C46 | Three Knights Opening: Steinitz Defense | **2** | 1 / 0 | 0 | 0 | 0 |
+| 55 | A05 | Zukertort Opening | **2** | 0 / 0 | 0 | 0 | 0 |
 | 56 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
 | 57 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
 | 58 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
