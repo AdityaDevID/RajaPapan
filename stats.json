@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T07:14:38.793Z",
- "games": 113,
- "finished": 68,
+ "updated": "2026-12-13T08:36:30.966Z",
+ "games": 114,
+ "finished": 69,
  "abandoned": 45,
- "plies": 4708,
- "nodes": 965,
- "accSum": 6065,
- "accN": 68,
- "starsSum": 211,
- "pointsSum": 14694,
+ "plies": 4748,
+ "nodes": 975,
+ "accSum": 6158,
+ "accN": 69,
+ "starsSum": 212,
+ "pointsSum": 14793,
  "results": {
   "*": 45,
-  "0-1": 59,
+  "0-1": 60,
   "1/2-1/2": 4,
   "1-0": 5
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 62,
+  "bot": 63,
   "none": 45
  },
  "colors": {
-  "w": 105,
+  "w": 106,
   "b": 8
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 2
   },
   "60": {
-   "n": 69,
+   "n": 70,
    "user": 2,
    "draw": 0,
-   "bot": 43,
+   "bot": 44,
    "none": 24
   },
   "250": {
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 298,
-  "best": 1239,
-  "excellent": 212,
-  "good": 239,
+  "book": 299,
+  "best": 1251,
+  "excellent": 215,
+  "good": 242,
   "inacc": 146,
-  "mistake": 93,
+  "mistake": 94,
   "blunder": 57,
   "great": 57,
   "brilliant": 10
@@ -75,7 +75,7 @@
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
-  "f4": 7,
+  "f4": 8,
   "c4": 3,
   "Nh3": 1,
   "b4": 2,
@@ -507,12 +507,12 @@
    "none": 0
   },
   "A03|Bird Opening: Dutch Variation": {
-   "n": 3,
-   "w": 3,
+   "n": 4,
+   "w": 4,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 2,
+   "bot": 3,
    "none": 1
   },
   "A02|Bird Opening": {
@@ -3669,6 +3669,30 @@
     "acc": 80,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "0gr2hd06mxll5zfb",
+   "d": "2026-12-13T08:36:27.604Z",
+   "c": {
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "f4",
+    "op": "A03|Bird Opening: Dutch Variation",
+    "rt": {
+     "book": 1,
+     "best": 12,
+     "good": 3,
+     "mistake": 1,
+     "excellent": 3
+    },
+    "acc": 93,
+    "stars": 1,
+    "pts": 99
    }
   }
  ]
