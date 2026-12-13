@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:56:54.833Z",
- "games": 177,
- "api": 47,
- "finished": 124,
+ "updated": "2026-12-13T14:58:58.839Z",
+ "games": 178,
+ "api": 48,
+ "finished": 125,
  "abandoned": 53,
- "plies": 13066,
+ "plies": 13227,
  "nodes": 1320,
  "accSum": 6933,
  "accN": 78,
@@ -16,7 +16,7 @@
   "*": 53,
   "0-1": 77,
   "1/2-1/2": 29,
-  "1-0": 18
+  "1-0": 19
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 87,
   "Nf3": 3,
-  "d4": 52,
+  "d4": 53,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1142,7 +1142,7 @@
    "none": 0
   },
   "A50|Mexican Defense: Horsefly Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1206,33 +1206,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "kaqk5y6umxk5fnns",
-   "d": "2026-12-12T08:25:57.348Z",
-   "c": {
-    "f": 1,
-    "p": 30,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "g3",
-    "op": "A00|Lasker Simul Special",
-    "rt": {
-     "book": 1,
-     "good": 4,
-     "inacc": 2,
-     "excellent": 2,
-     "best": 3,
-     "great": 1,
-     "mistake": 1,
-     "blunder": 1
-    },
-    "acc": 77,
-    "stars": 3,
-    "pts": 102
-   }
-  },
   {
    "gid": "ub6nyfqgmxk5csl4",
    "d": "2026-12-12T08:26:54.540Z",
@@ -4642,6 +4615,25 @@
      "excellent": 1,
      "great": 1
     },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2e3gyamga9g",
+   "d": "2026-12-13T14:58:50.638Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 161,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Mexican Defense: Horsefly Gambit",
+    "rt": {},
     "acc": 0,
     "stars": 0,
     "pts": 0
