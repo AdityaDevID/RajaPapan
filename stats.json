@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:49:57.822Z",
- "games": 323,
- "api": 189,
- "finished": 269,
+ "updated": "2026-12-13T21:51:25.051Z",
+ "games": 324,
+ "api": 190,
+ "finished": 270,
  "abandoned": 54,
- "plies": 33004,
- "nodes": 2079,
+ "plies": 33089,
+ "nodes": 2083,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 140,
   "1/2-1/2": 39,
-  "1-0": 90
+  "1-0": 91
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 142,
   "Nf3": 24,
-  "d4": 92,
+  "d4": 93,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1340,7 +1340,7 @@
    "none": 0
   },
   "D30|Queen's Gambit Declined": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1575,25 +1575,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "agtfl0a9704",
-   "d": "2026-12-13T14:53:09.429Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a65hzuf6tyw",
    "d": "2026-12-13T14:56:05.098Z",
@@ -4459,6 +4440,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10ix0bglsxn",
+   "d": "2026-12-13T21:51:15.388Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D30|Queen's Gambit Declined",
     "rt": {},
     "acc": 0,
     "stars": 0,
