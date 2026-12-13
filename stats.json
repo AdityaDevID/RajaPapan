@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:08:16.443Z",
- "games": 155,
- "api": 29,
- "finished": 105,
+ "updated": "2026-12-13T14:10:13.413Z",
+ "games": 156,
+ "api": 30,
+ "finished": 106,
  "abandoned": 50,
- "plies": 10689,
- "nodes": 1144,
+ "plies": 10813,
+ "nodes": 1150,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
   "*": 50,
-  "0-1": 68,
+  "0-1": 69,
   "1/2-1/2": 29,
   "1-0": 8
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 77,
+  "e4": 78,
   "Nf3": 2,
   "d4": 47,
   "Nc3": 3,
@@ -988,7 +988,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Panov Transfer": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1052,30 +1052,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "17i4kq8amxk3egrb",
-   "d": "2026-12-12T07:31:47.061Z",
-   "c": {
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed",
-    "rt": {
-     "book": 2,
-     "good": 6,
-     "best": 22,
-     "blunder": 1,
-     "mistake": 1
-    },
-    "acc": 91,
-    "stars": 0,
-    "pts": 190
-   }
-  },
   {
    "gid": "xa0rmyhemxk3i0hx",
    "d": "2026-12-12T07:34:27.560Z",
@@ -4575,6 +4551,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arv4c9ecaeh",
+   "d": "2026-12-13T14:10:02.534Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Panov Transfer",
     "rt": {},
     "acc": 0,
     "stars": 0,
