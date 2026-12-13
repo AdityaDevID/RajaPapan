@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:46:14.007Z",
- "games": 321,
- "api": 187,
- "finished": 267,
+ "updated": "2026-12-13T21:46:44.459Z",
+ "games": 322,
+ "api": 188,
+ "finished": 268,
  "abandoned": 54,
- "plies": 32603,
- "nodes": 2068,
+ "plies": 32834,
+ "nodes": 2072,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 139,
   "1/2-1/2": 39,
-  "1-0": 89
+  "1-0": 90
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 141,
+  "e4": 142,
   "Nf3": 23,
   "d4": 92,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1575,25 +1575,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2b9043jmgvo",
-   "d": "2026-12-13T14:48:06.963Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a21jockjuczj",
    "d": "2026-12-13T14:50:34.062Z",
@@ -4463,6 +4444,25 @@
     "acc": 92,
     "stars": 5,
     "pts": 277
+   }
+  },
+  {
+   "gid": "ajdq391rhwe",
+   "d": "2026-12-13T21:46:36.151Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 231,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
