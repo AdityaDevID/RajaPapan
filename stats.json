@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:07:01.443Z",
- "games": 223,
- "api": 91,
- "finished": 169,
+ "updated": "2026-12-13T17:09:42.157Z",
+ "games": 224,
+ "api": 92,
+ "finished": 170,
  "abandoned": 54,
- "plies": 19701,
- "nodes": 1599,
+ "plies": 19876,
+ "nodes": 1605,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 96,
   "1/2-1/2": 32,
-  "1-0": 41
+  "1-0": 42
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 102,
   "Nf3": 9,
-  "d4": 69,
+  "d4": 70,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1383,30 +1383,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D24|Queen's Gambit Accepted: Showalter Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "t9pldxjvmxkcgcu4",
-   "d": "2026-12-12T11:41:41.865Z",
-   "c": {
-    "f": 0,
-    "p": 8,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "C00|French Defense: Two Knights Variation",
-    "rt": {
-     "book": 3,
-     "blunder": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "wybxnir5mxkcf53q",
    "d": "2026-12-12T11:42:24.983Z",
@@ -4588,6 +4576,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Queen's Knight",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aau490bziz5",
+   "d": "2026-12-13T17:09:32.398Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 175,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D24|Queen's Gambit Accepted: Showalter Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
