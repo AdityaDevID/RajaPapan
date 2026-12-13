@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:58:55.320Z",
- "games": 199,
- "api": 67,
- "finished": 145,
+ "updated": "2026-12-13T16:00:40.901Z",
+ "games": 200,
+ "api": 68,
+ "finished": 146,
  "abandoned": 54,
- "plies": 16207,
- "nodes": 1462,
+ "plies": 16303,
+ "nodes": 1471,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 85,
+  "0-1": 86,
   "1/2-1/2": 31,
   "1-0": 29
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 93,
   "Nf3": 5,
-  "d4": 61,
+  "d4": 62,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1275,33 +1275,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A46|Indian Defense: Wade-Tartakower Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "j7nc81g9mxk9yf9l",
-   "d": "2026-12-12T10:33:19.064Z",
-   "c": {
-    "f": 1,
-    "p": 52,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Schmidt Variation",
-    "rt": {
-     "book": 5,
-     "good": 5,
-     "best": 14,
-     "blunder": 1,
-     "excellent": 1
-    },
-    "acc": 92,
-    "stars": 5,
-    "pts": 252
-   }
-  },
   {
    "gid": "5p7w8flumxka0trx",
    "d": "2026-12-12T10:36:13.399Z",
@@ -4611,6 +4596,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aecc92vszdt",
+   "d": "2026-12-13T16:00:31.340Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Wade-Tartakower Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
