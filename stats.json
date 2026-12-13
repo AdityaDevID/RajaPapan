@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T07:03:35.533Z",
- "games": 110,
+ "updated": "2026-12-13T07:06:12.186Z",
+ "games": 111,
  "finished": 66,
- "abandoned": 44,
- "plies": 4572,
- "nodes": 937,
+ "abandoned": 45,
+ "plies": 4617,
+ "nodes": 948,
  "accSum": 5894,
  "accN": 66,
  "starsSum": 211,
  "pointsSum": 14694,
  "results": {
-  "*": 44,
+  "*": 45,
   "0-1": 59,
   "1/2-1/2": 3,
   "1-0": 4
@@ -21,11 +21,11 @@
   "user": 2,
   "draw": 3,
   "bot": 61,
-  "none": 44
+  "none": 45
  },
  "colors": {
   "w": 104,
-  "b": 6
+  "b": 7
  },
  "levels": {
   "0": {
@@ -36,11 +36,11 @@
    "none": 13
   },
   "20": {
-   "n": 4,
+   "n": 5,
    "user": 0,
    "draw": 1,
    "bot": 2,
-   "none": 1
+   "none": 2
   },
   "60": {
    "n": 69,
@@ -58,20 +58,20 @@
   }
  },
  "ratings": {
-  "book": 291,
-  "best": 1203,
-  "excellent": 208,
-  "good": 231,
-  "inacc": 142,
+  "book": 292,
+  "best": 1218,
+  "excellent": 209,
+  "good": 234,
+  "inacc": 143,
   "mistake": 86,
-  "blunder": 56,
+  "blunder": 57,
   "great": 57,
   "brilliant": 10
  },
  "firstMoves": {
   "e4": 65,
   "Nf3": 2,
-  "d4": 19,
+  "d4": 20,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -879,6 +879,15 @@
    "n": 1,
    "w": 1,
    "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
+  },
+  "A41|Old Indian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
    "user": 0,
    "draw": 0,
    "bot": 0,
@@ -3567,6 +3576,31 @@
      "excellent": 1
     },
     "acc": 88,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "cq7am243mxlhytyo",
+   "d": "2026-12-13T07:06:09.364Z",
+   "c": {
+    "f": 0,
+    "p": 45,
+    "r": "*",
+    "o": "none",
+    "lv": "20",
+    "col": "b",
+    "fm": "d4",
+    "op": "A41|Old Indian Defense",
+    "rt": {
+     "book": 1,
+     "excellent": 1,
+     "blunder": 1,
+     "good": 3,
+     "inacc": 1,
+     "best": 15
+    },
+    "acc": 0,
     "stars": 0,
     "pts": 0
    }
