@@ -1,31 +1,31 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T08:52:04.265Z",
- "games": 118,
+ "updated": "2026-12-13T08:54:12.352Z",
+ "games": 119,
  "api": 0,
- "finished": 73,
+ "finished": 74,
  "abandoned": 45,
- "plies": 4915,
- "nodes": 1020,
- "accSum": 6500,
- "accN": 73,
- "starsSum": 214,
- "pointsSum": 15106,
+ "plies": 4957,
+ "nodes": 1027,
+ "accSum": 6586,
+ "accN": 74,
+ "starsSum": 218,
+ "pointsSum": 15254,
  "results": {
   "*": 45,
-  "0-1": 63,
+  "0-1": 64,
   "1/2-1/2": 4,
   "1-0": 6
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 67,
+  "bot": 68,
   "none": 45
  },
  "colors": {
-  "w": 109,
+  "w": 110,
   "b": 9
  },
  "levels": {
@@ -51,20 +51,20 @@
    "none": 24
   },
   "250": {
-   "n": 14,
+   "n": 15,
    "user": 0,
    "draw": 1,
-   "bot": 7,
+   "bot": 8,
    "none": 6
   }
  },
  "ratings": {
-  "book": 304,
-  "best": 1290,
-  "excellent": 228,
-  "good": 257,
-  "inacc": 154,
-  "mistake": 96,
+  "book": 307,
+  "best": 1300,
+  "excellent": 231,
+  "good": 258,
+  "inacc": 155,
+  "mistake": 99,
   "blunder": 58,
   "great": 57,
   "brilliant": 10
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 67,
   "Nf3": 2,
-  "d4": 21,
+  "d4": 22,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -871,12 +871,12 @@
    "none": 0
   },
   "D00|Blackmar-Diemer Gambit: Blackmar Gambit": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 0
   },
   "B00|Duras Gambit": {
@@ -3832,6 +3832,32 @@
     "acc": 93,
     "stars": 0,
     "pts": 193
+   }
+  },
+  {
+   "gid": "uu48df4imxlluu9f",
+   "d": "2026-12-13T08:54:09.357Z",
+   "c": {
+    "api": 0,
+    "f": 1,
+    "p": 42,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "250",
+    "col": "w",
+    "fm": "d4",
+    "op": "D00|Blackmar-Diemer Gambit: Blackmar Gambit",
+    "rt": {
+     "book": 3,
+     "mistake": 3,
+     "inacc": 1,
+     "excellent": 3,
+     "good": 1,
+     "best": 10
+    },
+    "acc": 86,
+    "stars": 4,
+    "pts": 148
    }
   }
  ]
