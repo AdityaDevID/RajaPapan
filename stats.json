@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:13:28.877Z",
- "games": 159,
- "api": 33,
- "finished": 109,
+ "updated": "2026-12-13T14:16:29.372Z",
+ "games": 160,
+ "api": 34,
+ "finished": 110,
  "abandoned": 50,
- "plies": 11041,
- "nodes": 1173,
+ "plies": 11234,
+ "nodes": 1181,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
@@ -16,7 +16,7 @@
   "*": 50,
   "0-1": 70,
   "1/2-1/2": 29,
-  "1-0": 10
+  "1-0": 11
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 80,
+  "e4": 81,
   "Nf3": 2,
   "d4": 48,
   "Nc3": 3,
@@ -1067,35 +1067,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Marshall Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "2trbpsrsmxk3n60w",
-   "d": "2026-12-12T07:42:20.106Z",
-   "c": {
-    "f": 0,
-    "p": 74,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C70|Ruy Lopez: Morphy Defense, Fianchetto Defense Deferred",
-    "rt": {
-     "book": 4,
-     "excellent": 4,
-     "best": 20,
-     "inacc": 1,
-     "good": 5,
-     "great": 2,
-     "blunder": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "isgi74ppmxk3vdn1",
    "d": "2026-12-12T07:44:05.394Z",
@@ -4574,6 +4557,25 @@
     "col": "",
     "fm": "e4",
     "op": "C46|Three Knights Opening: Steinitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aukqkw8ffpj",
+   "d": "2026-12-13T14:16:18.288Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 193,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
