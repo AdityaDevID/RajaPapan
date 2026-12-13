@@ -1,18 +1,18 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:32:55.648Z",
- "games": 98,
+ "updated": "2026-12-13T06:33:12.780Z",
+ "games": 99,
  "finished": 55,
- "abandoned": 43,
- "plies": 4080,
- "nodes": 814,
+ "abandoned": 44,
+ "plies": 4102,
+ "nodes": 824,
  "accSum": 4944,
  "accN": 55,
  "starsSum": 192,
  "pointsSum": 13535,
  "results": {
-  "*": 43,
+  "*": 44,
   "0-1": 48,
   "1/2-1/2": 3,
   "1-0": 4
@@ -21,10 +21,10 @@
   "user": 2,
   "draw": 3,
   "bot": 50,
-  "none": 43
+  "none": 44
  },
  "colors": {
-  "w": 92,
+  "w": 93,
   "b": 6
  },
  "levels": {
@@ -43,11 +43,11 @@
    "none": 1
   },
   "60": {
-   "n": 62,
+   "n": 63,
    "user": 2,
    "draw": 0,
    "bot": 37,
-   "none": 23
+   "none": 24
   },
   "250": {
    "n": 11,
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 274,
-  "best": 1073,
-  "excellent": 182,
-  "good": 201,
-  "inacc": 122,
-  "mistake": 71,
+  "book": 275,
+  "best": 1074,
+  "excellent": 184,
+  "good": 205,
+  "inacc": 123,
+  "mistake": 73,
   "blunder": 51,
   "great": 54,
   "brilliant": 10
@@ -71,7 +71,7 @@
  "firstMoves": {
   "e4": 62,
   "Nf3": 1,
-  "d4": 15,
+  "d4": 16,
   "Nc3": 3,
   "g3": 1,
   "d3": 4,
@@ -542,13 +542,13 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 0,
-   "none": 1
+   "none": 2
   },
   "E14|Queen's Indian Defense: Spassky System3": {
    "n": 1,
@@ -3194,6 +3194,31 @@
     "acc": 96,
     "stars": 5,
     "pts": 530
+   }
+  },
+  {
+   "gid": "dsmesz7mmxlgsto0",
+   "d": "2026-12-13T06:33:09.885Z",
+   "c": {
+    "f": 0,
+    "p": 22,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
+    "rt": {
+     "book": 1,
+     "excellent": 2,
+     "good": 4,
+     "best": 1,
+     "mistake": 2,
+     "inacc": 1
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
