@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T22:57:55.574Z",
- "games": 347,
- "api": 213,
- "finished": 293,
+ "updated": "2026-12-13T23:00:01.309Z",
+ "games": 348,
+ "api": 214,
+ "finished": 294,
  "abandoned": 54,
- "plies": 36718,
- "nodes": 2177,
+ "plies": 36841,
+ "nodes": 2183,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 150,
   "1/2-1/2": 39,
-  "1-0": 104
+  "1-0": 105
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 152,
   "Nf3": 29,
-  "d4": 98,
+  "d4": 99,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1259,7 +1259,7 @@
    "none": 0
   },
   "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1611,25 +1611,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1wxukopmy4p",
-   "d": "2026-12-13T15:56:36.832Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 292,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a5ewds7e1h3",
    "d": "2026-12-13T15:58:47.364Z",
@@ -4468,6 +4449,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Anglo-Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xlsboksuvg",
+   "d": "2026-12-13T22:59:52.640Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
