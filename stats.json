@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:58:58.839Z",
- "games": 178,
- "api": 48,
- "finished": 125,
+ "updated": "2026-12-13T15:04:21.947Z",
+ "games": 179,
+ "api": 49,
+ "finished": 126,
  "abandoned": 53,
- "plies": 13227,
- "nodes": 1320,
+ "plies": 13499,
+ "nodes": 1331,
  "accSum": 6933,
  "accN": 78,
  "starsSum": 232,
@@ -15,7 +15,7 @@
  "results": {
   "*": 53,
   "0-1": 77,
-  "1/2-1/2": 29,
+  "1/2-1/2": 30,
   "1-0": 19
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 87,
-  "Nf3": 3,
+  "Nf3": 4,
   "d4": 53,
   "Nc3": 3,
   "g3": 2,
@@ -125,7 +125,7 @@
    "none": 0
   },
   "C45|Scotch Game: Romanishin Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1206,31 +1206,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ub6nyfqgmxk5csl4",
-   "d": "2026-12-12T08:26:54.540Z",
-   "c": {
-    "f": 0,
-    "p": 60,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: MacLeod Attack",
-    "rt": {
-     "book": 2,
-     "inacc": 1,
-     "good": 2,
-     "best": 20,
-     "excellent": 3,
-     "mistake": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "64lqha0xmxk5fnvy",
    "d": "2026-12-12T08:27:55.279Z",
@@ -4633,6 +4608,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Mexican Defense: Horsefly Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sm3gxcpgkh",
+   "d": "2026-12-13T15:04:13.457Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 272,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "C45|Scotch Game: Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
