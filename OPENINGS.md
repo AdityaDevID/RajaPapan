@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 04.46 WIB · 165 pembukaan berbeda dari 322 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 04.49 WIB · 165 pembukaan berbeda dari 323 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -15,12 +15,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 6 | A20 | English Opening: King's English Variation | **6** | 2 / 0 | 0 | 0 | 1 |
 | 7 | A28 | English Opening: King's English Variation, Four Knights Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 8 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 9 | A06 | Zukertort Opening: Tennison Gambit | **5** | 1 / 1 | 0 | 0 | 1 |
-| 10 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 11 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 12 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
-| 13 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 14 | D02 | Queen's Pawn Game: Symmetrical Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 9 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 10 | A06 | Zukertort Opening: Tennison Gambit | **5** | 1 / 1 | 0 | 0 | 1 |
+| 11 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
+| 12 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 13 | E10 | Indian Defense: Anti-Nimzo-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
+| 14 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 15 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 16 | C45 | Scotch Game: Romanishin Variation | **4** | 1 / 0 | 0 | 0 | 1 |
 | 17 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **4** | 1 / 0 | 0 | 0 | 0 |
