@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:57:32.668Z",
- "games": 218,
- "api": 86,
- "finished": 164,
+ "updated": "2026-12-13T16:59:13.293Z",
+ "games": 219,
+ "api": 87,
+ "finished": 165,
  "abandoned": 54,
- "plies": 19167,
- "nodes": 1569,
+ "plies": 19259,
+ "nodes": 1574,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 93,
+  "0-1": 94,
   "1/2-1/2": 32,
   "1-0": 39
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 8,
-  "c4": 13,
+  "c4": 14,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1241,7 +1241,7 @@
    "none": 0
   },
   "A17|English Opening: Anglo-Indian Defense, Hedgehog System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1368,30 +1368,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "pbbkpfkgmxkb97ka",
-   "d": "2026-12-12T11:11:37.996Z",
-   "c": {
-    "f": 0,
-    "p": 36,
-    "r": "*",
-    "o": "none",
-    "lv": "250",
-    "col": "w",
-    "fm": "e4",
-    "op": "B06|Modern Defense: Standard Defense",
-    "rt": {
-     "book": 3,
-     "best": 8,
-     "good": 3,
-     "excellent": 3,
-     "inacc": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "m35xb3ezmxkbcfie",
    "d": "2026-12-12T11:16:15.416Z",
@@ -4596,6 +4572,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Kiel Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1lso02fekjb",
+   "d": "2026-12-13T16:59:04.426Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
     "rt": {},
     "acc": 0,
     "stars": 0,
