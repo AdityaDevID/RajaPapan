@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:11:15.661Z",
- "games": 283,
- "api": 151,
- "finished": 229,
+ "updated": "2026-12-13T20:12:53.415Z",
+ "games": 284,
+ "api": 152,
+ "finished": 230,
  "abandoned": 54,
- "plies": 27714,
- "nodes": 1913,
+ "plies": 27806,
+ "nodes": 1916,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 124,
+  "0-1": 125,
   "1/2-1/2": 35,
   "1-0": 70
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 125,
-  "Nf3": 19,
+  "Nf3": 20,
   "d4": 81,
   "Nc3": 3,
   "g3": 3,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,25 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1uuia45won",
-   "d": "2026-12-13T10:21:49.819Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 213,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ac70z9ttnti",
    "d": "2026-12-13T10:21:56.952Z",
@@ -4424,6 +4405,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1iahk90ilbk",
+   "d": "2026-12-13T20:12:42.928Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
