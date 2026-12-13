@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-126-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-127-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1073-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-100-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **13 Des 2026, 17.18 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **13 Des 2026, 17.19 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **126** |
-| 🔌 Di antaranya dari API publik | 5 |
-| ✅ Selesai | 79 |
+| 🎮 Total pertandingan | **127** |
+| 🔌 Di antaranya dari API publik | 6 |
+| ✅ Selesai | 80 |
 | 🚪 Ditinggalkan di tengah jalan | 47 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.073** |
-| ♟️ Total langkah dimainkan (semua game) | 5.773 |
+| ♟️ Total langkah dimainkan (semua game) | 5.967 |
 | 📖 Pembukaan berbeda yang muncul | 100 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 2,9 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **112×** dan Hitam **9×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 71× (56,3%)
-- `d4` — 24× (19%)
+- `e4` — 71× (55,9%)
+- `d4` — 25× (19,7%)
 - `f4` — 8× (6,3%)
-- `d3` — 4× (3,2%)
+- `d3` — 4× (3,1%)
 - `Nc3` — 3× (2,4%)
 - `c4` — 3× (2,4%)
 - `Nf3` — 2× (1,6%)
@@ -100,20 +100,20 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 2 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 3 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **3** | 3 / 0 | 0 | 0 | 2 |
 | 4 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 5 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 6 | A00 | Barnes Opening | **2** | 2 / 0 | 0 | 0 | 1 |
-| 7 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 8 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 9 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 10 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 11 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
-| 12 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 13 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 14 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 15 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 16 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 17 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 18 | D56 | Queen's Gambit Declined: Lasker Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 5 | D56 | Queen's Gambit Declined: Lasker Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 6 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
+| 7 | A00 | Barnes Opening | **2** | 2 / 0 | 0 | 0 | 1 |
+| 8 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 9 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 10 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 11 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 12 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
+| 13 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 14 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 15 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 16 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 17 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 18 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
 | 19 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
 | 20 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 17.18 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 194 |
 | 13 Des 2026, 17.17 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 191 |
 | 13 Des 2026, 17.17 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 188 |
 | 13 Des 2026, 17.10 WIB | 🚪 Belum selesai | 🔌 API | King's Gambit Declined: Norwalde Variation, Schubert Variation | 20 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 15.57 WIB | 🤖 Bot menang | Menengah | Kádas Opening | 46 |
 | 13 Des 2026, 15.54 WIB | 🤖 Bot menang | Pemula | Blackmar-Diemer Gambit: Blackmar Gambit | 42 |
 | 13 Des 2026, 15.51 WIB | 🤖 Bot menang | Menengah | Ware Opening | 68 |
-| 13 Des 2026, 15.46 WIB | 🤖 Bot menang | Menengah | Scandinavian Defense: Blackburne-Kloosterboer Gambit | 49 |
 
 ## 🗂️ Cara data disimpan
 
