@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T23:00:01.309Z",
- "games": 348,
- "api": 214,
- "finished": 294,
+ "updated": "2026-12-13T23:03:58.512Z",
+ "games": 349,
+ "api": 215,
+ "finished": 295,
  "abandoned": 54,
- "plies": 36841,
- "nodes": 2183,
+ "plies": 37047,
+ "nodes": 2184,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 150,
+  "0-1": 151,
   "1/2-1/2": 39,
   "1-0": 105
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 152,
+  "e4": 153,
   "Nf3": 29,
   "d4": 99,
   "Nc3": 3,
@@ -665,7 +665,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1611,25 +1611,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a5ewds7e1h3",
-   "d": "2026-12-13T15:58:47.364Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aecc92vszdt",
    "d": "2026-12-13T16:00:31.340Z",
@@ -4468,6 +4449,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "asobenuzul8",
+   "d": "2026-12-13T23:03:48.219Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 206,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
