@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:29:48.715Z",
- "games": 316,
- "api": 184,
- "finished": 262,
+ "updated": "2026-12-13T21:39:19.309Z",
+ "games": 317,
+ "api": 185,
+ "finished": 263,
  "abandoned": 54,
- "plies": 32106,
- "nodes": 2036,
+ "plies": 32290,
+ "nodes": 2047,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 135,
+  "0-1": 136,
   "1/2-1/2": 39,
   "1-0": 88
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 34,
+  "c4": 35,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1536,28 +1536,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A10|English Opening: Anglo-Dutch Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a15ajt0gwpdh",
-   "d": "2026-12-13T14:35:28.967Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "qtq2f6jwmxly5w33",
    "d": "2026-12-13T14:37:46.227Z",
@@ -4426,6 +4416,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Latvian Gambit Accepted: Bilguer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "atjs78fw7mw",
+   "d": "2026-12-13T21:39:10.117Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A10|English Opening: Anglo-Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
