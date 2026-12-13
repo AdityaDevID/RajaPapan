@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:45:43.835Z",
- "games": 296,
- "api": 164,
- "finished": 242,
+ "updated": "2026-12-13T20:46:37.412Z",
+ "games": 297,
+ "api": 165,
+ "finished": 243,
  "abandoned": 54,
- "plies": 29597,
+ "plies": 29654,
  "nodes": 1967,
  "accSum": 7015,
  "accN": 79,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 129,
   "1/2-1/2": 38,
-  "1-0": 75
+  "1-0": 76
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 131,
+  "e4": 132,
   "Nf3": 21,
   "d4": 86,
   "Nc3": 3,
@@ -1115,7 +1115,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1521,25 +1521,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "avrazvu9rw2",
-   "d": "2026-12-13T10:24:58.699Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 236,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "g4jcaxdnmxlp741b",
    "d": "2026-12-13T10:29:58.977Z",
@@ -4435,6 +4416,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29ebwyoi8ix",
+   "d": "2026-12-13T20:46:29.825Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
