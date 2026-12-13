@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-97-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-806-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-98-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-814-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-81-purple)
 
 </div>
@@ -29,11 +29,11 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **97** |
-| ✅ Selesai | 54 |
+| 🎮 Total pertandingan | **98** |
+| ✅ Selesai | 55 |
 | 🚪 Ditinggalkan di tengah jalan | 43 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **806** |
-| ♟️ Total langkah dimainkan (semua game) | 3.984 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **814** |
+| ♟️ Total langkah dimainkan (semua game) | 4.080 |
 | 📖 Pembukaan berbeda yang muncul | 81 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 90% |
 | ⭐ Rata-rata bintang | 3,5 / 5 |
@@ -44,19 +44,19 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 3,7% | `█` |
-| 🤝 Seri | 3 | 5,6% | `█` |
-| 🤖 RajaPapanBot menang | 49 | 90,7% | `█████████████` |
+| 🏆 Pemain menang | 2 | 3,6% | `█` |
+| 🤝 Seri | 3 | 5,5% | `█` |
+| 🤖 RajaPapanBot menang | 50 | 90,9% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai. Menyerah dihitung sebagai kemenangan bot._
-Pemain memegang Putih **91×** dan Hitam **6×**.
+Pemain memegang Putih **92×** dan Hitam **6×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 11 | 0 | 0 | 5 |
-| Menengah | 61 | 2 | 0 | 36 |
+| Menengah | 62 | 2 | 0 | 37 |
 | Jago | 3 | 0 | 1 | 1 |
 | Maksimal | 22 | 0 | 2 | 7 |
 
@@ -65,23 +65,23 @@ Pemain memegang Putih **91×** dan Hitam **6×**.
 | Penilaian | Jumlah | Porsi |
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,5% |
-| ! Great | 54 | 2,7% |
-| ★ Best | 1.033 | 51,9% |
-| 📖 Book | 272 | 13,7% |
-| ✓ Excellent | 180 | 9% |
-| ✓ Good | 199 | 10% |
-| ?! Inaccuracy | 122 | 6,1% |
-| ? Mistake | 69 | 3,5% |
-| ?? Blunder | 51 | 2,6% |
+| ! Great | 54 | 2,6% |
+| ★ Best | 1.073 | 52,6% |
+| 📖 Book | 274 | 13,4% |
+| ✓ Excellent | 182 | 8,9% |
+| ✓ Good | 201 | 9,9% |
+| ?! Inaccuracy | 122 | 6% |
+| ? Mistake | 71 | 3,5% |
+| ?? Blunder | 51 | 2,5% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 61× (62,9%)
-- `d4` — 15× (15,5%)
-- `f4` — 7× (7,2%)
+- `e4` — 62× (63,3%)
+- `d4` — 15× (15,3%)
+- `f4` — 7× (7,1%)
 - `d3` — 4× (4,1%)
 - `Nc3` — 3× (3,1%)
-- `c4` — 2× (2,1%)
+- `c4` — 2× (2%)
 - `Nf3` — 1× (1%)
 - `g3` — 1× (1%)
 - `Nh3` — 1× (1%)
@@ -103,22 +103,23 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 7 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 8 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 9 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 10 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 11 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 12 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 13 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
-| 14 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 15 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
-| 16 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
-| 17 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |
-| 18 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 19 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
-| 20 | A13 | English Opening: Agincourt Defense | **1** | 1 / 0 | 0 | 0 | 1 |
+| 10 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 11 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 12 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 13 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
+| 14 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
+| 15 | D00 | Amazon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 16 | C27 | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | **1** | 1 / 0 | 0 | 0 | 0 |
+| 17 | D00 | Blackmar-Diemer Gambit | **1** | 1 / 0 | 0 | 0 | 0 |
+| 18 | B15 | Caro-Kann Defense: Gurgenidze System | **1** | 1 / 0 | 0 | 0 | 1 |
+| 19 | B17 | Caro-Kann Defense: Karpov Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 20 | B11 | Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | **1** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 13.32 WIB | 🤖 Bot menang | Menengah | King's Pawn Opening | 96 |
 | 13 Des 2026, 13.32 WIB | 🤖 Bot menang | Pemula | Four Knights Game: Halloween Gambit | 16 |
 | 13 Des 2026, 13.32 WIB | 🤖 Bot menang | Maksimal | Latvian Gambit: Mayet Attack, Strautins Gambit | 23 |
 | 13 Des 2026, 13.25 WIB | 🚪 Ditinggalkan | Maksimal | Saragossa Opening | 12 |
@@ -128,7 +129,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 04.12 WIB | 🤖 Bot menang | Menengah | Sicilian Defense: Closed, Traditional | 50 |
 | 12 Des 2026, 20.36 WIB | 🚪 Ditinggalkan | Menengah | Scotch Game: Göring Gambit | 44 |
 | 12 Des 2026, 20.25 WIB | 🤖 Bot menang | Menengah | King's Pawn Game: Dresden Opening | 28 |
-| 12 Des 2026, 19.48 WIB | 🤖 Bot menang | Menengah | Sicilian Defense | 58 |
 
 ## 🗂️ Cara data disimpan
 

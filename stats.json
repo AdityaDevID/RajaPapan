@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:32:51.449Z",
- "games": 97,
- "finished": 54,
+ "updated": "2026-12-13T06:32:55.648Z",
+ "games": 98,
+ "finished": 55,
  "abandoned": 43,
- "plies": 3984,
- "nodes": 806,
- "accSum": 4848,
- "accN": 54,
- "starsSum": 187,
- "pointsSum": 13005,
+ "plies": 4080,
+ "nodes": 814,
+ "accSum": 4944,
+ "accN": 55,
+ "starsSum": 192,
+ "pointsSum": 13535,
  "results": {
   "*": 43,
-  "0-1": 47,
+  "0-1": 48,
   "1/2-1/2": 3,
   "1-0": 4
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 49,
+  "bot": 50,
   "none": 43
  },
  "colors": {
-  "w": 91,
+  "w": 92,
   "b": 6
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 61,
+   "n": 62,
    "user": 2,
    "draw": 0,
-   "bot": 36,
+   "bot": 37,
    "none": 23
   },
   "250": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 272,
-  "best": 1033,
-  "excellent": 180,
-  "good": 199,
+  "book": 274,
+  "best": 1073,
+  "excellent": 182,
+  "good": 201,
   "inacc": 122,
-  "mistake": 69,
+  "mistake": 71,
   "blunder": 51,
   "great": 54,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 61,
+  "e4": 62,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -650,12 +650,12 @@
    "none": 1
   },
   "C20|King's Pawn Opening": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
@@ -3170,6 +3170,30 @@
     "acc": 88,
     "stars": 3,
     "pts": 57
+   }
+  },
+  {
+   "gid": "02fe1b7omxlgr2vg",
+   "d": "2026-12-13T06:32:50.026Z",
+   "c": {
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C20|King's Pawn Opening",
+    "rt": {
+     "book": 2,
+     "good": 2,
+     "best": 40,
+     "excellent": 2,
+     "mistake": 2
+    },
+    "acc": 96,
+    "stars": 5,
+    "pts": 530
    }
   }
  ]
