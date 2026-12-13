@@ -1,38 +1,38 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:25:53.780Z",
- "games": 95,
- "finished": 52,
+ "updated": "2026-12-13T06:32:28.116Z",
+ "games": 96,
+ "finished": 53,
  "abandoned": 43,
- "plies": 3945,
- "nodes": 792,
- "accSum": 4670,
- "accN": 52,
- "starsSum": 179,
- "pointsSum": 12793,
+ "plies": 3968,
+ "nodes": 800,
+ "accSum": 4760,
+ "accN": 53,
+ "starsSum": 184,
+ "pointsSum": 12948,
  "results": {
   "*": 43,
   "0-1": 46,
   "1/2-1/2": 3,
-  "1-0": 3
+  "1-0": 4
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 47,
+  "bot": 48,
   "none": 43
  },
  "colors": {
   "w": 90,
-  "b": 5
+  "b": 6
  },
  "levels": {
   "0": {
-   "n": 21,
+   "n": 22,
    "user": 0,
    "draw": 2,
-   "bot": 6,
+   "bot": 7,
    "none": 13
   },
   "20": {
@@ -58,18 +58,18 @@
   }
  },
  "ratings": {
-  "book": 265,
-  "best": 1025,
-  "excellent": 178,
+  "book": 268,
+  "best": 1030,
+  "excellent": 180,
   "good": 199,
   "inacc": 122,
   "mistake": 69,
-  "blunder": 49,
+  "blunder": 50,
   "great": 54,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 59,
+  "e4": 60,
   "Nf3": 1,
   "d4": 15,
   "Nc3": 3,
@@ -792,6 +792,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "C40|Latvian Gambit: Mayet Attack, Strautins Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 1,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -3107,6 +3116,29 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "tgrkwceimxlgt4iy",
+   "d": "2026-12-13T06:32:25.084Z",
+   "c": {
+    "f": 1,
+    "p": 23,
+    "r": "1-0",
+    "o": "bot",
+    "lv": "0",
+    "col": "b",
+    "fm": "e4",
+    "op": "C40|Latvian Gambit: Mayet Attack, Strautins Gambit",
+    "rt": {
+     "book": 3,
+     "blunder": 1,
+     "excellent": 2,
+     "best": 5
+    },
+    "acc": 90,
+    "stars": 5,
+    "pts": 155
    }
   }
  ]
