@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:48:13.651Z",
- "games": 172,
- "api": 44,
- "finished": 120,
+ "updated": "2026-12-13T14:50:44.002Z",
+ "games": 173,
+ "api": 45,
+ "finished": 121,
  "abandoned": 52,
- "plies": 12499,
- "nodes": 1280,
+ "plies": 12655,
+ "nodes": 1291,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
   "*": 52,
-  "0-1": 74,
+  "0-1": 75,
   "1/2-1/2": 29,
   "1-0": 17
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 85,
-  "Nf3": 2,
+  "Nf3": 3,
   "d4": 50,
   "Nc3": 3,
   "g3": 2,
@@ -1167,32 +1167,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Queenside Fianchetto Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "1nyio654mxk50uw4",
-   "d": "2026-12-12T08:15:20.039Z",
-   "c": {
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B80|Sicilian Defense: Scheveningen Variation",
-    "rt": {
-     "book": 5,
-     "good": 8,
-     "inacc": 3,
-     "best": 13
-    },
-    "acc": 90,
-    "stars": 5,
-    "pts": 260
-   }
-  },
   {
    "gid": "b3n2c5l4mxk53x0s",
    "d": "2026-12-12T08:15:44.716Z",
@@ -4615,6 +4601,25 @@
     "col": "",
     "fm": "c4",
     "op": "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21jockjuczj",
+   "d": "2026-12-13T14:50:34.062Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Queenside Fianchetto Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
