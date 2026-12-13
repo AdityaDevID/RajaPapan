@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T10:30:02.294Z",
- "games": 148,
- "api": 25,
- "finished": 100,
+ "updated": "2026-12-13T10:30:09.515Z",
+ "games": 149,
+ "api": 26,
+ "finished": 101,
  "abandoned": 48,
- "plies": 10038,
+ "plies": 10277,
  "nodes": 1090,
  "accSum": 6760,
  "accN": 76,
@@ -15,7 +15,7 @@
  "results": {
   "*": 48,
   "0-1": 66,
-  "1/2-1/2": 28,
+  "1/2-1/2": 29,
   "1-0": 6
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 73,
   "Nf3": 2,
-  "d4": 44,
+  "d4": 45,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -979,7 +979,7 @@
    "none": 0
   },
   "D56|Queen's Gambit Declined: Lasker Defense": {
-   "n": 22,
+   "n": 23,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4492,6 +4492,25 @@
     "acc": 86,
     "stars": 4,
     "pts": 257
+   }
+  },
+  {
+   "gid": "a1g17u422u8z",
+   "d": "2026-12-13T10:25:57.149Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 239,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D56|Queen's Gambit Declined: Lasker Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
