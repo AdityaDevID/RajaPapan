@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-237-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1680-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-238-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1683-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-149-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 01.01 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 01.05 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **237** |
-| 🔌 Di antaranya dari API publik | 105 |
-| ✅ Selesai | 183 |
+| 🎮 Total pertandingan | **238** |
+| 🔌 Di antaranya dari API publik | 106 |
+| ✅ Selesai | 184 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.680** |
-| ♟️ Total langkah dimainkan (semua game) | 21.790 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.683** |
+| ♟️ Total langkah dimainkan (semua game) | 22.036 |
 | 📖 Pembukaan berbeda yang muncul | 149 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **122×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 109× (46%)
-- `d4` — 72× (30,4%)
-- `c4` — 17× (7,2%)
+- `e4` — 110× (46,2%)
+- `d4` — 72× (30,3%)
+- `c4` — 17× (7,1%)
 - `Nf3` — 11× (4,6%)
 - `f4` — 8× (3,4%)
 - `d3` — 4× (1,7%)
@@ -111,16 +111,17 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 | B01 | Scandinavian Defense: Kiel Variation | **3** | 0 / 0 | 0 | 0 | 0 |
 | 14 | C45 | Scotch Game: Romanishin Variation | **3** | 1 / 0 | 0 | 0 | 1 |
 | 15 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
-| 16 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 17 | A06 | Zukertort Opening: Tennison Gambit | **3** | 1 / 1 | 0 | 0 | 1 |
-| 18 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 19 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 20 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 16 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **3** | 1 / 0 | 0 | 0 | 0 |
+| 17 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
+| 18 | A06 | Zukertort Opening: Tennison Gambit | **3** | 1 / 1 | 0 | 0 | 1 |
+| 19 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 20 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 01.05 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed, Anti-Sveshnikov Variation | 246 |
 | 14 Des 2026, 01.01 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 215 |
 | 14 Des 2026, 00.56 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense: Main Line | 192 |
 | 14 Des 2026, 00.42 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Icelandic-Palme Gambit | 121 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 00.26 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Anti-Torre | 188 |
 | 14 Des 2026, 00.23 WIB | ⚪ Putih menang | 🔌 API | Catalan Opening: Open Defense | 145 |
 | 14 Des 2026, 00.20 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 132 |
-| 14 Des 2026, 00.18 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 113 |
 
 ## 🗂️ Cara data disimpan
 

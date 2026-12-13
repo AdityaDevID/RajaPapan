@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:01:15.738Z",
- "games": 237,
- "api": 105,
- "finished": 183,
+ "updated": "2026-12-13T18:05:47.909Z",
+ "games": 238,
+ "api": 106,
+ "finished": 184,
  "abandoned": 54,
- "plies": 21790,
- "nodes": 1680,
+ "plies": 22036,
+ "nodes": 1683,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 103,
+  "0-1": 104,
   "1/2-1/2": 32,
   "1-0": 48
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 109,
+  "e4": 110,
   "Nf3": 11,
   "d4": 72,
   "Nc3": 3,
@@ -665,7 +665,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1431,32 +1431,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ewmqv8l9mxkenh2z",
-   "d": "2026-12-12T12:48:39.338Z",
-   "c": {
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense",
-    "rt": {
-     "book": 2,
-     "excellent": 3,
-     "best": 19,
-     "good": 2,
-     "mistake": 1,
-     "inacc": 1,
-     "blunder": 1
-    },
-    "acc": 91,
-    "stars": 1,
-    "pts": 194
-   }
-  },
   {
    "gid": "mnpof18qmxkg3cds",
    "d": "2026-12-12T13:25:20.602Z",
@@ -4550,6 +4524,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Kiel Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1o5oezeofp3",
+   "d": "2026-12-13T18:05:38.932Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 246,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
