@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 02.34 WIB · 157 pembukaan berbeda dari 268 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 02.37 WIB · 157 pembukaan berbeda dari 269 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -27,27 +27,27 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 18 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 19 | A50 | Mexican Defense: Horsefly Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
 | 20 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 21 | D02 | Queen's Pawn Game: Symmetrical Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 22 | B01 | Scandinavian Defense: Kiel Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 23 | C45 | Scotch Game: Romanishin Variation | **3** | 1 / 0 | 0 | 0 | 1 |
-| 24 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
-| 25 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 26 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 27 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 28 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 29 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 30 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 31 | C00 | French Defense: Queen's Knight | **2** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
-| 33 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 34 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 35 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 36 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 37 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 38 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 39 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 40 | D02 | Queen's Pawn Game: Anti-Torre | **2** | 1 / 0 | 0 | 1 | 0 |
-| 41 | D02 | Queen's Pawn Game: London System | **2** | 0 / 0 | 0 | 0 | 0 |
+| 21 | D02 | Queen's Pawn Game: London System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 22 | D02 | Queen's Pawn Game: Symmetrical Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 23 | B01 | Scandinavian Defense: Kiel Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 24 | C45 | Scotch Game: Romanishin Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 25 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
+| 26 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
+| 27 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 28 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 29 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 30 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 31 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 32 | C00 | French Defense: Queen's Knight | **2** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
+| 34 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 35 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 36 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 37 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 38 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 39 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 40 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
+| 41 | D02 | Queen's Pawn Game: Anti-Torre | **2** | 1 / 0 | 0 | 1 | 0 |
 | 42 | B01 | Scandinavian Defense | **2** | 1 / 0 | 0 | 0 | 0 |
 | 43 | B01 | Scandinavian Defense: Panov Transfer | **2** | 1 / 0 | 0 | 0 | 0 |
 | 44 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |

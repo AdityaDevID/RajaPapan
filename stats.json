@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:34:29.411Z",
- "games": 268,
- "api": 136,
- "finished": 214,
+ "updated": "2026-12-13T19:37:01.228Z",
+ "games": 269,
+ "api": 137,
+ "finished": 215,
  "abandoned": 54,
- "plies": 25975,
- "nodes": 1838,
+ "plies": 26121,
+ "nodes": 1843,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 116,
+  "0-1": 117,
   "1/2-1/2": 35,
   "1-0": 63
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 122,
-  "Nf3": 14,
+  "Nf3": 15,
   "d4": 79,
   "Nc3": 3,
   "g3": 3,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,32 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "uu48df4imxlluu9f",
-   "d": "2026-12-13T08:54:09.357Z",
-   "c": {
-    "api": 0,
-    "f": 1,
-    "p": 42,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "250",
-    "col": "w",
-    "fm": "d4",
-    "op": "D00|Blackmar-Diemer Gambit: Blackmar Gambit",
-    "rt": {
-     "book": 3,
-     "mistake": 3,
-     "inacc": 1,
-     "excellent": 3,
-     "good": 1,
-     "best": 10
-    },
-    "acc": 86,
-    "stars": 4,
-    "pts": 148
-   }
-  },
   {
    "gid": "cf98ewwnmxllxpks",
    "d": "2026-12-13T08:57:32.329Z",
@@ -4446,6 +4420,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aj03e6vskh2",
+   "d": "2026-12-13T19:36:51.159Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 146,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
