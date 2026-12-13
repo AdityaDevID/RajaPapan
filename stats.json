@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:47:38.510Z",
- "games": 274,
- "api": 142,
- "finished": 220,
+ "updated": "2026-12-13T19:48:47.834Z",
+ "games": 275,
+ "api": 143,
+ "finished": 221,
  "abandoned": 54,
- "plies": 26738,
- "nodes": 1859,
+ "plies": 26804,
+ "nodes": 1864,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 119,
+  "0-1": 120,
   "1/2-1/2": 35,
   "1-0": 66
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 123,
-  "Nf3": 15,
+  "Nf3": 16,
   "d4": 81,
   "Nc3": 3,
   "g3": 3,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,25 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1jqkw42eopf",
-   "d": "2026-12-13T10:17:33.914Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 188,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ey8yxgpvc9",
    "d": "2026-12-13T10:17:41.213Z",
@@ -4424,6 +4405,25 @@
     "col": "",
     "fm": "d4",
     "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c7cquf3hdk",
+   "d": "2026-12-13T19:48:38.879Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
