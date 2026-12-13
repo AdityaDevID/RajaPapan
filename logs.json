@@ -1,9 +1,9 @@
 {
- "count": 15,
+ "count": 16,
  "results": {
   "0-1": 5,
   "1-0": 2,
-  "*": 8
+  "*": 9
  },
  "games": [
   {
@@ -1636,6 +1636,71 @@
     "points": 263,
     "acc": 85,
     "opening": "Indian Defense: Omega Gambit",
+    "eco": "A45"
+   }
+  },
+  {
+   "date": "2026-12-13T06:33:09.885Z",
+   "gid": "dsmesz7mmxlgsto0",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "d4",
+    "Nf6",
+    "a4",
+    "a6",
+    "Nc3",
+    "e6",
+    "Nh3",
+    "d5",
+    "Rb1",
+    "Bd7",
+    "g4",
+    "Nxg4",
+    "e4",
+    "Nf6",
+    "Nf4",
+    "Nxe4",
+    "Qf3",
+    "Nf6",
+    "Qd3",
+    "g6",
+    "Nfxd5",
+    "Nxd5"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "excellent",
+    null,
+    "excellent",
+    null,
+    "good",
+    null,
+    "good",
+    null,
+    "good",
+    null,
+    "best",
+    null,
+    "mistake",
+    null,
+    "mistake",
+    null,
+    "good",
+    null,
+    "inacc",
+    null
+   ],
+   "stats": {
+    "hints": 2,
+    "undos": 0,
+    "stars": 2,
+    "points": 36,
+    "acc": 75,
+    "opening": "Indian Defense",
     "eco": "A45"
    }
   }
