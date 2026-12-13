@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:42:16.028Z",
- "games": 271,
- "api": 139,
- "finished": 217,
+ "updated": "2026-12-13T19:44:32.854Z",
+ "games": 272,
+ "api": 140,
+ "finished": 218,
  "abandoned": 54,
- "plies": 26430,
- "nodes": 1854,
+ "plies": 26551,
+ "nodes": 1858,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 118,
   "1/2-1/2": 35,
-  "1-0": 64
+  "1-0": 65
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 122,
+  "e4": 123,
   "Nf3": 15,
   "d4": 80,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,25 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a6bjlwvybql",
-   "d": "2026-12-13T09:58:13.587Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 165,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C33|King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a167uv4z7eok",
    "d": "2026-12-13T09:58:11.377Z",
@@ -4424,6 +4405,25 @@
     "col": "",
     "fm": "c4",
     "op": "A27|English Opening: King's English Variation, Three Knights System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aae7jnm7l9g",
+   "d": "2026-12-13T19:44:21.339Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
