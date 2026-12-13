@@ -1,31 +1,31 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:40:36.367Z",
- "games": 318,
+ "updated": "2026-12-13T21:40:41.370Z",
+ "games": 319,
  "api": 186,
- "finished": 264,
+ "finished": 265,
  "abandoned": 54,
- "plies": 32375,
- "nodes": 2052,
- "accSum": 7015,
- "accN": 79,
- "starsSum": 234,
- "pointsSum": 16039,
+ "plies": 32439,
+ "nodes": 2058,
+ "accSum": 7107,
+ "accN": 80,
+ "starsSum": 239,
+ "pointsSum": 16339,
  "results": {
   "*": 54,
-  "0-1": 136,
+  "0-1": 137,
   "1/2-1/2": 39,
   "1-0": 89
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 73,
+  "bot": 74,
   "none": 53
  },
  "colors": {
-  "w": 122,
+  "w": 123,
   "b": 10
  },
  "levels": {
@@ -44,10 +44,10 @@
    "none": 2
   },
   "60": {
-   "n": 82,
+   "n": 83,
    "user": 2,
    "draw": 0,
-   "bot": 51,
+   "bot": 52,
    "none": 29
   },
   "250": {
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 341,
-  "best": 1412,
-  "excellent": 259,
-  "good": 283,
-  "inacc": 172,
-  "mistake": 116,
+  "book": 346,
+  "best": 1426,
+  "excellent": 265,
+  "good": 287,
+  "inacc": 174,
+  "mistake": 117,
   "blunder": 61,
   "great": 64,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 140,
+  "e4": 141,
   "Nf3": 22,
   "d4": 91,
   "Nc3": 3,
@@ -1554,28 +1554,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C42|Petrov's Defense: Cozio Attack": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "akg5v8d4v8d",
-   "d": "2026-12-13T14:38:30.204Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 168,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: Four Knights System, Nimzowitsch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "afbz9dz17o4",
    "d": "2026-12-13T14:40:53.148Z",
@@ -4439,6 +4429,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "j13ihv1jmxmd7ebg",
+   "d": "2026-12-13T21:40:33.675Z",
+   "c": {
+    "api": 0,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense: Cozio Attack",
+    "rt": {
+     "book": 5,
+     "best": 14,
+     "excellent": 6,
+     "good": 4,
+     "inacc": 2,
+     "mistake": 1
+    },
+    "acc": 92,
+    "stars": 5,
+    "pts": 300
    }
   }
  ]
