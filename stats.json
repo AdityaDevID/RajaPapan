@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T12:29:24.409Z",
- "games": 152,
- "api": 26,
- "finished": 102,
+ "updated": "2026-12-13T14:04:54.306Z",
+ "games": 153,
+ "api": 27,
+ "finished": 103,
  "abandoned": 50,
- "plies": 10397,
- "nodes": 1114,
+ "plies": 10466,
+ "nodes": 1124,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
@@ -16,7 +16,7 @@
   "*": 50,
   "0-1": 67,
   "1/2-1/2": 29,
-  "1-0": 6
+  "1-0": 7
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 76,
   "Nf3": 2,
-  "d4": 45,
+  "d4": 46,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1031,29 +1031,18 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "A46|Döry Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "5gv58kxemxk3cxdv",
-   "d": "2026-12-12T07:26:48.908Z",
-   "c": {
-    "f": 1,
-    "p": 6,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense",
-    "rt": {
-     "book": 3
-    },
-    "acc": 100,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ff7qefvomxk3dblk",
    "d": "2026-12-12T07:27:29.411Z",
@@ -4565,6 +4554,25 @@
      "excellent": 4,
      "mistake": 1
     },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a69rym1r2qo",
+   "d": "2026-12-13T14:04:44.617Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Döry Defense",
+    "rt": {},
     "acc": 0,
     "stars": 0,
     "pts": 0
