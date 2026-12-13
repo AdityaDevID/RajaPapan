@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:09:42.157Z",
- "games": 224,
- "api": 92,
- "finished": 170,
+ "updated": "2026-12-13T17:12:16.521Z",
+ "games": 225,
+ "api": 93,
+ "finished": 171,
  "abandoned": 54,
- "plies": 19876,
- "nodes": 1605,
+ "plies": 20030,
+ "nodes": 1607,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 96,
+  "0-1": 97,
   "1/2-1/2": 32,
   "1-0": 42
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 102,
+  "e4": 103,
   "Nf3": 9,
   "d4": 70,
   "Nc3": 3,
@@ -125,7 +125,7 @@
    "none": 0
   },
   "C45|Scotch Game: Romanishin Variation": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1395,32 +1395,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "wybxnir5mxkcf53q",
-   "d": "2026-12-12T11:42:24.983Z",
-   "c": {
-    "f": 1,
-    "p": 46,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "250",
-    "col": "w",
-    "fm": "e4",
-    "op": "C20|King's Pawn Opening",
-    "rt": {
-     "book": 2,
-     "mistake": 3,
-     "inacc": 4,
-     "excellent": 1,
-     "good": 1,
-     "best": 11,
-     "blunder": 1
-    },
-    "acc": 78,
-    "stars": 3,
-    "pts": 136
-   }
-  },
   {
    "gid": "60co46uxmxkch3i6",
    "d": "2026-12-12T11:43:01.371Z",
@@ -4595,6 +4569,25 @@
     "col": "",
     "fm": "d4",
     "op": "D24|Queen's Gambit Accepted: Showalter Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2fbwr7bm6co",
+   "d": "2026-12-13T17:12:09.329Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 154,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
