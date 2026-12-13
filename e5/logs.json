@@ -1,45 +1,12 @@
 {
- "count": 40,
+ "count": 41,
  "results": {
   "0-1": 19,
-  "*": 15,
+  "*": 16,
   "1-0": 3,
   "1/2-1/2": 3
  },
  "games": [
-  {
-   "date": "2026-12-12T10:11:04.799Z",
-   "gid": "0zu8by33mxk97yv6",
-   "end": "abandon",
-   "result": "*",
-   "color": "w",
-   "level": "0",
-   "moves": [
-    "e4",
-    "e5",
-    "Nf3",
-    "Nc6",
-    "Nxe5",
-    "Nxe5"
-   ],
-   "ratings": [
-    "book",
-    null,
-    "book",
-    null,
-    "book",
-    null
-   ],
-   "stats": {
-    "hints": 0,
-    "undos": 0,
-    "stars": 1,
-    "points": 45,
-    "acc": 100,
-    "opening": "Irish Gambit",
-    "eco": "C44"
-   }
-  },
   {
    "date": "2026-12-12T10:33:19.064Z",
    "gid": "j7nc81g9mxk9yf9l",
@@ -2593,6 +2560,66 @@
     "acc": 0,
     "opening": "King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense",
     "eco": "C33"
+   }
+  },
+  {
+   "date": "2026-12-13T10:10:30.120Z",
+   "gid": "aa8m98v62m",
+   "src": "api",
+   "end": "abandon",
+   "result": "*",
+   "moves": [
+    "e4",
+    "e5",
+    "f4",
+    "Qf6",
+    "Nc3",
+    "Qxf4",
+    "d4",
+    "Qh4+",
+    "g3",
+    "Qe7",
+    "dxe5",
+    "Qd8",
+    "Bc4",
+    "d6",
+    "Nf3",
+    "Nc6",
+    "O-O",
+    "Nh6",
+    "Kg2",
+    "dxe5"
+   ],
+   "ratings": [
+    "book",
+    "book",
+    "book",
+    "book",
+    "book",
+    "book",
+    "book",
+    "best",
+    "great",
+    "good",
+    "best",
+    "inacc",
+    "best",
+    "excellent",
+    "good",
+    "best",
+    "best",
+    "best",
+    "best",
+    "good"
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 0,
+    "points": 0,
+    "acc": 0,
+    "opening": "King's Gambit Declined: Norwalde Variation, Schubert Variation",
+    "eco": "C30"
    }
   }
  ]
