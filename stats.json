@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:11:02.179Z",
- "games": 184,
- "api": 52,
- "finished": 130,
+ "updated": "2026-12-13T15:13:11.895Z",
+ "games": 185,
+ "api": 53,
+ "finished": 131,
  "abandoned": 54,
- "plies": 13909,
- "nodes": 1361,
+ "plies": 14035,
+ "nodes": 1372,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 79,
+  "0-1": 80,
   "1/2-1/2": 30,
   "1-0": 21
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 91,
   "Nf3": 4,
-  "d4": 54,
+  "d4": 55,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1203,36 +1203,18 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "B06|Modern Defense: Lizard Defense, Mittenberger Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "jqu70gy2mxk75as2",
-   "d": "2026-12-12T09:15:45.006Z",
-   "c": {
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Scotch Variation Accepted",
-    "rt": {
-     "book": 6,
-     "excellent": 4,
-     "good": 3,
-     "best": 21,
-     "mistake": 1,
-     "great": 1,
-     "inacc": 2,
-     "blunder": 1
-    },
-    "acc": 91,
-    "stars": 5,
-    "pts": 380
-   }
-  },
   {
    "gid": "8uevcyydmxk73w7z",
    "d": "2026-12-12T09:17:33.408Z",
@@ -4612,6 +4594,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2e7wtgl67m6",
+   "d": "2026-12-13T15:13:02.601Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 126,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B06|Modern Defense: Lizard Defense, Mittenberger Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
