@@ -1,61 +1,12 @@
 {
- "count": 27,
+ "count": 28,
  "results": {
   "0-1": 13,
   "*": 12,
-  "1-0": 1,
+  "1-0": 2,
   "1/2-1/2": 1
  },
  "games": [
-  {
-   "date": "2026-12-12T08:00:23.765Z",
-   "gid": "1cmg6xlqmxk4jl49",
-   "end": "abandon",
-   "result": "*",
-   "color": "w",
-   "level": "60",
-   "moves": [
-    "e4",
-    "e5",
-    "Nf3",
-    "Nf6",
-    "Bc4",
-    "Nxe4",
-    "Nc3",
-    "d5",
-    "Bb3",
-    "Bd6",
-    "Nxe4",
-    "dxe4",
-    "Ng5",
-    "Qxg5"
-   ],
-   "ratings": [
-    "book",
-    null,
-    "book",
-    null,
-    "book",
-    null,
-    "book",
-    null,
-    "inacc",
-    null,
-    "blunder",
-    null,
-    "mistake",
-    null
-   ],
-   "stats": {
-    "hints": 0,
-    "undos": 0,
-    "stars": 2,
-    "points": 37,
-    "acc": 69,
-    "opening": "Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense",
-    "eco": "C27"
-   }
-  },
   {
    "date": "2026-12-12T08:07:07.432Z",
    "gid": "c2zyhvohmxk4rhyb",
@@ -2155,6 +2106,73 @@
     "acc": 90,
     "opening": "Scotch Game: Göring Gambit",
     "eco": "C44"
+   }
+  },
+  {
+   "date": "2026-12-13T06:32:25.084Z",
+   "gid": "tgrkwceimxlgt4iy",
+   "end": "mate",
+   "result": "1-0",
+   "color": "b",
+   "level": "0",
+   "moves": [
+    "e4",
+    "e5",
+    "Nf3",
+    "f5",
+    "Bc4",
+    "b5",
+    "Bxg8",
+    "b4",
+    "Bc4",
+    "Bd6",
+    "d4",
+    "c6",
+    "dxe5",
+    "Bxe5",
+    "Nxe5",
+    "Ba6",
+    "Qh5+",
+    "g6",
+    "Nxg6",
+    "hxg6",
+    "Qxg6+",
+    "Kf8",
+    "Qf7#"
+   ],
+   "ratings": [
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "blunder",
+    null,
+    "excellent",
+    null,
+    "excellent",
+    null,
+    "best",
+    null,
+    "best",
+    null,
+    "best",
+    null,
+    "best",
+    null,
+    "best",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 5,
+    "points": 155,
+    "acc": 90,
+    "opening": "Latvian Gambit: Mayet Attack, Strautins Gambit",
+    "eco": "C40"
    }
   }
  ]
