@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:37:11.824Z",
- "games": 210,
- "api": 78,
- "finished": 156,
+ "updated": "2026-12-13T16:39:06.974Z",
+ "games": 211,
+ "api": 79,
+ "finished": 157,
  "abandoned": 54,
- "plies": 18039,
- "nodes": 1529,
+ "plies": 18155,
+ "nodes": 1534,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 90,
+  "0-1": 91,
   "1/2-1/2": 31,
   "1-0": 35
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 96,
+  "e4": 97,
   "Nf3": 8,
   "d4": 66,
   "Nc3": 3,
@@ -1329,34 +1329,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C45|Scotch Game: Malaniuk Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "k7lunp6cmxkay40m",
-   "d": "2026-12-12T11:00:48.440Z",
-   "c": {
-    "f": 1,
-    "p": 36,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "f4",
-    "op": "A03|Bird Opening: Dutch Variation",
-    "rt": {
-     "book": 2,
-     "excellent": 2,
-     "good": 1,
-     "mistake": 1,
-     "best": 9,
-     "inacc": 3
-    },
-    "acc": 87,
-    "stars": 4,
-    "pts": 158
-   }
-  },
   {
    "gid": "5ix4ctiqmxkb0o6f",
    "d": "2026-12-12T11:01:25.347Z",
@@ -4601,6 +4585,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aof3iuk2v0p",
+   "d": "2026-12-13T16:38:58.610Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Malaniuk Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
