@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:58:02.290Z",
- "games": 302,
- "api": 170,
- "finished": 248,
+ "updated": "2026-12-13T21:00:04.429Z",
+ "games": 303,
+ "api": 171,
+ "finished": 249,
  "abandoned": 54,
- "plies": 30282,
- "nodes": 1984,
+ "plies": 30401,
+ "nodes": 1990,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 132,
   "1/2-1/2": 38,
-  "1-0": 78
+  "1-0": 79
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 134,
-  "Nf3": 21,
+  "Nf3": 22,
   "d4": 87,
   "Nc3": 3,
   "g3": 3,
@@ -1322,7 +1322,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1530,25 +1530,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a69rym1r2qo",
-   "d": "2026-12-13T14:04:44.617Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Döry Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aa9bgd7w8k7",
    "d": "2026-12-13T14:05:50.063Z",
@@ -4417,6 +4398,25 @@
     "col": "",
     "fm": "e4",
     "op": "C45|Scotch Game: Romanishin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adnjdciwv2u",
+   "d": "2026-12-13T20:59:54.592Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
