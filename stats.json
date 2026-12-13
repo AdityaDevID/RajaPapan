@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:28:44.785Z",
- "games": 289,
- "api": 157,
- "finished": 235,
+ "updated": "2026-12-13T20:30:01.213Z",
+ "games": 290,
+ "api": 158,
+ "finished": 236,
  "abandoned": 54,
- "plies": 28642,
- "nodes": 1931,
+ "plies": 28710,
+ "nodes": 1937,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 126,
+  "0-1": 127,
   "1/2-1/2": 37,
   "1-0": 72
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 128,
-  "Nf3": 20,
+  "Nf3": 21,
   "d4": 83,
   "Nc3": 3,
   "g3": 3,
@@ -152,7 +152,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Anti-Torre": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1503,25 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ayjwzhoe0vv",
-   "d": "2026-12-13T10:21:40.808Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 209,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1jscmp2nqkq",
    "d": "2026-12-13T10:22:52.325Z",
@@ -4424,6 +4405,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aq8k74sq8yp",
+   "d": "2026-12-13T20:29:50.774Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Anti-Torre",
     "rt": {},
     "acc": 0,
     "stars": 0,

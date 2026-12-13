@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 03.28 WIB · 157 pembukaan berbeda dari 289 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 03.30 WIB · 157 pembukaan berbeda dari 290 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -29,28 +29,28 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 20 | A46 | Indian Defense: Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
 | 21 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 22 | A50 | Mexican Defense: Horsefly Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
-| 23 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
-| 24 | B01 | Scandinavian Defense: Kiel Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 25 | C45 | Scotch Game: Romanishin Variation | **3** | 1 / 0 | 0 | 0 | 1 |
-| 26 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
-| 27 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 28 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 29 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 30 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 31 | E01 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 33 | A27 | English Opening: King's English Variation, Three Knights System | **2** | 0 / 0 | 0 | 0 | 0 |
-| 34 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 35 | C00 | French Defense: Queen's Knight | **2** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
-| 37 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 38 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 39 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 40 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 41 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 42 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 43 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 44 | D02 | Queen's Pawn Game: Anti-Torre | **2** | 1 / 0 | 0 | 1 | 0 |
+| 23 | D02 | Queen's Pawn Game: Anti-Torre | **3** | 1 / 0 | 0 | 1 | 0 |
+| 24 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
+| 25 | B01 | Scandinavian Defense: Kiel Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 26 | C45 | Scotch Game: Romanishin Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 27 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
+| 28 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
+| 29 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 30 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 31 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 32 | E01 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 34 | A27 | English Opening: King's English Variation, Three Knights System | **2** | 0 / 0 | 0 | 0 | 0 |
+| 35 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 36 | C00 | French Defense: Queen's Knight | **2** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
+| 38 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 39 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 40 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 41 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 42 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 43 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 44 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
 | 45 | A48 | Queen's Pawn Game: Barry Attack | **2** | 0 / 0 | 0 | 0 | 0 |
 | 46 | B01 | Scandinavian Defense | **2** | 1 / 0 | 0 | 0 | 0 |
 | 47 | B01 | Scandinavian Defense: Panov Transfer | **2** | 1 / 0 | 0 | 0 | 0 |
