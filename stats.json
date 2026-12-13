@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:53:18.604Z",
- "games": 174,
- "api": 46,
- "finished": 122,
+ "updated": "2026-12-13T14:56:15.439Z",
+ "games": 175,
+ "api": 47,
+ "finished": 123,
  "abandoned": 52,
- "plies": 12792,
- "nodes": 1298,
+ "plies": 12962,
+ "nodes": 1307,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
   "*": 52,
-  "0-1": 75,
+  "0-1": 76,
   "1/2-1/2": 29,
   "1-0": 18
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 85,
   "Nf3": 3,
-  "d4": 51,
+  "d4": 52,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1185,34 +1185,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A46|Indian Defense: Knights Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "cx6nzkfimxk5416p",
-   "d": "2026-12-12T08:20:05.312Z",
-   "c": {
-    "f": 1,
-    "p": 61,
-    "r": "1-0",
-    "o": "user",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C55|Italian Game: Two Knights Defense, Modern Bishop's Opening",
-    "rt": {
-     "book": 4,
-     "best": 20,
-     "brilliant": 2,
-     "great": 2,
-     "inacc": 1,
-     "good": 2
-    },
-    "acc": 97,
-    "stars": 5,
-    "pts": 414
-   }
-  },
   {
    "gid": "i2khidoomxk58zm7",
    "d": "2026-12-12T08:21:17.776Z",
@@ -4628,6 +4612,25 @@
     "col": "",
     "fm": "d4",
     "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a65hzuf6tyw",
+   "d": "2026-12-13T14:56:05.098Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 170,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
