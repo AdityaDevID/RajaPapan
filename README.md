@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-358-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2231-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-359-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2235-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-172-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 06.43 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 06.44 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **358** |
-| 🔌 Di antaranya dari API publik | 224 |
-| ✅ Selesai | 304 |
+| 🎮 Total pertandingan | **359** |
+| 🔌 Di antaranya dari API publik | 225 |
+| ✅ Selesai | 305 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.231** |
-| ♟️ Total langkah dimainkan (semua game) | 38.234 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.235** |
+| ♟️ Total langkah dimainkan (semua game) | 38.347 |
 | 📖 Pembukaan berbeda yang muncul | 172 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 154× (43%)
-- `d4` — 105× (29,3%)
-- `c4` — 40× (11,2%)
+- `e4` — 154× (42,9%)
+- `d4` — 105× (29,2%)
+- `c4` — 41× (11,4%)
 - `Nf3` — 30× (8,4%)
 - `f4` — 9× (2,5%)
 - `d3` — 4× (1,1%)
@@ -101,8 +101,8 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 3 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **10** | 3 / 0 | 0 | 0 | 2 |
 | 4 | D02 | Queen's Pawn Game: London System | **9** | 0 / 0 | 0 | 0 | 0 |
 | 5 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 6 | E10 | Indian Defense: Anti-Nimzo-Indian | **7** | 0 / 0 | 0 | 0 | 0 |
-| 7 | A20 | English Opening: King's English Variation | **6** | 2 / 0 | 0 | 0 | 1 |
+| 6 | A20 | English Opening: King's English Variation | **7** | 2 / 0 | 0 | 0 | 1 |
+| 7 | E10 | Indian Defense: Anti-Nimzo-Indian | **7** | 0 / 0 | 0 | 0 | 0 |
 | 8 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 9 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 10 | A28 | English Opening: King's English Variation, Four Knights Variation | **5** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 06.44 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 113 |
 | 14 Des 2026, 06.43 WIB | 🤝 Seri | 🔌 API | Benoni Defense: Hawk Variation | 272 |
 | 14 Des 2026, 06.31 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 54 |
 | 14 Des 2026, 06.30 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 103 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 06.16 WIB | ⚫ Hitam menang | 🔌 API | Scotch Game: Lolli Variation | 106 |
 | 14 Des 2026, 06.14 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Three Knights Variation | 101 |
 | 14 Des 2026, 06.12 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 174 |
-| 14 Des 2026, 06.03 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed, Anti-Sveshnikov Variation | 206 |
 
 ## 🗂️ Cara data disimpan
 
