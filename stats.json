@@ -1,39 +1,39 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T10:29:10.293Z",
- "games": 147,
+ "updated": "2026-12-13T10:30:02.294Z",
+ "games": 148,
  "api": 25,
- "finished": 99,
+ "finished": 100,
  "abandoned": 48,
- "plies": 9998,
- "nodes": 1081,
- "accSum": 6674,
- "accN": 75,
- "starsSum": 219,
- "pointsSum": 15397,
+ "plies": 10038,
+ "nodes": 1090,
+ "accSum": 6760,
+ "accN": 76,
+ "starsSum": 223,
+ "pointsSum": 15654,
  "results": {
   "*": 48,
-  "0-1": 65,
+  "0-1": 66,
   "1/2-1/2": 28,
   "1-0": 6
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 69,
+  "bot": 70,
   "none": 47
  },
  "colors": {
-  "w": 113,
+  "w": 114,
   "b": 9
  },
  "levels": {
   "0": {
-   "n": 26,
+   "n": 27,
    "user": 0,
    "draw": 2,
-   "bot": 11,
+   "bot": 12,
    "none": 13
   },
   "20": {
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 312,
-  "best": 1327,
-  "excellent": 238,
-  "good": 262,
-  "inacc": 159,
-  "mistake": 105,
+  "book": 314,
+  "best": 1336,
+  "excellent": 241,
+  "good": 264,
+  "inacc": 161,
+  "mistake": 107,
   "blunder": 58,
   "great": 58,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 72,
+  "e4": 73,
   "Nf3": 2,
   "d4": 44,
   "Nc3": 3,
@@ -995,6 +995,15 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "C30|King's Gambit Declined: Panteldakis Countergambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -4457,6 +4466,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "g4jcaxdnmxlp741b",
+   "d": "2026-12-13T10:29:58.977Z",
+   "c": {
+    "api": 0,
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "0",
+    "col": "w",
+    "fm": "e4",
+    "op": "C30|King's Gambit Declined: Panteldakis Countergambit",
+    "rt": {
+     "book": 2,
+     "excellent": 3,
+     "inacc": 2,
+     "best": 9,
+     "mistake": 2,
+     "good": 2
+    },
+    "acc": 86,
+    "stars": 4,
+    "pts": 257
    }
   }
  ]
