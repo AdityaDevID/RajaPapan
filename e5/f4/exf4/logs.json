@@ -1,9 +1,9 @@
 {
- "count": 4,
+ "count": 5,
  "results": {
   "0-1": 1,
   "1/2-1/2": 2,
-  "*": 1
+  "*": 2
  },
  "games": [
   {
@@ -944,6 +944,77 @@
     "acc": 86,
     "opening": "King's Gambit Accepted: Fischer Defense",
     "eco": "C34"
+   }
+  },
+  {
+   "date": "2026-12-13T14:37:46.227Z",
+   "gid": "qtq2f6jwmxly5w33",
+   "end": "abandon",
+   "result": "*",
+   "color": "b",
+   "level": "60",
+   "moves": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "d5",
+    "exd5",
+    "Qxd5",
+    "Qe2+",
+    "Be7",
+    "d4",
+    "Nf6",
+    "Bxf4",
+    "Qa5+",
+    "Qd2",
+    "Qb6",
+    "Nc3",
+    "Qxb2",
+    "Rb1",
+    "Qa3",
+    "Nb5",
+    "Qb4",
+    "Nxc7+",
+    "Kd7",
+    "Rxb4"
+   ],
+   "ratings": [
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "inacc",
+    null,
+    "good",
+    null,
+    "best",
+    null,
+    "good",
+    null,
+    "excellent",
+    null,
+    "mistake",
+    null,
+    "great",
+    null,
+    "blunder",
+    null,
+    "good",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 3,
+    "points": 81,
+    "acc": 77,
+    "opening": "King's Gambit Accepted: Modern Defense",
+    "eco": "C36"
    }
   }
  ]
