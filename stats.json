@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:20:01.561Z",
- "games": 204,
- "api": 72,
- "finished": 150,
+ "updated": "2026-12-13T16:22:29.919Z",
+ "games": 205,
+ "api": 73,
+ "finished": 151,
  "abandoned": 54,
- "plies": 17042,
- "nodes": 1489,
+ "plies": 17194,
+ "nodes": 1500,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 87,
+  "0-1": 88,
   "1/2-1/2": 31,
   "1-0": 32
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 94,
-  "Nf3": 5,
+  "Nf3": 6,
   "d4": 65,
   "Nc3": 3,
   "g3": 3,
@@ -1293,34 +1293,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Herrstrom Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ngdu33uemxkammkr",
-   "d": "2026-12-12T10:53:57.315Z",
-   "c": {
-    "f": 1,
-    "p": 60,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "f4",
-    "op": "A02|Bird Opening",
-    "rt": {
-     "book": 1,
-     "best": 23,
-     "inacc": 1,
-     "blunder": 1,
-     "excellent": 3,
-     "good": 1
-    },
-    "acc": 94,
-    "stars": 5,
-    "pts": 316
-   }
-  },
   {
    "gid": "7jep7ygfmxkao8di",
    "d": "2026-12-12T10:55:02.158Z",
@@ -4604,6 +4588,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a297wflcwavh",
+   "d": "2026-12-13T16:22:20.334Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 152,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Herrstrom Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
