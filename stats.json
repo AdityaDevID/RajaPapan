@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:05:47.909Z",
- "games": 238,
- "api": 106,
- "finished": 184,
+ "updated": "2026-12-13T18:07:04.657Z",
+ "games": 239,
+ "api": 107,
+ "finished": 185,
  "abandoned": 54,
- "plies": 22036,
- "nodes": 1683,
+ "plies": 22107,
+ "nodes": 1689,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 104,
   "1/2-1/2": 32,
-  "1-0": 48
+  "1-0": 49
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 110,
   "Nf3": 11,
-  "d4": 72,
+  "d4": 73,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1286,7 +1286,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1431,29 +1431,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "mnpof18qmxkg3cds",
-   "d": "2026-12-12T13:25:20.602Z",
-   "c": {
-    "f": 1,
-    "p": 28,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Dresden Opening",
-    "rt": {
-     "book": 3,
-     "best": 5,
-     "excellent": 3,
-     "mistake": 3
-    },
-    "acc": 84,
-    "stars": 4,
-    "pts": 117
-   }
-  },
   {
    "gid": "nw3819fhmxkgg1o6",
    "d": "2026-12-12T13:36:10.469Z",
@@ -4543,6 +4520,25 @@
     "col": "",
     "fm": "e4",
     "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11u4f5lkt0g",
+   "d": "2026-12-13T18:06:54.342Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
