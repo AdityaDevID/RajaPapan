@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:49:40.830Z",
- "games": 106,
- "finished": 63,
+ "updated": "2026-12-13T06:50:26.258Z",
+ "games": 107,
+ "finished": 64,
  "abandoned": 43,
- "plies": 4412,
- "nodes": 898,
- "accSum": 5636,
- "accN": 63,
+ "plies": 4454,
+ "nodes": 908,
+ "accSum": 5728,
+ "accN": 64,
  "starsSum": 211,
  "pointsSum": 14694,
  "results": {
   "*": 43,
-  "0-1": 56,
+  "0-1": 57,
   "1/2-1/2": 3,
   "1-0": 4
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 58,
+  "bot": 59,
   "none": 43
  },
  "colors": {
-  "w": 100,
+  "w": 101,
   "b": 6
  },
  "levels": {
@@ -36,10 +36,10 @@
    "none": 13
   },
   "20": {
-   "n": 3,
+   "n": 4,
    "user": 0,
    "draw": 1,
-   "bot": 1,
+   "bot": 2,
    "none": 1
   },
   "60": {
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 284,
-  "best": 1163,
-  "excellent": 203,
-  "good": 218,
+  "book": 287,
+  "best": 1174,
+  "excellent": 205,
+  "good": 222,
   "inacc": 137,
-  "mistake": 77,
+  "mistake": 78,
   "blunder": 56,
   "great": 56,
   "brilliant": 10
@@ -71,7 +71,7 @@
  "firstMoves": {
   "e4": 64,
   "Nf3": 2,
-  "d4": 17,
+  "d4": 18,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -858,6 +858,15 @@
    "none": 0
   },
   "A00|Polish Opening: Dutch Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "D00|Blackmar-Diemer Gambit: Blackmar Gambit": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -3451,6 +3460,30 @@
     "acc": 93,
     "stars": 5,
     "pts": 298
+   }
+  },
+  {
+   "gid": "pipybzsymxlhc1jc",
+   "d": "2026-12-13T06:50:23.162Z",
+   "c": {
+    "f": 1,
+    "p": 42,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "20",
+    "col": "w",
+    "fm": "d4",
+    "op": "D00|Blackmar-Diemer Gambit: Blackmar Gambit",
+    "rt": {
+     "book": 3,
+     "mistake": 1,
+     "good": 4,
+     "best": 11,
+     "excellent": 2
+    },
+    "acc": 92,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
