@@ -1,28 +1,28 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:42:42.202Z",
+ "updated": "2026-12-13T21:46:14.007Z",
  "games": 321,
  "api": 187,
- "finished": 266,
- "abandoned": 55,
- "plies": 32573,
+ "finished": 267,
+ "abandoned": 54,
+ "plies": 32603,
  "nodes": 2068,
- "accSum": 7107,
- "accN": 80,
- "starsSum": 239,
- "pointsSum": 16339,
+ "accSum": 7199,
+ "accN": 81,
+ "starsSum": 244,
+ "pointsSum": 16616,
  "results": {
-  "*": 55,
-  "0-1": 138,
+  "*": 54,
+  "0-1": 139,
   "1/2-1/2": 39,
   "1-0": 89
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 74,
-  "none": 54
+  "bot": 75,
+  "none": 53
  },
  "colors": {
   "w": 124,
@@ -47,8 +47,8 @@
    "n": 84,
    "user": 2,
    "draw": 0,
-   "bot": 52,
-   "none": 30
+   "bot": 53,
+   "none": 29
   },
   "250": {
    "n": 15,
@@ -60,11 +60,11 @@
  },
  "ratings": {
   "book": 350,
-  "best": 1431,
+  "best": 1442,
   "excellent": 268,
-  "good": 288,
+  "good": 290,
   "inacc": 174,
-  "mistake": 117,
+  "mistake": 119,
   "blunder": 61,
   "great": 64,
   "brilliant": 10
@@ -1570,8 +1570,8 @@
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 0,
-   "none": 1
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
@@ -4442,26 +4442,27 @@
   },
   {
    "gid": "g6fmqk5tmxmdbb3c",
-   "d": "2026-12-13T21:42:39.101Z",
+   "d": "2026-12-13T21:46:10.675Z",
    "c": {
     "api": 0,
-    "f": 0,
-    "p": 26,
-    "r": "*",
-    "o": "none",
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "bot",
     "lv": "60",
     "col": "w",
     "fm": "Nf3",
     "op": "A46|Queen's Pawn Game: Veresov Attack, Classical Defense",
     "rt": {
      "book": 4,
-     "best": 5,
-     "good": 1,
-     "excellent": 3
+     "best": 16,
+     "good": 3,
+     "excellent": 3,
+     "mistake": 2
     },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
+    "acc": 92,
+    "stars": 5,
+    "pts": 277
    }
   }
  ]

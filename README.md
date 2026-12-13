@@ -13,7 +13,7 @@ Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 04.42 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 04.46 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -32,10 +32,10 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 |:--|--:|
 | 🎮 Total pertandingan | **321** |
 | 🔌 Di antaranya dari API publik | 187 |
-| ✅ Selesai | 266 |
-| 🚪 Ditinggalkan di tengah jalan | 55 |
+| ✅ Selesai | 267 |
+| 🚪 Ditinggalkan di tengah jalan | 54 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.068** |
-| ♟️ Total langkah dimainkan (semua game) | 32.573 |
+| ♟️ Total langkah dimainkan (semua game) | 32.603 |
 | 📖 Pembukaan berbeda yang muncul | 165 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -47,8 +47,8 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
 | 🏆 Pemain menang | 2 | 2,5% | `▏` |
-| 🤝 Seri | 4 | 5% | `█` |
-| 🤖 RajaPapanBot menang | 74 | 92,5% | `█████████████` |
+| 🤝 Seri | 4 | 4,9% | `█` |
+| 🤖 RajaPapanBot menang | 75 | 92,6% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai di website. Menyerah dihitung sebagai kemenangan bot. Game dari API tidak punya sisi pemain, jadi tidak ikut tabel hasil, level, dan kualitas langkah._
 Pemain memegang Putih **124×** dan Hitam **10×**.
@@ -58,7 +58,7 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 15 | 0 | 1 | 8 |
-| Menengah | 84 | 2 | 0 | 52 |
+| Menengah | 84 | 2 | 0 | 53 |
 | Jago | 5 | 0 | 1 | 2 |
 | Maksimal | 30 | 0 | 2 | 12 |
 
@@ -68,12 +68,12 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,4% |
 | ! Great | 64 | 2,3% |
-| ★ Best | 1.431 | 51,8% |
-| 📖 Book | 350 | 12,7% |
-| ✓ Excellent | 268 | 9,7% |
-| ✓ Good | 288 | 10,4% |
+| ★ Best | 1.442 | 51,9% |
+| 📖 Book | 350 | 12,6% |
+| ✓ Excellent | 268 | 9,6% |
+| ✓ Good | 290 | 10,4% |
 | ?! Inaccuracy | 174 | 6,3% |
-| ? Mistake | 117 | 4,2% |
+| ? Mistake | 119 | 4,3% |
 | ?? Blunder | 61 | 2,2% |
 
 ## ♟️ Langkah pertama (Putih)
@@ -121,7 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
-| 14 Des 2026, 04.42 WIB | 🚪 Ditinggalkan | Menengah | Queen's Pawn Game: Veresov Attack, Classical Defense | 26 |
+| 14 Des 2026, 04.46 WIB | 🤖 Bot menang | Menengah | Queen's Pawn Game: Veresov Attack, Classical Defense | 56 |
 | 14 Des 2026, 04.42 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 108 |
 | 14 Des 2026, 04.40 WIB | 🤖 Bot menang | Menengah | Petrov's Defense: Cozio Attack | 64 |
 | 14 Des 2026, 04.40 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Reversed Closed Sicilian | 85 |
