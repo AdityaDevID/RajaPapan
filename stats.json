@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:13:11.895Z",
- "games": 185,
- "api": 53,
- "finished": 131,
+ "updated": "2026-12-13T15:15:05.139Z",
+ "games": 186,
+ "api": 54,
+ "finished": 132,
  "abandoned": 54,
- "plies": 14035,
- "nodes": 1372,
+ "plies": 14142,
+ "nodes": 1378,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 80,
   "1/2-1/2": 30,
-  "1-0": 21
+  "1-0": 22
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 91,
   "Nf3": 4,
-  "d4": 55,
+  "d4": 56,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1212,33 +1212,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E04|Catalan Opening: Open Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "8uevcyydmxk73w7z",
-   "d": "2026-12-12T09:17:33.408Z",
-   "c": {
-    "f": 0,
-    "p": 60,
-    "r": "*",
-    "o": "none",
-    "lv": "20",
-    "col": "w",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Wayward Queen Attack",
-    "rt": {
-     "book": 2,
-     "mistake": 2,
-     "best": 22,
-     "inacc": 1,
-     "excellent": 3
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "p9clgew7mxk8g4si",
    "d": "2026-12-12T09:51:17.939Z",
@@ -4613,6 +4598,25 @@
     "col": "",
     "fm": "d4",
     "op": "B06|Modern Defense: Lizard Defense, Mittenberger Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6bu6asapiu",
+   "d": "2026-12-13T15:14:57.160Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 107,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E04|Catalan Opening: Open Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
