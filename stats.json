@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:22:04.824Z",
- "games": 246,
- "api": 114,
- "finished": 192,
+ "updated": "2026-12-13T18:25:29.076Z",
+ "games": 247,
+ "api": 115,
+ "finished": 193,
  "abandoned": 54,
- "plies": 22938,
- "nodes": 1716,
+ "plies": 23121,
+ "nodes": 1720,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 107,
   "1/2-1/2": 33,
-  "1-0": 52
+  "1-0": 53
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 114,
+  "e4": 115,
   "Nf3": 12,
   "d4": 74,
   "Nc3": 3,
@@ -1115,7 +1115,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1449,28 +1449,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "otuqxpp4mxlgu81l",
-   "d": "2026-12-13T06:32:48.545Z",
-   "c": {
-    "f": 1,
-    "p": 16,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "250",
-    "col": "w",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Halloween Gambit",
-    "rt": {
-     "book": 4,
-     "blunder": 1,
-     "best": 3
-    },
-    "acc": 88,
-    "stars": 3,
-    "pts": 57
-   }
-  },
   {
    "gid": "02fe1b7omxlgr2vg",
    "d": "2026-12-13T06:32:50.026Z",
@@ -4518,6 +4496,25 @@
     "col": "",
     "fm": "c4",
     "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5mixuobnsu",
+   "d": "2026-12-13T18:25:21.085Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 183,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
