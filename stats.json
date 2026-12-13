@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:05:52.789Z",
- "games": 262,
- "api": 130,
- "finished": 208,
+ "updated": "2026-12-13T19:07:01.031Z",
+ "games": 263,
+ "api": 131,
+ "finished": 209,
  "abandoned": 54,
- "plies": 25018,
- "nodes": 1803,
+ "plies": 25080,
+ "nodes": 1814,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 113,
+  "0-1": 114,
   "1/2-1/2": 35,
   "1-0": 60
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 23,
+  "c4": 24,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1482,34 +1482,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A57|Benko Gambit Accepted: Modern Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "8btaomt6mxli5uco",
-   "d": "2026-12-13T07:14:35.671Z",
-   "c": {
-    "f": 1,
-    "p": 62,
-    "r": "1/2-1/2",
-    "o": "draw",
-    "lv": "250",
-    "col": "w",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Pawn Push Variation",
-    "rt": {
-     "book": 2,
-     "inacc": 3,
-     "mistake": 6,
-     "best": 15,
-     "good": 2,
-     "excellent": 3
-    },
-    "acc": 80,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "0gr2hd06mxll5zfb",
    "d": "2026-12-13T08:36:27.604Z",
@@ -4462,6 +4446,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1poi5rl9kex",
+   "d": "2026-12-13T19:06:50.721Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A57|Benko Gambit Accepted: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
