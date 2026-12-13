@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:22:32.583Z",
- "games": 163,
- "api": 37,
- "finished": 113,
+ "updated": "2026-12-13T14:24:09.319Z",
+ "games": 164,
+ "api": 38,
+ "finished": 114,
  "abandoned": 50,
- "plies": 11603,
- "nodes": 1211,
+ "plies": 11702,
+ "nodes": 1215,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
@@ -16,7 +16,7 @@
   "*": 50,
   "0-1": 72,
   "1/2-1/2": 29,
-  "1-0": 12
+  "1-0": 13
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 81,
+  "e4": 82,
   "Nf3": 2,
   "d4": 48,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1098,29 +1098,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "1cmg6xlqmxk4jl49",
-   "d": "2026-12-12T08:00:23.765Z",
-   "c": {
-    "f": 0,
-    "p": 14,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C27|Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense",
-    "rt": {
-     "book": 4,
-     "inacc": 1,
-     "blunder": 1,
-     "mistake": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "hl05seyumxk4knob",
    "d": "2026-12-12T08:03:52.285Z",
@@ -4572,6 +4549,25 @@
     "col": "",
     "fm": "c4",
     "op": "A35|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vvc4qmt3ru",
+   "d": "2026-12-13T14:23:59.746Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
