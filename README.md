@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-200-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1471-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-201-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1479-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-133-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **13 Des 2026, 23.00 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **13 Des 2026, 23.05 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **200** |
-| 🔌 Di antaranya dari API publik | 68 |
-| ✅ Selesai | 146 |
+| 🎮 Total pertandingan | **201** |
+| 🔌 Di antaranya dari API publik | 69 |
+| ✅ Selesai | 147 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.471** |
-| ♟️ Total langkah dimainkan (semua game) | 16.303 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.479** |
+| ♟️ Total langkah dimainkan (semua game) | 16.598 |
 | 📖 Pembukaan berbeda yang muncul | 133 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **122×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 93× (46,5%)
-- `d4` — 62× (31%)
+- `e4` — 93× (46,3%)
+- `d4` — 63× (31,3%)
 - `c4` — 12× (6%)
 - `f4` — 8× (4%)
 - `Nf3` — 5× (2,5%)
@@ -110,17 +110,18 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 13 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 14 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 15 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 16 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
-| 17 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 18 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
-| 19 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 20 | A46 | Indian Defense: Knights Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 15 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 16 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 17 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
+| 18 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 19 | A00 | Hungarian Opening | **2** | 1 / 0 | 0 | 0 | 1 |
+| 20 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 23.05 WIB | ⚪ Putih menang | 🔌 API | Catalan Opening: Open Defense | 295 |
 | 13 Des 2026, 23.00 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Wade-Tartakower Defense | 96 |
 | 13 Des 2026, 22.58 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | 125 |
 | 13 Des 2026, 22.56 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 292 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 22.43 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Hedgehog System | 198 |
 | 13 Des 2026, 22.39 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Classical Variation, Zurich Variation | 225 |
 | 13 Des 2026, 22.35 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 180 |
-| 13 Des 2026, 22.32 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 77 |
 
 ## 🗂️ Cara data disimpan
 
