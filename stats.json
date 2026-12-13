@@ -1,31 +1,31 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T10:34:54.313Z",
- "games": 150,
+ "updated": "2026-12-13T11:09:37.866Z",
+ "games": 151,
  "api": 26,
- "finished": 101,
+ "finished": 102,
  "abandoned": 49,
- "plies": 10313,
- "nodes": 1097,
- "accSum": 6760,
- "accN": 76,
- "starsSum": 223,
- "pointsSum": 15654,
+ "plies": 10359,
+ "nodes": 1107,
+ "accSum": 6851,
+ "accN": 77,
+ "starsSum": 228,
+ "pointsSum": 15884,
  "results": {
   "*": 49,
-  "0-1": 66,
+  "0-1": 67,
   "1/2-1/2": 29,
   "1-0": 6
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 70,
+  "bot": 71,
   "none": 48
  },
  "colors": {
-  "w": 115,
+  "w": 116,
   "b": 9
  },
  "levels": {
@@ -44,10 +44,10 @@
    "none": 2
   },
   "60": {
-   "n": 76,
+   "n": 77,
    "user": 2,
    "draw": 0,
-   "bot": 48,
+   "bot": 49,
    "none": 26
   },
   "250": {
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 318,
-  "best": 1343,
-  "excellent": 243,
+  "book": 321,
+  "best": 1357,
+  "excellent": 245,
   "good": 266,
-  "inacc": 161,
+  "inacc": 163,
   "mistake": 110,
-  "blunder": 58,
-  "great": 58,
+  "blunder": 59,
+  "great": 59,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 74,
+  "e4": 75,
   "Nf3": 2,
   "d4": 45,
   "Nc3": 3,
@@ -1013,35 +1013,18 @@
    "draw": 0,
    "bot": 0,
    "none": 1
+  },
+  "B21|Sicilian Defense: Smith-Morra Gambit": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "0dqjqt68mxk2mflm",
-   "d": "2026-12-12T07:08:25.878Z",
-   "c": {
-    "f": 0,
-    "p": 48,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit",
-    "rt": {
-     "book": 3,
-     "best": 13,
-     "excellent": 3,
-     "good": 1,
-     "inacc": 2,
-     "mistake": 1,
-     "blunder": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "kga4ri23mxk3at73",
    "d": "2026-12-12T07:26:30.320Z",
@@ -4545,6 +4528,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "kd1pdh8qmxlqpeb5",
+   "d": "2026-12-13T11:09:34.853Z",
+   "c": {
+    "api": 0,
+    "f": 1,
+    "p": 46,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {
+     "book": 3,
+     "best": 14,
+     "inacc": 2,
+     "great": 1,
+     "blunder": 1,
+     "excellent": 2
+    },
+    "acc": 91,
+    "stars": 5,
+    "pts": 230
    }
   }
  ]
