@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T22:38:33.145Z",
- "games": 341,
- "api": 207,
- "finished": 287,
+ "updated": "2026-12-13T22:42:44.669Z",
+ "games": 342,
+ "api": 208,
+ "finished": 288,
  "abandoned": 54,
- "plies": 35678,
- "nodes": 2154,
+ "plies": 35889,
+ "nodes": 2164,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 148,
   "1/2-1/2": 39,
-  "1-0": 100
+  "1-0": 101
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 150,
+  "e4": 151,
   "Nf3": 28,
   "d4": 97,
   "Nc3": 3,
@@ -1599,28 +1599,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Zilbermints Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a14sojxu2tbv",
-   "d": "2026-12-13T15:35:34.768Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 180,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a23ulks1fhlw",
    "d": "2026-12-13T15:39:49.751Z",
@@ -4459,6 +4449,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awyhek4bubb",
+   "d": "2026-12-13T22:42:36.841Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 211,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Zilbermints Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
