@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T07:08:32.980Z",
- "games": 112,
- "finished": 67,
+ "updated": "2026-12-13T07:14:38.793Z",
+ "games": 113,
+ "finished": 68,
  "abandoned": 45,
- "plies": 4646,
- "nodes": 955,
- "accSum": 5985,
- "accN": 67,
+ "plies": 4708,
+ "nodes": 965,
+ "accSum": 6065,
+ "accN": 68,
  "starsSum": 211,
  "pointsSum": 14694,
  "results": {
   "*": 45,
   "0-1": 59,
-  "1/2-1/2": 3,
+  "1/2-1/2": 4,
   "1-0": 5
  },
  "out": {
   "user": 2,
-  "draw": 3,
+  "draw": 4,
   "bot": 62,
   "none": 45
  },
  "colors": {
-  "w": 104,
+  "w": 105,
   "b": 8
  },
  "levels": {
@@ -50,20 +50,20 @@
    "none": 24
   },
   "250": {
-   "n": 13,
+   "n": 14,
    "user": 0,
-   "draw": 0,
+   "draw": 1,
    "bot": 7,
    "none": 6
   }
  },
  "ratings": {
-  "book": 296,
-  "best": 1224,
-  "excellent": 209,
-  "good": 237,
-  "inacc": 143,
-  "mistake": 87,
+  "book": 298,
+  "best": 1239,
+  "excellent": 212,
+  "good": 239,
+  "inacc": 146,
+  "mistake": 93,
   "blunder": 57,
   "great": 57,
   "brilliant": 10
@@ -71,7 +71,7 @@
  "firstMoves": {
   "e4": 66,
   "Nf3": 2,
-  "d4": 20,
+  "d4": 21,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -900,6 +900,15 @@
    "user": 0,
    "draw": 0,
    "bot": 1,
+   "none": 0
+  },
+  "A45|Indian Defense: Pawn Push Variation": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 1,
+   "bot": 0,
    "none": 0
   }
  },
@@ -3633,6 +3642,31 @@
      "mistake": 1
     },
     "acc": 91,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "8btaomt6mxli5uco",
+   "d": "2026-12-13T07:14:35.671Z",
+   "c": {
+    "f": 1,
+    "p": 62,
+    "r": "1/2-1/2",
+    "o": "draw",
+    "lv": "250",
+    "col": "w",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Pawn Push Variation",
+    "rt": {
+     "book": 2,
+     "inacc": 3,
+     "mistake": 6,
+     "best": 15,
+     "good": 2,
+     "excellent": 3
+    },
+    "acc": 80,
     "stars": 0,
     "pts": 0
    }
