@@ -1,7 +1,7 @@
 {
- "count": 2,
+ "count": 3,
  "results": {
-  "*": 1,
+  "*": 2,
   "1-0": 1
  },
  "games": [
@@ -238,6 +238,67 @@
     "points": 27,
     "acc": 88,
     "opening": "Scandinavian Defense: Blackburne-Kloosterboer Gambit",
+    "eco": "B01"
+   }
+  },
+  {
+   "date": "2026-12-13T10:25:34.107Z",
+   "gid": "7iz4ykfrmxlp4v11",
+   "end": "abandon",
+   "result": "*",
+   "color": "w",
+   "level": "60",
+   "moves": [
+    "e4",
+    "d5",
+    "exd5",
+    "Nf6",
+    "c4",
+    "c6",
+    "Qf3",
+    "cxd5",
+    "cxd5",
+    "Qxd5",
+    "Qxd5",
+    "Nxd5",
+    "Nc3",
+    "Nb4",
+    "Kd1",
+    "Bf5",
+    "a3",
+    "Nd3",
+    "Nf3",
+    "Nxf2+"
+   ],
+   "ratings": [
+    "book",
+    null,
+    "book",
+    null,
+    "book",
+    null,
+    "mistake",
+    null,
+    "best",
+    null,
+    "good",
+    null,
+    "inacc",
+    null,
+    "best",
+    null,
+    "excellent",
+    null,
+    "mistake",
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 3,
+    "points": 71,
+    "acc": 79,
+    "opening": "Scandinavian Defense: Panov Transfer",
     "eco": "B01"
    }
   }
