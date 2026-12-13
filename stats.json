@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:40:23.235Z",
- "games": 234,
- "api": 102,
- "finished": 180,
+ "updated": "2026-12-13T17:42:21.609Z",
+ "games": 235,
+ "api": 103,
+ "finished": 181,
  "abandoned": 54,
- "plies": 21262,
- "nodes": 1660,
+ "plies": 21383,
+ "nodes": 1667,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 102,
   "1/2-1/2": 32,
-  "1-0": 46
+  "1-0": 47
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 106,
+  "e4": 107,
   "Nf3": 11,
   "d4": 72,
   "Nc3": 3,
@@ -1410,36 +1410,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Icelandic-Palme Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "hx9catwumxkdwz6m",
-   "d": "2026-12-12T12:30:50.070Z",
-   "c": {
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Omega Gambit",
-    "rt": {
-     "book": 2,
-     "inacc": 4,
-     "good": 5,
-     "best": 14,
-     "excellent": 3,
-     "mistake": 1,
-     "blunder": 1,
-     "great": 1
-    },
-    "acc": 85,
-    "stars": 4,
-    "pts": 263
-   }
-  },
   {
    "gid": "28fu74xcmxkeaagq",
    "d": "2026-12-12T12:35:48.290Z",
@@ -4553,6 +4535,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2boz0ccqgj8",
+   "d": "2026-12-13T17:42:13.628Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
