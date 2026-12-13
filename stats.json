@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:24:09.319Z",
- "games": 164,
- "api": 38,
- "finished": 114,
+ "updated": "2026-12-13T14:31:31.642Z",
+ "games": 165,
+ "api": 39,
+ "finished": 115,
  "abandoned": 50,
- "plies": 11702,
- "nodes": 1215,
+ "plies": 11799,
+ "nodes": 1224,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
@@ -16,7 +16,7 @@
   "*": 50,
   "0-1": 72,
   "1/2-1/2": 29,
-  "1-0": 13
+  "1-0": 14
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 82,
   "Nf3": 2,
-  "d4": 48,
+  "d4": 49,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1095,34 +1095,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D25|Queen's Gambit Accepted: Winawer Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "hl05seyumxk4knob",
-   "d": "2026-12-12T08:03:52.285Z",
-   "c": {
-    "f": 1,
-    "p": 48,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit",
-    "rt": {
-     "book": 3,
-     "best": 13,
-     "good": 5,
-     "blunder": 1,
-     "inacc": 1,
-     "excellent": 1
-    },
-    "acc": 90,
-    "stars": 5,
-    "pts": 222
-   }
-  },
   {
    "gid": "7g5rpxiimxk4p5wt",
    "d": "2026-12-12T08:05:49.614Z",
@@ -4568,6 +4552,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20590oyybkq",
+   "d": "2026-12-13T14:31:24.970Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D25|Queen's Gambit Accepted: Winawer Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
