@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:05:23.920Z",
- "games": 222,
- "api": 90,
- "finished": 168,
+ "updated": "2026-12-13T17:07:01.443Z",
+ "games": 223,
+ "api": 91,
+ "finished": 169,
  "abandoned": 54,
- "plies": 19607,
- "nodes": 1591,
+ "plies": 19701,
+ "nodes": 1599,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 95,
+  "0-1": 96,
   "1/2-1/2": 32,
   "1-0": 41
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 101,
+  "e4": 102,
   "Nf3": 9,
   "d4": 69,
   "Nc3": 3,
@@ -1374,35 +1374,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Queen's Knight": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "sx226moomxkcbhqv",
-   "d": "2026-12-12T11:39:52.560Z",
-   "c": {
-    "f": 1,
-    "p": 42,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "250",
-    "col": "w",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {
-     "book": 1,
-     "inacc": 4,
-     "good": 2,
-     "mistake": 1,
-     "excellent": 2,
-     "best": 10,
-     "blunder": 1
-    },
-    "acc": 81,
-    "stars": 4,
-    "pts": 130
-   }
-  },
   {
    "gid": "t9pldxjvmxkcgcu4",
    "d": "2026-12-12T11:41:41.865Z",
@@ -4586,6 +4569,25 @@
     "col": "",
     "fm": "d4",
     "op": "E20|Nimzo-Indian Defense: Kmoch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c5zmbuvx3s",
+   "d": "2026-12-13T17:06:50.704Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Queen's Knight",
     "rt": {},
     "acc": 0,
     "stars": 0,
