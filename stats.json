@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T22:06:06.800Z",
- "games": 329,
- "api": 195,
- "finished": 275,
+ "updated": "2026-12-13T22:07:23.978Z",
+ "games": 330,
+ "api": 196,
+ "finished": 276,
  "abandoned": 54,
- "plies": 33895,
- "nodes": 2106,
+ "plies": 33972,
+ "nodes": 2112,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 143,
   "1/2-1/2": 39,
-  "1-0": 93
+  "1-0": 94
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 144,
   "Nf3": 25,
-  "d4": 94,
+  "d4": 95,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1590,28 +1590,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E20|Nimzo-Indian Defense: Romanishin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a16g2xm9547h",
-   "d": "2026-12-13T15:05:13.031Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "mtyl3e8kmxlz55ay",
    "d": "2026-12-13T15:05:33.958Z",
@@ -4464,6 +4454,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "B43|Sicilian Defense: Kan Variation, Wing Attack, Spraggett Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axueot4etwc",
+   "d": "2026-12-13T22:07:12.411Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E20|Nimzo-Indian Defense: Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
