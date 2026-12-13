@@ -1,30 +1,30 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T06:41:21.584Z",
- "games": 104,
- "finished": 61,
+ "updated": "2026-12-13T06:44:12.578Z",
+ "games": 105,
+ "finished": 62,
  "abandoned": 43,
- "plies": 4330,
- "nodes": 875,
- "accSum": 5462,
- "accN": 61,
- "starsSum": 204,
- "pointsSum": 14355,
+ "plies": 4354,
+ "nodes": 887,
+ "accSum": 5543,
+ "accN": 62,
+ "starsSum": 206,
+ "pointsSum": 14396,
  "results": {
   "*": 43,
-  "0-1": 54,
+  "0-1": 55,
   "1/2-1/2": 3,
   "1-0": 4
  },
  "out": {
   "user": 2,
   "draw": 3,
-  "bot": 56,
+  "bot": 57,
   "none": 43
  },
  "colors": {
-  "w": 98,
+  "w": 99,
   "b": 6
  },
  "levels": {
@@ -43,10 +43,10 @@
    "none": 1
   },
   "60": {
-   "n": 66,
+   "n": 67,
    "user": 2,
    "draw": 0,
-   "bot": 41,
+   "bot": 42,
    "none": 23
   },
   "250": {
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 282,
-  "best": 1139,
-  "excellent": 198,
-  "good": 215,
-  "inacc": 133,
-  "mistake": 76,
+  "book": 283,
+  "best": 1144,
+  "excellent": 199,
+  "good": 216,
+  "inacc": 136,
+  "mistake": 77,
   "blunder": 55,
   "great": 55,
   "brilliant": 10
@@ -79,7 +79,8 @@
   "c4": 2,
   "Nh3": 1,
   "b4": 1,
-  "c3": 1
+  "c3": 1,
+  "h4": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -839,6 +840,15 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "A00|Kádas Opening": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -3381,6 +3391,31 @@
     "acc": 82,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "lnaea9hzmxlh6udz",
+   "d": "2026-12-13T06:44:08.460Z",
+   "c": {
+    "f": 1,
+    "p": 24,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "h4",
+    "op": "A00|Kádas Opening",
+    "rt": {
+     "book": 1,
+     "mistake": 1,
+     "inacc": 3,
+     "excellent": 1,
+     "good": 1,
+     "best": 5
+    },
+    "acc": 81,
+    "stars": 2,
+    "pts": 41
    }
   }
  ]
