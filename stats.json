@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T23:32:02.051Z",
- "games": 357,
- "api": 223,
- "finished": 303,
+ "updated": "2026-12-13T23:43:12.510Z",
+ "games": 358,
+ "api": 224,
+ "finished": 304,
  "abandoned": 54,
- "plies": 37962,
- "nodes": 2222,
+ "plies": 38234,
+ "nodes": 2231,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 156,
-  "1/2-1/2": 39,
+  "1/2-1/2": 40,
   "1-0": 108
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 154,
   "Nf3": 30,
-  "d4": 104,
+  "d4": 105,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1626,28 +1626,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A43|Benoni Defense: Hawk Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aofsuf2fi9e",
-   "d": "2026-12-13T16:30:41.876Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a14c73p4f200",
    "d": "2026-12-13T16:33:27.006Z",
@@ -4486,6 +4476,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apsbkvrixac",
+   "d": "2026-12-13T23:43:04.074Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 272,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A43|Benoni Defense: Hawk Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
