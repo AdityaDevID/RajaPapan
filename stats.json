@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:08:17.762Z",
- "games": 182,
- "api": 50,
- "finished": 128,
+ "updated": "2026-12-13T15:08:53.119Z",
+ "games": 183,
+ "api": 51,
+ "finished": 129,
  "abandoned": 54,
- "plies": 13604,
- "nodes": 1350,
+ "plies": 13790,
+ "nodes": 1355,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 78,
+  "0-1": 79,
   "1/2-1/2": 30,
   "1-0": 20
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 90,
   "Nf3": 4,
-  "d4": 53,
+  "d4": 54,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1187,7 +1187,7 @@
    "none": 0
   },
   "A46|Indian Defense: Knights Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1206,29 +1206,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "l48oikffmxk6d6a3",
-   "d": "2026-12-12T08:58:44.858Z",
-   "c": {
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "0",
-    "col": "w",
-    "fm": "d4",
-    "op": "E00|Indian Defense: Devin Gambit",
-    "rt": {
-     "book": 3,
-     "best": 38,
-     "excellent": 6,
-     "good": 9
-    },
-    "acc": 96,
-    "stars": 5,
-    "pts": 891
-   }
-  },
   {
    "gid": "y0bzfm6vmxk6obco",
    "d": "2026-12-12T09:13:01.951Z",
@@ -4624,6 +4601,25 @@
      "best": 1,
      "inacc": 1
     },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6vagva1o77",
+   "d": "2026-12-13T15:08:44.725Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 186,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Knights Variation",
+    "rt": {},
     "acc": 0,
     "stars": 0,
     "pts": 0
