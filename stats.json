@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:24:30.138Z",
- "games": 188,
- "api": 56,
- "finished": 134,
+ "updated": "2026-12-13T15:25:32.501Z",
+ "games": 189,
+ "api": 57,
+ "finished": 135,
  "abandoned": 54,
- "plies": 14343,
- "nodes": 1391,
+ "plies": 14404,
+ "nodes": 1402,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 81,
   "1/2-1/2": 30,
-  "1-0": 23
+  "1-0": 24
  },
  "out": {
   "user": 2,
@@ -74,7 +74,7 @@
   "Nf3": 4,
   "d4": 57,
   "Nc3": 3,
-  "g3": 2,
+  "g3": 3,
   "d3": 4,
   "f4": 8,
   "c4": 9,
@@ -818,7 +818,7 @@
    "none": 0
   },
   "A00|Hungarian Opening": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1233,30 +1233,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "l5wi2w9omxk8jbex",
-   "d": "2026-12-12T09:55:10.059Z",
-   "c": {
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "20",
-    "col": "w",
-    "fm": "e4",
-    "op": "C42|Petrov's Defense: Cochrane Gambit",
-    "rt": {
-     "book": 4,
-     "best": 20,
-     "good": 2,
-     "inacc": 2,
-     "excellent": 3
-    },
-    "acc": 95,
-    "stars": 5,
-    "pts": 388
-   }
-  },
   {
    "gid": "t07irs58mxk91bu8",
    "d": "2026-12-12T10:06:32.090Z",
@@ -4615,6 +4591,25 @@
     "col": "",
     "fm": "c4",
     "op": "A28|English Opening: King's English Variation, Four Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ca6x1e97z8",
+   "d": "2026-12-13T15:25:25.267Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
