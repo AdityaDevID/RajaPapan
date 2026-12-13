@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:56:58.702Z",
- "games": 257,
- "api": 125,
- "finished": 203,
+ "updated": "2026-12-13T18:58:26.244Z",
+ "games": 258,
+ "api": 126,
+ "finished": 204,
  "abandoned": 54,
- "plies": 24483,
- "nodes": 1776,
+ "plies": 24566,
+ "nodes": 1786,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 111,
   "1/2-1/2": 35,
-  "1-0": 57
+  "1-0": 58
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 118,
+  "e4": 119,
   "Nf3": 13,
   "d4": 76,
   "Nc3": 3,
@@ -674,7 +674,7 @@
    "none": 1
   },
   "B01|Scandinavian Defense": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1476,32 +1476,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a81c4k7wmxlhijd9",
-   "d": "2026-12-13T06:56:05.602Z",
-   "c": {
-    "f": 1,
-    "p": 46,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "250",
-    "col": "w",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Omega Gambit",
-    "rt": {
-     "book": 2,
-     "best": 7,
-     "good": 6,
-     "great": 1,
-     "mistake": 4,
-     "excellent": 1,
-     "inacc": 2
-    },
-    "acc": 78,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "dqu48dcnmxlhteui",
    "d": "2026-12-13T07:01:41.927Z",
@@ -4482,6 +4456,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ab4v82mk34v",
+   "d": "2026-12-13T18:58:19.566Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
