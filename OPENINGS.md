@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 05.32 WIB · 168 pembukaan berbeda dari 339 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 05.35 WIB · 168 pembukaan berbeda dari 340 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -30,18 +30,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 21 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 22 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
 | 23 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
-| 24 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 25 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 26 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 27 | A46 | Indian Defense: Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 28 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 29 | D02 | Queen's Pawn Game: Anti-Torre | **3** | 1 / 0 | 0 | 1 | 0 |
-| 30 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
-| 31 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 32 | A05 | Zukertort Opening | **3** | 0 / 0 | 0 | 0 | 0 |
-| 33 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 34 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 35 | E04 | Catalan Opening: Open Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 24 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 25 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 26 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 27 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 28 | A46 | Indian Defense: Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 29 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 30 | D02 | Queen's Pawn Game: Anti-Torre | **3** | 1 / 0 | 0 | 1 | 0 |
+| 31 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
+| 32 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
+| 33 | A05 | Zukertort Opening | **3** | 0 / 0 | 0 | 0 | 0 |
+| 34 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 35 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
 | 36 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
 | 37 | A29 | English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | **2** | 0 / 0 | 0 | 0 | 0 |
 | 38 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
