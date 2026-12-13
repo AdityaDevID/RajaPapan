@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:31:03.470Z",
- "games": 267,
- "api": 135,
- "finished": 213,
+ "updated": "2026-12-13T19:34:29.411Z",
+ "games": 268,
+ "api": 136,
+ "finished": 214,
  "abandoned": 54,
- "plies": 25780,
- "nodes": 1834,
+ "plies": 25975,
+ "nodes": 1838,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 116,
   "1/2-1/2": 35,
-  "1-0": 62
+  "1-0": 63
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 122,
   "Nf3": 14,
-  "d4": 78,
+  "d4": 79,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1286,7 +1286,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,32 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "t97v127wmxllnn6b",
-   "d": "2026-12-13T08:51:59.903Z",
-   "c": {
-    "api": 0,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "a4",
-    "op": "A00|Ware Opening",
-    "rt": {
-     "book": 1,
-     "excellent": 6,
-     "best": 22,
-     "good": 3,
-     "inacc": 1,
-     "blunder": 1
-    },
-    "acc": 93,
-    "stars": 0,
-    "pts": 193
-   }
-  },
   {
    "gid": "uu48df4imxlluu9f",
    "d": "2026-12-13T08:54:09.357Z",
@@ -4453,6 +4427,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aindugrdcxa",
+   "d": "2026-12-13T19:34:20.488Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 195,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
