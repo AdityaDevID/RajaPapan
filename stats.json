@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:42:21.609Z",
- "games": 235,
- "api": 103,
- "finished": 181,
+ "updated": "2026-12-13T17:57:10.220Z",
+ "games": 236,
+ "api": 104,
+ "finished": 182,
  "abandoned": 54,
- "plies": 21383,
- "nodes": 1667,
+ "plies": 21575,
+ "nodes": 1676,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 102,
+  "0-1": 103,
   "1/2-1/2": 32,
   "1-0": 47
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 107,
+  "e4": 108,
   "Nf3": 11,
   "d4": 72,
   "Nc3": 3,
@@ -1419,35 +1419,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Main Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "28fu74xcmxkeaagq",
-   "d": "2026-12-12T12:35:48.290Z",
-   "c": {
-    "f": 1,
-    "p": 40,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Weber Gambit",
-    "rt": {
-     "book": 4,
-     "best": 7,
-     "inacc": 1,
-     "great": 1,
-     "mistake": 2,
-     "excellent": 3,
-     "good": 2
-    },
-    "acc": 88,
-    "stars": 2,
-    "pts": 140
-   }
-  },
   {
    "gid": "vw23ccwamxkeespq",
    "d": "2026-12-12T12:41:23.747Z",
@@ -4554,6 +4537,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a149cltlyy68",
+   "d": "2026-12-13T17:56:59.988Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 192,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
