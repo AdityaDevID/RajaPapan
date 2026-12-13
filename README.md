@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-122-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-123-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1057-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-98-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **122** |
-| 🔌 Di antaranya dari API publik | 1 |
-| ✅ Selesai | 76 |
+| 🎮 Total pertandingan | **123** |
+| 🔌 Di antaranya dari API publik | 2 |
+| ✅ Selesai | 77 |
 | 🚪 Ditinggalkan di tengah jalan | 46 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.057** |
-| ♟️ Total langkah dimainkan (semua game) | 5.210 |
+| ♟️ Total langkah dimainkan (semua game) | 5.374 |
 | 📖 Pembukaan berbeda yang muncul | 98 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 2,9 / 5 |
@@ -78,12 +78,12 @@ Pemain memegang Putih **112×** dan Hitam **9×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 69× (56,6%)
-- `d4` — 22× (18%)
-- `f4` — 8× (6,6%)
+- `e4` — 70× (56,9%)
+- `d4` — 22× (17,9%)
+- `f4` — 8× (6,5%)
 - `d3` — 4× (3,3%)
-- `Nc3` — 3× (2,5%)
-- `c4` — 3× (2,5%)
+- `Nc3` — 3× (2,4%)
+- `c4` — 3× (2,4%)
 - `Nf3` — 2× (1,6%)
 - `g3` — 2× (1,6%)
 - `b4` — 2× (1,6%)
@@ -110,17 +110,18 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
 | 13 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
 | 14 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 15 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 16 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 17 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 18 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
-| 19 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
-| 20 | A00 | Amar Opening | **1** | 1 / 0 | 0 | 0 | 0 |
+| 15 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 16 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 17 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 18 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
+| 19 | C45 | Scotch Game: Classical Variation, Intermezzo Variation | **2** | 2 / 0 | 0 | 0 | 2 |
+| 20 | B02 | Alekhine Defense: Scandinavian Variation | **1** | 1 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 16.58 WIB | 🤝 Seri | 🔌 API | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | 164 |
 | 13 Des 2026, 16.58 WIB | 🤝 Seri | 🔌 API | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | 165 |
 | 13 Des 2026, 16.14 WIB | 🚪 Ditinggalkan | Menengah | Pirc Defense | 42 |
 | 13 Des 2026, 15.57 WIB | 🤖 Bot menang | Menengah | Kádas Opening | 46 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 15.41 WIB | 🤖 Bot menang | Maksimal | Clemenz Opening | 18 |
 | 13 Des 2026, 15.39 WIB | 🤖 Bot menang | Menengah | Grob Opening | 32 |
 | 13 Des 2026, 15.36 WIB | 🤖 Bot menang | Menengah | Bird Opening: Dutch Variation | 40 |
-| 13 Des 2026, 14.14 WIB | 🤝 Seri | Pemula | Indian Defense: Pawn Push Variation | 62 |
 
 ## 🗂️ Cara data disimpan
 
