@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:34:13.519Z",
- "games": 232,
- "api": 100,
- "finished": 178,
+ "updated": "2026-12-13T17:39:10.012Z",
+ "games": 233,
+ "api": 101,
+ "finished": 179,
  "abandoned": 54,
- "plies": 20935,
- "nodes": 1645,
+ "plies": 21192,
+ "nodes": 1653,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 101,
   "1/2-1/2": 32,
-  "1-0": 45
+  "1-0": 46
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 8,
-  "c4": 16,
+  "c4": 17,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -575,7 +575,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 2,
+   "n": 3,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -1413,31 +1413,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "qpukah8fmxkczxss",
-   "d": "2026-12-12T11:59:02.262Z",
-   "c": {
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Classical Variation, Intermezzo Variation",
-    "rt": {
-     "book": 5,
-     "inacc": 4,
-     "great": 1,
-     "best": 21,
-     "excellent": 3,
-     "good": 1
-    },
-    "acc": 94,
-    "stars": 5,
-    "pts": 358
-   }
-  },
   {
    "gid": "d36mvrlgmxkd59zh",
    "d": "2026-12-12T12:02:02.917Z",
@@ -4565,6 +4540,25 @@
     "col": "",
     "fm": "e4",
     "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hkah47s2wj",
+   "d": "2026-12-13T17:39:02.144Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 257,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
