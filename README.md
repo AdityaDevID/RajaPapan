@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-175-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1307-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-176-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1314-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-123-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **175** |
+| 🎮 Total pertandingan | **176** |
 | 🔌 Di antaranya dari API publik | 47 |
-| ✅ Selesai | 123 |
+| ✅ Selesai | 124 |
 | 🚪 Ditinggalkan di tengah jalan | 52 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.307** |
-| ♟️ Total langkah dimainkan (semua game) | 12.962 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.314** |
+| ♟️ Total langkah dimainkan (semua game) | 12.992 |
 | 📖 Pembukaan berbeda yang muncul | 123 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -47,18 +47,18 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
 | 🏆 Pemain menang | 2 | 2,6% | `▏` |
-| 🤝 Seri | 4 | 5,2% | `█` |
-| 🤖 RajaPapanBot menang | 71 | 92,2% | `█████████████` |
+| 🤝 Seri | 4 | 5,1% | `█` |
+| 🤖 RajaPapanBot menang | 72 | 92,3% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai di website. Menyerah dihitung sebagai kemenangan bot. Game dari API tidak punya sisi pemain, jadi tidak ikut tabel hasil, level, dan kualitas langkah._
-Pemain memegang Putih **118×** dan Hitam **10×**.
+Pemain memegang Putih **119×** dan Hitam **10×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 15 | 0 | 1 | 8 |
-| Menengah | 79 | 2 | 0 | 49 |
+| Menengah | 80 | 2 | 0 | 50 |
 | Jago | 5 | 0 | 1 | 2 |
 | Maksimal | 29 | 0 | 2 | 12 |
 
@@ -68,20 +68,20 @@ Pemain memegang Putih **118×** dan Hitam **10×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,4% |
 | ! Great | 63 | 2,4% |
-| ★ Best | 1.374 | 51,9% |
-| 📖 Book | 329 | 12,4% |
-| ✓ Excellent | 255 | 9,6% |
-| ✓ Good | 274 | 10,4% |
-| ?! Inaccuracy | 166 | 6,3% |
-| ? Mistake | 114 | 4,3% |
+| ★ Best | 1.378 | 51,8% |
+| 📖 Book | 332 | 12,5% |
+| ✓ Excellent | 256 | 9,6% |
+| ✓ Good | 277 | 10,4% |
+| ?! Inaccuracy | 169 | 6,4% |
+| ? Mistake | 115 | 4,3% |
 | ?? Blunder | 60 | 2,3% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 85× (48,6%)
-- `d4` — 52× (29,7%)
-- `f4` — 8× (4,6%)
-- `c4` — 8× (4,6%)
+- `e4` — 86× (48,9%)
+- `d4` — 52× (29,5%)
+- `f4` — 8× (4,5%)
+- `c4` — 8× (4,5%)
 - `d3` — 4× (2,3%)
 - `Nf3` — 3× (1,7%)
 - `Nc3` — 3× (1,7%)
@@ -103,24 +103,25 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 5 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **3** | 3 / 0 | 0 | 0 | 2 |
 | 6 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 7 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 8 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 9 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 10 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 11 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
-| 12 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
-| 13 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
-| 14 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 15 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 16 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 17 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 18 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 19 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
-| 20 | B01 | Scandinavian Defense: Marshall Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 8 | A06 | Zukertort Opening: Tennison Gambit | **3** | 1 / 1 | 0 | 0 | 1 |
+| 9 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 10 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 11 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 12 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
+| 13 | A20 | English Opening: King's English Variation | **2** | 2 / 0 | 0 | 0 | 1 |
+| 14 | A45 | Indian Defense | **2** | 2 / 0 | 0 | 0 | 1 |
+| 15 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 16 | A00 | Kádas Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 17 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 18 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 19 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 20 | D00 | Queen's Pawn Game | **2** | 2 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 21.56 WIB | 🤖 Bot menang | Menengah | Zukertort Opening: Tennison Gambit | 30 |
 | 13 Des 2026, 21.56 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Knights Variation | 170 |
 | 13 Des 2026, 21.53 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Classical Variation, Zurich Variation | 137 |
 | 13 Des 2026, 21.50 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Queenside Fianchetto Variation | 156 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 21.38 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Four Knights System, Nimzowitsch Variation | 168 |
 | 13 Des 2026, 21.37 WIB | 🚪 Ditinggalkan | Menengah | King's Gambit Accepted: Modern Defense | 25 |
 | 13 Des 2026, 21.35 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 145 |
-| 13 Des 2026, 21.32 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Caro-Kann Defensive System | 88 |
 
 ## 🗂️ Cara data disimpan
 

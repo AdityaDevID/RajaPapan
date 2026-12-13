@@ -1,31 +1,31 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:56:15.439Z",
- "games": 175,
+ "updated": "2026-12-13T14:56:22.497Z",
+ "games": 176,
  "api": 47,
- "finished": 123,
+ "finished": 124,
  "abandoned": 52,
- "plies": 12962,
- "nodes": 1307,
- "accSum": 6851,
- "accN": 77,
- "starsSum": 228,
- "pointsSum": 15884,
+ "plies": 12992,
+ "nodes": 1314,
+ "accSum": 6933,
+ "accN": 78,
+ "starsSum": 232,
+ "pointsSum": 15995,
  "results": {
   "*": 52,
-  "0-1": 76,
+  "0-1": 77,
   "1/2-1/2": 29,
   "1-0": 18
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 71,
+  "bot": 72,
   "none": 51
  },
  "colors": {
-  "w": 118,
+  "w": 119,
   "b": 10
  },
  "levels": {
@@ -44,10 +44,10 @@
    "none": 2
   },
   "60": {
-   "n": 79,
+   "n": 80,
    "user": 2,
    "draw": 0,
-   "bot": 49,
+   "bot": 50,
    "none": 28
   },
   "250": {
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 329,
-  "best": 1374,
-  "excellent": 255,
-  "good": 274,
-  "inacc": 166,
-  "mistake": 114,
+  "book": 332,
+  "best": 1378,
+  "excellent": 256,
+  "good": 277,
+  "inacc": 169,
+  "mistake": 115,
   "blunder": 60,
   "great": 63,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 85,
+  "e4": 86,
   "Nf3": 3,
   "d4": 52,
   "Nc3": 3,
@@ -620,12 +620,12 @@
    "none": 0
   },
   "A06|Zukertort Opening: Tennison Gambit": {
-   "n": 2,
-   "w": 0,
+   "n": 3,
+   "w": 1,
    "b": 1,
    "user": 0,
    "draw": 0,
-   "bot": 0,
+   "bot": 1,
    "none": 1
   },
   "D00|Amazon Attack": {
@@ -1197,31 +1197,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "i2khidoomxk58zm7",
-   "d": "2026-12-12T08:21:17.776Z",
-   "c": {
-    "f": 0,
-    "p": 36,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Napoleon Attack",
-    "rt": {
-     "book": 3,
-     "best": 10,
-     "great": 1,
-     "excellent": 1,
-     "good": 2,
-     "blunder": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "0q9zaneumxk5dims",
    "d": "2026-12-12T08:24:12.497Z",
@@ -4635,6 +4610,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "z09lmkyjmxlyry1z",
+   "d": "2026-12-13T14:56:19.404Z",
+   "c": {
+    "api": 0,
+    "f": 1,
+    "p": 30,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "A06|Zukertort Opening: Tennison Gambit",
+    "rt": {
+     "book": 3,
+     "best": 4,
+     "mistake": 1,
+     "inacc": 3,
+     "good": 3,
+     "excellent": 1
+    },
+    "acc": 82,
+    "stars": 4,
+    "pts": 111
    }
   }
  ]
