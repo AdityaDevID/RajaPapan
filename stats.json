@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:07:04.657Z",
- "games": 239,
- "api": 107,
- "finished": 185,
+ "updated": "2026-12-13T18:08:02.841Z",
+ "games": 240,
+ "api": 108,
+ "finished": 186,
  "abandoned": 54,
- "plies": 22107,
- "nodes": 1689,
+ "plies": 22165,
+ "nodes": 1691,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 104,
+  "0-1": 105,
   "1/2-1/2": 32,
   "1-0": 49
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 110,
+  "e4": 111,
   "Nf3": 11,
   "d4": 73,
   "Nc3": 3,
@@ -665,7 +665,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1431,30 +1431,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "nw3819fhmxkgg1o6",
-   "d": "2026-12-12T13:36:10.469Z",
-   "c": {
-    "f": 0,
-    "p": 44,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C44|Scotch Game: Göring Gambit",
-    "rt": {
-     "book": 4,
-     "inacc": 3,
-     "good": 1,
-     "best": 13,
-     "mistake": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "wlav3bjfmxkwrs9v",
    "d": "2026-12-12T21:12:14.674Z",
@@ -4539,6 +4515,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azu4hlrwxlq",
+   "d": "2026-12-13T18:07:54.470Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
