@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T09:58:22.839Z",
- "games": 123,
- "api": 2,
+ "updated": "2026-12-13T10:10:34.793Z",
+ "games": 124,
+ "api": 3,
  "finished": 77,
- "abandoned": 46,
- "plies": 5374,
- "nodes": 1057,
+ "abandoned": 47,
+ "plies": 5394,
+ "nodes": 1066,
  "accSum": 6674,
  "accN": 75,
  "starsSum": 219,
  "pointsSum": 15397,
  "results": {
-  "*": 46,
+  "*": 47,
   "0-1": 65,
   "1/2-1/2": 6,
   "1-0": 6
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 70,
+  "e4": 71,
   "Nf3": 2,
   "d4": 22,
   "Nc3": 3,
@@ -962,6 +962,15 @@
   },
   "C33|King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense": {
    "n": 2,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "C30|King's Gambit Declined: Norwalde Variation, Schubert Variation": {
+   "n": 1,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3963,6 +3972,25 @@
     "col": "",
     "fm": "e4",
     "op": "C33|King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aa8m98v62m",
+   "d": "2026-12-13T10:10:30.120Z",
+   "c": {
+    "api": 1,
+    "f": 0,
+    "p": 20,
+    "r": "*",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C30|King's Gambit Declined: Norwalde Variation, Schubert Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
