@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:06:05.678Z",
- "games": 280,
- "api": 148,
- "finished": 226,
+ "updated": "2026-12-13T20:07:47.578Z",
+ "games": 281,
+ "api": 149,
+ "finished": 227,
  "abandoned": 54,
- "plies": 27416,
- "nodes": 1896,
+ "plies": 27521,
+ "nodes": 1898,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 123,
   "1/2-1/2": 35,
-  "1-0": 68
+  "1-0": 69
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 124,
+  "e4": 125,
   "Nf3": 18,
   "d4": 81,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,25 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2da7s0e9b3",
-   "d": "2026-12-13T10:19:37.016Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 197,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aydmjrsz73k",
    "d": "2026-12-13T10:20:40.837Z",
@@ -4424,6 +4405,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1jew84dekhn",
+   "d": "2026-12-13T20:07:40.708Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
