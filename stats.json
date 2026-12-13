@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:37:01.228Z",
- "games": 269,
- "api": 137,
- "finished": 215,
+ "updated": "2026-12-13T19:41:07.604Z",
+ "games": 270,
+ "api": 138,
+ "finished": 216,
  "abandoned": 54,
- "plies": 26121,
- "nodes": 1843,
+ "plies": 26342,
+ "nodes": 1847,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 117,
   "1/2-1/2": 35,
-  "1-0": 63
+  "1-0": 64
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 122,
   "Nf3": 15,
-  "d4": 79,
+  "d4": 80,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1403,7 +1403,7 @@
    "none": 0
   },
   "E01|Catalan Opening: Open Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,33 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "cf98ewwnmxllxpks",
-   "d": "2026-12-13T08:57:32.329Z",
-   "c": {
-    "api": 0,
-    "f": 1,
-    "p": 46,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "h4",
-    "op": "A00|Kádas Opening",
-    "rt": {
-     "book": 1,
-     "inacc": 2,
-     "excellent": 3,
-     "mistake": 2,
-     "great": 1,
-     "best": 13,
-     "good": 1
-    },
-    "acc": 88,
-    "stars": 1,
-    "pts": 143
-   }
-  },
   {
    "gid": "4g0lrmktmxlmkyk9",
    "d": "2026-12-13T09:14:42.114Z",
@@ -4439,6 +4412,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3kl4utootb",
+   "d": "2026-12-13T19:40:59.609Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 221,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E01|Catalan Opening: Open Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
