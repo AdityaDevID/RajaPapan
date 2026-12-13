@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:39:19.309Z",
- "games": 317,
- "api": 185,
- "finished": 263,
+ "updated": "2026-12-13T21:40:36.367Z",
+ "games": 318,
+ "api": 186,
+ "finished": 264,
  "abandoned": 54,
- "plies": 32290,
- "nodes": 2047,
+ "plies": 32375,
+ "nodes": 2052,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 136,
   "1/2-1/2": 39,
-  "1-0": 88
+  "1-0": 89
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 35,
+  "c4": 36,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1545,37 +1545,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A25|English Opening: King's English Variation, Reversed Closed Sicilian": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "qtq2f6jwmxly5w33",
-   "d": "2026-12-13T14:37:46.227Z",
-   "c": {
-    "api": 0,
-    "f": 0,
-    "p": 25,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "b",
-    "fm": "e4",
-    "op": "C36|King's Gambit Accepted: Modern Defense",
-    "rt": {
-     "book": 3,
-     "inacc": 1,
-     "good": 3,
-     "best": 1,
-     "excellent": 1,
-     "mistake": 1,
-     "great": 1,
-     "blunder": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "akg5v8d4v8d",
    "d": "2026-12-13T14:38:30.204Z",
@@ -4435,6 +4416,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Anglo-Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1zjadigcq5a",
+   "d": "2026-12-13T21:40:31.573Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
     "rt": {},
     "acc": 0,
     "stars": 0,
