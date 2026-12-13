@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:40:39.743Z",
- "games": 212,
- "api": 80,
- "finished": 158,
+ "updated": "2026-12-13T16:44:24.656Z",
+ "games": 213,
+ "api": 81,
+ "finished": 159,
  "abandoned": 54,
- "plies": 18240,
- "nodes": 1537,
+ "plies": 18440,
+ "nodes": 1546,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 91,
+  "0-1": 92,
   "1/2-1/2": 31,
   "1-0": 36
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 98,
-  "Nf3": 8,
+  "Nf3": 9,
   "d4": 66,
   "Nc3": 3,
   "g3": 3,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1341,31 +1341,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "nt9d84jfmxkb19ry",
-   "d": "2026-12-12T11:05:19.174Z",
-   "c": {
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "A00|Barnes Opening",
-    "rt": {
-     "book": 2,
-     "best": 19,
-     "good": 2,
-     "inacc": 1,
-     "mistake": 1,
-     "excellent": 3
-    },
-    "acc": 94,
-    "stars": 5,
-    "pts": 289
-   }
-  },
   {
    "gid": "o7q1lxpnmxkb6bxm",
    "d": "2026-12-12T11:05:56.377Z",
@@ -4600,6 +4575,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28s7xnayuyg",
+   "d": "2026-12-13T16:44:16.336Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 200,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
