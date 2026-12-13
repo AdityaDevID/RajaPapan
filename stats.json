@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:16:51.023Z",
- "games": 286,
- "api": 154,
- "finished": 232,
+ "updated": "2026-12-13T20:19:17.998Z",
+ "games": 287,
+ "api": 155,
+ "finished": 233,
  "abandoned": 54,
- "plies": 28031,
+ "plies": 28162,
  "nodes": 1920,
  "accSum": 7015,
  "accN": 79,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 126,
   "1/2-1/2": 35,
-  "1-0": 71
+  "1-0": 72
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 126,
+  "e4": 127,
   "Nf3": 20,
   "d4": 82,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,25 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a23wava7f1zr",
-   "d": "2026-12-13T10:21:47.478Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 212,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D56|Queen's Gambit Declined: Lasker Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fy6ixra12a",
    "d": "2026-12-13T10:20:45.555Z",
@@ -4424,6 +4405,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "au90x5trpug",
+   "d": "2026-12-13T20:19:08.918Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 131,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
