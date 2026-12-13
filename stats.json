@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:35:45.038Z",
- "games": 192,
- "api": 60,
- "finished": 138,
+ "updated": "2026-12-13T15:39:58.782Z",
+ "games": 193,
+ "api": 61,
+ "finished": 139,
  "abandoned": 54,
- "plies": 14943,
+ "plies": 15168,
  "nodes": 1420,
  "accSum": 7015,
  "accN": 79,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 82,
   "1/2-1/2": 31,
-  "1-0": 25
+  "1-0": 26
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 92,
   "Nf3": 4,
-  "d4": 58,
+  "d4": 59,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1178,7 +1178,7 @@
    "none": 0
   },
   "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1242,31 +1242,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "hju7fe6imxk92nxz",
-   "d": "2026-12-12T10:16:00.168Z",
-   "c": {
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C00|French Defense: King's Indian Attack",
-    "rt": {
-     "book": 2,
-     "best": 24,
-     "excellent": 6,
-     "inacc": 3,
-     "good": 5,
-     "blunder": 1
-    },
-    "acc": 91,
-    "stars": 1,
-    "pts": 288
-   }
-  },
   {
    "gid": "hj86q4wlmxk9dl3c",
    "d": "2026-12-12T10:22:58.304Z",
@@ -4609,6 +4584,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23ulks1fhlw",
+   "d": "2026-12-13T15:39:49.751Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 225,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
