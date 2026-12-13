@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:15:28.171Z",
- "games": 244,
- "api": 112,
- "finished": 190,
+ "updated": "2026-12-13T18:17:24.204Z",
+ "games": 245,
+ "api": 113,
+ "finished": 191,
  "abandoned": 54,
- "plies": 22583,
- "nodes": 1707,
+ "plies": 22700,
+ "nodes": 1711,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 107,
   "1/2-1/2": 32,
-  "1-0": 51
+  "1-0": 52
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 113,
+  "e4": 114,
   "Nf3": 12,
   "d4": 74,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1440,30 +1440,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "pf7r0385mxlglm9h",
-   "d": "2026-12-13T06:25:49.884Z",
-   "c": {
-    "f": 0,
-    "p": 12,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "c3",
-    "op": "A00|Saragossa Opening",
-    "rt": {
-     "book": 1,
-     "inacc": 1,
-     "mistake": 1,
-     "good": 2,
-     "excellent": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "tgrkwceimxlgt4iy",
    "d": "2026-12-13T06:32:25.084Z",
@@ -4518,6 +4494,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1iqxelrrhfu",
+   "d": "2026-12-13T18:17:15.826Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
