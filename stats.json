@@ -1,31 +1,31 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:05:22.128Z",
- "games": 180,
+ "updated": "2026-12-13T15:05:37.218Z",
+ "games": 181,
  "api": 50,
- "finished": 127,
+ "finished": 128,
  "abandoned": 53,
- "plies": 13562,
- "nodes": 1335,
- "accSum": 6933,
- "accN": 78,
- "starsSum": 232,
- "pointsSum": 15995,
+ "plies": 13586,
+ "nodes": 1342,
+ "accSum": 7015,
+ "accN": 79,
+ "starsSum": 234,
+ "pointsSum": 16039,
  "results": {
   "*": 53,
-  "0-1": 77,
+  "0-1": 78,
   "1/2-1/2": 30,
   "1-0": 20
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 72,
+  "bot": 73,
   "none": 52
  },
  "colors": {
-  "w": 120,
+  "w": 121,
   "b": 10
  },
  "levels": {
@@ -44,10 +44,10 @@
    "none": 2
   },
   "60": {
-   "n": 81,
+   "n": 82,
    "user": 2,
    "draw": 0,
-   "bot": 50,
+   "bot": 51,
    "none": 29
   },
   "250": {
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 337,
-  "best": 1406,
-  "excellent": 257,
-  "good": 279,
-  "inacc": 169,
+  "book": 339,
+  "best": 1411,
+  "excellent": 258,
+  "good": 280,
+  "inacc": 171,
   "mistake": 115,
-  "blunder": 60,
+  "blunder": 61,
   "great": 64,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 88,
+  "e4": 89,
   "Nf3": 4,
   "d4": 53,
   "Nc3": 3,
@@ -746,12 +746,12 @@
    "none": 0
   },
   "B20|Sicilian Defense": {
-   "n": 1,
-   "w": 1,
+   "n": 2,
+   "w": 2,
    "b": 0,
    "user": 0,
    "draw": 0,
-   "bot": 1,
+   "bot": 2,
    "none": 0
   },
   "C44|King's Pawn Game: Dresden Opening": {
@@ -1206,30 +1206,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "zn6z4zhymxk5qnri",
-   "d": "2026-12-12T08:41:31.582Z",
-   "c": {
-    "f": 0,
-    "p": 124,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {
-     "book": 5,
-     "best": 42,
-     "excellent": 7,
-     "good": 6,
-     "inacc": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "det3n0vpmxk61eew",
    "d": "2026-12-12T08:50:15.379Z",
@@ -4625,6 +4601,32 @@
     "acc": 0,
     "stars": 0,
     "pts": 0
+   }
+  },
+  {
+   "gid": "mtyl3e8kmxlz55ay",
+   "d": "2026-12-13T15:05:33.958Z",
+   "c": {
+    "api": 0,
+    "f": 1,
+    "p": 24,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense",
+    "rt": {
+     "book": 2,
+     "excellent": 1,
+     "good": 1,
+     "inacc": 2,
+     "best": 5,
+     "blunder": 1
+    },
+    "acc": 82,
+    "stars": 2,
+    "pts": 44
    }
   }
  ]

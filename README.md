@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-180-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1335-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-181-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1342-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-124-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **180** |
+| 🎮 Total pertandingan | **181** |
 | 🔌 Di antaranya dari API publik | 50 |
-| ✅ Selesai | 127 |
+| ✅ Selesai | 128 |
 | 🚪 Ditinggalkan di tengah jalan | 53 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.335** |
-| ♟️ Total langkah dimainkan (semua game) | 13.562 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.342** |
+| ♟️ Total langkah dimainkan (semua game) | 13.586 |
 | 📖 Pembukaan berbeda yang muncul | 124 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -46,19 +46,19 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | Hasil | Jumlah | Porsi | |
 |:--|--:|--:|:--|
-| 🏆 Pemain menang | 2 | 2,6% | `▏` |
+| 🏆 Pemain menang | 2 | 2,5% | `▏` |
 | 🤝 Seri | 4 | 5,1% | `█` |
-| 🤖 RajaPapanBot menang | 72 | 92,3% | `█████████████` |
+| 🤖 RajaPapanBot menang | 73 | 92,4% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai di website. Menyerah dihitung sebagai kemenangan bot. Game dari API tidak punya sisi pemain, jadi tidak ikut tabel hasil, level, dan kualitas langkah._
-Pemain memegang Putih **120×** dan Hitam **10×**.
+Pemain memegang Putih **121×** dan Hitam **10×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 15 | 0 | 1 | 8 |
-| Menengah | 81 | 2 | 0 | 50 |
+| Menengah | 82 | 2 | 0 | 51 |
 | Jago | 5 | 0 | 1 | 2 |
 | Maksimal | 29 | 0 | 2 | 12 |
 
@@ -68,18 +68,18 @@ Pemain memegang Putih **120×** dan Hitam **10×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,4% |
 | ! Great | 64 | 2,4% |
-| ★ Best | 1.406 | 52,1% |
-| 📖 Book | 337 | 12,5% |
-| ✓ Excellent | 257 | 9,5% |
-| ✓ Good | 279 | 10,3% |
-| ?! Inaccuracy | 169 | 6,3% |
-| ? Mistake | 115 | 4,3% |
-| ?? Blunder | 60 | 2,2% |
+| ★ Best | 1.411 | 52,1% |
+| 📖 Book | 339 | 12,5% |
+| ✓ Excellent | 258 | 9,5% |
+| ✓ Good | 280 | 10,3% |
+| ?! Inaccuracy | 171 | 6,3% |
+| ? Mistake | 115 | 4,2% |
+| ?? Blunder | 61 | 2,3% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 88× (48,9%)
-- `d4` — 53× (29,4%)
+- `e4` — 89× (49,2%)
+- `d4` — 53× (29,3%)
 - `f4` — 8× (4,4%)
 - `c4` — 8× (4,4%)
 - `Nf3` — 4× (2,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 22.05 WIB | 🤖 Bot menang | Menengah | Sicilian Defense | 24 |
 | 13 Des 2026, 22.05 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 63 |
 | 13 Des 2026, 22.04 WIB | 🤝 Seri | 🔌 API | Scotch Game: Romanishin Variation | 272 |
 | 13 Des 2026, 21.58 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense: Horsefly Gambit | 161 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 21.53 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Classical Variation, Zurich Variation | 137 |
 | 13 Des 2026, 21.50 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Queenside Fianchetto Variation | 156 |
 | 13 Des 2026, 21.48 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | 77 |
-| 13 Des 2026, 21.47 WIB | 🚪 Ditinggalkan | Menengah | Sicilian Defense: Old Sicilian | 48 |
 
 ## 🗂️ Cara data disimpan
 
