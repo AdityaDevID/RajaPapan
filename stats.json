@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:15:22.825Z",
- "games": 308,
- "api": 176,
- "finished": 254,
+ "updated": "2026-12-13T21:16:46.783Z",
+ "games": 309,
+ "api": 177,
+ "finished": 255,
  "abandoned": 54,
- "plies": 31104,
- "nodes": 2010,
+ "plies": 31217,
+ "nodes": 2012,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 133,
   "1/2-1/2": 39,
-  "1-0": 82
+  "1-0": 83
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 137,
   "Nf3": 22,
-  "d4": 88,
+  "d4": 89,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1403,7 +1403,7 @@
    "none": 0
   },
   "E01|Catalan Opening: Open Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1530,25 +1530,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a7w022ecxl7",
-   "d": "2026-12-13T14:13:18.160Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C46|Three Knights Opening: Steinitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aukqkw8ffpj",
    "d": "2026-12-13T14:16:18.288Z",
@@ -4417,6 +4398,25 @@
     "col": "",
     "fm": "d4",
     "op": "A41|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20lm5pt0vaj",
+   "d": "2026-12-13T21:16:36.445Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E01|Catalan Opening: Open Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
