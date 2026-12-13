@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:16:18.303Z",
- "games": 227,
- "api": 95,
- "finished": 173,
+ "updated": "2026-12-13T17:18:21.960Z",
+ "games": 228,
+ "api": 96,
+ "finished": 174,
  "abandoned": 54,
- "plies": 20277,
- "nodes": 1620,
+ "plies": 20390,
+ "nodes": 1624,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 98,
   "1/2-1/2": 32,
-  "1-0": 43
+  "1-0": 44
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 103,
+  "e4": 104,
   "Nf3": 9,
   "d4": 71,
   "Nc3": 3,
@@ -1358,7 +1358,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Kiel Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1404,32 +1404,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "29a9qrx0mxkcpbfo",
-   "d": "2026-12-12T11:52:12.674Z",
-   "c": {
-    "f": 0,
-    "p": 52,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense",
-    "rt": {
-     "book": 1,
-     "inacc": 2,
-     "best": 16,
-     "good": 3,
-     "great": 2,
-     "mistake": 1,
-     "excellent": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "7ib2215omxkcxudb",
    "d": "2026-12-12T11:56:15.233Z",
@@ -4584,6 +4558,25 @@
     "col": "",
     "fm": "c4",
     "op": "A27|English Opening: King's English Variation, Three Knights System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2cacu5xmsu4",
+   "d": "2026-12-13T17:18:11.667Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Kiel Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
