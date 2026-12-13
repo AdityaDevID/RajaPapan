@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T19:26:10.607Z",
- "games": 266,
- "api": 134,
- "finished": 212,
+ "updated": "2026-12-13T19:31:03.470Z",
+ "games": 267,
+ "api": 135,
+ "finished": 213,
  "abandoned": 54,
- "plies": 25514,
- "nodes": 1827,
+ "plies": 25780,
+ "nodes": 1834,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 115,
+  "0-1": 116,
   "1/2-1/2": 35,
   "1-0": 62
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 122,
-  "Nf3": 13,
+  "Nf3": 14,
   "d4": 78,
   "Nc3": 3,
   "g3": 3,
@@ -1430,7 +1430,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1503,31 +1503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ut85yqo6mxllhuy0",
-   "d": "2026-12-13T08:46:23.662Z",
-   "c": {
-    "api": 0,
-    "f": 1,
-    "p": 49,
-    "r": "1-0",
-    "o": "bot",
-    "lv": "60",
-    "col": "b",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Blackburne-Kloosterboer Gambit",
-    "rt": {
-     "book": 2,
-     "inacc": 4,
-     "good": 5,
-     "best": 9,
-     "excellent": 4
-    },
-    "acc": 88,
-    "stars": 0,
-    "pts": 27
-   }
-  },
   {
    "gid": "t97v127wmxllnn6b",
    "d": "2026-12-13T08:51:59.903Z",
@@ -4459,6 +4434,25 @@
     "col": "",
     "fm": "e4",
     "op": "A06|Zukertort Opening: Tennison Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22srm0zkakk",
+   "d": "2026-12-13T19:30:54.438Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 266,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
