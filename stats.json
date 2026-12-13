@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T15:56:45.280Z",
- "games": 198,
- "api": 66,
- "finished": 144,
+ "updated": "2026-12-13T15:58:55.320Z",
+ "games": 199,
+ "api": 67,
+ "finished": 145,
  "abandoned": 54,
- "plies": 16082,
- "nodes": 1458,
+ "plies": 16207,
+ "nodes": 1462,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 85,
   "1/2-1/2": 31,
-  "1-0": 28
+  "1-0": 29
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 93,
   "Nf3": 5,
-  "d4": 60,
+  "d4": 61,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1259,7 +1259,7 @@
    "none": 0
   },
   "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1278,29 +1278,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ebqheifemxk9zk6v",
-   "d": "2026-12-12T10:33:03.326Z",
-   "c": {
-    "f": 0,
-    "p": 10,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "d3",
-    "op": "A00|Mieses Opening",
-    "rt": {
-     "book": 1,
-     "best": 2,
-     "excellent": 1,
-     "inacc": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "j7nc81g9mxk9yf9l",
    "d": "2026-12-12T10:33:19.064Z",
@@ -4615,6 +4592,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5ewds7e1h3",
+   "d": "2026-12-13T15:58:47.364Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
