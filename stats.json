@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T08:57:35.165Z",
- "games": 120,
+ "updated": "2026-12-13T09:14:45.103Z",
+ "games": 121,
  "api": 0,
  "finished": 75,
- "abandoned": 45,
- "plies": 5003,
- "nodes": 1038,
+ "abandoned": 46,
+ "plies": 5045,
+ "nodes": 1049,
  "accSum": 6674,
  "accN": 75,
  "starsSum": 219,
  "pointsSum": 15397,
  "results": {
-  "*": 45,
+  "*": 46,
   "0-1": 65,
   "1/2-1/2": 4,
   "1-0": 6
@@ -22,10 +22,10 @@
   "user": 2,
   "draw": 4,
   "bot": 69,
-  "none": 45
+  "none": 46
  },
  "colors": {
-  "w": 111,
+  "w": 112,
   "b": 9
  },
  "levels": {
@@ -44,11 +44,11 @@
    "none": 2
   },
   "60": {
-   "n": 74,
+   "n": 75,
    "user": 2,
    "draw": 0,
    "bot": 48,
-   "none": 24
+   "none": 25
   },
   "250": {
    "n": 15,
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 308,
-  "best": 1313,
-  "excellent": 234,
-  "good": 259,
-  "inacc": 157,
-  "mistake": 101,
+  "book": 309,
+  "best": 1325,
+  "excellent": 237,
+  "good": 261,
+  "inacc": 158,
+  "mistake": 103,
   "blunder": 58,
   "great": 58,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 67,
+  "e4": 68,
   "Nf3": 2,
   "d4": 22,
   "Nc3": 3,
@@ -950,6 +950,15 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "B00|Pirc Defense": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -3885,6 +3894,32 @@
     "acc": 88,
     "stars": 1,
     "pts": 143
+   }
+  },
+  {
+   "gid": "4g0lrmktmxlmkyk9",
+   "d": "2026-12-13T09:14:42.114Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 42,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B00|Pirc Defense",
+    "rt": {
+     "book": 1,
+     "excellent": 3,
+     "good": 2,
+     "inacc": 1,
+     "best": 12,
+     "mistake": 2
+    },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
