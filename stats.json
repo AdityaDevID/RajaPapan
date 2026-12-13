@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:12:16.521Z",
- "games": 225,
- "api": 93,
- "finished": 171,
+ "updated": "2026-12-13T17:13:51.386Z",
+ "games": 226,
+ "api": 94,
+ "finished": 172,
  "abandoned": 54,
- "plies": 20030,
- "nodes": 1607,
+ "plies": 20133,
+ "nodes": 1613,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 97,
   "1/2-1/2": 32,
-  "1-0": 42
+  "1-0": 43
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 103,
   "Nf3": 9,
-  "d4": 70,
+  "d4": 71,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1178,7 +1178,7 @@
    "none": 0
   },
   "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1395,30 +1395,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "60co46uxmxkch3i6",
-   "d": "2026-12-12T11:43:01.371Z",
-   "c": {
-    "f": 0,
-    "p": 18,
-    "r": "*",
-    "o": "none",
-    "lv": "0",
-    "col": "w",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
-    "rt": {
-     "book": 3,
-     "excellent": 2,
-     "good": 2,
-     "blunder": 1,
-     "best": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "kcru90czmxkcirn2",
    "d": "2026-12-12T11:47:59.594Z",
@@ -4588,6 +4564,25 @@
     "col": "",
     "fm": "e4",
     "op": "C45|Scotch Game: Romanishin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a224xfrj4cle",
+   "d": "2026-12-13T17:13:43.598Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
