@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:25:29.076Z",
- "games": 247,
- "api": 115,
- "finished": 193,
+ "updated": "2026-12-13T18:26:58.824Z",
+ "games": 248,
+ "api": 116,
+ "finished": 194,
  "abandoned": 54,
- "plies": 23121,
- "nodes": 1720,
+ "plies": 23207,
+ "nodes": 1727,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 107,
+  "0-1": 108,
   "1/2-1/2": 33,
   "1-0": 53
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 115,
+  "e4": 116,
   "Nf3": 12,
   "d4": 74,
   "Nc3": 3,
@@ -1376,7 +1376,7 @@
    "none": 0
   },
   "C00|French Defense: Queen's Knight": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1449,30 +1449,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "02fe1b7omxlgr2vg",
-   "d": "2026-12-13T06:32:50.026Z",
-   "c": {
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C20|King's Pawn Opening",
-    "rt": {
-     "book": 2,
-     "good": 2,
-     "best": 40,
-     "excellent": 2,
-     "mistake": 2
-    },
-    "acc": 96,
-    "stars": 5,
-    "pts": 530
-   }
-  },
   {
    "gid": "ubwf6k77mxlguvzs",
    "d": "2026-12-13T06:34:13.956Z",
@@ -4515,6 +4491,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anpxko291fm",
+   "d": "2026-12-13T18:26:52.125Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Queen's Knight",
     "rt": {},
     "acc": 0,
     "stars": 0,
