@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T20:37:38.544Z",
- "games": 293,
- "api": 161,
- "finished": 239,
+ "updated": "2026-12-13T20:41:37.963Z",
+ "games": 294,
+ "api": 162,
+ "finished": 240,
  "abandoned": 54,
- "plies": 29138,
- "nodes": 1951,
+ "plies": 29350,
+ "nodes": 1956,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 128,
-  "1/2-1/2": 37,
+  "1/2-1/2": 38,
   "1-0": 74
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 130,
+  "e4": 131,
   "Nf3": 21,
   "d4": 84,
   "Nc3": 3,
@@ -1509,35 +1509,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C48|Four Knights Game: Spanish Variation, Ranken Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "7iz4ykfrmxlp4v11",
-   "d": "2026-12-13T10:25:34.107Z",
-   "c": {
-    "api": 0,
-    "f": 0,
-    "p": 20,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Panov Transfer",
-    "rt": {
-     "book": 3,
-     "mistake": 2,
-     "best": 2,
-     "good": 1,
-     "inacc": 1,
-     "excellent": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aojehsmzwct",
    "d": "2026-12-13T10:22:50.023Z",
@@ -4433,6 +4416,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5wwxp2omde",
+   "d": "2026-12-13T20:41:28.603Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 212,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C48|Four Knights Game: Spanish Variation, Ranken Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
