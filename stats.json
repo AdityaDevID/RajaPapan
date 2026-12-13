@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:05:59.391Z",
- "games": 154,
- "api": 28,
- "finished": 104,
+ "updated": "2026-12-13T14:08:16.443Z",
+ "games": 155,
+ "api": 29,
+ "finished": 105,
  "abandoned": 50,
- "plies": 10540,
- "nodes": 1133,
+ "plies": 10689,
+ "nodes": 1144,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
@@ -16,7 +16,7 @@
   "*": 50,
   "0-1": 68,
   "1/2-1/2": 29,
-  "1-0": 7
+  "1-0": 8
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 77,
   "Nf3": 2,
-  "d4": 46,
+  "d4": 47,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -1040,33 +1040,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Queen's Pawn Game": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "0cbkjvrgmxk3e6x1",
-   "d": "2026-12-12T07:30:24.319Z",
-   "c": {
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Romanishin Variation",
-    "rt": {
-     "book": 5,
-     "best": 24,
-     "good": 1,
-     "great": 2,
-     "blunder": 1
-    },
-    "acc": 96,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "17i4kq8amxk3egrb",
    "d": "2026-12-12T07:31:47.061Z",
@@ -4571,6 +4556,25 @@
     "col": "",
     "fm": "e4",
     "op": "A06|Zukertort Opening: Tennison Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2c2skkp83hb",
+   "d": "2026-12-13T14:08:06.802Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 149,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
