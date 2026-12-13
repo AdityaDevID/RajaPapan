@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:11:16.596Z",
- "games": 203,
- "api": 71,
- "finished": 149,
+ "updated": "2026-12-13T16:20:01.561Z",
+ "games": 204,
+ "api": 72,
+ "finished": 150,
  "abandoned": 54,
- "plies": 16885,
- "nodes": 1486,
+ "plies": 17042,
+ "nodes": 1489,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 87,
   "1/2-1/2": 31,
-  "1-0": 31
+  "1-0": 32
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 94,
   "Nf3": 5,
-  "d4": 64,
+  "d4": 65,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1259,7 +1259,7 @@
    "none": 0
   },
   "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1296,30 +1296,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "yrb7o3bnmxkakazr",
-   "d": "2026-12-12T10:49:58.298Z",
-   "c": {
-    "f": 1,
-    "p": 22,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "f4",
-    "op": "A03|Bird Opening: Dutch Variation",
-    "rt": {
-     "book": 2,
-     "best": 5,
-     "good": 1,
-     "blunder": 2,
-     "excellent": 1
-    },
-    "acc": 80,
-    "stars": 2,
-    "pts": 35
-   }
-  },
   {
    "gid": "ngdu33uemxkammkr",
    "d": "2026-12-12T10:53:57.315Z",
@@ -4609,6 +4585,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14vnrrl3pj1",
+   "d": "2026-12-13T16:19:54.789Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 157,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
