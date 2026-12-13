@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 13 Des 2026, 23.25 WIB · 136 pembukaan berbeda dari 206 pertandingan._
+_Diperbarui otomatis · 13 Des 2026, 23.29 WIB · 137 pembukaan berbeda dari 207 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -131,17 +131,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 122 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **1** | 1 / 0 | 0 | 0 | 1 |
 | 123 | B50 | Sicilian Defense: Modern Variations | **1** | 1 / 0 | 0 | 0 | 1 |
 | 124 | B30 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense | **1** | 1 / 0 | 0 | 1 | 0 |
-| 125 | B30 | Sicilian Defense: Old Sicilian | **1** | 1 / 0 | 0 | 0 | 0 |
-| 126 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 127 | B21 | Sicilian Defense: Smith-Morra Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 128 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 129 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 130 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 131 | A00 | Van Geet Opening: Twyble Attack | **1** | 1 / 0 | 0 | 0 | 1 |
-| 132 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 133 | A06 | Zukertort Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 134 | A05 | Zukertort Opening | **1** | 0 / 0 | 0 | 0 | 0 |
-| 135 | A04 | Zukertort Opening: Herrstrom Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 136 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 125 | B28 | Sicilian Defense: O'Kelly Variation, Yerevan System | **1** | 0 / 0 | 0 | 0 | 0 |
+| 126 | B30 | Sicilian Defense: Old Sicilian | **1** | 1 / 0 | 0 | 0 | 0 |
+| 127 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 128 | B21 | Sicilian Defense: Smith-Morra Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 129 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 130 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 131 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 132 | A00 | Van Geet Opening: Twyble Attack | **1** | 1 / 0 | 0 | 0 | 1 |
+| 133 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 134 | A06 | Zukertort Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 135 | A05 | Zukertort Opening | **1** | 0 / 0 | 0 | 0 | 0 |
+| 136 | A04 | Zukertort Opening: Herrstrom Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 137 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)

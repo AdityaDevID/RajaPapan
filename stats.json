@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:25:50.885Z",
- "games": 206,
- "api": 74,
- "finished": 152,
+ "updated": "2026-12-13T16:29:07.273Z",
+ "games": 207,
+ "api": 75,
+ "finished": 153,
  "abandoned": 54,
- "plies": 17393,
- "nodes": 1505,
+ "plies": 17569,
+ "nodes": 1516,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 88,
+  "0-1": 89,
   "1/2-1/2": 31,
   "1-0": 33
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 94,
-  "Nf3": 6,
+  "Nf3": 7,
   "d4": 66,
   "Nc3": 3,
   "g3": 3,
@@ -1311,35 +1311,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B28|Sicilian Defense: O'Kelly Variation, Yerevan System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "hcqixkahmxkarp8b",
-   "d": "2026-12-12T10:56:03.518Z",
-   "c": {
-    "f": 1,
-    "p": 40,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "f4",
-    "op": "A02|Bird Opening: Lasker Gambit",
-    "rt": {
-     "book": 2,
-     "good": 2,
-     "excellent": 2,
-     "inacc": 1,
-     "great": 1,
-     "blunder": 1,
-     "best": 11
-    },
-    "acc": 90,
-    "stars": 5,
-    "pts": 194
-   }
-  },
   {
    "gid": "rap01y19mxkas1fl",
    "d": "2026-12-12T10:57:29.893Z",
@@ -4611,6 +4594,25 @@
     "col": "",
     "fm": "d4",
     "op": "D38|Queen's Gambit Declined: Ragozin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1e07ycqir0y",
+   "d": "2026-12-13T16:28:58.278Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 176,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Yerevan System",
     "rt": {},
     "acc": 0,
     "stars": 0,
