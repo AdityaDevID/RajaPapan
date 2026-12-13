@@ -1,38 +1,38 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T08:39:28.438Z",
- "games": 115,
- "finished": 70,
+ "updated": "2026-12-13T08:41:59.276Z",
+ "games": 116,
+ "finished": 71,
  "abandoned": 45,
- "plies": 4780,
- "nodes": 987,
- "accSum": 6246,
- "accN": 70,
- "starsSum": 212,
- "pointsSum": 14830,
+ "plies": 4798,
+ "nodes": 999,
+ "accSum": 6319,
+ "accN": 71,
+ "starsSum": 214,
+ "pointsSum": 14886,
  "results": {
   "*": 45,
-  "0-1": 61,
+  "0-1": 62,
   "1/2-1/2": 4,
   "1-0": 5
  },
  "out": {
   "user": 2,
   "draw": 4,
-  "bot": 64,
+  "bot": 65,
   "none": 45
  },
  "colors": {
-  "w": 107,
+  "w": 108,
   "b": 8
  },
  "levels": {
   "0": {
-   "n": 25,
+   "n": 26,
    "user": 0,
    "draw": 2,
-   "bot": 10,
+   "bot": 11,
    "none": 13
   },
   "20": {
@@ -58,12 +58,12 @@
   }
  },
  "ratings": {
-  "book": 300,
-  "best": 1257,
+  "book": 301,
+  "best": 1259,
   "excellent": 218,
-  "good": 246,
-  "inacc": 148,
-  "mistake": 94,
+  "good": 249,
+  "inacc": 149,
+  "mistake": 96,
   "blunder": 57,
   "great": 57,
   "brilliant": 10
@@ -81,7 +81,8 @@
   "b4": 2,
   "c3": 1,
   "h4": 1,
-  "g4": 1
+  "g4": 1,
+  "h3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -913,6 +914,15 @@
    "none": 0
   },
   "A00|Grob Opening": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 1,
+   "none": 0
+  },
+  "A00|Clemenz Opening": {
    "n": 1,
    "w": 1,
    "b": 0,
@@ -3727,6 +3737,30 @@
     "acc": 88,
     "stars": 0,
     "pts": 37
+   }
+  },
+  {
+   "gid": "ujumgocrmxllfmm5",
+   "d": "2026-12-13T08:41:55.172Z",
+   "c": {
+    "f": 1,
+    "p": 18,
+    "r": "0-1",
+    "o": "bot",
+    "lv": "0",
+    "col": "w",
+    "fm": "h3",
+    "op": "A00|Clemenz Opening",
+    "rt": {
+     "book": 1,
+     "good": 3,
+     "inacc": 1,
+     "best": 2,
+     "mistake": 2
+    },
+    "acc": 73,
+    "stars": 2,
+    "pts": 56
    }
   }
  ]
