@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T21:59:36.115Z",
- "games": 326,
- "api": 192,
- "finished": 272,
+ "updated": "2026-12-13T22:00:50.063Z",
+ "games": 327,
+ "api": 193,
+ "finished": 273,
  "abandoned": 54,
- "plies": 33546,
- "nodes": 2087,
+ "plies": 33616,
+ "nodes": 2094,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 141,
+  "0-1": 142,
   "1/2-1/2": 39,
   "1-0": 92
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 36,
+  "c4": 37,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1572,34 +1572,18 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "A17|English Opening: Anglo-Indian Defense, Queen's Indian Formation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "n7c5pujxmxlyl2kw",
-   "d": "2026-12-13T14:56:51.749Z",
-   "c": {
-    "api": 0,
-    "f": 0,
-    "p": 74,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C40|Latvian Gambit Accepted: Bilguer Variation",
-    "rt": {
-     "book": 5,
-     "best": 28,
-     "good": 2,
-     "excellent": 1,
-     "great": 1
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2e3gyamga9g",
    "d": "2026-12-13T14:58:50.638Z",
@@ -4452,6 +4436,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1oj0v8b47nk",
+   "d": "2026-12-13T22:00:41.713Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Formation",
     "rt": {},
     "acc": 0,
     "stars": 0,
