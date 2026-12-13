@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T17:13:51.386Z",
- "games": 226,
- "api": 94,
- "finished": 172,
+ "updated": "2026-12-13T17:16:18.303Z",
+ "games": 227,
+ "api": 95,
+ "finished": 173,
  "abandoned": 54,
- "plies": 20133,
- "nodes": 1613,
+ "plies": 20277,
+ "nodes": 1620,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
  "pointsSum": 16039,
  "results": {
   "*": 54,
-  "0-1": 97,
+  "0-1": 98,
   "1/2-1/2": 32,
   "1-0": 43
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 8,
-  "c4": 15,
+  "c4": 16,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1392,36 +1392,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A27|English Opening: King's English Variation, Three Knights System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "kcru90czmxkcirn2",
-   "d": "2026-12-12T11:47:59.594Z",
-   "c": {
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {
-     "book": 4,
-     "best": 14,
-     "brilliant": 1,
-     "mistake": 2,
-     "good": 5,
-     "excellent": 2,
-     "inacc": 2,
-     "great": 1
-    },
-    "acc": 89,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "29a9qrx0mxkcpbfo",
    "d": "2026-12-12T11:52:12.674Z",
@@ -4583,6 +4565,25 @@
     "col": "",
     "fm": "d4",
     "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10w4wt8fdm3",
+   "d": "2026-12-13T17:16:09.940Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A27|English Opening: King's English Variation, Three Knights System",
     "rt": {},
     "acc": 0,
     "stars": 0,
