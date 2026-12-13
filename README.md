@@ -6,9 +6,9 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-143-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1073-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-100-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-144-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1081-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-101-purple)
 
 </div>
 
@@ -30,13 +30,13 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **143** |
+| 🎮 Total pertandingan | **144** |
 | 🔌 Di antaranya dari API publik | 22 |
 | ✅ Selesai | 96 |
-| 🚪 Ditinggalkan di tengah jalan | 47 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.073** |
-| ♟️ Total langkah dimainkan (semua game) | 9.300 |
-| 📖 Pembukaan berbeda yang muncul | 100 |
+| 🚪 Ditinggalkan di tengah jalan | 48 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.081** |
+| ♟️ Total langkah dimainkan (semua game) | 9.320 |
+| 📖 Pembukaan berbeda yang muncul | 101 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 2,9 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -51,14 +51,14 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🤖 RajaPapanBot menang | 69 | 92% | `█████████████` |
 
 _Porsi dihitung dari pertandingan yang selesai di website. Menyerah dihitung sebagai kemenangan bot. Game dari API tidak punya sisi pemain, jadi tidak ikut tabel hasil, level, dan kualitas langkah._
-Pemain memegang Putih **112×** dan Hitam **9×**.
+Pemain memegang Putih **113×** dan Hitam **9×**.
 
 ### Per level bot
 
 | Level | Game | Pemain menang | Seri | Bot menang |
 |:--|--:|--:|--:|--:|
 | Pemula | 15 | 0 | 1 | 8 |
-| Menengah | 75 | 2 | 0 | 48 |
+| Menengah | 76 | 2 | 0 | 48 |
 | Jago | 5 | 0 | 1 | 2 |
 | Maksimal | 26 | 0 | 2 | 11 |
 
@@ -68,18 +68,18 @@ Pemain memegang Putih **112×** dan Hitam **9×**.
 |:--|--:|--:|
 | !! Brilliant | 10 | 0,4% |
 | ! Great | 58 | 2,3% |
-| ★ Best | 1.325 | 52,6% |
-| 📖 Book | 309 | 12,3% |
-| ✓ Excellent | 237 | 9,4% |
-| ✓ Good | 261 | 10,4% |
-| ?! Inaccuracy | 158 | 6,3% |
-| ? Mistake | 103 | 4,1% |
+| ★ Best | 1.327 | 52,5% |
+| 📖 Book | 312 | 12,3% |
+| ✓ Excellent | 238 | 9,4% |
+| ✓ Good | 262 | 10,4% |
+| ?! Inaccuracy | 159 | 6,3% |
+| ? Mistake | 105 | 4,2% |
 | ?? Blunder | 58 | 2,3% |
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 71× (49,7%)
-- `d4` — 41× (28,7%)
+- `e4` — 72× (50%)
+- `d4` — 41× (28,5%)
 - `f4` — 8× (5,6%)
 - `d3` — 4× (2,8%)
 - `Nc3` — 3× (2,1%)
@@ -92,7 +92,7 @@ Pemain memegang Putih **112×** dan Hitam **9×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 100 pembukaan →](OPENINGS.md)**
+**[Lihat semua 101 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 17.25 WIB | 🚪 Ditinggalkan | Menengah | Scandinavian Defense: Panov Transfer | 20 |
 | 13 Des 2026, 17.24 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 233 |
 | 13 Des 2026, 17.23 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 225 |
 | 13 Des 2026, 17.22 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 223 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 17.21 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 212 |
 | 13 Des 2026, 17.19 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 202 |
 | 13 Des 2026, 17.21 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 216 |
-| 13 Des 2026, 17.21 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 213 |
 
 ## 🗂️ Cara data disimpan
 

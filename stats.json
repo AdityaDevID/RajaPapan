@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T10:25:37.120Z",
- "games": 143,
+ "updated": "2026-12-13T10:25:41.681Z",
+ "games": 144,
  "api": 22,
  "finished": 96,
- "abandoned": 47,
- "plies": 9300,
- "nodes": 1073,
+ "abandoned": 48,
+ "plies": 9320,
+ "nodes": 1081,
  "accSum": 6674,
  "accN": 75,
  "starsSum": 219,
  "pointsSum": 15397,
  "results": {
-  "*": 47,
+  "*": 48,
   "0-1": 65,
   "1/2-1/2": 25,
   "1-0": 6
@@ -22,10 +22,10 @@
   "user": 2,
   "draw": 4,
   "bot": 69,
-  "none": 46
+  "none": 47
  },
  "colors": {
-  "w": 112,
+  "w": 113,
   "b": 9
  },
  "levels": {
@@ -44,11 +44,11 @@
    "none": 2
   },
   "60": {
-   "n": 75,
+   "n": 76,
    "user": 2,
    "draw": 0,
    "bot": 48,
-   "none": 25
+   "none": 26
   },
   "250": {
    "n": 15,
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 309,
-  "best": 1325,
-  "excellent": 237,
-  "good": 261,
-  "inacc": 158,
-  "mistake": 103,
+  "book": 312,
+  "best": 1327,
+  "excellent": 238,
+  "good": 262,
+  "inacc": 159,
+  "mistake": 105,
   "blunder": 58,
   "great": 58,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 71,
+  "e4": 72,
   "Nf3": 2,
   "d4": 41,
   "Nc3": 3,
@@ -986,6 +986,15 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Panov Transfer": {
+   "n": 1,
+   "w": 1,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 1
   }
  },
  "recent": [
@@ -4362,6 +4371,32 @@
     "fm": "d4",
     "op": "D56|Queen's Gambit Declined: Lasker Defense",
     "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "7iz4ykfrmxlp4v11",
+   "d": "2026-12-13T10:25:34.107Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 20,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Panov Transfer",
+    "rt": {
+     "book": 3,
+     "mistake": 2,
+     "best": 2,
+     "good": 1,
+     "inacc": 1,
+     "excellent": 1
+    },
     "acc": 0,
     "stars": 0,
     "pts": 0
