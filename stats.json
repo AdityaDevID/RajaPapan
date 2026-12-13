@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T10:10:34.793Z",
- "games": 124,
- "api": 3,
- "finished": 77,
+ "updated": "2026-12-13T10:17:38.442Z",
+ "games": 125,
+ "api": 4,
+ "finished": 78,
  "abandoned": 47,
- "plies": 5394,
- "nodes": 1066,
+ "plies": 5582,
+ "nodes": 1073,
  "accSum": 6674,
  "accN": 75,
  "starsSum": 219,
@@ -15,7 +15,7 @@
  "results": {
   "*": 47,
   "0-1": 65,
-  "1/2-1/2": 6,
+  "1/2-1/2": 7,
   "1-0": 6
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 71,
   "Nf3": 2,
-  "d4": 22,
+  "d4": 23,
   "Nc3": 3,
   "g3": 2,
   "d3": 4,
@@ -970,6 +970,15 @@
    "none": 0
   },
   "C30|King's Gambit Declined: Norwalde Variation, Schubert Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "D56|Queen's Gambit Declined: Lasker Defense": {
    "n": 1,
    "w": 0,
    "b": 0,
@@ -3991,6 +4000,25 @@
     "col": "",
     "fm": "e4",
     "op": "C30|King's Gambit Declined: Norwalde Variation, Schubert Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1jqkw42eopf",
+   "d": "2026-12-13T10:17:33.914Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 188,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D56|Queen's Gambit Declined: Lasker Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
