@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T18:30:36.471Z",
- "games": 250,
- "api": 118,
- "finished": 196,
+ "updated": "2026-12-13T18:31:42.933Z",
+ "games": 251,
+ "api": 119,
+ "finished": 197,
  "abandoned": 54,
- "plies": 23408,
- "nodes": 1739,
+ "plies": 23467,
+ "nodes": 1745,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 109,
   "1/2-1/2": 33,
-  "1-0": 54
+  "1-0": 55
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 116,
+  "e4": 117,
   "Nf3": 12,
   "d4": 74,
   "Nc3": 3,
@@ -620,7 +620,7 @@
    "none": 0
   },
   "A06|Zukertort Opening: Tennison Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 1,
    "user": 0,
@@ -1449,31 +1449,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "dsmesz7mmxlgsto0",
-   "d": "2026-12-13T06:36:30.834Z",
-   "c": {
-    "f": 1,
-    "p": 52,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {
-     "book": 1,
-     "excellent": 2,
-     "good": 4,
-     "best": 16,
-     "mistake": 2,
-     "inacc": 1
-    },
-    "acc": 89,
-    "stars": 0,
-    "pts": 116
-   }
-  },
   {
    "gid": "x7c574izmxlgw0wp",
    "d": "2026-12-13T06:37:11.882Z",
@@ -4498,6 +4473,25 @@
     "col": "",
     "fm": "c4",
     "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26nsvu5nznj",
+   "d": "2026-12-13T18:31:33.296Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 59,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A06|Zukertort Opening: Tennison Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
