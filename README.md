@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-138-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-139-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1073-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-100-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **138** |
-| 🔌 Di antaranya dari API publik | 17 |
-| ✅ Selesai | 91 |
+| 🎮 Total pertandingan | **139** |
+| 🔌 Di antaranya dari API publik | 18 |
+| ✅ Selesai | 92 |
 | 🚪 Ditinggalkan di tengah jalan | 47 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.073** |
-| ♟️ Total langkah dimainkan (semua game) | 8.203 |
+| ♟️ Total langkah dimainkan (semua game) | 8.410 |
 | 📖 Pembukaan berbeda yang muncul | 100 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 2,9 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **112×** dan Hitam **9×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 71× (51,4%)
-- `d4` — 36× (26,1%)
+- `e4` — 71× (51,1%)
+- `d4` — 37× (26,6%)
 - `f4` — 8× (5,8%)
 - `d3` — 4× (2,9%)
 - `Nc3` — 3× (2,2%)
@@ -96,7 +96,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
-| 1 | D56 | Queen's Gambit Declined: Lasker Defense | **14** | 0 / 0 | 0 | 0 | 0 |
+| 1 | D56 | Queen's Gambit Declined: Lasker Defense | **15** | 0 / 0 | 0 | 0 | 0 |
 | 2 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
 | 3 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 4 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **3** | 3 / 0 | 0 | 0 | 2 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 17.20 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 207 |
 | 13 Des 2026, 17.20 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 206 |
 | 13 Des 2026, 17.21 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 212 |
 | 13 Des 2026, 17.19 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 202 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 17.20 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 204 |
 | 13 Des 2026, 17.19 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 197 |
 | 13 Des 2026, 17.18 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 196 |
-| 13 Des 2026, 17.19 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined: Lasker Defense | 199 |
 
 ## 🗂️ Cara data disimpan
 
