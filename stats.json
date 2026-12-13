@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:04:54.306Z",
- "games": 153,
- "api": 27,
- "finished": 103,
+ "updated": "2026-12-13T14:05:59.391Z",
+ "games": 154,
+ "api": 28,
+ "finished": 104,
  "abandoned": 50,
- "plies": 10466,
- "nodes": 1124,
+ "plies": 10540,
+ "nodes": 1133,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
   "*": 50,
-  "0-1": 67,
+  "0-1": 68,
   "1/2-1/2": 29,
   "1-0": 7
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 76,
+  "e4": 77,
   "Nf3": 2,
   "d4": 46,
   "Nc3": 3,
@@ -619,7 +619,7 @@
    "none": 0
   },
   "A06|Zukertort Opening: Tennison Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 1,
    "user": 0,
@@ -1043,26 +1043,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ff7qefvomxk3dblk",
-   "d": "2026-12-12T07:27:29.411Z",
-   "c": {
-    "f": 1,
-    "p": 4,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C44|King's Knight Opening: Normal Variation",
-    "rt": {
-     "book": 2
-    },
-    "acc": 100,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "0cbkjvrgmxk3e6x1",
    "d": "2026-12-12T07:30:24.319Z",
@@ -4572,6 +4552,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Döry Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aa9bgd7w8k7",
+   "d": "2026-12-13T14:05:50.063Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A06|Zukertort Opening: Tennison Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
