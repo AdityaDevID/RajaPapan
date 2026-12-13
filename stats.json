@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T16:55:54.686Z",
- "games": 217,
- "api": 85,
- "finished": 163,
+ "updated": "2026-12-13T16:57:32.668Z",
+ "games": 218,
+ "api": 86,
+ "finished": 164,
  "abandoned": 54,
- "plies": 19076,
- "nodes": 1564,
+ "plies": 19167,
+ "nodes": 1569,
  "accSum": 7015,
  "accN": 79,
  "starsSum": 234,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 93,
   "1/2-1/2": 32,
-  "1-0": 38
+  "1-0": 39
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 100,
+  "e4": 101,
   "Nf3": 9,
   "d4": 67,
   "Nc3": 3,
@@ -1356,33 +1356,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Kiel Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "tikg54zgmxkbbacc",
-   "d": "2026-12-12T11:10:05.963Z",
-   "c": {
-    "f": 0,
-    "p": 16,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "d3",
-    "op": "A00|Mieses Opening: Reversed Rat",
-    "rt": {
-     "book": 1,
-     "excellent": 2,
-     "inacc": 1,
-     "good": 2,
-     "mistake": 2
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "pbbkpfkgmxkb97ka",
    "d": "2026-12-12T11:11:37.996Z",
@@ -4592,6 +4577,25 @@
     "col": "",
     "fm": "e4",
     "op": "B02|Alekhine Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ap2qs1ywu2r",
+   "d": "2026-12-13T16:57:23.743Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Kiel Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
