@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-161-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1192-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-162-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-1204-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-111-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **13 Des 2026, 21.17 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **13 Des 2026, 21.18 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **161** |
-| 🔌 Di antaranya dari API publik | 35 |
-| ✅ Selesai | 111 |
+| 🎮 Total pertandingan | **162** |
+| 🔌 Di antaranya dari API publik | 36 |
+| ✅ Selesai | 112 |
 | 🚪 Ditinggalkan di tengah jalan | 50 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.192** |
-| ♟️ Total langkah dimainkan (semua game) | 11.309 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **1.204** |
+| ♟️ Total langkah dimainkan (semua game) | 11.375 |
 | 📖 Pembukaan berbeda yang muncul | 111 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **117×** dan Hitam **9×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 81× (50,3%)
-- `d4` — 48× (29,8%)
-- `f4` — 8× (5%)
+- `e4` — 81× (50%)
+- `d4` — 48× (29,6%)
+- `f4` — 8× (4,9%)
 - `d3` — 4× (2,5%)
 - `c4` — 4× (2,5%)
 - `Nc3` — 3× (1,9%)
@@ -99,10 +99,10 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 1 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
 | 2 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
 | 3 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 4 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **3** | 3 / 0 | 0 | 0 | 2 |
-| 5 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 6 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
-| 7 | A00 | Barnes Opening | **2** | 2 / 0 | 0 | 0 | 1 |
+| 4 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 5 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **3** | 3 / 0 | 0 | 0 | 2 |
+| 6 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 7 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
 | 8 | A02 | Bird Opening | **2** | 2 / 0 | 0 | 0 | 2 |
 | 9 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
 | 10 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 13 Des 2026, 21.18 WIB | ⚫ Hitam menang | 🔌 API | Barnes Opening | 66 |
 | 13 Des 2026, 21.17 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Three Knights Variation | 75 |
 | 13 Des 2026, 21.16 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 193 |
 | 13 Des 2026, 21.13 WIB | ⚪ Putih menang | 🔌 API | Three Knights Opening: Steinitz Defense | 63 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 Des 2026, 21.08 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 149 |
 | 13 Des 2026, 21.05 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Tennison Gambit | 74 |
 | 13 Des 2026, 21.04 WIB | ⚪ Putih menang | 🔌 API | Döry Defense | 69 |
-| 13 Des 2026, 19.29 WIB | 🚪 Ditinggalkan | Maksimal | Three Knights Opening: Steinitz Defense | 38 |
 
 ## 🗂️ Cara data disimpan
 

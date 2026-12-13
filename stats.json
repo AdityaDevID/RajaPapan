@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T14:17:30.072Z",
- "games": 161,
- "api": 35,
- "finished": 111,
+ "updated": "2026-12-13T14:18:27.023Z",
+ "games": 162,
+ "api": 36,
+ "finished": 112,
  "abandoned": 50,
- "plies": 11309,
- "nodes": 1192,
+ "plies": 11375,
+ "nodes": 1204,
  "accSum": 6851,
  "accN": 77,
  "starsSum": 228,
  "pointsSum": 15884,
  "results": {
   "*": 50,
-  "0-1": 70,
+  "0-1": 71,
   "1/2-1/2": 29,
   "1-0": 12
  },
@@ -84,7 +84,8 @@
   "h4": 2,
   "g4": 1,
   "h3": 1,
-  "a4": 1
+  "a4": 1,
+  "f3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -565,7 +566,7 @@
    "none": 0
   },
   "A00|Barnes Opening": {
-   "n": 2,
+   "n": 3,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -1088,32 +1089,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "xgn5m5m8mxk3zk4w",
-   "d": "2026-12-12T07:46:46.533Z",
-   "c": {
-    "f": 1,
-    "p": 52,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "250",
-    "col": "w",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed, Traditional",
-    "rt": {
-     "book": 2,
-     "excellent": 2,
-     "best": 14,
-     "great": 1,
-     "brilliant": 1,
-     "good": 5,
-     "blunder": 1
-    },
-    "acc": 92,
-    "stars": 5,
-    "pts": 213
-   }
-  },
   {
    "gid": "ohpvhxtjmxk476go",
    "d": "2026-12-12T07:53:45.125Z",
@@ -4576,6 +4551,25 @@
     "col": "",
     "fm": "c4",
     "op": "A34|English Opening: Symmetrical Variation, Three Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27ctjivybwo",
+   "d": "2026-12-13T14:18:17.579Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f3",
+    "op": "A00|Barnes Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
