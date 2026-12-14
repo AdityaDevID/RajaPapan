@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:34:34.288Z",
- "games": 1589,
- "api": 1453,
- "finished": 1534,
+ "updated": "2026-12-14T11:35:13.384Z",
+ "games": 1590,
+ "api": 1454,
+ "finished": 1535,
  "abandoned": 55,
- "plies": 180033,
- "nodes": 11211,
+ "plies": 180102,
+ "nodes": 11219,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 728,
   "1/2-1/2": 100,
-  "1-0": 706
+  "1-0": 707
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 723,
   "Nf3": 136,
-  "d4": 488,
+  "d4": 489,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5234,25 +5234,6 @@
  },
  "recent": [
   {
-   "gid": "a1wyierj0yp3",
-   "d": "2026-12-14T10:47:49.891Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B28|Sicilian Defense: O'Kelly Variation, Venice System, Gambit Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "acyy98z08do",
    "d": "2026-12-14T10:48:47.923Z",
    "c": {
@@ -8077,6 +8058,25 @@
     "col": "",
     "fm": "e4",
     "op": "C10|French Defense: Hecht-Reefschläger Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vhpqc8845o",
+   "d": "2026-12-14T11:35:10.023Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,

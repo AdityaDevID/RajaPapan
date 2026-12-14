@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.34 WIB · 571 pembukaan berbeda dari 1.589 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.35 WIB · 571 pembukaan berbeda dari 1.590 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -18,8 +18,8 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 9 | E10 | Indian Defense: Anti-Nimzo-Indian | **19** | 0 / 0 | 0 | 0 | 0 |
 | 10 | A06 | Zukertort Opening | **19** | 1 / 0 | 0 | 0 | 1 |
 | 11 | A45 | Indian Defense | **18** | 2 / 0 | 0 | 0 | 1 |
-| 12 | A40 | Queen's Pawn Game: Modern Defense | **18** | 0 / 0 | 0 | 0 | 0 |
-| 13 | A40 | Queen's Pawn Game | **17** | 0 / 0 | 0 | 0 | 0 |
+| 12 | A40 | Queen's Pawn Game | **18** | 0 / 0 | 0 | 0 | 0 |
+| 13 | A40 | Queen's Pawn Game: Modern Defense | **18** | 0 / 0 | 0 | 0 | 0 |
 | 14 | A40 | Horwitz Defense | **16** | 0 / 0 | 0 | 0 | 0 |
 | 15 | A45 | Indian Defense: Accelerated London System | **16** | 0 / 0 | 0 | 0 | 0 |
 | 16 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
