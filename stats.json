@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:53:57.777Z",
- "games": 2325,
- "api": 2189,
- "finished": 2270,
+ "updated": "2026-12-14T15:54:04.775Z",
+ "games": 2326,
+ "api": 2190,
+ "finished": 2271,
  "abandoned": 55,
- "plies": 269467,
- "nodes": 16384,
+ "plies": 269529,
+ "nodes": 16392,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1059,
+  "0-1": 1060,
   "1/2-1/2": 159,
   "1-0": 1052
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1041,
+  "e4": 1042,
   "Nf3": 187,
   "d4": 743,
   "Nc3": 34,
@@ -2991,7 +2991,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6431,25 +6431,6 @@
  },
  "recent": [
   {
-   "gid": "a2c8p9h4s4h5",
-   "d": "2026-12-14T14:48:21.864Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 249,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "alkjs2nrtrv",
    "d": "2026-12-14T14:48:42.483Z",
    "c": {
@@ -9274,6 +9255,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoodc8n4z8a",
+   "d": "2026-12-14T15:53:55.396Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
