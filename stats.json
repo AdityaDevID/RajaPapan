@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:50:11.557Z",
- "games": 405,
- "api": 271,
- "finished": 351,
+ "updated": "2026-12-14T01:59:27.435Z",
+ "games": 406,
+ "api": 272,
+ "finished": 352,
  "abandoned": 54,
- "plies": 44814,
- "nodes": 2420,
+ "plies": 45001,
+ "nodes": 2424,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 176,
   "1/2-1/2": 44,
-  "1-0": 131
+  "1-0": 132
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 173,
+  "e4": 174,
   "Nf3": 37,
   "d4": 118,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 29,
+   "n": 30,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1710,25 +1710,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ugthcx6zz2",
-   "d": "2026-12-13T18:51:42.714Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1nmidqx0px",
    "d": "2026-12-13T18:56:50.369Z",
@@ -4567,6 +4548,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Nimzo-Larsen Attack: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yioz0d59pi",
+   "d": "2026-12-14T01:59:17.178Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 187,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
