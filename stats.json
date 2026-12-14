@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:00:35.992Z",
- "games": 2492,
- "api": 2356,
- "finished": 2437,
+ "updated": "2026-12-14T17:00:44.190Z",
+ "games": 2493,
+ "api": 2357,
+ "finished": 2438,
  "abandoned": 55,
- "plies": 289858,
- "nodes": 17520,
+ "plies": 289972,
+ "nodes": 17527,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1126,
+  "0-1": 1127,
   "1/2-1/2": 175,
   "1-0": 1136
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1111,
+  "e4": 1112,
   "Nf3": 200,
   "d4": 799,
   "Nc3": 34,
@@ -6652,28 +6652,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C21|Danish Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1c9xjcq2zye",
-   "d": "2026-12-14T16:01:06.545Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Marshall Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1q87cq5prg7",
    "d": "2026-12-14T16:02:08.830Z",
@@ -9499,6 +9489,25 @@
     "col": "",
     "fm": "d4",
     "op": "D70|Neo-Grünfeld Defense: with g3",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10zsoi6sb3f",
+   "d": "2026-12-14T17:00:22.088Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C21|Danish Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
