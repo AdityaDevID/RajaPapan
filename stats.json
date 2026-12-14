@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:39:26.486Z",
- "games": 1408,
- "api": 1272,
- "finished": 1353,
+ "updated": "2026-12-14T10:39:32.523Z",
+ "games": 1409,
+ "api": 1273,
+ "finished": 1354,
  "abandoned": 55,
- "plies": 159430,
- "nodes": 9900,
+ "plies": 159555,
+ "nodes": 9907,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 627,
   "1/2-1/2": 95,
-  "1-0": 631
+  "1-0": 632
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 633,
   "Nf3": 120,
-  "d4": 435,
+  "d4": 436,
   "Nc3": 18,
   "g3": 13,
   "d3": 4,
@@ -3189,7 +3189,7 @@
    "none": 0
   },
   "A50|Mexican Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4882,25 +4882,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1bt4bamxeqy",
-   "d": "2026-12-14T09:41:16.588Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 179,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Ware Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2d7x26q8zbk",
    "d": "2026-12-14T09:41:18.679Z",
@@ -7726,6 +7707,25 @@
     "col": "",
     "fm": "c4",
     "op": "A35|English Opening: Symmetrical Variation, Two Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wm52e4cgpo",
+   "d": "2026-12-14T10:39:28.845Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Mexican Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
