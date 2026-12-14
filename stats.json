@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:43:26.726Z",
- "games": 549,
- "api": 414,
- "finished": 495,
+ "updated": "2026-12-14T05:43:31.904Z",
+ "games": 550,
+ "api": 415,
+ "finished": 496,
  "abandoned": 54,
- "plies": 61058,
- "nodes": 3323,
+ "plies": 61142,
+ "nodes": 3331,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 247,
+  "0-1": 248,
   "1/2-1/2": 46,
   "1-0": 202
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 237,
   "Nf3": 51,
-  "d4": 159,
+  "d4": 160,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -587,7 +587,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 5,
+   "n": 6,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2253,25 +2253,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "al7dth1grut",
-   "d": "2026-12-14T01:37:27.084Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1r8aerg4b2j",
    "d": "2026-12-14T01:40:04.285Z",
@@ -5104,6 +5085,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Slav Indian: Kudischewitsch Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ns8g6a0hgs",
+   "d": "2026-12-14T05:43:27.827Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
