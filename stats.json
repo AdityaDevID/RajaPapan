@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:04:38.455Z",
- "games": 2507,
- "api": 2371,
- "finished": 2452,
+ "updated": "2026-12-14T17:04:46.886Z",
+ "games": 2508,
+ "api": 2372,
+ "finished": 2453,
  "abandoned": 55,
- "plies": 291624,
- "nodes": 17621,
+ "plies": 291728,
+ "nodes": 17624,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1131,
+  "0-1": 1132,
   "1/2-1/2": 176,
   "1-0": 1145
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1120,
+  "e4": 1121,
   "Nf3": 200,
   "d4": 804,
   "Nc3": 34,
@@ -4890,7 +4890,7 @@
    "none": 0
   },
   "B32|Sicilian Defense: Löwenthal Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6691,25 +6691,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1sjitx84mr9",
-   "d": "2026-12-14T16:06:32.063Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "au7082p9iqj",
    "d": "2026-12-14T16:07:21.504Z",
@@ -9535,6 +9516,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Stonewall Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hfwyrlarcm",
+   "d": "2026-12-14T17:04:37.729Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B32|Sicilian Defense: Löwenthal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
