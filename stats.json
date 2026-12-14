@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:27:49.256Z",
- "games": 2564,
- "api": 2428,
- "finished": 2509,
+ "updated": "2026-12-14T17:28:01.309Z",
+ "games": 2565,
+ "api": 2429,
+ "finished": 2510,
  "abandoned": 55,
- "plies": 299432,
- "nodes": 17983,
+ "plies": 299526,
+ "nodes": 17990,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1155,
+  "0-1": 1156,
   "1/2-1/2": 186,
   "1-0": 1168
  },
@@ -73,7 +73,7 @@
   "e4": 1145,
   "Nf3": 205,
   "d4": 824,
-  "Nc3": 35,
+  "Nc3": 36,
   "g3": 31,
   "d3": 4,
   "f4": 31,
@@ -6787,28 +6787,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Pfeiffer Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a20bzdt09uol",
-   "d": "2026-12-14T16:30:28.823Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 175,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Anglo-Lithuanian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a9dokuvngba",
    "d": "2026-12-14T16:30:39.401Z",
@@ -9634,6 +9624,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D46|Semi-Slav Defense: Chigorin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a77ty78va0d",
+   "d": "2026-12-14T17:27:57.338Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Pfeiffer Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
