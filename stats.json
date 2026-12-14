@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:44:46.529Z",
- "games": 2165,
- "api": 2029,
- "finished": 2110,
+ "updated": "2026-12-14T14:45:10.301Z",
+ "games": 2166,
+ "api": 2030,
+ "finished": 2111,
  "abandoned": 55,
- "plies": 249327,
- "nodes": 15279,
+ "plies": 249400,
+ "nodes": 15284,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 985,
   "1/2-1/2": 145,
-  "1-0": 980
+  "1-0": 981
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 960,
   "Nf3": 176,
-  "d4": 699,
+  "d4": 700,
   "Nc3": 34,
   "g3": 23,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 25,
+   "n": 26,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "a1xrh5k2uqd8",
-   "d": "2026-12-14T13:53:19.359Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C26|Vienna Game: Falkbeer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a28k35813wef",
    "d": "2026-12-14T13:53:45.858Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqbj2m1mkz",
+   "d": "2026-12-14T14:45:04.659Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
