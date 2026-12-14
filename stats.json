@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:12:09.733Z",
- "games": 2688,
- "api": 2552,
- "finished": 2633,
+ "updated": "2026-12-14T18:13:29.845Z",
+ "games": 2689,
+ "api": 2553,
+ "finished": 2634,
  "abandoned": 55,
- "plies": 314489,
- "nodes": 18811,
+ "plies": 314603,
+ "nodes": 18818,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1213,
+  "0-1": 1214,
   "1/2-1/2": 190,
   "1-0": 1230
  },
@@ -77,7 +77,7 @@
   "g3": 32,
   "d3": 4,
   "f4": 32,
-  "c4": 221,
+  "c4": 222,
   "Nh3": 3,
   "b4": 8,
   "c3": 2,
@@ -2712,7 +2712,7 @@
    "none": 0
   },
   "A40|English Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6926,25 +6926,6 @@
  },
  "recent": [
   {
-   "gid": "aydvftodgdm",
-   "d": "2026-12-14T17:18:42.739Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 207,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C23|Bishop's Opening: Lewis Countergambit, Walker Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "anhd1aq41eb",
    "d": "2026-12-14T17:18:44.286Z",
    "c": {
@@ -9769,6 +9750,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aegea7i1gct",
+   "d": "2026-12-14T18:13:25.190Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A40|English Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
