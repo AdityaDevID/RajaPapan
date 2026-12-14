@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:46:53.953Z",
- "games": 2614,
- "api": 2478,
- "finished": 2559,
+ "updated": "2026-12-14T17:47:04.427Z",
+ "games": 2615,
+ "api": 2479,
+ "finished": 2560,
  "abandoned": 55,
- "plies": 305715,
- "nodes": 18313,
+ "plies": 305819,
+ "nodes": 18320,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1180,
+  "0-1": 1181,
   "1/2-1/2": 188,
   "1-0": 1191
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1171,
+  "e4": 1172,
   "Nf3": 208,
   "d4": 837,
   "Nc3": 37,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 60,
+   "n": 61,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "a14qqcfxkbiy",
-   "d": "2026-12-14T16:51:25.365Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Gunderam Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a3vaxv2dxh4",
    "d": "2026-12-14T16:51:49.652Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Myers Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afws84elx4m",
+   "d": "2026-12-14T17:46:53.607Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
