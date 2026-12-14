@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:05:51.725Z",
- "games": 1493,
- "api": 1357,
- "finished": 1438,
+ "updated": "2026-12-14T11:05:57.121Z",
+ "games": 1494,
+ "api": 1358,
+ "finished": 1439,
  "abandoned": 55,
- "plies": 169097,
- "nodes": 10535,
+ "plies": 169199,
+ "nodes": 10540,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 675,
+  "0-1": 676,
   "1/2-1/2": 96,
   "1-0": 667
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 679,
+  "e4": 680,
   "Nf3": 126,
   "d4": 458,
   "Nc3": 20,
@@ -3504,7 +3504,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5071,25 +5071,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a3m19y6un2f",
-   "d": "2026-12-14T10:15:35.084Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a267wj3jtc2u",
    "d": "2026-12-14T10:15:35.311Z",
@@ -7915,6 +7896,25 @@
     "col": "",
     "fm": "d4",
     "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a57gpxk8xvg",
+   "d": "2026-12-14T11:05:53.417Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
