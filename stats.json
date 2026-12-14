@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:31:38.741Z",
- "games": 1949,
- "api": 1813,
- "finished": 1894,
+ "updated": "2026-12-14T13:32:00.177Z",
+ "games": 1950,
+ "api": 1814,
+ "finished": 1895,
  "abandoned": 55,
- "plies": 223043,
- "nodes": 13749,
+ "plies": 223261,
+ "nodes": 13757,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 886,
-  "1/2-1/2": 125,
+  "1/2-1/2": 126,
   "1-0": 883
  },
  "out": {
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 8,
-  "b3": 17,
+  "b3": 18,
   "Na3": 3
  },
  "openings": {
@@ -5619,7 +5619,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Indian Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5854,25 +5854,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "akazza0n8dh",
-   "d": "2026-12-14T12:41:47.901Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2238lbr532l",
    "d": "2026-12-14T12:41:57.096Z",
@@ -8698,6 +8679,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A34|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2evsocdqszf",
+   "d": "2026-12-14T13:31:55.659Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 218,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Indian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
