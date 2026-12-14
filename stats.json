@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:44:31.662Z",
- "games": 1808,
- "api": 1672,
- "finished": 1753,
+ "updated": "2026-12-14T12:45:07.984Z",
+ "games": 1809,
+ "api": 1673,
+ "finished": 1754,
  "abandoned": 55,
- "plies": 206176,
- "nodes": 12757,
+ "plies": 206307,
+ "nodes": 12767,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 819,
   "1/2-1/2": 116,
-  "1-0": 818
+  "1-0": 819
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 818,
+  "e4": 819,
   "Nf3": 156,
   "d4": 564,
   "Nc3": 25,
@@ -957,7 +957,7 @@
    "none": 0
   },
   "B00|Pirc Defense": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5666,25 +5666,6 @@
  },
  "recent": [
   {
-   "gid": "a3vaxgcs66s",
-   "d": "2026-12-14T11:55:39.114Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 222,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Sicilian Invitation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1cvpnmzwzrk",
    "d": "2026-12-14T11:55:50.378Z",
    "c": {
@@ -8509,6 +8490,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7nvn2b0k33",
+   "d": "2026-12-14T12:45:03.862Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 131,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Pirc Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
