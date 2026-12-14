@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.21 WIB · 564 pembukaan berbeda dari 1.550 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.21 WIB · 564 pembukaan berbeda dari 1.551 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -27,10 +27,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 18 | B10 | Caro-Kann Defense | **13** | 0 / 0 | 0 | 0 | 0 |
 | 19 | A13 | English Opening: Agincourt Defense | **12** | 1 / 0 | 0 | 0 | 1 |
 | 20 | B00 | Nimzowitsch Defense: Mikenas Variation | **12** | 0 / 0 | 0 | 0 | 0 |
-| 21 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
-| 22 | A05 | Zukertort Opening | **12** | 0 / 0 | 0 | 0 | 0 |
-| 23 | B00 | Nimzowitsch Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 24 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **11** | 0 / 0 | 0 | 0 | 0 |
+| 21 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **12** | 0 / 0 | 0 | 0 | 0 |
+| 22 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
+| 23 | A05 | Zukertort Opening | **12** | 0 / 0 | 0 | 0 | 0 |
+| 24 | B00 | Nimzowitsch Defense | **11** | 0 / 0 | 0 | 0 | 0 |
 | 25 | A50 | Slav Indian | **11** | 0 / 0 | 0 | 0 | 0 |
 | 26 | C40 | King's Knight Opening | **10** | 0 / 0 | 0 | 0 | 0 |
 | 27 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |

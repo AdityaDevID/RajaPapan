@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:21:42.481Z",
- "games": 1550,
- "api": 1414,
- "finished": 1495,
+ "updated": "2026-12-14T11:21:58.275Z",
+ "games": 1551,
+ "api": 1415,
+ "finished": 1496,
  "abandoned": 55,
- "plies": 175283,
- "nodes": 10931,
+ "plies": 175401,
+ "nodes": 10932,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 706,
+  "0-1": 707,
   "1/2-1/2": 97,
   "1-0": 692
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 709,
   "Nf3": 131,
-  "d4": 472,
+  "d4": 473,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5170,25 +5170,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a23aj0jpiajc",
-   "d": "2026-12-14T10:36:21.218Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a19d6do7l0pk",
    "d": "2026-12-14T10:36:25.315Z",
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Nimzo-Larsen Attack: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23naodk2ugt",
+   "d": "2026-12-14T11:21:51.207Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
