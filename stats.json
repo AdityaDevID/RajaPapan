@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:38:03.899Z",
- "games": 744,
- "api": 609,
- "finished": 690,
+ "updated": "2026-12-14T06:38:14.104Z",
+ "games": 745,
+ "api": 610,
+ "finished": 691,
  "abandoned": 54,
- "plies": 80811,
- "nodes": 4923,
+ "plies": 80935,
+ "nodes": 4933,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 332,
+  "0-1": 333,
   "1/2-1/2": 55,
   "1-0": 303
  },
@@ -76,7 +76,7 @@
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
-  "f4": 12,
+  "f4": 13,
   "c4": 77,
   "Nh3": 1,
   "b4": 6,
@@ -516,7 +516,7 @@
    "none": 0
   },
   "A03|Bird Opening: Dutch Variation": {
-   "n": 4,
+   "n": 5,
    "w": 4,
    "b": 0,
    "user": 0,
@@ -2992,25 +2992,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22hueyykt6v",
-   "d": "2026-12-14T05:56:12.006Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a21rtouqkpve",
    "d": "2026-12-14T05:56:20.479Z",
@@ -5836,6 +5817,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1r7l3469umu",
+   "d": "2026-12-14T06:38:09.561Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A03|Bird Opening: Dutch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
