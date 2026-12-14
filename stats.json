@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:15:30.635Z",
- "games": 863,
- "api": 728,
- "finished": 809,
+ "updated": "2026-12-14T07:15:58.502Z",
+ "games": 864,
+ "api": 729,
+ "finished": 810,
  "abandoned": 54,
- "plies": 93800,
- "nodes": 5846,
+ "plies": 93908,
+ "nodes": 5856,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 383,
+  "0-1": 384,
   "1/2-1/2": 58,
   "1-0": 368
  },
@@ -73,7 +73,7 @@
   "e4": 379,
   "Nf3": 78,
   "d4": 259,
-  "Nc3": 12,
+  "Nc3": 13,
   "g3": 5,
   "d3": 4,
   "f4": 13,
@@ -3403,28 +3403,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Düsseldorf Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2f80cs4tbi5",
-   "d": "2026-12-14T06:29:52.070Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ao3e3ht2uxi",
    "d": "2026-12-14T06:30:00.526Z",
@@ -6250,6 +6240,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Great Snake Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ace540dvaa1",
+   "d": "2026-12-14T07:15:30.052Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Düsseldorf Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
