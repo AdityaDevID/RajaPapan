@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:09:49.307Z",
- "games": 1709,
- "api": 1573,
- "finished": 1654,
+ "updated": "2026-12-14T12:10:08.569Z",
+ "games": 1710,
+ "api": 1574,
+ "finished": 1655,
  "abandoned": 55,
- "plies": 193994,
- "nodes": 12055,
+ "plies": 194178,
+ "nodes": 12065,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 780,
+  "0-1": 781,
   "1/2-1/2": 109,
   "1-0": 765
  },
@@ -77,7 +77,7 @@
   "g3": 16,
   "d3": 4,
   "f4": 23,
-  "c4": 140,
+  "c4": 141,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -1110,7 +1110,7 @@
    "none": 0
   },
   "A11|English Opening: Caro-Kann Defensive System": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5477,25 +5477,6 @@
  },
  "recent": [
   {
-   "gid": "ab212t4v1qr",
-   "d": "2026-12-14T11:25:00.113Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a5xnp5xoxqm",
    "d": "2026-12-14T11:25:00.422Z",
    "c": {
@@ -8320,6 +8301,25 @@
     "col": "",
     "fm": "g3",
     "op": "A81|Dutch Defense: Semi-Leningrad Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1edyddsc3a2",
+   "d": "2026-12-14T12:10:03.696Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A11|English Opening: Caro-Kann Defensive System",
     "rt": {},
     "acc": 0,
     "stars": 0,
