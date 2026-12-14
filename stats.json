@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:25:42.310Z",
- "games": 1224,
- "api": 1088,
- "finished": 1169,
+ "updated": "2026-12-14T09:25:47.386Z",
+ "games": 1225,
+ "api": 1089,
+ "finished": 1170,
  "abandoned": 55,
- "plies": 136824,
- "nodes": 8556,
+ "plies": 136879,
+ "nodes": 8565,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 553,
   "1/2-1/2": 84,
-  "1-0": 532
+  "1-0": 533
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 552,
-  "Nf3": 103,
+  "Nf3": 104,
   "d4": 373,
   "Nc3": 16,
   "g3": 10,
@@ -1083,7 +1083,7 @@
    "none": 0
   },
   "A34|English Opening: Symmetrical Variation, Three Knights Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4424,25 +4424,6 @@
  },
  "recent": [
   {
-   "gid": "a7ieschhehm",
-   "d": "2026-12-14T08:21:23.715Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a85soyz3fiv",
    "d": "2026-12-14T08:21:30.289Z",
    "c": {
@@ -7274,6 +7255,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ufzk1r6f1y",
+   "d": "2026-12-14T09:25:38.822Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A34|English Opening: Symmetrical Variation, Three Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
