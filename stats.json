@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:35:13.162Z",
- "games": 932,
- "api": 797,
- "finished": 878,
+ "updated": "2026-12-14T07:35:28.944Z",
+ "games": 933,
+ "api": 798,
+ "finished": 879,
  "abandoned": 54,
- "plies": 102049,
- "nodes": 6393,
+ "plies": 102173,
+ "nodes": 6401,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 415,
+  "0-1": 416,
   "1/2-1/2": 59,
   "1-0": 404
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 400,
   "Nf3": 85,
-  "d4": 285,
+  "d4": 286,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3637,28 +3637,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D25|Queen's Gambit Accepted: Normal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aub40uoipcl",
-   "d": "2026-12-14T06:52:06.124Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Zukertort Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a46pkxr1o7s",
    "d": "2026-12-14T06:52:46.371Z",
@@ -6484,6 +6474,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15j6wqmpkpx",
+   "d": "2026-12-14T07:35:25.603Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D25|Queen's Gambit Accepted: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
