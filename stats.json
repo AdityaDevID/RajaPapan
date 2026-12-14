@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:46:28.775Z",
- "games": 770,
- "api": 635,
- "finished": 716,
+ "updated": "2026-12-14T06:47:24.039Z",
+ "games": 771,
+ "api": 636,
+ "finished": 717,
  "abandoned": 54,
- "plies": 83883,
- "nodes": 5129,
+ "plies": 83968,
+ "nodes": 5138,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 342,
   "1/2-1/2": 55,
-  "1-0": 319
+  "1-0": 320
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 13,
-  "c4": 78,
+  "c4": 79,
   "Nh3": 1,
   "b4": 6,
   "c3": 1,
@@ -579,7 +579,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 13,
+   "n": 14,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3073,25 +3073,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "agcpn6rnb6d",
-   "d": "2026-12-14T06:02:51.492Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E40|Nimzo-Indian Defense: Rubinstein System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a3064oyac3o",
    "d": "2026-12-14T06:02:56.514Z",
@@ -5917,6 +5898,25 @@
     "col": "",
     "fm": "d4",
     "op": "E60|Indian Defense: West Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2nlthdkixv",
+   "d": "2026-12-14T06:47:20.390Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
