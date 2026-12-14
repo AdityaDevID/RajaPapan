@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:48:38.692Z",
- "games": 2002,
- "api": 1866,
- "finished": 1947,
+ "updated": "2026-12-14T13:48:57.382Z",
+ "games": 2003,
+ "api": 1867,
+ "finished": 1948,
  "abandoned": 55,
- "plies": 229631,
- "nodes": 14135,
+ "plies": 229849,
+ "nodes": 14142,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 910,
+  "0-1": 911,
   "1/2-1/2": 130,
   "1-0": 907
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 890,
   "Nf3": 168,
-  "d4": 639,
+  "d4": 640,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -1344,7 +1344,7 @@
    "none": 0
   },
   "D30|Queen's Gambit Declined": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5945,25 +5945,6 @@
  },
  "recent": [
   {
-   "gid": "a2b04fdwfsar",
-   "d": "2026-12-14T13:02:10.651Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D05|Queen's Pawn Game: Colle System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a254vtaltay7",
    "d": "2026-12-14T13:02:14.667Z",
    "c": {
@@ -8788,6 +8769,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azlfygphz40",
+   "d": "2026-12-14T13:48:53.623Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 218,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D30|Queen's Gambit Declined",
     "rt": {},
     "acc": 0,
     "stars": 0,
