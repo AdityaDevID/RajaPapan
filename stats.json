@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:07:58.781Z",
- "games": 2361,
- "api": 2225,
- "finished": 2306,
+ "updated": "2026-12-14T16:08:05.854Z",
+ "games": 2362,
+ "api": 2226,
+ "finished": 2307,
  "abandoned": 55,
- "plies": 274083,
- "nodes": 16628,
+ "plies": 274332,
+ "nodes": 16635,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1075,
-  "1/2-1/2": 163,
+  "1/2-1/2": 164,
   "1-0": 1068
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1058,
   "Nf3": 188,
-  "d4": 756,
+  "d4": 757,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -6429,7 +6429,7 @@
    "none": 0
   },
   "D01|Richter-Veresov Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6475,25 +6475,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a144kbb7deki",
-   "d": "2026-12-14T15:02:12.373Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack: Symmetrical Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "antr97p54hx",
    "d": "2026-12-14T15:03:15.132Z",
@@ -9319,6 +9300,25 @@
     "col": "",
     "fm": "d4",
     "op": "A60|Benoni Defense: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a89tvimdyty",
+   "d": "2026-12-14T16:07:56.072Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 249,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D01|Richter-Veresov Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
