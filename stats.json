@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:34:58.131Z",
- "games": 2286,
- "api": 2150,
- "finished": 2231,
+ "updated": "2026-12-14T15:35:05.729Z",
+ "games": 2287,
+ "api": 2151,
+ "finished": 2232,
  "abandoned": 55,
- "plies": 264735,
- "nodes": 16108,
+ "plies": 264811,
+ "nodes": 16117,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1039,
+  "0-1": 1040,
   "1/2-1/2": 155,
   "1-0": 1037
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 10,
-  "b3": 26,
+  "b3": 27,
   "Na3": 3
  },
  "openings": {
@@ -5619,7 +5619,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Indian Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6367,25 +6367,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a221n82z7r9d",
-   "d": "2026-12-14T14:34:14.751Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 132,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a23ju4y49i88",
    "d": "2026-12-14T14:34:12.448Z",
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A11|Réti Opening: Anglo-Slav Variation, Gurevich System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8ljao1hplb",
+   "d": "2026-12-14T15:34:55.846Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Indian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
