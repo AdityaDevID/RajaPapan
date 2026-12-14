@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:28:34.067Z",
- "games": 1940,
- "api": 1804,
- "finished": 1885,
+ "updated": "2026-12-14T13:28:48.621Z",
+ "games": 1941,
+ "api": 1805,
+ "finished": 1886,
  "abandoned": 55,
- "plies": 222082,
- "nodes": 13694,
+ "plies": 222157,
+ "nodes": 13697,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 882,
   "1/2-1/2": 125,
-  "1-0": 878
+  "1-0": 879
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 872,
   "Nf3": 163,
-  "d4": 615,
+  "d4": 616,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -1857,7 +1857,7 @@
    "none": 0
   },
   "A40|Kangaroo Defense: Keres Defense, Transpositional Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5846,25 +5846,6 @@
  },
  "recent": [
   {
-   "gid": "ajcwum9fnxj",
-   "d": "2026-12-14T12:39:35.341Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ft3m7vc9eb",
    "d": "2026-12-14T12:39:50.202Z",
    "c": {
@@ -8689,6 +8670,25 @@
     "col": "",
     "fm": "f4",
     "op": "A02|Bird Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a259jibwjdem",
+   "d": "2026-12-14T13:28:45.007Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
