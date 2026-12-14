@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:32:06.486Z",
- "games": 1951,
- "api": 1815,
- "finished": 1896,
+ "updated": "2026-12-14T13:32:15.688Z",
+ "games": 1952,
+ "api": 1816,
+ "finished": 1897,
  "abandoned": 55,
- "plies": 223380,
- "nodes": 13765,
+ "plies": 223612,
+ "nodes": 13773,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 886,
-  "1/2-1/2": 126,
+  "1/2-1/2": 127,
   "1-0": 884
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 876,
-  "Nf3": 165,
+  "Nf3": 166,
   "d4": 618,
   "Nc3": 29,
   "g3": 17,
@@ -1290,7 +1290,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 22,
+   "n": 23,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5855,25 +5855,6 @@
  },
  "recent": [
   {
-   "gid": "a14a46dq9153",
-   "d": "2026-12-14T12:42:05.248Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Kingside Fianchetto",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a4uqx0wx3lj",
    "d": "2026-12-14T12:41:54.645Z",
    "c": {
@@ -8698,6 +8679,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1x7hh2qzcfi",
+   "d": "2026-12-14T13:32:11.550Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 232,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
