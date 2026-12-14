@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:35:58.386Z",
- "games": 2582,
- "api": 2446,
- "finished": 2527,
+ "updated": "2026-12-14T17:36:25.109Z",
+ "games": 2583,
+ "api": 2447,
+ "finished": 2528,
  "abandoned": 55,
- "plies": 301726,
- "nodes": 18104,
+ "plies": 301875,
+ "nodes": 18109,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1163,
   "1/2-1/2": 186,
-  "1-0": 1178
+  "1-0": 1179
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1152,
+  "e4": 1153,
   "Nf3": 207,
   "d4": 827,
   "Nc3": 37,
@@ -6796,28 +6796,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C44|Scotch Game: Scotch Gambit, London Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "amjt9nu861p",
-   "d": "2026-12-14T16:37:14.901Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqdkpmpgxpa",
    "d": "2026-12-14T16:37:14.362Z",
@@ -9643,6 +9633,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Spielmann-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18c773vkytv",
+   "d": "2026-12-14T17:36:14.825Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 149,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|Scotch Game: Scotch Gambit, London Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
