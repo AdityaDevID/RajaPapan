@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:24:12.621Z",
- "games": 1557,
- "api": 1421,
- "finished": 1502,
+ "updated": "2026-12-14T11:24:21.000Z",
+ "games": 1558,
+ "api": 1422,
+ "finished": 1503,
  "abandoned": 55,
- "plies": 176017,
- "nodes": 10966,
+ "plies": 176139,
+ "nodes": 10972,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 711,
+  "0-1": 712,
   "1/2-1/2": 97,
   "1-0": 694
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 713,
-  "Nf3": 131,
+  "Nf3": 132,
   "d4": 475,
   "Nc3": 22,
   "g3": 14,
@@ -156,7 +156,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Anti-Torre": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5171,25 +5171,6 @@
  },
  "recent": [
   {
-   "gid": "a2d7pb89n8mb",
-   "d": "2026-12-14T10:39:22.545Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 219,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A35|English Opening: Symmetrical Variation, Two Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1wm52e4cgpo",
    "d": "2026-12-14T10:39:28.845Z",
    "c": {
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Max Lange Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6xz5b57ay",
+   "d": "2026-12-14T11:24:17.396Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Anti-Torre",
     "rt": {},
     "acc": 0,
     "stars": 0,
