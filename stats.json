@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:27:53.005Z",
- "games": 1937,
- "api": 1801,
- "finished": 1882,
+ "updated": "2026-12-14T13:28:00.812Z",
+ "games": 1938,
+ "api": 1802,
+ "finished": 1883,
  "abandoned": 55,
- "plies": 221638,
- "nodes": 13669,
+ "plies": 221821,
+ "nodes": 13676,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 881,
   "1/2-1/2": 125,
-  "1-0": 876
+  "1-0": 877
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 872,
   "Nf3": 162,
-  "d4": 614,
+  "d4": 615,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -5833,28 +5833,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E73|King's Indian Defense: Normal Variation, Standard Development": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a10391yfl1gn",
-   "d": "2026-12-14T12:37:27.535Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A11|Réti Opening: Anglo-Slav Variation, Gurevich System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ay0ltk7f3um",
    "d": "2026-12-14T12:38:49.514Z",
@@ -8680,6 +8670,25 @@
     "col": "",
     "fm": "d4",
     "op": "E60|Indian Defense: West Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1auiepgzjjk",
+   "d": "2026-12-14T13:27:57.218Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 183,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E73|King's Indian Defense: Normal Variation, Standard Development",
     "rt": {},
     "acc": 0,
     "stars": 0,
