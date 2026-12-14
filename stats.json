@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:17:18.496Z",
- "games": 2384,
- "api": 2248,
- "finished": 2329,
+ "updated": "2026-12-14T16:17:37.457Z",
+ "games": 2385,
+ "api": 2249,
+ "finished": 2330,
  "abandoned": 55,
- "plies": 276642,
- "nodes": 16794,
+ "plies": 276718,
+ "nodes": 16802,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1083,
+  "0-1": 1084,
   "1/2-1/2": 164,
   "1-0": 1082
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1066,
+  "e4": 1067,
   "Nf3": 191,
   "d4": 765,
   "Nc3": 34,
@@ -147,7 +147,7 @@
    "none": 0
   },
   "B50|Sicilian Defense: Modern Variations": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6503,25 +6503,6 @@
  },
  "recent": [
   {
-   "gid": "a1dakv2es2zd",
-   "d": "2026-12-14T15:14:09.599Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 270,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|East Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2g5xxkg1dxr",
    "d": "2026-12-14T15:14:30.284Z",
    "c": {
@@ -9346,6 +9327,25 @@
     "col": "",
     "fm": "d4",
     "op": "E20|Nimzo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sr05yltp4w",
+   "d": "2026-12-14T16:17:31.740Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense: Modern Variations",
     "rt": {},
     "acc": 0,
     "stars": 0,
