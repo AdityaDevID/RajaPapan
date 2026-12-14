@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:03:46.745Z",
- "games": 2502,
- "api": 2366,
- "finished": 2447,
+ "updated": "2026-12-14T17:03:56.071Z",
+ "games": 2503,
+ "api": 2367,
+ "finished": 2448,
  "abandoned": 55,
- "plies": 290868,
- "nodes": 17590,
+ "plies": 290980,
+ "nodes": 17596,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1130,
+  "0-1": 1131,
   "1/2-1/2": 175,
   "1-0": 1142
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1118,
+  "e4": 1119,
   "Nf3": 200,
   "d4": 801,
   "Nc3": 34,
@@ -3774,7 +3774,7 @@
    "none": 0
   },
   "C41|Philidor Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6674,25 +6674,6 @@
  },
  "recent": [
   {
-   "gid": "a14b1cqm1n4i",
-   "d": "2026-12-14T16:04:50.146Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "atj4ta8xvze",
    "d": "2026-12-14T16:04:52.869Z",
    "c": {
@@ -9517,6 +9498,25 @@
     "col": "",
     "fm": "e4",
     "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2739qcudwpt",
+   "d": "2026-12-14T17:03:38.656Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

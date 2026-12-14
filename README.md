@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2502-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17590-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2503-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17596-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-731-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.502** |
-| 🔌 Di antaranya dari API publik | 2.366 |
-| ✅ Selesai | 2.447 |
+| 🎮 Total pertandingan | **2.503** |
+| 🔌 Di antaranya dari API publik | 2.367 |
+| ✅ Selesai | 2.448 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.590** |
-| ♟️ Total langkah dimainkan (semua game) | 290.868 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.596** |
+| ♟️ Total langkah dimainkan (semua game) | 290.980 |
 | 📖 Pembukaan berbeda yang muncul | 731 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.118× (44,7%)
+- `e4` — 1.119× (44,7%)
 - `d4` — 801× (32%)
 - `c4` — 207× (8,3%)
 - `Nf3` — 200× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.03 WIB | ⚫ Hitam menang | 🔌 API | Philidor Defense | 112 |
 | 15 Des 2026, 00.03 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 116 |
 | 15 Des 2026, 00.03 WIB | ⚪ Putih menang | 🔌 API | Alekhine Defense: The Squirrel | 175 |
 | 15 Des 2026, 00.02 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense | 105 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.00 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 107 |
 | 15 Des 2026, 00.00 WIB | ⚫ Hitam menang | 🔌 API | London System | 130 |
 | 15 Des 2026, 00.00 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 65 |
-| 15 Des 2026, 00.00 WIB | ⚫ Hitam menang | 🔌 API | Danish Gambit | 114 |
 
 ## 🗂️ Cara data disimpan
 

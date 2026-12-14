@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.03 WIB · 731 pembukaan berbeda dari 2.502 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.03 WIB · 731 pembukaan berbeda dari 2.503 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -87,16 +87,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 78 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
 | 79 | C00 | French Defense: St. George Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 80 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 81 | A50 | Queen's Indian Accelerated | **7** | 0 / 0 | 0 | 0 | 0 |
-| 82 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
-| 83 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 84 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 85 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 86 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 87 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 88 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 89 | A01 | Nimzo-Larsen Attack: Modern Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 90 | C41 | Philidor Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 81 | C41 | Philidor Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 82 | A50 | Queen's Indian Accelerated | **7** | 0 / 0 | 0 | 0 | 0 |
+| 83 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
+| 84 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 85 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 86 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 87 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 88 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 89 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 90 | A01 | Nimzo-Larsen Attack: Modern Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 91 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
 | 92 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
 | 93 | D06 | Queen's Gambit Declined: Marshall Defense | **6** | 0 / 1 | 0 | 0 | 0 |
