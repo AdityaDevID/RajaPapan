@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:22:18.873Z",
- "games": 1917,
- "api": 1781,
- "finished": 1862,
+ "updated": "2026-12-14T13:22:36.486Z",
+ "games": 1918,
+ "api": 1782,
+ "finished": 1863,
  "abandoned": 55,
- "plies": 219436,
- "nodes": 13526,
+ "plies": 219554,
+ "nodes": 13535,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 869,
+  "0-1": 870,
   "1/2-1/2": 125,
   "1-0": 868
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 863,
   "Nf3": 161,
-  "d4": 606,
+  "d4": 607,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 27,
+   "n": 28,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5801,25 +5801,6 @@
  },
  "recent": [
   {
-   "gid": "agxsg6dea5l",
-   "d": "2026-12-14T12:30:45.378Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Anglo-Slav Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a27pi5a0lred",
    "d": "2026-12-14T12:31:12.879Z",
    "c": {
@@ -8644,6 +8625,25 @@
     "col": "",
     "fm": "d4",
     "op": "E70|King's Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1v89qse6wr9",
+   "d": "2026-12-14T13:22:30.625Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
