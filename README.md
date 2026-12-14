@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1553-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10946-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1554-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10952-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-564-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 18.22 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 18.23 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.553** |
-| 🔌 Di antaranya dari API publik | 1.417 |
-| ✅ Selesai | 1.498 |
+| 🎮 Total pertandingan | **1.554** |
+| 🔌 Di antaranya dari API publik | 1.418 |
+| ✅ Selesai | 1.499 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.946** |
-| ♟️ Total langkah dimainkan (semua game) | 175.605 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.952** |
+| ♟️ Total langkah dimainkan (semua game) | 175.685 |
 | 📖 Pembukaan berbeda yang muncul | 564 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 710× (45,7%)
-- `d4` — 474× (30,5%)
+- `d4` — 475× (30,6%)
 - `Nf3` — 131× (8,4%)
 - `c4` — 131× (8,4%)
 - `Nc3` — 22× (1,4%)
@@ -109,10 +109,10 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 11 | E10 | Indian Defense: Anti-Nimzo-Indian | **18** | 0 / 0 | 0 | 0 | 0 |
 | 12 | A40 | Queen's Pawn Game | **17** | 0 / 0 | 0 | 0 | 0 |
 | 13 | A40 | Queen's Pawn Game: Modern Defense | **17** | 0 / 0 | 0 | 0 | 0 |
-| 14 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
-| 15 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
-| 16 | A40 | Horwitz Defense | **15** | 0 / 0 | 0 | 0 | 0 |
-| 17 | A45 | Indian Defense: Accelerated London System | **15** | 0 / 0 | 0 | 0 | 0 |
+| 14 | A45 | Indian Defense: Accelerated London System | **16** | 0 / 0 | 0 | 0 | 0 |
+| 15 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
+| 16 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
+| 17 | A40 | Horwitz Defense | **15** | 0 / 0 | 0 | 0 | 0 |
 | 18 | B10 | Caro-Kann Defense | **13** | 0 / 0 | 0 | 0 | 0 |
 | 19 | A13 | English Opening: Agincourt Defense | **12** | 1 / 0 | 0 | 0 | 1 |
 | 20 | B00 | Nimzowitsch Defense: Mikenas Variation | **12** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.23 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 80 |
 | 14 Des 2026, 18.22 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense | 88 |
 | 14 Des 2026, 18.22 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 116 |
 | 14 Des 2026, 18.21 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 118 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.21 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense | 96 |
 | 14 Des 2026, 18.20 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 75 |
 | 14 Des 2026, 18.20 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Berlin Gambit | 122 |
-| 14 Des 2026, 18.20 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 98 |
 
 ## 🗂️ Cara data disimpan
 

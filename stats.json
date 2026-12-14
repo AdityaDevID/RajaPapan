@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:22:55.163Z",
- "games": 1553,
- "api": 1417,
- "finished": 1498,
+ "updated": "2026-12-14T11:23:06.205Z",
+ "games": 1554,
+ "api": 1418,
+ "finished": 1499,
  "abandoned": 55,
- "plies": 175605,
- "nodes": 10946,
+ "plies": 175685,
+ "nodes": 10952,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 709,
+  "0-1": 710,
   "1/2-1/2": 97,
   "1-0": 692
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 710,
   "Nf3": 131,
-  "d4": 474,
+  "d4": 475,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5171,25 +5171,6 @@
  },
  "recent": [
   {
-   "gid": "am669d9k2y1",
-   "d": "2026-12-14T10:37:03.378Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 187,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1x4zgyyd0aq",
    "d": "2026-12-14T10:37:28.761Z",
    "c": {
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "d4",
     "op": "E61|King's Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ymzuyrhtrm",
+   "d": "2026-12-14T11:23:02.547Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
