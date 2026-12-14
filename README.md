@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2583-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18109-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2584-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18110-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-746-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.583** |
-| 🔌 Di antaranya dari API publik | 2.447 |
-| ✅ Selesai | 2.528 |
+| 🎮 Total pertandingan | **2.584** |
+| 🔌 Di antaranya dari API publik | 2.448 |
+| ✅ Selesai | 2.529 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.109** |
-| ♟️ Total langkah dimainkan (semua game) | 301.875 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.110** |
+| ♟️ Total langkah dimainkan (semua game) | 301.946 |
 | 📖 Pembukaan berbeda yang muncul | 746 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 1.153× (44,6%)
-- `d4` — 827× (32%)
+- `d4` — 828× (32%)
 - `c4` — 213× (8,2%)
 - `Nf3` — 207× (8%)
 - `Nc3` — 37× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.36 WIB | ⚪ Putih menang | 🔌 API | Kangaroo Defense: Keres Defense, Transpositional Variation | 71 |
 | 15 Des 2026, 00.36 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Scotch Gambit, London Defense | 149 |
 | 15 Des 2026, 00.35 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Spielmann-Indian | 98 |
 | 15 Des 2026, 00.35 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense | 94 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.33 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 123 |
 | 15 Des 2026, 00.32 WIB | ⚫ Hitam menang | 🔌 API | Bird Opening: Dutch Variation | 142 |
 | 15 Des 2026, 00.32 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Max Lange Defense | 113 |
-| 15 Des 2026, 00.31 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Hedgehog System | 168 |
 
 ## 🗂️ Cara data disimpan
 

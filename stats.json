@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:36:25.109Z",
- "games": 2583,
- "api": 2447,
- "finished": 2528,
+ "updated": "2026-12-14T17:36:57.125Z",
+ "games": 2584,
+ "api": 2448,
+ "finished": 2529,
  "abandoned": 55,
- "plies": 301875,
- "nodes": 18109,
+ "plies": 301946,
+ "nodes": 18110,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1163,
   "1/2-1/2": 186,
-  "1-0": 1179
+  "1-0": 1180
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1153,
   "Nf3": 207,
-  "d4": 827,
+  "d4": 828,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -1857,7 +1857,7 @@
    "none": 0
   },
   "A40|Kangaroo Defense: Keres Defense, Transpositional Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6809,25 +6809,6 @@
  },
  "recent": [
   {
-   "gid": "aqdkpmpgxpa",
-   "d": "2026-12-14T16:37:14.362Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A06|Zukertort Opening: Tennison Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a11d5g8ff17z",
    "d": "2026-12-14T16:37:20.021Z",
    "c": {
@@ -9652,6 +9633,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|Scotch Game: Scotch Gambit, London Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2bawb34l7vn",
+   "d": "2026-12-14T17:36:51.526Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
