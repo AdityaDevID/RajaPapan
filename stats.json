@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:25:12.590Z",
- "games": 1085,
- "api": 950,
- "finished": 1031,
+ "updated": "2026-12-14T08:25:31.556Z",
+ "games": 1086,
+ "api": 951,
+ "finished": 1032,
  "abandoned": 54,
- "plies": 119921,
- "nodes": 7552,
+ "plies": 120075,
+ "nodes": 7558,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 492,
+  "0-1": 493,
   "1/2-1/2": 71,
   "1-0": 468
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 477,
-  "Nf3": 96,
+  "Nf3": 97,
   "d4": 333,
   "Nc3": 15,
   "g3": 10,
@@ -1686,7 +1686,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Ross Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4081,25 +4081,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "acjwoccfc29",
-   "d": "2026-12-14T07:36:30.282Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: French Variation, Open",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acnzu2zzcm2",
    "d": "2026-12-14T07:36:32.884Z",
@@ -6925,6 +6906,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|King's Knight Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoae115mow7",
+   "d": "2026-12-14T08:25:27.985Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 154,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Ross Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

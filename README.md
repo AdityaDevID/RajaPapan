@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1085-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7552-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1086-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7558-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-443-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.085** |
-| 🔌 Di antaranya dari API publik | 950 |
-| ✅ Selesai | 1.031 |
+| 🎮 Total pertandingan | **1.086** |
+| 🔌 Di antaranya dari API publik | 951 |
+| ✅ Selesai | 1.032 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.552** |
-| ♟️ Total langkah dimainkan (semua game) | 119.921 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.558** |
+| ♟️ Total langkah dimainkan (semua game) | 120.075 |
 | 📖 Pembukaan berbeda yang muncul | 443 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,11 +78,11 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 477× (44%)
+- `e4` — 477× (43,9%)
 - `d4` — 333× (30,7%)
-- `Nf3` — 96× (8,8%)
+- `Nf3` — 97× (8,9%)
 - `c4` — 96× (8,8%)
-- `f4` — 19× (1,8%)
+- `f4` — 19× (1,7%)
 - `Nc3` — 15× (1,4%)
 - `g3` — 10× (0,9%)
 - `b4` — 7× (0,6%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.25 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Ross Gambit | 154 |
 | 14 Des 2026, 15.25 WIB | ⚪ Putih menang | 🔌 API | King's Knight Opening | 61 |
 | 14 Des 2026, 15.24 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense: Mieses-Kotrč Variation | 78 |
 | 14 Des 2026, 15.24 WIB | ⚫ Hitam menang | 🔌 API | Grünfeld Defense: Brinckmann Attack | 74 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.22 WIB | ⚫ Hitam menang | 🔌 API | Slav Defense: Modern Line | 134 |
 | 14 Des 2026, 15.21 WIB | ⚪ Putih menang | 🔌 API | Rat Defense: English Rat | 51 |
 | 14 Des 2026, 15.21 WIB | ⚫ Hitam menang | 🔌 API | Lasker Simul Special | 78 |
-| 14 Des 2026, 15.21 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Franco-Nimzowitsch Variation | 61 |
 
 ## 🗂️ Cara data disimpan
 
