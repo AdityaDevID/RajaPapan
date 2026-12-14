@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:51:20.647Z",
- "games": 1143,
- "api": 1008,
- "finished": 1089,
+ "updated": "2026-12-14T08:51:24.407Z",
+ "games": 1144,
+ "api": 1009,
+ "finished": 1090,
  "abandoned": 54,
- "plies": 127036,
- "nodes": 7978,
+ "plies": 127059,
+ "nodes": 7985,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 516,
   "1/2-1/2": 78,
-  "1-0": 495
+  "1-0": 496
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 507,
+  "e4": 508,
   "Nf3": 100,
   "d4": 351,
   "Nc3": 15,
@@ -4213,28 +4213,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B13|Caro-Kann Defense: Exchange Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ahn9i6b2yir",
-   "d": "2026-12-14T07:53:08.012Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Labahn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25q5edqpiv5",
    "d": "2026-12-14T07:53:04.860Z",
@@ -7060,6 +7050,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1chngshzphr",
+   "d": "2026-12-14T08:51:18.227Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 23,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B13|Caro-Kann Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
