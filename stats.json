@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:00:42.693Z",
- "games": 1477,
- "api": 1341,
- "finished": 1422,
+ "updated": "2026-12-14T11:00:55.074Z",
+ "games": 1478,
+ "api": 1342,
+ "finished": 1423,
  "abandoned": 55,
- "plies": 167445,
- "nodes": 10420,
+ "plies": 167522,
+ "nodes": 10428,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 671,
   "1/2-1/2": 96,
-  "1-0": 655
+  "1-0": 656
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 670,
+  "e4": 671,
   "Nf3": 126,
   "d4": 453,
   "Nc3": 20,
@@ -5023,28 +5023,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: Hector Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1opognob91o",
-   "d": "2026-12-14T10:06:29.960Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 45,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1dwr1o6xgn",
    "d": "2026-12-14T10:07:01.596Z",
@@ -7870,6 +7860,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26sbfzm4h1",
+   "d": "2026-12-14T11:00:50.373Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Hector Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
