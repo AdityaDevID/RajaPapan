@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:54:49.212Z",
- "games": 1153,
- "api": 1018,
- "finished": 1099,
+ "updated": "2026-12-14T08:56:28.416Z",
+ "games": 1154,
+ "api": 1019,
+ "finished": 1100,
  "abandoned": 54,
- "plies": 128323,
- "nodes": 8053,
+ "plies": 128481,
+ "nodes": 8059,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 518,
+  "0-1": 519,
   "1/2-1/2": 79,
   "1-0": 502
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 512,
+  "e4": 513,
   "Nf3": 101,
   "d4": 352,
   "Nc3": 15,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4261,25 +4261,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a11bo39nilw3",
-   "d": "2026-12-14T07:56:08.110Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1dfrlysfl6",
    "d": "2026-12-14T07:56:29.896Z",
@@ -7105,6 +7086,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack: Omega-Delta Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azoewa0q9do",
+   "d": "2026-12-14T08:56:24.616Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 158,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
