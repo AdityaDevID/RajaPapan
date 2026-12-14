@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:23:06.205Z",
- "games": 1554,
- "api": 1418,
- "finished": 1499,
+ "updated": "2026-12-14T11:23:40.588Z",
+ "games": 1555,
+ "api": 1419,
+ "finished": 1500,
  "abandoned": 55,
- "plies": 175685,
+ "plies": 175780,
  "nodes": 10952,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 710,
   "1/2-1/2": 97,
-  "1-0": 692
+  "1-0": 693
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 710,
+  "e4": 711,
   "Nf3": 131,
   "d4": 475,
   "Nc3": 22,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 46,
+   "n": 47,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5171,25 +5171,6 @@
  },
  "recent": [
   {
-   "gid": "a1x4zgyyd0aq",
-   "d": "2026-12-14T10:37:28.761Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E61|King's Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a29lvpi1m7u3",
    "d": "2026-12-14T10:37:55.059Z",
    "c": {
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ata2f4d0clm",
+   "d": "2026-12-14T11:23:36.763Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
