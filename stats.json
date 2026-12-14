@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:22:39.952Z",
- "games": 1214,
- "api": 1078,
- "finished": 1159,
+ "updated": "2026-12-14T09:22:42.440Z",
+ "games": 1215,
+ "api": 1079,
+ "finished": 1160,
  "abandoned": 55,
- "plies": 135764,
- "nodes": 8494,
+ "plies": 135866,
+ "nodes": 8500,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 547,
+  "0-1": 548,
   "1/2-1/2": 84,
   "1-0": 528
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 548,
+  "e4": 549,
   "Nf3": 102,
   "d4": 369,
   "Nc3": 16,
@@ -2910,7 +2910,7 @@
    "none": 0
   },
   "C70|Ruy Lopez: Morphy Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4369,25 +4369,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ehpuvxcco5",
-   "d": "2026-12-14T08:16:37.492Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 127,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C54|Italian Game: Classical Variation, Giuoco Pianissimo, with a6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11fwncywfbo",
    "d": "2026-12-14T08:17:07.838Z",
@@ -7220,6 +7201,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Declined Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ay3hywndcuf",
+   "d": "2026-12-14T09:22:37.784Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C70|Ruy Lopez: Morphy Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

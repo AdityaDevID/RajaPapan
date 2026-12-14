@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1214-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8494-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1215-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8500-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-475-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.214** |
-| 🔌 Di antaranya dari API publik | 1.078 |
-| ✅ Selesai | 1.159 |
+| 🎮 Total pertandingan | **1.215** |
+| 🔌 Di antaranya dari API publik | 1.079 |
+| ✅ Selesai | 1.160 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.494** |
-| ♟️ Total langkah dimainkan (semua game) | 135.764 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.500** |
+| ♟️ Total langkah dimainkan (semua game) | 135.866 |
 | 📖 Pembukaan berbeda yang muncul | 475 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 548× (45,1%)
+- `e4` — 549× (45,2%)
 - `d4` — 369× (30,4%)
 - `c4` — 107× (8,8%)
 - `Nf3` — 102× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.22 WIB | ⚫ Hitam menang | 🔌 API | Ruy Lopez: Morphy Defense | 102 |
 | 14 Des 2026, 16.22 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Declined Variation | 122 |
 | 14 Des 2026, 16.21 WIB | ⚫ Hitam menang | 🔌 API | London System | 136 |
 | 14 Des 2026, 16.21 WIB | 🤝 Seri | 🔌 API | King's Gambit Accepted: Bishop's Gambit, Maurian Defense | 185 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.19 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 73 |
 | 14 Des 2026, 16.19 WIB | ⚫ Hitam menang | 🔌 API | King's Knight Opening | 84 |
 | 14 Des 2026, 16.18 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 130 |
-| 14 Des 2026, 16.17 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 91 |
 
 ## 🗂️ Cara data disimpan
 
