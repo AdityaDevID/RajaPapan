@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2234-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15776-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2235-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15781-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-690-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.234** |
-| 🔌 Di antaranya dari API publik | 2.098 |
-| ✅ Selesai | 2.179 |
+| 🎮 Total pertandingan | **2.235** |
+| 🔌 Di antaranya dari API publik | 2.099 |
+| ✅ Selesai | 2.180 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.776** |
-| ♟️ Total langkah dimainkan (semua game) | 258.319 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.781** |
+| ♟️ Total langkah dimainkan (semua game) | 258.589 |
 | 📖 Pembukaan berbeda yang muncul | 690 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 993× (44,4%)
-- `d4` — 720× (32,2%)
+- `d4` — 721× (32,3%)
 - `c4` — 183× (8,2%)
 - `Nf3` — 180× (8,1%)
 - `Nc3` — 34× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.14 WIB | 🤝 Seri | 🔌 API | East Indian Defense | 270 |
 | 14 Des 2026, 22.13 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 105 |
 | 14 Des 2026, 22.13 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Colle System, Anti-Colle | 199 |
 | 14 Des 2026, 22.12 WIB | ⚪ Putih menang | 🔌 API | Modern Defense: Standard Line | 77 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.10 WIB | ⚫ Hitam menang | 🔌 API | Horwitz Defense | 134 |
 | 14 Des 2026, 22.10 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Normal Variation | 71 |
 | 14 Des 2026, 22.10 WIB | ⚪ Putih menang | 🔌 API | Italian Game | 59 |
-| 14 Des 2026, 22.10 WIB | ⚫ Hitam menang | 🔌 API | King's Knight Opening | 152 |
 
 ## 🗂️ Cara data disimpan
 
