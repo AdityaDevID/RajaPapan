@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:07:16.012Z",
- "games": 834,
- "api": 699,
- "finished": 780,
+ "updated": "2026-12-14T07:07:19.103Z",
+ "games": 835,
+ "api": 700,
+ "finished": 781,
  "abandoned": 54,
- "plies": 90550,
- "nodes": 5626,
+ "plies": 90635,
+ "nodes": 5635,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 366,
   "1/2-1/2": 58,
-  "1-0": 356
+  "1-0": 357
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 365,
   "Nf3": 75,
-  "d4": 252,
+  "d4": 253,
   "Nc3": 12,
   "g3": 5,
   "d3": 4,
@@ -1290,7 +1290,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3361,25 +3361,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2an6te4iexn",
-   "d": "2026-12-14T06:21:37.868Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ejocgnqn8k",
    "d": "2026-12-14T06:22:00.558Z",
@@ -6205,6 +6186,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed, Chameleon Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apn58whjmec",
+   "d": "2026-12-14T07:07:15.505Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
