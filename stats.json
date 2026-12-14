@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:08:16.229Z",
- "games": 1181,
- "api": 1046,
- "finished": 1127,
+ "updated": "2026-12-14T09:08:19.927Z",
+ "games": 1182,
+ "api": 1047,
+ "finished": 1128,
  "abandoned": 54,
- "plies": 131787,
- "nodes": 8253,
+ "plies": 131883,
+ "nodes": 8259,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 529,
+  "0-1": 530,
   "1/2-1/2": 81,
   "1-0": 517
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 529,
+  "e4": 530,
   "Nf3": 101,
   "d4": 359,
   "Nc3": 15,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4297,25 +4297,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2g0b9cddiyv",
-   "d": "2026-12-14T08:05:11.904Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A84|Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a17p5k380ef3",
    "d": "2026-12-14T08:05:12.427Z",
@@ -7141,6 +7122,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aeomhzztj3",
+   "d": "2026-12-14T09:08:12.646Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
