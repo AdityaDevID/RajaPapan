@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:05:47.487Z",
- "games": 2512,
- "api": 2376,
- "finished": 2457,
+ "updated": "2026-12-14T17:05:55.325Z",
+ "games": 2513,
+ "api": 2377,
+ "finished": 2458,
  "abandoned": 55,
- "plies": 292252,
- "nodes": 17645,
+ "plies": 292326,
+ "nodes": 17651,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1133,
+  "0-1": 1134,
   "1/2-1/2": 177,
   "1-0": 1147
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1123,
   "Nf3": 200,
-  "d4": 806,
+  "d4": 807,
   "Nc3": 34,
   "g3": 30,
   "d3": 4,
@@ -3279,7 +3279,7 @@
    "none": 0
   },
   "D11|Slav Defense: Modern Line": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6692,25 +6692,6 @@
  },
  "recent": [
   {
-   "gid": "amzhji9tex",
-   "d": "2026-12-14T16:08:20.366Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aigyk9h31sw",
    "d": "2026-12-14T16:08:51.070Z",
    "c": {
@@ -9535,6 +9516,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13zszanyzsj",
+   "d": "2026-12-14T17:05:42.719Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D11|Slav Defense: Modern Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
