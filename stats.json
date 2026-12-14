@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:54:26.120Z",
- "games": 790,
- "api": 655,
- "finished": 736,
+ "updated": "2026-12-14T06:54:34.629Z",
+ "games": 791,
+ "api": 656,
+ "finished": 737,
  "abandoned": 54,
- "plies": 86351,
- "nodes": 5285,
+ "plies": 86435,
+ "nodes": 5294,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 350,
+  "0-1": 351,
   "1/2-1/2": 57,
   "1-0": 329
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 348,
+  "e4": 349,
   "Nf3": 71,
   "d4": 236,
   "Nc3": 10,
@@ -3142,28 +3142,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Franco-Hiva Gambit Accepted": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aet04rhh2mf",
-   "d": "2026-12-14T06:07:54.035Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Apocalypse Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aatzkkupals",
    "d": "2026-12-14T06:07:51.563Z",
@@ -5989,6 +5979,25 @@
     "col": "",
     "fm": "d4",
     "op": "D01|Rapport-Jobava System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ar78vntim85",
+   "d": "2026-12-14T06:54:24.054Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Franco-Hiva Gambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
