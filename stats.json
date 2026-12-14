@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:36:01.001Z",
- "games": 2428,
- "api": 2292,
- "finished": 2373,
+ "updated": "2026-12-14T16:36:26.388Z",
+ "games": 2429,
+ "api": 2293,
+ "finished": 2374,
  "abandoned": 55,
- "plies": 282317,
- "nodes": 17105,
+ "plies": 282473,
+ "nodes": 17110,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1101,
-  "1/2-1/2": 169,
+  "1/2-1/2": 170,
   "1-0": 1103
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1079,
+  "e4": 1080,
   "Nf3": 196,
   "d4": 782,
   "Nc3": 34,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 34,
+   "n": 35,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6557,25 +6557,6 @@
  },
  "recent": [
   {
-   "gid": "alhjcarc2cd",
-   "d": "2026-12-14T15:31:22.995Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a17pst451bix",
    "d": "2026-12-14T15:31:22.893Z",
    "c": {
@@ -9400,6 +9381,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Polish Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1py98fwy3lh",
+   "d": "2026-12-14T16:36:22.142Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
