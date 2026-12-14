@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:20:03.270Z",
- "games": 1209,
- "api": 1073,
- "finished": 1154,
+ "updated": "2026-12-14T09:20:26.565Z",
+ "games": 1210,
+ "api": 1074,
+ "finished": 1155,
  "abandoned": 55,
- "plies": 135043,
- "nodes": 8455,
+ "plies": 135186,
+ "nodes": 8464,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 545,
   "1/2-1/2": 82,
-  "1-0": 527
+  "1-0": 528
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 545,
   "Nf3": 102,
-  "d4": 367,
+  "d4": 368,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 18,
+   "n": 19,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -4352,25 +4352,6 @@
  },
  "recent": [
   {
-   "gid": "a12s0k6zuljl",
-   "d": "2026-12-14T08:14:30.362Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Melleby Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1cpx0deakl3",
    "d": "2026-12-14T08:14:21.586Z",
    "c": {
@@ -7202,6 +7183,25 @@
     "col": "",
     "fm": "e4",
     "op": "C02|French Defense: Advance Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aiy51rrppfv",
+   "d": "2026-12-14T09:20:22.851Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 143,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
