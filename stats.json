@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:34:55.465Z",
- "games": 2140,
- "api": 2004,
- "finished": 2085,
+ "updated": "2026-12-14T14:35:26.678Z",
+ "games": 2141,
+ "api": 2005,
+ "finished": 2086,
  "abandoned": 55,
- "plies": 246211,
- "nodes": 15084,
+ "plies": 246453,
+ "nodes": 15094,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 975,
-  "1/2-1/2": 143,
+  "1/2-1/2": 144,
   "1-0": 967
  },
  "out": {
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 10,
-  "b3": 22,
+  "b3": 23,
   "Na3": 3
  },
  "openings": {
@@ -4224,7 +4224,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Classical Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6178,25 +6178,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a21myiew6s1j",
-   "d": "2026-12-14T13:45:48.845Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed, Traditional",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ctim58t5rr",
    "d": "2026-12-14T13:45:52.762Z",
@@ -9022,6 +9003,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adrxfil3yub",
+   "d": "2026-12-14T14:35:21.997Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 242,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Classical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
