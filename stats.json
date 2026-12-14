@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:57:30.768Z",
- "games": 1466,
- "api": 1330,
- "finished": 1411,
+ "updated": "2026-12-14T10:57:51.794Z",
+ "games": 1467,
+ "api": 1331,
+ "finished": 1412,
  "abandoned": 55,
- "plies": 166114,
- "nodes": 10347,
+ "plies": 166298,
+ "nodes": 10353,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 661,
+  "0-1": 662,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 662,
+  "e4": 663,
   "Nf3": 125,
   "d4": 451,
   "Nc3": 20,
@@ -1416,7 +1416,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Icelandic-Palme Gambit": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5009,25 +5009,6 @@
  },
  "recent": [
   {
-   "gid": "aepwe9wsajp",
-   "d": "2026-12-14T10:02:30.600Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a11gx42bdvln",
    "d": "2026-12-14T10:03:10.674Z",
    "c": {
@@ -7852,6 +7833,25 @@
     "col": "",
     "fm": "e4",
     "op": "B43|Sicilian Defense: Kan Variation, Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15ofcl8l5og",
+   "d": "2026-12-14T10:57:48.373Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
