@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:02:37.108Z",
- "games": 1855,
- "api": 1719,
- "finished": 1800,
+ "updated": "2026-12-14T13:03:58.703Z",
+ "games": 1856,
+ "api": 1720,
+ "finished": 1801,
  "abandoned": 55,
- "plies": 211642,
- "nodes": 13110,
+ "plies": 211756,
+ "nodes": 13111,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 840,
+  "0-1": 841,
   "1/2-1/2": 119,
   "1-0": 841
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 835,
   "Nf3": 159,
-  "d4": 582,
+  "d4": 583,
   "Nc3": 26,
   "g3": 17,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 34,
+   "n": 35,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a1p9klow5hn6",
-   "d": "2026-12-14T12:09:06.009Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D21|Queen's Gambit Accepted: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1qmyf9zr7p2",
    "d": "2026-12-14T12:09:15.008Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ejbja37apo",
+   "d": "2026-12-14T13:03:51.627Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
