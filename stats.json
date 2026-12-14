@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:14:48.393Z",
- "games": 2238,
- "api": 2102,
- "finished": 2183,
+ "updated": "2026-12-14T15:15:15.674Z",
+ "games": 2239,
+ "api": 2103,
+ "finished": 2184,
  "abandoned": 55,
- "plies": 258915,
- "nodes": 15801,
+ "plies": 259045,
+ "nodes": 15805,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1017,
+  "0-1": 1018,
   "1/2-1/2": 150,
   "1-0": 1016
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 994,
+  "e4": 995,
   "Nf3": 180,
   "d4": 723,
   "Nc3": 34,
@@ -2037,7 +2037,7 @@
    "none": 0
   },
   "C25|Vienna Game: Paulsen Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6314,25 +6314,6 @@
  },
  "recent": [
   {
-   "gid": "a1kseqsrfrvw",
-   "d": "2026-12-14T14:18:16.939Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 224,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1fefrn5n135",
    "d": "2026-12-14T14:18:43.254Z",
    "c": {
@@ -9157,6 +9138,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1r43trywd5f",
+   "d": "2026-12-14T15:15:08.339Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
