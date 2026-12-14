@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:51:07.691Z",
- "games": 2181,
- "api": 2045,
- "finished": 2126,
+ "updated": "2026-12-14T14:51:35.592Z",
+ "games": 2182,
+ "api": 2046,
+ "finished": 2127,
  "abandoned": 55,
- "plies": 251694,
- "nodes": 15395,
+ "plies": 251828,
+ "nodes": 15403,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 989,
+  "0-1": 990,
   "1/2-1/2": 147,
   "1-0": 990
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 966,
+  "e4": 967,
   "Nf3": 178,
   "d4": 703,
   "Nc3": 34,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 34,
+   "n": 35,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6224,25 +6224,6 @@
  },
  "recent": [
   {
-   "gid": "a1e5z8d0m0oh",
-   "d": "2026-12-14T13:59:22.879Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D52|Queen's Gambit Declined: Cambridge Springs Defense, Rubinstein Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "as0e5pmqnkf",
    "d": "2026-12-14T13:59:24.161Z",
    "c": {
@@ -9067,6 +9048,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wxk7vhphky",
+   "d": "2026-12-14T14:51:28.951Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 134,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
