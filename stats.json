@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:25:31.556Z",
- "games": 1086,
- "api": 951,
- "finished": 1032,
+ "updated": "2026-12-14T08:25:38.021Z",
+ "games": 1087,
+ "api": 952,
+ "finished": 1033,
  "abandoned": 54,
- "plies": 120075,
- "nodes": 7558,
+ "plies": 120241,
+ "nodes": 7568,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 493,
+  "0-1": 494,
   "1/2-1/2": 71,
   "1-0": 468
  },
@@ -77,7 +77,7 @@
   "g3": 10,
   "d3": 4,
   "f4": 19,
-  "c4": 96,
+  "c4": 97,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -4078,28 +4078,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A15|English Opening: Anglo-Indian Defense, Romanishin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "acnzu2zzcm2",
-   "d": "2026-12-14T07:36:32.884Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Center Game Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2bp0df6cc3t",
    "d": "2026-12-14T07:36:43.942Z",
@@ -6925,6 +6915,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Ross Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18tov1sb30t",
+   "d": "2026-12-14T08:25:09.952Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 166,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense, Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
