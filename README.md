@@ -6,9 +6,9 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-899-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6150-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-380-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-900-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6157-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-381-purple)
 
 </div>
 
@@ -30,13 +30,13 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **899** |
-| 🔌 Di antaranya dari API publik | 764 |
-| ✅ Selesai | 845 |
+| 🎮 Total pertandingan | **900** |
+| 🔌 Di antaranya dari API publik | 765 |
+| ✅ Selesai | 846 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.150** |
-| ♟️ Total langkah dimainkan (semua game) | 98.077 |
-| 📖 Pembukaan berbeda yang muncul | 380 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.157** |
+| ♟️ Total langkah dimainkan (semua game) | 98.155 |
+| 📖 Pembukaan berbeda yang muncul | 381 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 390× (43,4%)
-- `d4` — 272× (30,3%)
+- `e4` — 390× (43,3%)
+- `d4` — 273× (30,3%)
 - `c4` — 91× (10,1%)
 - `Nf3` — 80× (8,9%)
 - `f4` — 15× (1,7%)
@@ -92,7 +92,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 380 pembukaan →](OPENINGS.md)**
+**[Lihat semua 381 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | Rubinstein Opening | 78 |
 | 14 Des 2026, 14.27 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit | 131 |
 | 14 Des 2026, 14.26 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 91 |
 | 14 Des 2026, 14.26 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense, Main Line, Alekhine Variation | 60 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.25 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 113 |
 | 14 Des 2026, 14.24 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: Old Benoni | 149 |
 | 14 Des 2026, 14.24 WIB | ⚪ Putih menang | 🔌 API | Queen's Indian Accelerated | 83 |
-| 14 Des 2026, 14.24 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Valencian Variation | 77 |
 
 ## 🗂️ Cara data disimpan
 

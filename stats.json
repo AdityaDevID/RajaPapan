@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:27:24.488Z",
- "games": 899,
- "api": 764,
- "finished": 845,
+ "updated": "2026-12-14T07:27:29.712Z",
+ "games": 900,
+ "api": 765,
+ "finished": 846,
  "abandoned": 54,
- "plies": 98077,
- "nodes": 6150,
+ "plies": 98155,
+ "nodes": 6157,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 398,
+  "0-1": 399,
   "1/2-1/2": 59,
   "1-0": 388
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 390,
   "Nf3": 80,
-  "d4": 272,
+  "d4": 273,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3511,28 +3511,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D05|Rubinstein Opening": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1s8iei9qib6",
-   "d": "2026-12-14T06:39:31.336Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B13|Caro-Kann Defense: Panov Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1uvbjam10t5",
    "d": "2026-12-14T06:40:02.156Z",
@@ -6358,6 +6348,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1po9lenlby3",
+   "d": "2026-12-14T07:27:25.954Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D05|Rubinstein Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
