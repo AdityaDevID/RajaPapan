@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.24 WIB · 565 pembukaan berbeda dari 1.559 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.25 WIB · 565 pembukaan berbeda dari 1.560 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -37,15 +37,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 28 | A43 | Benoni Defense: French Benoni | **9** | 0 / 0 | 0 | 0 | 0 |
 | 29 | A05 | King's Indian Attack | **9** | 0 / 0 | 0 | 0 | 0 |
 | 30 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 31 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A30 | English Opening: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 33 | E61 | King's Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 34 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
-| 35 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 36 | D02 | Queen's Pawn Game: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 37 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 38 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 39 | B21 | Sicilian Defense: Smith-Morra Gambit | **8** | 1 / 0 | 0 | 0 | 1 |
+| 31 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
+| 32 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A30 | English Opening: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 34 | E61 | King's Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 35 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
+| 36 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
+| 37 | D02 | Queen's Pawn Game: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 38 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 39 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 40 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 41 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 42 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
