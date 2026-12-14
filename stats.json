@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:04:34.819Z",
- "games": 627,
- "api": 492,
- "finished": 573,
+ "updated": "2026-12-14T06:04:57.863Z",
+ "games": 628,
+ "api": 493,
+ "finished": 574,
  "abandoned": 54,
- "plies": 68805,
- "nodes": 3953,
+ "plies": 68946,
+ "nodes": 3961,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 281,
   "1/2-1/2": 49,
-  "1-0": 243
+  "1-0": 244
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 272,
+  "e4": 273,
   "Nf3": 55,
   "d4": 189,
   "Nc3": 6,
@@ -146,7 +146,7 @@
    "none": 0
   },
   "B50|Sicilian Defense: Modern Variations": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2577,25 +2577,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2806vfo7lsi",
-   "d": "2026-12-14T05:25:12.561Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Tayler Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ay6xc0pqpbo",
    "d": "2026-12-14T05:25:53.825Z",
@@ -5421,6 +5402,25 @@
     "col": "",
     "fm": "e4",
     "op": "C02|French Defense: Advance Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1w5jlljkvkw",
+   "d": "2026-12-14T06:04:54.445Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense: Modern Variations",
     "rt": {},
     "acc": 0,
     "stars": 0,
