@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:18:40.095Z",
- "games": 2708,
- "api": 2572,
- "finished": 2653,
+ "updated": "2026-12-14T18:19:29.811Z",
+ "games": 2709,
+ "api": 2573,
+ "finished": 2654,
  "abandoned": 55,
- "plies": 316721,
- "nodes": 18950,
+ "plies": 316794,
+ "nodes": 18958,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1218,
   "1/2-1/2": 192,
-  "1-0": 1243
+  "1-0": 1244
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1204,
+  "e4": 1205,
   "Nf3": 221,
   "d4": 872,
   "Nc3": 39,
@@ -3387,7 +3387,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Accelerated Panov Attack": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6980,25 +6980,6 @@
  },
  "recent": [
   {
-   "gid": "a2p7aoncr2a",
-   "d": "2026-12-14T17:24:34.488Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a16smkvkcvdz",
    "d": "2026-12-14T17:24:41.553Z",
    "c": {
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27rppeto6rj",
+   "d": "2026-12-14T18:18:32.775Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
