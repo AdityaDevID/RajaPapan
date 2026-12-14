@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-722-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4734-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-723-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4743-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-314-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **722** |
-| 🔌 Di antaranya dari API publik | 587 |
-| ✅ Selesai | 668 |
+| 🎮 Total pertandingan | **723** |
+| 🔌 Di antaranya dari API publik | 588 |
+| ✅ Selesai | 669 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.734** |
-| ♟️ Total langkah dimainkan (semua game) | 78.642 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.743** |
+| ♟️ Total langkah dimainkan (semua game) | 78.733 |
 | 📖 Pembukaan berbeda yang muncul | 314 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 316× (43,8%)
-- `d4` — 215× (29,8%)
+- `e4` — 316× (43,7%)
+- `d4` — 215× (29,7%)
 - `c4` — 75× (10,4%)
-- `Nf3` — 63× (8,7%)
+- `Nf3` — 64× (8,9%)
 - `f4` — 12× (1,7%)
 - `Nc3` — 9× (1,2%)
 - `b4` — 6× (0,8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.32 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack: Classical Variation | 91 |
 | 14 Des 2026, 13.32 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 142 |
 | 14 Des 2026, 13.31 WIB | ⚫ Hitam menang | 🔌 API | Ruy Lopez: Morphy Defense | 104 |
 | 14 Des 2026, 13.31 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense, Sanky-George Gambit | 77 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.30 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack: Classical Variation | 299 |
 | 14 Des 2026, 13.30 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 156 |
 | 14 Des 2026, 13.29 WIB | ⚫ Hitam menang | 🔌 API | Horwitz Defense | 72 |
-| 14 Des 2026, 13.29 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Omaha Gambit | 116 |
 
 ## 🗂️ Cara data disimpan
 
