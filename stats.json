@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:10:00.206Z",
- "games": 2367,
- "api": 2231,
- "finished": 2312,
+ "updated": "2026-12-14T16:10:10.736Z",
+ "games": 2368,
+ "api": 2232,
+ "finished": 2313,
  "abandoned": 55,
- "plies": 274873,
- "nodes": 16668,
+ "plies": 274968,
+ "nodes": 16678,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1079,
   "1/2-1/2": 164,
-  "1-0": 1069
+  "1-0": 1070
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1060,
-  "Nf3": 188,
+  "Nf3": 189,
   "d4": 759,
   "Nc3": 34,
   "g3": 28,
@@ -4017,7 +4017,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Slav Invitation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6493,25 +6493,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1kthvubja09",
-   "d": "2026-12-14T15:06:23.182Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 57,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: Marshall Counterattack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ckv6zm085g",
    "d": "2026-12-14T15:03:41.635Z",
@@ -9337,6 +9318,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avlm769842h",
+   "d": "2026-12-14T16:09:59.197Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Slav Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,

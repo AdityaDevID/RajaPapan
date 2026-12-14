@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2367-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16668-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2368-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16678-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-711-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.367** |
-| 🔌 Di antaranya dari API publik | 2.231 |
-| ✅ Selesai | 2.312 |
+| 🎮 Total pertandingan | **2.368** |
+| 🔌 Di antaranya dari API publik | 2.232 |
+| ✅ Selesai | 2.313 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.668** |
-| ♟️ Total langkah dimainkan (semua game) | 274.873 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.678** |
+| ♟️ Total langkah dimainkan (semua game) | 274.968 |
 | 📖 Pembukaan berbeda yang muncul | 711 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,7 +81,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `e4` — 1.060× (44,8%)
 - `d4` — 759× (32,1%)
 - `c4` — 193× (8,2%)
-- `Nf3` — 188× (7,9%)
+- `Nf3` — 189× (8%)
 - `Nc3` — 34× (1,4%)
 - `f4` — 29× (1,2%)
 - `b3` — 29× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.09 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Slav Invitation | 95 |
 | 14 Des 2026, 23.09 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: London System | 221 |
 | 14 Des 2026, 23.09 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense: Modern Variation | 110 |
 | 14 Des 2026, 23.09 WIB | ⚫ Hitam menang | 🔌 API | Tarrasch Defense: Schara Gambit | 70 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.07 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: Modern Variation | 73 |
 | 14 Des 2026, 23.07 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 131 |
 | 14 Des 2026, 23.07 WIB | ⚪ Putih menang | 🔌 API | French Defense: Knight Variation | 79 |
-| 14 Des 2026, 23.06 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 87 |
 
 ## 🗂️ Cara data disimpan
 
