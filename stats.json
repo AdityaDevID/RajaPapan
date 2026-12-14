@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:19:54.406Z",
- "games": 1907,
- "api": 1771,
- "finished": 1852,
+ "updated": "2026-12-14T13:20:12.181Z",
+ "games": 1908,
+ "api": 1772,
+ "finished": 1853,
  "abandoned": 55,
- "plies": 218172,
- "nodes": 13457,
+ "plies": 218299,
+ "nodes": 13460,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 865,
   "1/2-1/2": 123,
-  "1-0": 864
+  "1-0": 865
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 859,
+  "e4": 860,
   "Nf3": 161,
   "d4": 602,
   "Nc3": 28,
@@ -5779,28 +5779,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C54|Italian Game: Classical Variation, with d5": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1euacnewlgb",
-   "d": "2026-12-14T12:26:47.675Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 261,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A11|English Opening: Caro-Kann Defensive System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a9r1m6emfcl",
    "d": "2026-12-14T12:26:56.005Z",
@@ -8626,6 +8616,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Trompowsky Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aglms3vb74m",
+   "d": "2026-12-14T13:20:06.190Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 127,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C54|Italian Game: Classical Variation, with d5",
     "rt": {},
     "acc": 0,
     "stars": 0,
