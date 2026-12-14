@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:07:51.725Z",
- "games": 1501,
- "api": 1365,
- "finished": 1446,
+ "updated": "2026-12-14T11:07:57.287Z",
+ "games": 1502,
+ "api": 1366,
+ "finished": 1447,
  "abandoned": 55,
- "plies": 170167,
- "nodes": 10591,
+ "plies": 170325,
+ "nodes": 10598,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 681,
+  "0-1": 682,
   "1/2-1/2": 96,
   "1-0": 669
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 684,
   "Nf3": 126,
-  "d4": 460,
+  "d4": 461,
   "Nc3": 21,
   "g3": 13,
   "d3": 4,
@@ -5077,28 +5077,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D32|Tarrasch Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1p9m1mcbqft",
-   "d": "2026-12-14T10:20:39.864Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 208,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "au8jlbmv4qd",
    "d": "2026-12-14T10:20:56.279Z",
@@ -7924,6 +7914,25 @@
     "col": "",
     "fm": "e4",
     "op": "B28|Sicilian Defense: O'Kelly Variation, Yerevan System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "alz4uvnn52j",
+   "d": "2026-12-14T11:07:53.942Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 158,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D32|Tarrasch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
