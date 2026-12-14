@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:10:12.179Z",
- "games": 2521,
- "api": 2385,
- "finished": 2466,
+ "updated": "2026-12-14T17:10:17.854Z",
+ "games": 2522,
+ "api": 2386,
+ "finished": 2467,
  "abandoned": 55,
- "plies": 293460,
- "nodes": 17695,
+ "plies": 293732,
+ "nodes": 17702,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1138,
-  "1/2-1/2": 178,
+  "1/2-1/2": 179,
   "1-0": 1150
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1128,
+  "e4": 1129,
   "Nf3": 200,
   "d4": 809,
   "Nc3": 35,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6719,25 +6719,6 @@
  },
  "recent": [
   {
-   "gid": "afm0z8genvy",
-   "d": "2026-12-14T16:13:34.267Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Queen's Indian Accelerated",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1dp1ie5do8h",
    "d": "2026-12-14T16:13:43.051Z",
    "c": {
@@ -9562,6 +9543,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q6qt1yb93b",
+   "d": "2026-12-14T17:10:01.337Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 272,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
