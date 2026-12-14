@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:05:55.081Z",
- "games": 1324,
- "api": 1188,
- "finished": 1269,
+ "updated": "2026-12-14T10:06:00.403Z",
+ "games": 1325,
+ "api": 1189,
+ "finished": 1270,
  "abandoned": 55,
- "plies": 148624,
- "nodes": 9307,
+ "plies": 148733,
+ "nodes": 9311,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 593,
   "1/2-1/2": 87,
-  "1-0": 589
+  "1-0": 590
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 597,
+  "e4": 598,
   "Nf3": 110,
   "d4": 405,
   "Nc3": 17,
@@ -4708,28 +4708,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C44|Scotch Game: Napoleon Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aon68ttixgg",
-   "d": "2026-12-14T09:06:06.274Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Hippopotamus Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aiscn882i1m",
    "d": "2026-12-14T09:06:10.677Z",
@@ -7562,6 +7552,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qb7fdbeikq",
+   "d": "2026-12-14T10:05:52.845Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|Scotch Game: Napoleon Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
