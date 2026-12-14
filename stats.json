@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:51:14.828Z",
- "games": 2625,
- "api": 2489,
- "finished": 2570,
+ "updated": "2026-12-14T17:51:31.704Z",
+ "games": 2626,
+ "api": 2490,
+ "finished": 2571,
  "abandoned": 55,
- "plies": 306990,
- "nodes": 18386,
+ "plies": 307043,
+ "nodes": 18392,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1186,
   "1/2-1/2": 188,
-  "1-0": 1196
+  "1-0": 1197
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1177,
   "Nf3": 209,
-  "d4": 840,
+  "d4": 841,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -6868,28 +6868,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D13|Slav Defense: Exchange Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ji2n7bnuxr",
-   "d": "2026-12-14T16:54:18.041Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 196,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Queen's Knight",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1p9jkdy17yq",
    "d": "2026-12-14T16:54:33.583Z",
@@ -9715,6 +9705,25 @@
     "col": "",
     "fm": "e4",
     "op": "C42|Petrov's Defense: Karklins-Martinovsky Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11h7armtz06",
+   "d": "2026-12-14T17:51:26.750Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D13|Slav Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
