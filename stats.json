@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:44:28.386Z",
- "games": 764,
- "api": 629,
- "finished": 710,
+ "updated": "2026-12-14T06:44:39.192Z",
+ "games": 765,
+ "api": 630,
+ "finished": 711,
  "abandoned": 54,
- "plies": 82916,
- "nodes": 5084,
+ "plies": 83002,
+ "nodes": 5092,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 339,
+  "0-1": 340,
   "1/2-1/2": 55,
   "1-0": 316
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 336,
   "Nf3": 69,
-  "d4": 226,
+  "d4": 227,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 8,
+   "n": 9,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3064,25 +3064,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "af21l9ws81g",
-   "d": "2026-12-14T06:01:23.697Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E60|Indian Defense: West Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "arq9eu2t10e",
    "d": "2026-12-14T06:01:27.354Z",
@@ -5908,6 +5889,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: Pin Variation, Koch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2a77b9jcg8w",
+   "d": "2026-12-14T06:44:35.176Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
