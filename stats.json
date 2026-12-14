@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:57:48.565Z",
- "games": 2027,
- "api": 1891,
- "finished": 1972,
+ "updated": "2026-12-14T13:58:45.322Z",
+ "games": 2028,
+ "api": 1892,
+ "finished": 1973,
  "abandoned": 55,
- "plies": 232718,
+ "plies": 232825,
  "nodes": 14316,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 921,
   "1/2-1/2": 132,
-  "1-0": 919
+  "1-0": 920
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 901,
+  "e4": 902,
   "Nf3": 170,
   "d4": 646,
   "Nc3": 30,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 51,
+   "n": 52,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5999,25 +5999,6 @@
  },
  "recent": [
   {
-   "gid": "a78srj4mrig",
-   "d": "2026-12-14T13:09:41.802Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ahhij0glvz0",
    "d": "2026-12-14T13:10:22.675Z",
    "c": {
@@ -8842,6 +8823,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aouus6y8xq9",
+   "d": "2026-12-14T13:58:41.185Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 107,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
