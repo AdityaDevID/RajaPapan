@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:55:07.447Z",
- "games": 1460,
- "api": 1324,
- "finished": 1405,
+ "updated": "2026-12-14T10:55:43.216Z",
+ "games": 1461,
+ "api": 1325,
+ "finished": 1406,
  "abandoned": 55,
- "plies": 165372,
- "nodes": 10303,
+ "plies": 165443,
+ "nodes": 10310,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 657,
   "1/2-1/2": 96,
-  "1-0": 652
+  "1-0": 653
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 657,
   "Nf3": 125,
-  "d4": 450,
+  "d4": 451,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -1857,7 +1857,7 @@
    "none": 0
   },
   "A40|Kangaroo Defense: Keres Defense, Transpositional Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5000,25 +5000,6 @@
  },
  "recent": [
   {
-   "gid": "a1cqonjrp662",
-   "d": "2026-12-14T09:59:45.783Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 149,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a105d3tr3u7s",
    "d": "2026-12-14T09:59:55.873Z",
    "c": {
@@ -7843,6 +7824,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7g1lxb5koe",
+   "d": "2026-12-14T10:55:39.134Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
