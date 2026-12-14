@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:01:21.273Z",
- "games": 2655,
- "api": 2519,
- "finished": 2600,
+ "updated": "2026-12-14T18:01:46.630Z",
+ "games": 2656,
+ "api": 2520,
+ "finished": 2601,
  "abandoned": 55,
- "plies": 310391,
- "nodes": 18587,
+ "plies": 310487,
+ "nodes": 18595,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1203,
+  "0-1": 1204,
   "1/2-1/2": 188,
   "1-0": 1209
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1186,
+  "e4": 1187,
   "Nf3": 214,
   "d4": 850,
   "Nc3": 37,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 61,
+   "n": 62,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "a1mmbz6drcic",
-   "d": "2026-12-14T17:03:57.132Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 141,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a53z9vnxyg3",
    "d": "2026-12-14T17:04:01.143Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b2d6wpb9yf",
+   "d": "2026-12-14T18:01:42.241Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
