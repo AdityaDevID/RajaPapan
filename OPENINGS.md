@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.24 WIB · 670 pembukaan berbeda dari 2.108 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.24 WIB · 670 pembukaan berbeda dari 2.109 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -51,19 +51,19 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 42 | A00 | Van't Kruijs Opening | **10** | 0 / 0 | 0 | 0 | 0 |
 | 43 | A00 | Hungarian Opening | **9** | 1 / 0 | 0 | 0 | 1 |
 | 44 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 45 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 46 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
-| 47 | A02 | Bird Opening | **8** | 2 / 0 | 0 | 0 | 2 |
-| 48 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
-| 49 | C40 | Elephant Gambit | **8** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 51 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 52 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 53 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 54 | C44 | King's Pawn Game: Tayler Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 55 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **8** | 0 / 0 | 0 | 0 | 0 |
-| 56 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 57 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 45 | A53 | Old Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 46 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 47 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
+| 48 | A02 | Bird Opening | **8** | 2 / 0 | 0 | 0 | 2 |
+| 49 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
+| 50 | C40 | Elephant Gambit | **8** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 53 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 54 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 55 | C44 | King's Pawn Game: Tayler Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 56 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **8** | 0 / 0 | 0 | 0 | 0 |
+| 57 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 58 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
 | 59 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 60 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |

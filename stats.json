@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:24:04.986Z",
- "games": 2108,
- "api": 1972,
- "finished": 2053,
+ "updated": "2026-12-14T14:24:30.484Z",
+ "games": 2109,
+ "api": 1973,
+ "finished": 2054,
  "abandoned": 55,
- "plies": 242566,
- "nodes": 14855,
+ "plies": 242723,
+ "nodes": 14862,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 962,
-  "1/2-1/2": 139,
+  "1/2-1/2": 140,
   "1-0": 952
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 937,
   "Nf3": 174,
-  "d4": 675,
+  "d4": 676,
   "Nc3": 32,
   "g3": 21,
   "d3": 4,
@@ -1947,7 +1947,7 @@
    "none": 0
   },
   "A53|Old Indian Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "a15dd681c7tn",
-   "d": "2026-12-14T13:34:54.480Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 138,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12csdt6thrc",
    "d": "2026-12-14T13:35:13.239Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2e37xd76bfn",
+   "d": "2026-12-14T14:24:24.461Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 157,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A53|Old Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
