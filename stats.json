@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:06:29.114Z",
- "games": 2218,
- "api": 2082,
- "finished": 2163,
+ "updated": "2026-12-14T15:06:34.854Z",
+ "games": 2219,
+ "api": 2083,
+ "finished": 2164,
  "abandoned": 55,
- "plies": 256396,
+ "plies": 256683,
  "nodes": 15673,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1009,
   "1/2-1/2": 149,
-  "1-0": 1005
+  "1-0": 1006
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 983,
+  "e4": 984,
   "Nf3": 180,
   "d4": 715,
   "Nc3": 34,
@@ -1362,7 +1362,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Kiel Variation": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6305,25 +6305,6 @@
  },
  "recent": [
   {
-   "gid": "ao8ih2jar0c",
-   "d": "2026-12-14T14:10:35.487Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 240,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2awqb9te3u",
    "d": "2026-12-14T14:10:45.821Z",
    "c": {
@@ -9148,6 +9129,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: Marshall Counterattack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ckv6zm085g",
+   "d": "2026-12-14T15:03:41.635Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 287,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Kiel Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
