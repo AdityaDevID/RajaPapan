@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:04:37.378Z",
- "games": 1489,
- "api": 1353,
- "finished": 1434,
+ "updated": "2026-12-14T11:05:04.199Z",
+ "games": 1490,
+ "api": 1354,
+ "finished": 1435,
  "abandoned": 55,
- "plies": 168635,
- "nodes": 10512,
+ "plies": 168741,
+ "nodes": 10519,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 673,
+  "0-1": 674,
   "1/2-1/2": 96,
   "1-0": 665
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 677,
+  "e4": 678,
   "Nf3": 126,
   "d4": 457,
   "Nc3": 20,
@@ -3414,7 +3414,7 @@
    "none": 0
   },
   "C23|Bishop's Opening: Boi Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5062,25 +5062,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "avy1z7qddtb",
-   "d": "2026-12-14T10:14:16.963Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 250,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "B43|Sicilian Defense: Kan Variation, Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18xtg7ydmqc",
    "d": "2026-12-14T10:14:22.909Z",
@@ -7906,6 +7887,25 @@
     "col": "",
     "fm": "e4",
     "op": "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rk5geu059a",
+   "d": "2026-12-14T11:05:00.573Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening: Boi Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
