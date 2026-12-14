@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:55:43.216Z",
- "games": 1461,
- "api": 1325,
- "finished": 1406,
+ "updated": "2026-12-14T10:55:51.240Z",
+ "games": 1462,
+ "api": 1326,
+ "finished": 1407,
  "abandoned": 55,
- "plies": 165443,
- "nodes": 10310,
+ "plies": 165591,
+ "nodes": 10316,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 657,
+  "0-1": 658,
   "1/2-1/2": 96,
   "1-0": 653
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 657,
+  "e4": 658,
   "Nf3": 125,
   "d4": 451,
   "Nc3": 20,
@@ -2928,7 +2928,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4999,25 +4999,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a105d3tr3u7s",
-   "d": "2026-12-14T09:59:55.873Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C10|French Defense: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aowfglf5vam",
    "d": "2026-12-14T10:00:13.076Z",
@@ -7843,6 +7824,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14xzo78cw2n",
+   "d": "2026-12-14T10:55:47.523Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 148,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
