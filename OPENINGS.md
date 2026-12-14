@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.02 WIB · 464 pembukaan berbeda dari 1.169 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.02 WIB · 464 pembukaan berbeda dari 1.170 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -42,14 +42,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 33 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **7** | 0 / 0 | 0 | 0 | 0 |
 | 34 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 35 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
-| 36 | A43 | Benoni Defense: French Benoni | **6** | 0 / 0 | 0 | 0 | 0 |
-| 37 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 38 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
-| 39 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 40 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
-| 41 | A48 | Queen's Pawn Game: Barry Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
-| 43 | B20 | Sicilian Defense: Keres Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 36 | B20 | Sicilian Defense: Keres Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A43 | Benoni Defense: French Benoni | **6** | 0 / 0 | 0 | 0 | 0 |
+| 38 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 39 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
+| 40 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 41 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
+| 42 | A48 | Queen's Pawn Game: Barry Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
 | 44 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
 | 45 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 46 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
