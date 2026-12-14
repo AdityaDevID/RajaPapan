@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:47:33.384Z",
- "games": 427,
- "api": 293,
- "finished": 373,
+ "updated": "2026-12-14T02:50:40.815Z",
+ "games": 428,
+ "api": 294,
+ "finished": 374,
  "abandoned": 54,
- "plies": 47435,
- "nodes": 2497,
+ "plies": 47601,
+ "nodes": 2500,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 187,
+  "0-1": 188,
   "1/2-1/2": 44,
   "1-0": 142
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 184,
+  "e4": 185,
   "Nf3": 40,
   "d4": 122,
   "Nc3": 3,
@@ -1052,7 +1052,7 @@
    "none": 0
   },
   "C11|French Defense: Classical Variation, Steinitz Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1746,25 +1746,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1q3s7mos3rw",
-   "d": "2026-12-13T20:00:05.565Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25rrp6fmqea",
    "d": "2026-12-13T20:01:38.827Z",
@@ -4603,6 +4584,25 @@
     "col": "",
     "fm": "d4",
     "op": "E35|Nimzo-Indian Defense: Classical Variation, Noa Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "an0f029qhfu",
+   "d": "2026-12-14T02:50:30.657Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 166,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C11|French Defense: Classical Variation, Steinitz Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
