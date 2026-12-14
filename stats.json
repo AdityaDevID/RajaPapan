@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:04:59.255Z",
- "games": 828,
- "api": 693,
- "finished": 774,
+ "updated": "2026-12-14T07:05:02.390Z",
+ "games": 829,
+ "api": 694,
+ "finished": 775,
  "abandoned": 54,
- "plies": 90023,
- "nodes": 5578,
+ "plies": 90088,
+ "nodes": 5586,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 365,
   "1/2-1/2": 58,
-  "1-0": 351
+  "1-0": 352
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 362,
   "Nf3": 75,
-  "d4": 250,
+  "d4": 251,
   "Nc3": 12,
   "g3": 5,
   "d3": 4,
@@ -3322,28 +3322,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D03|Queen's Pawn Game: Torre Attack, Gossip Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1upbguhzmhp",
-   "d": "2026-12-14T06:19:36.088Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "atjoo035mjh",
    "d": "2026-12-14T06:19:43.304Z",
@@ -6169,6 +6159,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adhhas6j13x",
+   "d": "2026-12-14T07:04:55.536Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D03|Queen's Pawn Game: Torre Attack, Gossip Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
