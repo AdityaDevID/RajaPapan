@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:56:01.871Z",
- "games": 1838,
- "api": 1702,
- "finished": 1783,
+ "updated": "2026-12-14T12:56:08.071Z",
+ "games": 1839,
+ "api": 1703,
+ "finished": 1784,
  "abandoned": 55,
- "plies": 209912,
- "nodes": 12982,
+ "plies": 210012,
+ "nodes": 12989,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 831,
+  "0-1": 832,
   "1/2-1/2": 119,
   "1-0": 833
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 830,
+  "e4": 831,
   "Nf3": 159,
   "d4": 574,
   "Nc3": 25,
@@ -2154,7 +2154,7 @@
    "none": 0
   },
   "C47|Four Knights Game: Gunsberg Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "artghypy9rr",
-   "d": "2026-12-14T12:04:02.776Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1kdku1zrz2b",
    "d": "2026-12-14T12:04:10.925Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11ji420xwie",
+   "d": "2026-12-14T12:56:04.629Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Gunsberg Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
