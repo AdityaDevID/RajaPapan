@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:48:07.644Z",
- "games": 977,
- "api": 842,
- "finished": 923,
+ "updated": "2026-12-14T07:48:21.249Z",
+ "games": 978,
+ "api": 843,
+ "finished": 924,
  "abandoned": 54,
- "plies": 107078,
- "nodes": 6726,
+ "plies": 107201,
+ "nodes": 6734,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 435,
   "1/2-1/2": 61,
-  "1-0": 427
+  "1-0": 428
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 423,
+  "e4": 424,
   "Nf3": 87,
   "d4": 301,
   "Nc3": 14,
@@ -3414,7 +3414,7 @@
    "none": 0
   },
   "C23|Bishop's Opening: Boi Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3793,25 +3793,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "acnozdz5em",
-   "d": "2026-12-14T07:04:55.173Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "adhhas6j13x",
    "d": "2026-12-14T07:04:55.536Z",
@@ -6637,6 +6618,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gp1r2rjina",
+   "d": "2026-12-14T07:48:17.640Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening: Boi Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
