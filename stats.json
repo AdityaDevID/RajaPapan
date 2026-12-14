@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:37:38.144Z",
- "games": 1598,
- "api": 1462,
- "finished": 1543,
+ "updated": "2026-12-14T11:38:05.628Z",
+ "games": 1599,
+ "api": 1463,
+ "finished": 1544,
  "abandoned": 55,
- "plies": 180894,
- "nodes": 11279,
+ "plies": 180987,
+ "nodes": 11287,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 730,
   "1/2-1/2": 100,
-  "1-0": 713
+  "1-0": 714
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 726,
+  "e4": 727,
   "Nf3": 138,
   "d4": 492,
   "Nc3": 22,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 19,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5252,25 +5252,6 @@
  },
  "recent": [
   {
-   "gid": "a1hs96xa9dk8",
-   "d": "2026-12-14T10:51:14.212Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "amazjbryk3i",
    "d": "2026-12-14T10:51:14.686Z",
    "c": {
@@ -8095,6 +8076,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Owen Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "am9i8uj49zq",
+   "d": "2026-12-14T11:38:02.185Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 93,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
