@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:54:25.570Z",
- "games": 1832,
- "api": 1696,
- "finished": 1777,
+ "updated": "2026-12-14T12:54:33.441Z",
+ "games": 1833,
+ "api": 1697,
+ "finished": 1778,
  "abandoned": 55,
- "plies": 209311,
- "nodes": 12941,
+ "plies": 209374,
+ "nodes": 12947,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 828,
   "1/2-1/2": 119,
-  "1-0": 830
+  "1-0": 831
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 828,
+  "e4": 829,
   "Nf3": 159,
   "d4": 571,
   "Nc3": 25,
@@ -5689,28 +5689,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C39|King's Gambit Accepted: King's Knight's Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2g2sojy7j90",
-   "d": "2026-12-14T12:02:04.937Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: Delayed Alapin Variation, with e6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25sgz3hiuia",
    "d": "2026-12-14T12:02:14.533Z",
@@ -8536,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1pmyy6jywnz",
+   "d": "2026-12-14T12:54:28.862Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C39|King's Gambit Accepted: King's Knight's Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
