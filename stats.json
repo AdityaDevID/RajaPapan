@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:07:28.441Z",
- "games": 836,
- "api": 701,
- "finished": 782,
+ "updated": "2026-12-14T07:08:18.522Z",
+ "games": 837,
+ "api": 702,
+ "finished": 783,
  "abandoned": 54,
- "plies": 90700,
- "nodes": 5645,
+ "plies": 90774,
+ "nodes": 5654,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 366,
+  "0-1": 367,
   "1/2-1/2": 58,
   "1-0": 358
  },
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 13,
-  "c4": 84,
+  "c4": 85,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -3367,28 +3367,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A21|English Opening: King's English Variation, Reversed Sicilian": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aqbk2yfdl3l",
-   "d": "2026-12-14T06:22:01.043Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A50|Indian Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ej0dfgrwx3",
    "d": "2026-12-14T06:22:20.014Z",
@@ -6214,6 +6204,25 @@
     "col": "",
     "fm": "d4",
     "op": "A81|Dutch Defense: Fianchetto Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fteizi8zou",
+   "d": "2026-12-14T07:08:14.882Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A21|English Opening: King's English Variation, Reversed Sicilian",
     "rt": {},
     "acc": 0,
     "stars": 0,
