@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:21:29.088Z",
- "games": 1212,
- "api": 1076,
- "finished": 1157,
+ "updated": "2026-12-14T09:21:47.917Z",
+ "games": 1213,
+ "api": 1077,
+ "finished": 1158,
  "abandoned": 55,
- "plies": 135506,
- "nodes": 8477,
+ "plies": 135642,
+ "nodes": 8485,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 545,
+  "0-1": 546,
   "1/2-1/2": 84,
   "1-0": 528
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 547,
   "Nf3": 102,
-  "d4": 368,
+  "d4": 369,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -4357,28 +4357,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A48|London System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a27bv59tailr",
-   "d": "2026-12-14T08:16:14.472Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a17vb1tmq1cl",
    "d": "2026-12-14T08:16:00.322Z",
@@ -7211,6 +7201,25 @@
     "col": "",
     "fm": "e4",
     "op": "C33|King's Gambit Accepted: Bishop's Gambit, Maurian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "am2fj801m1v",
+   "d": "2026-12-14T09:21:44.012Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
