@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:37:35.050Z",
- "games": 1966,
- "api": 1830,
- "finished": 1911,
+ "updated": "2026-12-14T13:37:45.783Z",
+ "games": 1967,
+ "api": 1831,
+ "finished": 1912,
  "abandoned": 55,
- "plies": 225587,
- "nodes": 13861,
+ "plies": 225660,
+ "nodes": 13868,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 893,
   "1/2-1/2": 127,
-  "1-0": 891
+  "1-0": 892
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 881,
+  "e4": 882,
   "Nf3": 166,
   "d4": 625,
   "Nc3": 29,
@@ -5869,28 +5869,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B28|Sicilian Defense: O'Kelly Variation, Normal System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ak4wurfiavk",
-   "d": "2026-12-14T12:48:22.445Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1sabz1a0580",
    "d": "2026-12-14T12:49:07.083Z",
@@ -8716,6 +8706,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22xfb0xsi1k",
+   "d": "2026-12-14T13:37:42.061Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Normal System",
     "rt": {},
     "acc": 0,
     "stars": 0,
