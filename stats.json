@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:45:39.193Z",
- "games": 971,
- "api": 836,
- "finished": 917,
+ "updated": "2026-12-14T07:45:47.735Z",
+ "games": 972,
+ "api": 837,
+ "finished": 918,
  "abandoned": 54,
- "plies": 106405,
- "nodes": 6687,
+ "plies": 106504,
+ "nodes": 6694,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 434,
   "1/2-1/2": 60,
-  "1-0": 423
+  "1-0": 424
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 420,
   "Nf3": 87,
-  "d4": 298,
+  "d4": 299,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3784,25 +3784,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ah6x33jipsw",
-   "d": "2026-12-14T07:02:57.688Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "axp257d7t10",
    "d": "2026-12-14T07:03:07.577Z",
@@ -6628,6 +6609,25 @@
     "col": "",
     "fm": "e4",
     "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a199cy5eqa7i",
+   "d": "2026-12-14T07:45:44.233Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
