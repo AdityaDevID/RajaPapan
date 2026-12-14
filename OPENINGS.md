@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 22.25 WIB · 695 pembukaan berbeda dari 2.262 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 22.25 WIB · 695 pembukaan berbeda dari 2.263 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -65,18 +65,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 56 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 57 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 58 | C44 | King's Knight Opening: Normal Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 59 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 60 | D07 | Queen's Gambit Declined: Chigorin Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 61 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
-| 62 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 63 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 64 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
-| 65 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 66 | B20 | Sicilian Defense: Myers Attack, with a4 | **8** | 0 / 0 | 0 | 0 | 0 |
-| 67 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 68 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
-| 69 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 70 | B00 | Nimzowitsch Defense: Declined Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 59 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 60 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 61 | D07 | Queen's Gambit Declined: Chigorin Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 62 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
+| 63 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 64 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 65 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
+| 66 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 67 | B20 | Sicilian Defense: Myers Attack, with a4 | **8** | 0 / 0 | 0 | 0 | 0 |
+| 68 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 69 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
+| 70 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 71 | D02 | Queen's Pawn Game: Zukertort Variation | **7** | 0 / 1 | 0 | 0 | 1 |
 | 72 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 73 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
