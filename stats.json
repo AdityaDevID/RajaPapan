@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:38:42.020Z",
- "games": 2587,
- "api": 2451,
- "finished": 2532,
+ "updated": "2026-12-14T17:39:33.749Z",
+ "games": 2588,
+ "api": 2452,
+ "finished": 2533,
  "abandoned": 55,
- "plies": 302526,
- "nodes": 18127,
+ "plies": 302644,
+ "nodes": 18137,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1164,
+  "0-1": 1165,
   "1/2-1/2": 186,
   "1-0": 1182
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1155,
+  "e4": 1156,
   "Nf3": 207,
   "d4": 829,
   "Nc3": 37,
@@ -6814,28 +6814,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B20|Sicilian Defense: Myers Attack, with h4": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a205ctabhi4",
-   "d": "2026-12-14T16:37:50.201Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 60,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Max Lange Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2dhmv0w6foy",
    "d": "2026-12-14T16:38:24.296Z",
@@ -9661,6 +9651,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Declined Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anqr2nypw8v",
+   "d": "2026-12-14T17:38:28.122Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Myers Attack, with h4",
     "rt": {},
     "acc": 0,
     "stars": 0,
