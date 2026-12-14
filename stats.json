@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:42:08.045Z",
- "games": 2446,
- "api": 2310,
- "finished": 2391,
+ "updated": "2026-12-14T16:42:40.882Z",
+ "games": 2447,
+ "api": 2311,
+ "finished": 2392,
  "abandoned": 55,
- "plies": 284277,
- "nodes": 17222,
+ "plies": 284354,
+ "nodes": 17227,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1108,
   "1/2-1/2": 170,
-  "1-0": 1113
+  "1-0": 1114
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1090,
   "Nf3": 196,
-  "d4": 787,
+  "d4": 788,
   "Nc3": 34,
   "g3": 30,
   "d3": 4,
@@ -6589,28 +6589,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D32|Queen's Gambit Declined: Tarrasch Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aoha4wal4kc",
-   "d": "2026-12-14T15:38:47.047Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 135,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ahv0p7p02os",
    "d": "2026-12-14T15:38:51.824Z",
@@ -9436,6 +9426,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Zilbermints Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awfzw8b42jc",
+   "d": "2026-12-14T16:42:36.484Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D32|Queen's Gambit Declined: Tarrasch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
