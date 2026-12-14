@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:13:29.061Z",
- "games": 2076,
- "api": 1940,
- "finished": 2021,
+ "updated": "2026-12-14T14:13:52.138Z",
+ "games": 2077,
+ "api": 1941,
+ "finished": 2022,
  "abandoned": 55,
- "plies": 238696,
- "nodes": 14645,
+ "plies": 238793,
+ "nodes": 14652,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 948,
   "1/2-1/2": 135,
-  "1-0": 938
+  "1-0": 939
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 920,
-  "Nf3": 171,
+  "Nf3": 172,
   "d4": 665,
   "Nc3": 32,
   "g3": 20,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 24,
+   "n": 25,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6080,25 +6080,6 @@
  },
  "recent": [
   {
-   "gid": "a2g01ek9tmi1",
-   "d": "2026-12-14T13:24:23.526Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C34|King's Gambit Accepted: Greco Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ajhqyzpjc7e",
    "d": "2026-12-14T13:24:24.965Z",
    "c": {
@@ -8923,6 +8904,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15wrrje3jgh",
+   "d": "2026-12-14T14:13:48.374Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
