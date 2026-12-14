@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:53:00.227Z",
- "games": 585,
- "api": 450,
- "finished": 531,
+ "updated": "2026-12-14T05:53:06.762Z",
+ "games": 586,
+ "api": 451,
+ "finished": 532,
  "abandoned": 54,
- "plies": 64197,
- "nodes": 3605,
+ "plies": 64269,
+ "nodes": 3615,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 262,
+  "0-1": 263,
   "1/2-1/2": 46,
   "1-0": 223
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 254,
-  "Nf3": 51,
+  "Nf3": 52,
   "d4": 173,
   "Nc3": 5,
   "g3": 4,
@@ -848,7 +848,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2388,25 +2388,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a26o31ezl75a",
-   "d": "2026-12-14T03:11:17.346Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 265,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20dz6w7vx51",
    "d": "2026-12-14T03:12:29.558Z",
@@ -5232,6 +5213,25 @@
     "col": "",
     "fm": "d4",
     "op": "D10|Slav Defense: Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "al4vymzyxea",
+   "d": "2026-12-14T05:53:03.427Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
