@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:32:04.324Z",
- "games": 1773,
- "api": 1637,
- "finished": 1718,
+ "updated": "2026-12-14T12:32:50.453Z",
+ "games": 1774,
+ "api": 1638,
+ "finished": 1719,
  "abandoned": 55,
- "plies": 202067,
- "nodes": 12492,
+ "plies": 202168,
+ "nodes": 12501,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 804,
   "1/2-1/2": 112,
-  "1-0": 802
+  "1-0": 803
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 805,
+  "e4": 806,
   "Nf3": 149,
   "d4": 553,
   "Nc3": 25,
@@ -1875,7 +1875,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5612,25 +5612,6 @@
  },
  "recent": [
   {
-   "gid": "aackv4n8ou7",
-   "d": "2026-12-14T11:44:30.366Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Black Mustang Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a18dchzl8vhk",
    "d": "2026-12-14T11:44:52.313Z",
    "c": {
@@ -8455,6 +8436,25 @@
     "col": "",
     "fm": "d4",
     "op": "D06|Queen's Gambit Declined: Baltic Defense, Pseudo-Chigorin",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14p67hxaxjc",
+   "d": "2026-12-14T12:32:46.893Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
