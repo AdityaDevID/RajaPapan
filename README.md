@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1532-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10804-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1533-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10812-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-560-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.532** |
-| 🔌 Di antaranya dari API publik | 1.396 |
-| ✅ Selesai | 1.477 |
+| 🎮 Total pertandingan | **1.533** |
+| 🔌 Di antaranya dari API publik | 1.397 |
+| ✅ Selesai | 1.478 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.804** |
-| ♟️ Total langkah dimainkan (semua game) | 173.133 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.812** |
+| ♟️ Total langkah dimainkan (semua game) | 173.248 |
 | 📖 Pembukaan berbeda yang muncul | 560 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 699× (45,6%)
+- `e4` — 700× (45,7%)
 - `d4` — 468× (30,5%)
 - `c4` — 130× (8,5%)
 - `Nf3` — 129× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.16 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 115 |
 | 14 Des 2026, 18.16 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 104 |
 | 14 Des 2026, 18.16 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 76 |
 | 14 Des 2026, 18.15 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 86 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.14 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Four Knights Variation | 53 |
 | 14 Des 2026, 18.13 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Two Knights Attack, Mindeno Variation | 268 |
 | 14 Des 2026, 18.13 WIB | ⚪ Putih menang | 🔌 API | Tarrasch Defense: Prague Variation, Main Line | 123 |
-| 14 Des 2026, 18.13 WIB | ⚫ Hitam menang | 🔌 API | Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense | 48 |
 
 ## 🗂️ Cara data disimpan
 
