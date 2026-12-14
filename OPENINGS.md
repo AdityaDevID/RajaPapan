@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.52 WIB · 581 pembukaan berbeda dari 1.650 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.53 WIB · 581 pembukaan berbeda dari 1.651 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -34,9 +34,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 25 | A43 | Benoni Defense: French Benoni | **11** | 0 / 0 | 0 | 0 | 0 |
 | 26 | A50 | Slav Indian | **11** | 0 / 0 | 0 | 0 | 0 |
 | 27 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
-| 28 | C40 | King's Knight Opening | **10** | 0 / 0 | 0 | 0 | 0 |
-| 29 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |
-| 30 | E61 | King's Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 28 | E61 | King's Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
+| 29 | C40 | King's Knight Opening | **10** | 0 / 0 | 0 | 0 | 0 |
+| 30 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |
 | 31 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 32 | D02 | Queen's Pawn Game: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 33 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
