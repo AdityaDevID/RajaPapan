@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:07:12.714Z",
- "games": 1038,
- "api": 903,
- "finished": 984,
+ "updated": "2026-12-14T08:07:26.463Z",
+ "games": 1039,
+ "api": 904,
+ "finished": 985,
  "abandoned": 54,
- "plies": 114561,
- "nodes": 7193,
+ "plies": 114627,
+ "nodes": 7199,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 469,
+  "0-1": 470,
   "1/2-1/2": 66,
   "1-0": 449
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 457,
   "Nf3": 91,
-  "d4": 319,
+  "d4": 320,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 16,
+   "n": 17,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3974,25 +3974,6 @@
  },
  "recent": [
   {
-   "gid": "a53wr5o97n",
-   "d": "2026-12-14T07:24:23.004Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2895pnsx3gu",
    "d": "2026-12-14T07:24:29.346Z",
    "c": {
@@ -6817,6 +6798,25 @@
     "col": "",
     "fm": "d4",
     "op": "D22|Queen's Gambit Accepted: Alekhine Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14im94l9le1",
+   "d": "2026-12-14T08:07:22.821Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
