@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.59 WIB · 348 pembukaan berbeda dari 807 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.59 WIB · 349 pembukaan berbeda dari 808 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -354,6 +354,7 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 345 | A04 | Zukertort Opening | **1** | 0 / 0 | 0 | 0 | 0 |
 | 346 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
 | 347 | A04 | Zukertort Opening: Ross Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 348 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 348 | A04 | Zukertort Opening: St. George Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 349 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)

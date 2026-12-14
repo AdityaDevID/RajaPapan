@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:59:03.669Z",
- "games": 807,
- "api": 672,
- "finished": 753,
+ "updated": "2026-12-14T06:59:14.429Z",
+ "games": 808,
+ "api": 673,
+ "finished": 754,
  "abandoned": 54,
- "plies": 87854,
- "nodes": 5404,
+ "plies": 87917,
+ "nodes": 5414,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 338
+  "1-0": 339
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 354,
-  "Nf3": 73,
+  "Nf3": 74,
   "d4": 243,
   "Nc3": 10,
   "g3": 5,
@@ -3223,28 +3223,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: St. George Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a7vqbsudzzu",
-   "d": "2026-12-14T06:13:21.477Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 55,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1h4rua1tky5",
    "d": "2026-12-14T06:13:34.241Z",
@@ -6070,6 +6060,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ijfphtjfld",
+   "d": "2026-12-14T06:58:33.186Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
