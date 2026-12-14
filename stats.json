@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:21:11.566Z",
- "games": 1547,
- "api": 1411,
- "finished": 1492,
+ "updated": "2026-12-14T11:21:19.432Z",
+ "games": 1548,
+ "api": 1412,
+ "finished": 1493,
  "abandoned": 55,
- "plies": 174951,
- "nodes": 10911,
+ "plies": 175067,
+ "nodes": 10916,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 705,
+  "0-1": 706,
   "1/2-1/2": 97,
   "1-0": 690
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 709,
-  "Nf3": 129,
+  "Nf3": 130,
   "d4": 471,
   "Nc3": 22,
   "g3": 14,
@@ -1434,7 +1434,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5171,25 +5171,6 @@
  },
  "recent": [
   {
-   "gid": "a21q0p59v9o1",
-   "d": "2026-12-14T10:35:56.838Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1rkmeunjpt4",
    "d": "2026-12-14T10:36:06.854Z",
    "c": {
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23jnbzuaq58",
+   "d": "2026-12-14T11:21:15.809Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

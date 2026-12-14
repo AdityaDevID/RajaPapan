@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.21 WIB · 564 pembukaan berbeda dari 1.547 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.21 WIB · 564 pembukaan berbeda dari 1.548 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -41,16 +41,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 32 | A30 | English Opening: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 33 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
 | 34 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 35 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 36 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 37 | B21 | Sicilian Defense: Smith-Morra Gambit | **8** | 1 / 0 | 0 | 0 | 1 |
-| 38 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 39 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 40 | E61 | King's Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 41 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 43 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 44 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 35 | D02 | Queen's Pawn Game: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 36 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 37 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 38 | B21 | Sicilian Defense: Smith-Morra Gambit | **8** | 1 / 0 | 0 | 0 | 1 |
+| 39 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 40 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 41 | E61 | King's Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 42 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 44 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 45 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 46 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
 | 47 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
