@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:11:49.274Z",
- "games": 655,
- "api": 520,
- "finished": 601,
+ "updated": "2026-12-14T06:11:54.754Z",
+ "games": 656,
+ "api": 521,
+ "finished": 602,
  "abandoned": 54,
- "plies": 71775,
- "nodes": 4194,
+ "plies": 71829,
+ "nodes": 4202,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 294,
+  "0-1": 295,
   "1/2-1/2": 52,
   "1-0": 255
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 281,
   "Nf3": 58,
-  "d4": 198,
+  "d4": 199,
   "Nc3": 7,
   "g3": 5,
   "d3": 4,
@@ -2683,28 +2683,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D02|Queen's Pawn Game: Zilbermints Countergambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a19doene3cf4",
-   "d": "2026-12-14T05:32:44.514Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A83|Dutch Defense: Staunton Gambit, Alekhine Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1z0jdl968f4",
    "d": "2026-12-14T05:32:53.266Z",
@@ -5530,6 +5520,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xkhklku2l0",
+   "d": "2026-12-14T06:11:51.280Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 54,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Zilbermints Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
