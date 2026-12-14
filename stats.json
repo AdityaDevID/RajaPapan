@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:23:24.165Z",
- "games": 1748,
- "api": 1612,
- "finished": 1693,
+ "updated": "2026-12-14T12:23:58.428Z",
+ "games": 1749,
+ "api": 1613,
+ "finished": 1694,
  "abandoned": 55,
- "plies": 198783,
- "nodes": 12312,
+ "plies": 198927,
+ "nodes": 12320,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 796,
+  "0-1": 797,
   "1/2-1/2": 109,
   "1-0": 788
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 794,
+  "e4": 795,
   "Nf3": 147,
   "d4": 544,
   "Nc3": 25,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 30,
+   "n": 31,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5549,25 +5549,6 @@
  },
  "recent": [
   {
-   "gid": "am9i8uj49zq",
-   "d": "2026-12-14T11:38:02.185Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "atdi95yzgdk",
    "d": "2026-12-14T11:38:02.645Z",
    "c": {
@@ -8392,6 +8373,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense: Alapin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23u85644ksx",
+   "d": "2026-12-14T12:23:54.570Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
