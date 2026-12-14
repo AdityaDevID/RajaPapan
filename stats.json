@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:28:07.267Z",
- "games": 1763,
- "api": 1627,
- "finished": 1708,
+ "updated": "2026-12-14T12:28:52.389Z",
+ "games": 1764,
+ "api": 1628,
+ "finished": 1709,
  "abandoned": 55,
- "plies": 200946,
- "nodes": 12425,
+ "plies": 201003,
+ "nodes": 12432,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 799,
   "1/2-1/2": 111,
-  "1-0": 798
+  "1-0": 799
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 800,
   "Nf3": 148,
-  "d4": 549,
+  "d4": 550,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 26,
+   "n": 27,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5585,25 +5585,6 @@
  },
  "recent": [
   {
-   "gid": "avrhzs79jmi",
-   "d": "2026-12-14T11:41:50.453Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 147,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a9ujvrrfcyl",
    "d": "2026-12-14T11:42:20.138Z",
    "c": {
@@ -8428,6 +8409,25 @@
     "col": "",
     "fm": "c4",
     "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rmxo0xratw",
+   "d": "2026-12-14T12:28:40.342Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
