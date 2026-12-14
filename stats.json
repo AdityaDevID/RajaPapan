@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:27:17.726Z",
- "games": 704,
- "api": 569,
- "finished": 650,
+ "updated": "2026-12-14T06:27:40.772Z",
+ "games": 705,
+ "api": 570,
+ "finished": 651,
  "abandoned": 54,
- "plies": 76719,
- "nodes": 4598,
+ "plies": 76820,
+ "nodes": 4602,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 314,
   "1/2-1/2": 55,
-  "1-0": 281
+  "1-0": 282
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 305,
+  "e4": 306,
   "Nf3": 62,
   "d4": 210,
   "Nc3": 9,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2857,25 +2857,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "axwmfgj4w0v",
-   "d": "2026-12-14T05:45:07.602Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b4",
-    "op": "A00|Polish Opening, with d5",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1kwdgd4u8kg",
    "d": "2026-12-14T05:45:10.512Z",
@@ -5701,6 +5682,25 @@
     "col": "",
     "fm": "f4",
     "op": "A02|Bird Opening: From's Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1lbux99mjoi",
+   "d": "2026-12-14T06:27:37.492Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
