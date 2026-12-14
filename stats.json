@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:32:15.688Z",
- "games": 1952,
- "api": 1816,
- "finished": 1897,
+ "updated": "2026-12-14T13:32:39.682Z",
+ "games": 1953,
+ "api": 1817,
+ "finished": 1898,
  "abandoned": 55,
- "plies": 223612,
- "nodes": 13773,
+ "plies": 223731,
+ "nodes": 13777,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 886,
   "1/2-1/2": 127,
-  "1-0": 884
+  "1-0": 885
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 25,
-  "c4": 160,
+  "c4": 161,
   "Nh3": 1,
   "b4": 8,
   "c3": 2,
@@ -5851,28 +5851,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|English Defense: Poli Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a4uqx0wx3lj",
-   "d": "2026-12-14T12:41:54.645Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 183,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ad3yacjuzyj",
    "d": "2026-12-14T12:42:13.448Z",
@@ -8698,6 +8688,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ar8yno08s56",
+   "d": "2026-12-14T13:32:36.168Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A40|English Defense: Poli Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
