@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:02:26.476Z",
- "games": 1168,
- "api": 1033,
- "finished": 1114,
+ "updated": "2026-12-14T09:02:32.196Z",
+ "games": 1169,
+ "api": 1034,
+ "finished": 1115,
  "abandoned": 54,
- "plies": 130378,
- "nodes": 8151,
+ "plies": 130552,
+ "nodes": 8159,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 523,
+  "0-1": 524,
   "1/2-1/2": 81,
   "1-0": 510
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 521,
+  "e4": 522,
   "Nf3": 101,
   "d4": 355,
   "Nc3": 15,
@@ -1155,7 +1155,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Old Sicilian": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4271,25 +4271,6 @@
  },
  "recent": [
   {
-   "gid": "a1pvfuhclojt",
-   "d": "2026-12-14T07:59:25.780Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 106,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2b46g28yrlk",
    "d": "2026-12-14T08:00:01.772Z",
    "c": {
@@ -7114,6 +7095,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a110co38jpqo",
+   "d": "2026-12-14T09:02:28.795Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 174,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Old Sicilian",
     "rt": {},
     "acc": 0,
     "stars": 0,
