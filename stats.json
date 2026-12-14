@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:26:56.753Z",
- "games": 483,
- "api": 348,
- "finished": 429,
+ "updated": "2026-12-14T05:27:17.670Z",
+ "games": 484,
+ "api": 349,
+ "finished": 430,
  "abandoned": 54,
- "plies": 54970,
- "nodes": 2744,
+ "plies": 55033,
+ "nodes": 2754,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 215,
   "1/2-1/2": 46,
-  "1-0": 168
+  "1-0": 169
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 209,
+  "e4": 210,
   "Nf3": 47,
   "d4": 137,
   "Nc3": 3,
@@ -1869,28 +1869,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1s6wim3ub1t",
-   "d": "2026-12-13T22:14:54.469Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1pzmynxj7w1",
    "d": "2026-12-13T22:18:16.027Z",
@@ -4723,6 +4713,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8g6uaijltg",
+   "d": "2026-12-14T05:27:13.977Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
