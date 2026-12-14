@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:57:31.410Z",
- "games": 2199,
- "api": 2063,
- "finished": 2144,
+ "updated": "2026-12-14T14:58:10.181Z",
+ "games": 2200,
+ "api": 2064,
+ "finished": 2145,
  "abandoned": 55,
- "plies": 254377,
- "nodes": 15524,
+ "plies": 254484,
+ "nodes": 15533,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 999,
   "1/2-1/2": 148,
-  "1-0": 997
+  "1-0": 998
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 974,
+  "e4": 975,
   "Nf3": 179,
   "d4": 710,
   "Nc3": 34,
@@ -417,7 +417,7 @@
    "none": 1
   },
   "C00|French Defense": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6260,25 +6260,6 @@
  },
  "recent": [
   {
-   "gid": "a7jengoip64",
-   "d": "2026-12-14T14:04:57.580Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Mexican Defense: Horsefly Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a21jku14atpl",
    "d": "2026-12-14T14:05:09.018Z",
    "c": {
@@ -9103,6 +9084,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense: Hanham Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12nk57rm2lu",
+   "d": "2026-12-14T14:58:05.479Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 107,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
