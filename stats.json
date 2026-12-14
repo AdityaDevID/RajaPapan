@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:51:10.474Z",
- "games": 2463,
- "api": 2327,
- "finished": 2408,
+ "updated": "2026-12-14T16:51:17.889Z",
+ "games": 2464,
+ "api": 2328,
+ "finished": 2409,
  "abandoned": 55,
- "plies": 286267,
- "nodes": 17334,
+ "plies": 286414,
+ "nodes": 17342,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1114,
   "1/2-1/2": 172,
-  "1-0": 1122
+  "1-0": 1123
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1099,
   "Nf3": 199,
-  "d4": 788,
+  "d4": 789,
   "Nc3": 34,
   "g3": 30,
   "d3": 4,
@@ -5448,7 +5448,7 @@
    "none": 0
   },
   "A40|Englund Gambit: Hartlaub-Charlick Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6619,25 +6619,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a17j8mpp0016",
-   "d": "2026-12-14T15:47:24.314Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Danish Gambit Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11pw3njjorh",
    "d": "2026-12-14T15:47:33.705Z",
@@ -9463,6 +9444,25 @@
     "col": "",
     "fm": "e4",
     "op": "B32|Sicilian Defense: Open",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17asah0u9do",
+   "d": "2026-12-14T16:51:13.855Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Englund Gambit: Hartlaub-Charlick Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
