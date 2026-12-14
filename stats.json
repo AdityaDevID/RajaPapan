@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:54:24.487Z",
- "games": 592,
- "api": 457,
- "finished": 538,
+ "updated": "2026-12-14T05:55:16.913Z",
+ "games": 593,
+ "api": 458,
+ "finished": 539,
  "abandoned": 54,
- "plies": 64920,
- "nodes": 3670,
+ "plies": 65153,
+ "nodes": 3680,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 266,
   "1/2-1/2": 46,
-  "1-0": 226
+  "1-0": 227
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 256,
   "Nf3": 53,
   "d4": 174,
-  "Nc3": 5,
+  "Nc3": 6,
   "g3": 4,
   "d3": 4,
   "f4": 10,
@@ -389,7 +389,7 @@
    "none": 0
   },
   "A00|Van Geet Opening": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2424,25 +2424,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2eon2tl86xg",
-   "d": "2026-12-14T03:30:51.089Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 260,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ubp1vbdlon",
    "d": "2026-12-14T03:33:54.278Z",
@@ -5268,6 +5249,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c7qx2aprwz",
+   "d": "2026-12-14T05:55:13.528Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 233,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
