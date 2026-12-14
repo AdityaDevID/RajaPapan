@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:46:19.140Z",
- "games": 974,
- "api": 839,
- "finished": 920,
+ "updated": "2026-12-14T07:47:01.964Z",
+ "games": 975,
+ "api": 840,
+ "finished": 921,
  "abandoned": 54,
- "plies": 106787,
- "nodes": 6700,
+ "plies": 106924,
+ "nodes": 6709,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 435,
-  "1/2-1/2": 60,
+  "1/2-1/2": 61,
   "1-0": 425
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 421,
+  "e4": 422,
   "Nf3": 87,
   "d4": 300,
   "Nc3": 14,
@@ -3781,28 +3781,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Neo-Mongoloid Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a14ejz5b3zzn",
-   "d": "2026-12-14T07:03:11.987Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C12|French Defense: Classical, 4. Bg5",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1i3okzavy8n",
    "d": "2026-12-14T07:03:40.118Z",
@@ -6628,6 +6618,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arv25ifb5ns",
+   "d": "2026-12-14T07:46:58.340Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Neo-Mongoloid Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
