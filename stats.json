@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:53:06.932Z",
- "games": 993,
- "api": 858,
- "finished": 939,
+ "updated": "2026-12-14T07:53:11.372Z",
+ "games": 994,
+ "api": 859,
+ "finished": 940,
  "abandoned": 54,
- "plies": 109140,
- "nodes": 6848,
+ "plies": 109236,
+ "nodes": 6858,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 442,
+  "0-1": 443,
   "1/2-1/2": 62,
   "1-0": 435
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 432,
+  "e4": 433,
   "Nf3": 87,
   "d4": 306,
   "Nc3": 14,
@@ -3835,28 +3835,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: Labahn Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "azce246tbrb",
-   "d": "2026-12-14T07:09:28.400Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 157,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed, Chameleon Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ac5l1ca1zsq",
    "d": "2026-12-14T07:09:50.134Z",
@@ -6682,6 +6672,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahn9i6b2yir",
+   "d": "2026-12-14T07:53:08.012Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Labahn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
