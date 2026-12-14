@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:30:17.062Z",
- "games": 495,
- "api": 360,
- "finished": 441,
+ "updated": "2026-12-14T05:30:31.993Z",
+ "games": 496,
+ "api": 361,
+ "finished": 442,
  "abandoned": 54,
- "plies": 56146,
- "nodes": 2853,
+ "plies": 56261,
+ "nodes": 2863,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 219,
   "1/2-1/2": 46,
-  "1-0": 176
+  "1-0": 177
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 215,
   "Nf3": 47,
-  "d4": 141,
+  "d4": 142,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1951,28 +1951,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A50|Slav Indian": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1gow3on79xo",
-   "d": "2026-12-13T22:55:19.262Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 167,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a6fuezr7lna",
    "d": "2026-12-13T22:57:46.730Z",
@@ -4805,6 +4795,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29bnkljxv3f",
+   "d": "2026-12-14T05:30:27.989Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Slav Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
