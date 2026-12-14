@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:13:53.138Z",
- "games": 1720,
- "api": 1584,
- "finished": 1665,
+ "updated": "2026-12-14T12:14:27.708Z",
+ "games": 1721,
+ "api": 1585,
+ "finished": 1666,
  "abandoned": 55,
- "plies": 195408,
- "nodes": 12130,
+ "plies": 195503,
+ "nodes": 12138,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 787,
   "1/2-1/2": 109,
-  "1-0": 769
+  "1-0": 770
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 782,
   "Nf3": 146,
-  "d4": 532,
+  "d4": 533,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -5493,7 +5493,7 @@
    "none": 0
   },
   "A46|Indian Defense: Spielmann-Indian": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5503,25 +5503,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1kegt62o2ib",
-   "d": "2026-12-14T11:29:14.584Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 42,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: El Columpio Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a912mwrqt7o",
    "d": "2026-12-14T11:29:24.484Z",
@@ -8341,6 +8322,25 @@
     "api": 1,
     "f": 1,
     "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Spielmann-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aala91rik22",
+   "d": "2026-12-14T12:14:23.911Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
     "r": "1-0",
     "o": "none",
     "lv": "",
