@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:37:19.237Z",
- "games": 378,
- "api": 244,
- "finished": 324,
+ "updated": "2026-12-14T00:40:57.489Z",
+ "games": 379,
+ "api": 245,
+ "finished": 325,
  "abandoned": 54,
- "plies": 41055,
+ "plies": 41245,
  "nodes": 2326,
  "accSum": 7199,
  "accN": 81,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 165,
-  "1/2-1/2": 40,
+  "1/2-1/2": 41,
   "1-0": 119
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 159,
+  "e4": 160,
   "Nf3": 33,
   "d4": 112,
   "Nc3": 3,
@@ -125,7 +125,7 @@
    "none": 0
   },
   "C45|Scotch Game: Romanishin Variation": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1674,25 +1674,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "as2tfda6aho",
-   "d": "2026-12-13T17:20:33.677Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 132,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aro40y8osae",
    "d": "2026-12-13T17:23:18.814Z",
@@ -4531,6 +4512,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adbvnbg71rp",
+   "d": "2026-12-14T00:40:47.286Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 190,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
