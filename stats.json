@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:00:34.268Z",
- "games": 1163,
- "api": 1028,
- "finished": 1109,
+ "updated": "2026-12-14T09:00:46.718Z",
+ "games": 1164,
+ "api": 1029,
+ "finished": 1110,
  "abandoned": 54,
- "plies": 129644,
- "nodes": 8116,
+ "plies": 129881,
+ "nodes": 8123,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 522,
-  "1/2-1/2": 80,
+  "1/2-1/2": 81,
   "1-0": 507
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 517,
+  "e4": 518,
   "Nf3": 101,
   "d4": 355,
   "Nc3": 15,
@@ -4258,28 +4258,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C34|King's Gambit Accepted: MacLeod Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a131yq04vpp3",
-   "d": "2026-12-14T07:57:57.860Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D11|Slav Defense: Modern Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a8j7zgdp5oi",
    "d": "2026-12-14T07:57:59.378Z",
@@ -7105,6 +7095,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6z8lylzwov",
+   "d": "2026-12-14T09:00:43.135Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 237,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C34|King's Gambit Accepted: MacLeod Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
