@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:15:58.502Z",
- "games": 864,
- "api": 729,
- "finished": 810,
+ "updated": "2026-12-14T07:16:07.127Z",
+ "games": 865,
+ "api": 730,
+ "finished": 811,
  "abandoned": 54,
- "plies": 93908,
- "nodes": 5856,
+ "plies": 93994,
+ "nodes": 5864,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 384,
+  "0-1": 385,
   "1/2-1/2": 58,
   "1-0": 368
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 379,
   "Nf3": 78,
-  "d4": 259,
+  "d4": 260,
   "Nc3": 13,
   "g3": 5,
   "d3": 4,
@@ -3027,7 +3027,7 @@
    "none": 0
   },
   "B06|Modern Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3415,25 +3415,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ao3e3ht2uxi",
-   "d": "2026-12-14T06:30:00.526Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 156,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a63cdds3k6z",
    "d": "2026-12-14T06:30:18.348Z",
@@ -6259,6 +6240,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Düsseldorf Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6lkfqwaiuw",
+   "d": "2026-12-14T07:15:58.625Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B06|Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
