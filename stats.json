@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:05:35.461Z",
- "games": 2355,
- "api": 2219,
- "finished": 2300,
+ "updated": "2026-12-14T16:06:08.114Z",
+ "games": 2356,
+ "api": 2220,
+ "finished": 2301,
  "abandoned": 55,
- "plies": 273423,
- "nodes": 16591,
+ "plies": 273628,
+ "nodes": 16598,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1075,
   "1/2-1/2": 163,
-  "1-0": 1062
+  "1-0": 1063
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1055,
+  "e4": 1056,
   "Nf3": 188,
   "d4": 753,
   "Nc3": 34,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 56,
+   "n": 57,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6467,25 +6467,6 @@
  },
  "recent": [
   {
-   "gid": "aoeqdbb6ufq",
-   "d": "2026-12-14T14:59:28.887Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Lazard Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "avopkglzoi5",
    "d": "2026-12-14T14:59:51.843Z",
    "c": {
@@ -9310,6 +9291,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Spike Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af92e8348yv",
+   "d": "2026-12-14T16:05:47.476Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 205,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
