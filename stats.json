@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:07:15.065Z",
- "games": 1497,
- "api": 1361,
- "finished": 1442,
+ "updated": "2026-12-14T11:07:20.850Z",
+ "games": 1498,
+ "api": 1362,
+ "finished": 1443,
  "abandoned": 55,
- "plies": 169528,
- "nodes": 10560,
+ "plies": 169656,
+ "nodes": 10568,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 678,
+  "0-1": 679,
   "1/2-1/2": 96,
   "1-0": 668
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 681,
+  "e4": 682,
   "Nf3": 126,
   "d4": 459,
   "Nc3": 21,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5081,25 +5081,6 @@
  },
  "recent": [
   {
-   "gid": "a11rj47c5blt",
-   "d": "2026-12-14T10:18:23.451Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 118,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E61|King's Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2fp14iaaies",
    "d": "2026-12-14T10:19:15.298Z",
    "c": {
@@ -7924,6 +7905,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ao2nv5fv6x1",
+   "d": "2026-12-14T11:07:16.885Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 128,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
