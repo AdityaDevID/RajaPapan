@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-519-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3067-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-520-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3075-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-220-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **519** |
-| 🔌 Di antaranya dari API publik | 384 |
-| ✅ Selesai | 465 |
+| 🎮 Total pertandingan | **520** |
+| 🔌 Di antaranya dari API publik | 385 |
+| ✅ Selesai | 466 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.067** |
-| ♟️ Total langkah dimainkan (semua game) | 58.438 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.075** |
+| ♟️ Total langkah dimainkan (semua game) | 58.508 |
 | 📖 Pembukaan berbeda yang muncul | 220 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 222× (42,8%)
-- `d4` — 150× (28,9%)
+- `e4` — 223× (42,9%)
+- `d4` — 150× (28,8%)
 - `c4` — 62× (11,9%)
 - `Nf3` — 49× (9,4%)
 - `f4` — 10× (1,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 70 |
 | 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Anti-Grünfeld, Basman-Williams Attack | 68 |
 | 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Scotch Variation, Belgrade Gambit | 234 |
 | 14 Des 2026, 12.34 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Kramnik-Shirov Counterattack | 71 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.33 WIB | ⚪ Putih menang | 🔌 API | English Opening: Agincourt Defense | 85 |
 | 14 Des 2026, 12.33 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 37 |
 | 14 Des 2026, 12.33 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Hyperaccelerated Pterodactyl | 149 |
-| 14 Des 2026, 12.32 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 94 |
 
 ## 🗂️ Cara data disimpan
 
