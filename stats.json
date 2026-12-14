@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:42:42.504Z",
- "games": 2307,
- "api": 2171,
- "finished": 2252,
+ "updated": "2026-12-14T15:43:49.789Z",
+ "games": 2308,
+ "api": 2172,
+ "finished": 2253,
  "abandoned": 55,
- "plies": 266993,
- "nodes": 16261,
+ "plies": 267156,
+ "nodes": 16268,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1050,
   "1/2-1/2": 156,
-  "1-0": 1046
+  "1-0": 1047
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1031,
+  "e4": 1032,
   "Nf3": 185,
   "d4": 739,
   "Nc3": 34,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6395,25 +6395,6 @@
  },
  "recent": [
   {
-   "gid": "aqe7mvslu51",
-   "d": "2026-12-14T14:41:27.925Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A40|English Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "amr7lmymmzr",
    "d": "2026-12-14T14:41:56.359Z",
    "c": {
@@ -9238,6 +9219,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ayb0bo0mrkc",
+   "d": "2026-12-14T15:43:46.110Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 163,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
