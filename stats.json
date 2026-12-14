@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:15:08.076Z",
- "games": 665,
- "api": 530,
- "finished": 611,
+ "updated": "2026-12-14T06:15:51.290Z",
+ "games": 666,
+ "api": 531,
+ "finished": 612,
  "abandoned": 54,
- "plies": 72631,
- "nodes": 4278,
+ "plies": 72753,
+ "nodes": 4282,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 298,
+  "0-1": 299,
   "1/2-1/2": 52,
   "1-0": 261
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 287,
+  "e4": 288,
   "Nf3": 58,
   "d4": 199,
   "Nc3": 8,
@@ -2737,28 +2737,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C77|Ruy Lopez: Morphy Defense, Tarrasch Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a28qt5ltmqz5",
-   "d": "2026-12-14T05:34:11.839Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed, Traditional",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a9stu7aa1ea",
    "d": "2026-12-14T05:34:11.970Z",
@@ -5584,6 +5574,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Scotch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7259mnydtz",
+   "d": "2026-12-14T06:15:46.916Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C77|Ruy Lopez: Morphy Defense, Tarrasch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
