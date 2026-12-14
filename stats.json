@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:54:06.974Z",
- "games": 2634,
- "api": 2498,
- "finished": 2579,
+ "updated": "2026-12-14T17:54:34.843Z",
+ "games": 2635,
+ "api": 2499,
+ "finished": 2580,
  "abandoned": 55,
- "plies": 308004,
- "nodes": 18453,
+ "plies": 308146,
+ "nodes": 18460,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1189,
+  "0-1": 1190,
   "1/2-1/2": 188,
   "1-0": 1202
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1179,
-  "Nf3": 210,
+  "Nf3": 211,
   "d4": 845,
   "Nc3": 37,
   "g3": 32,
@@ -6877,28 +6877,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D25|Queen's Gambit Accepted: Janowski-Larsen Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a887onqlxnd",
-   "d": "2026-12-14T16:57:14.941Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 239,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aa2lbikrue3",
    "d": "2026-12-14T16:57:32.197Z",
@@ -9724,6 +9714,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Queenside Fianchetto Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26ebzn42ue2",
+   "d": "2026-12-14T17:54:29.214Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 142,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D25|Queen's Gambit Accepted: Janowski-Larsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
