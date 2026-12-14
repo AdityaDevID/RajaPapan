@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:47:37.706Z",
- "games": 2315,
- "api": 2179,
- "finished": 2260,
+ "updated": "2026-12-14T15:47:43.620Z",
+ "games": 2316,
+ "api": 2180,
+ "finished": 2261,
  "abandoned": 55,
- "plies": 267833,
- "nodes": 16319,
+ "plies": 268045,
+ "nodes": 16325,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1054,
+  "0-1": 1055,
   "1/2-1/2": 156,
   "1-0": 1050
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1034,
   "Nf3": 187,
-  "d4": 741,
+  "d4": 742,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -4827,7 +4827,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6412,25 +6412,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aqbj2m1mkz",
-   "d": "2026-12-14T14:45:04.659Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ah52rqzeq26",
    "d": "2026-12-14T14:45:35.143Z",
@@ -9256,6 +9237,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense: Hanham Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a138yqxbg1d3",
+   "d": "2026-12-14T15:47:33.679Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 212,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
