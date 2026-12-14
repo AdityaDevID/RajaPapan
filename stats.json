@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:57:55.669Z",
- "games": 385,
- "api": 251,
- "finished": 331,
+ "updated": "2026-12-14T00:58:56.500Z",
+ "games": 386,
+ "api": 252,
+ "finished": 332,
  "abandoned": 54,
- "plies": 42177,
+ "plies": 42242,
  "nodes": 2355,
  "accSum": 7199,
  "accN": 81,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 169,
   "1/2-1/2": 41,
-  "1-0": 121
+  "1-0": 122
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 163,
+  "e4": 164,
   "Nf3": 34,
   "d4": 113,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 25,
+   "n": 26,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1683,25 +1683,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a149cltlyy68",
-   "d": "2026-12-13T17:56:59.988Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 192,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1s33bd6cg9g",
    "d": "2026-12-13T18:01:05.344Z",
@@ -4540,6 +4521,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1szicosv1ev",
+   "d": "2026-12-14T00:58:48.722Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
