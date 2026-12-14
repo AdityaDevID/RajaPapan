@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:10:12.101Z",
- "games": 1332,
- "api": 1196,
- "finished": 1277,
+ "updated": "2026-12-14T10:10:16.387Z",
+ "games": 1333,
+ "api": 1197,
+ "finished": 1278,
  "abandoned": 55,
- "plies": 149701,
- "nodes": 9351,
+ "plies": 149810,
+ "nodes": 9359,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 597,
   "1/2-1/2": 89,
-  "1-0": 591
+  "1-0": 592
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 601,
   "Nf3": 111,
-  "d4": 408,
+  "d4": 409,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4738,32 +4738,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "2quefdftmxn1mgp7",
-   "d": "2026-12-14T09:08:37.312Z",
-   "c": {
-    "api": 0,
-    "f": 0,
-    "p": 94,
-    "r": "*",
-    "o": "none",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Scotch Variation, Belgrade Gambit",
-    "rt": {
-     "book": 5,
-     "best": 34,
-     "mistake": 1,
-     "good": 2,
-     "inacc": 1,
-     "excellent": 4
-    },
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajwaok1h979",
    "d": "2026-12-14T09:08:54.353Z",
@@ -7589,6 +7563,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Richter Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axkdxk6k8y7",
+   "d": "2026-12-14T10:10:12.253Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
