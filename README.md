@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1504-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10613-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1505-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10616-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-555-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.504** |
-| 🔌 Di antaranya dari API publik | 1.368 |
-| ✅ Selesai | 1.449 |
+| 🎮 Total pertandingan | **1.505** |
+| 🔌 Di antaranya dari API publik | 1.369 |
+| ✅ Selesai | 1.450 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.613** |
-| ♟️ Total langkah dimainkan (semua game) | 170.536 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.616** |
+| ♟️ Total langkah dimainkan (semua game) | 170.616 |
 | 📖 Pembukaan berbeda yang muncul | 555 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 686× (45,6%)
-- `d4` — 461× (30,7%)
+- `e4` — 687× (45,6%)
+- `d4` — 461× (30,6%)
 - `Nf3` — 126× (8,4%)
 - `c4` — 126× (8,4%)
 - `Nc3` — 21× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.08 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | 80 |
 | 14 Des 2026, 18.08 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Falkbeer Variation | 74 |
 | 14 Des 2026, 18.08 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 137 |
 | 14 Des 2026, 18.07 WIB | ⚫ Hitam menang | 🔌 API | Tarrasch Defense | 158 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.07 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 128 |
 | 14 Des 2026, 18.07 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening | 100 |
 | 14 Des 2026, 18.06 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 83 |
-| 14 Des 2026, 18.02 WIB | ⚫ Hitam menang | 🔌 API | Petrov's Defense: Damiano Variation | 146 |
 
 ## 🗂️ Cara data disimpan
 
