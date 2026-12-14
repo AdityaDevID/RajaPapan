@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1432-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10087-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1433-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10095-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-539-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.432** |
-| 🔌 Di antaranya dari API publik | 1.296 |
-| ✅ Selesai | 1.377 |
+| 🎮 Total pertandingan | **1.433** |
+| 🔌 Di antaranya dari API publik | 1.297 |
+| ✅ Selesai | 1.378 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.087** |
-| ♟️ Total langkah dimainkan (semua game) | 162.359 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.095** |
+| ♟️ Total langkah dimainkan (semua game) | 162.460 |
 | 📖 Pembukaan berbeda yang muncul | 539 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 646× (45,1%)
+- `e4` — 647× (45,2%)
 - `d4` — 441× (30,8%)
 - `c4` — 122× (8,5%)
 - `Nf3` — 120× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.44 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Mengarini Variation | 101 |
 | 14 Des 2026, 17.44 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Budapest Gambit Accepted, Main Line | 114 |
 | 14 Des 2026, 17.44 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Brick Variation | 138 |
 | 14 Des 2026, 17.44 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Normal Variation | 112 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.40 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense | 224 |
 | 14 Des 2026, 17.43 WIB | ⚪ Putih menang | 🔌 API | Bird Opening | 109 |
 | 14 Des 2026, 17.40 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Agincourt Defense | 142 |
-| 14 Des 2026, 17.42 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 58 |
 
 ## 🗂️ Cara data disimpan
 
