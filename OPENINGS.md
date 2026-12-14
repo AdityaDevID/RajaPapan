@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.11 WIB · 556 pembukaan berbeda dari 1.513 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.11 WIB · 556 pembukaan berbeda dari 1.514 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -65,26 +65,26 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 56 | B23 | Sicilian Defense: Closed | **6** | 1 / 0 | 0 | 0 | 1 |
 | 57 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
 | 58 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 59 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 60 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
-| 61 | C00 | French Defense: St. George Defense, Three Pawn Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 62 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 63 | C44 | King's Pawn Game: Tayler Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 64 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 65 | B06 | Modern Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 66 | A06 | Nimzo-Larsen Attack: Classical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 67 | B00 | Pirc Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 68 | D07 | Queen's Gambit Declined: Chigorin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 69 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 70 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 71 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 72 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 73 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 74 | E00 | Catalan Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 75 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 76 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 77 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
-| 78 | A15 | English Opening: Anglo-Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 59 | A15 | English Opening: Anglo-Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 60 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 61 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
+| 62 | C00 | French Defense: St. George Defense, Three Pawn Attack | **5** | 0 / 0 | 0 | 0 | 0 |
+| 63 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 64 | C44 | King's Pawn Game: Tayler Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 65 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 66 | B06 | Modern Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 67 | A06 | Nimzo-Larsen Attack: Classical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 68 | B00 | Pirc Defense | **5** | 1 / 0 | 0 | 0 | 0 |
+| 69 | D07 | Queen's Gambit Declined: Chigorin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 70 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
+| 71 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 72 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 73 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 74 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 75 | E00 | Catalan Opening | **4** | 0 / 0 | 0 | 0 | 0 |
+| 76 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 77 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 78 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
 | 79 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 80 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 81 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |

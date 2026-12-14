@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:11:53.575Z",
- "games": 1513,
- "api": 1377,
- "finished": 1458,
+ "updated": "2026-12-14T11:11:59.748Z",
+ "games": 1514,
+ "api": 1378,
+ "finished": 1459,
  "abandoned": 55,
- "plies": 171309,
- "nodes": 10664,
+ "plies": 171384,
+ "nodes": 10672,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 687,
   "1/2-1/2": 96,
-  "1-0": 675
+  "1-0": 676
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 13,
   "d3": 4,
   "f4": 21,
-  "c4": 126,
+  "c4": 127,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -2172,7 +2172,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5099,25 +5099,6 @@
  },
  "recent": [
   {
-   "gid": "a1umhg71vm76",
-   "d": "2026-12-14T10:25:23.202Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12gkvkbtp9p",
    "d": "2026-12-14T10:25:18.423Z",
    "c": {
@@ -7942,6 +7923,25 @@
     "col": "",
     "fm": "e4",
     "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23rqqzpaxu8",
+   "d": "2026-12-14T11:11:48.732Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
