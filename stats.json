@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:54:33.094Z",
- "games": 1656,
- "api": 1520,
- "finished": 1601,
+ "updated": "2026-12-14T11:55:20.093Z",
+ "games": 1657,
+ "api": 1521,
+ "finished": 1602,
  "abandoned": 55,
- "plies": 187987,
- "nodes": 11669,
+ "plies": 188072,
+ "nodes": 11678,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 752,
   "1/2-1/2": 107,
-  "1-0": 742
+  "1-0": 743
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 755,
   "Nf3": 142,
-  "d4": 511,
+  "d4": 512,
   "Nc3": 22,
   "g3": 15,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 20,
+   "n": 21,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5342,25 +5342,6 @@
  },
  "recent": [
   {
-   "gid": "a1x8somdnbq9",
-   "d": "2026-12-14T11:09:35.156Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E60|King's Indian Defense: Fianchetto Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a103wvhzsz06",
    "d": "2026-12-14T11:09:43.366Z",
    "c": {
@@ -8185,6 +8166,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ekf12cf6sk",
+   "d": "2026-12-14T11:55:16.338Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
