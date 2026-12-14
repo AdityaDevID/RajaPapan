@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:04:08.932Z",
- "games": 827,
- "api": 692,
- "finished": 773,
+ "updated": "2026-12-14T07:04:59.255Z",
+ "games": 828,
+ "api": 693,
+ "finished": 774,
  "abandoned": 54,
- "plies": 89955,
- "nodes": 5570,
+ "plies": 90023,
+ "nodes": 5578,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 364,
+  "0-1": 365,
   "1/2-1/2": 58,
   "1-0": 351
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 361,
+  "e4": 362,
   "Nf3": 75,
   "d4": 250,
   "Nc3": 12,
@@ -435,7 +435,7 @@
    "none": 1
   },
   "C00|French Defense: King's Indian Attack": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3326,25 +3326,6 @@
  },
  "recent": [
   {
-   "gid": "a2c7xcp0k2j6",
-   "d": "2026-12-14T06:18:57.279Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Gibbins-Weidenhagen Gambit, Maltese Falcon",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1upbguhzmhp",
    "d": "2026-12-14T06:19:36.088Z",
    "c": {
@@ -6169,6 +6150,25 @@
     "col": "",
     "fm": "e4",
     "op": "C21|Danish Gambit Declined: Sörensen Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "acnozdz5em",
+   "d": "2026-12-14T07:04:55.173Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
