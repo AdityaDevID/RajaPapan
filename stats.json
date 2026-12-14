@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:11:55.719Z",
- "games": 1884,
- "api": 1748,
- "finished": 1829,
+ "updated": "2026-12-14T13:12:48.400Z",
+ "games": 1885,
+ "api": 1749,
+ "finished": 1830,
  "abandoned": 55,
- "plies": 215382,
- "nodes": 13288,
+ "plies": 215466,
+ "nodes": 13295,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 856,
+  "0-1": 857,
   "1/2-1/2": 120,
   "1-0": 853
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 849,
+  "e4": 850,
   "Nf3": 159,
   "d4": 592,
   "Nc3": 28,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 22,
+   "n": 23,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5729,25 +5729,6 @@
  },
  "recent": [
   {
-   "gid": "a80mb22ee2p",
-   "d": "2026-12-14T12:17:27.213Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Knight Opening: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aa6gntmbsiv",
    "d": "2026-12-14T12:17:34.055Z",
    "c": {
@@ -8572,6 +8553,25 @@
     "col": "",
     "fm": "c4",
     "op": "D37|Queen's Gambit Declined: Harrwitz Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1oytaoxnsq5",
+   "d": "2026-12-14T13:12:42.882Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
