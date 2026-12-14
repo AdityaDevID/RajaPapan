@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2472-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17397-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2473-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17405-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-726-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.472** |
-| 🔌 Di antaranya dari API publik | 2.336 |
-| ✅ Selesai | 2.417 |
+| 🎮 Total pertandingan | **2.473** |
+| 🔌 Di antaranya dari API publik | 2.337 |
+| ✅ Selesai | 2.418 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.397** |
-| ♟️ Total langkah dimainkan (semua game) | 287.423 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.405** |
+| ♟️ Total langkah dimainkan (semua game) | 287.519 |
 | 📖 Pembukaan berbeda yang muncul | 726 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.104× (44,7%)
-- `d4` — 790× (32%)
+- `e4` — 1.105× (44,7%)
+- `d4` — 790× (31,9%)
 - `c4` — 207× (8,4%)
-- `Nf3` — 199× (8,1%)
+- `Nf3` — 199× (8%)
 - `Nc3` — 34× (1,4%)
 - `g3` — 30× (1,2%)
 - `b3` — 30× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.53 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Keres Variation | 96 |
 | 14 Des 2026, 23.53 WIB | ⚫ Hitam menang | 🔌 API | Horwitz Defense | 98 |
 | 14 Des 2026, 23.52 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Max Lange Defense | 296 |
 | 14 Des 2026, 23.52 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 58 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.51 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Anderssen Defense | 117 |
 | 14 Des 2026, 23.51 WIB | ⚪ Putih menang | 🔌 API | Gunderam Defense | 69 |
 | 14 Des 2026, 23.51 WIB | ⚪ Putih menang | 🔌 API | Englund Gambit: Hartlaub-Charlick Gambit | 147 |
-| 14 Des 2026, 23.50 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Open | 188 |
 
 ## 🗂️ Cara data disimpan
 
