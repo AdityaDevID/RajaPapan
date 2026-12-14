@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:09:53.660Z",
- "games": 648,
- "api": 513,
- "finished": 594,
+ "updated": "2026-12-14T06:10:31.872Z",
+ "games": 649,
+ "api": 514,
+ "finished": 595,
  "abandoned": 54,
- "plies": 71213,
- "nodes": 4139,
+ "plies": 71285,
+ "nodes": 4143,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 291,
+  "0-1": 292,
   "1/2-1/2": 52,
   "1-0": 251
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 277,
   "Nf3": 58,
-  "d4": 196,
+  "d4": 197,
   "Nc3": 7,
   "g3": 5,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 9,
+   "n": 10,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2677,25 +2677,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a199vdfp1jwg",
-   "d": "2026-12-14T05:30:50.350Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "az1k6q2n3i9",
    "d": "2026-12-14T05:31:20.363Z",
@@ -5521,6 +5502,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26b3os8vjww",
+   "d": "2026-12-14T06:10:27.586Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
