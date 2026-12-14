@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:10:17.854Z",
- "games": 2522,
- "api": 2386,
- "finished": 2467,
+ "updated": "2026-12-14T17:10:34.127Z",
+ "games": 2523,
+ "api": 2387,
+ "finished": 2468,
  "abandoned": 55,
- "plies": 293732,
- "nodes": 17702,
+ "plies": 293865,
+ "nodes": 17711,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1138,
   "1/2-1/2": 179,
-  "1-0": 1150
+  "1-0": 1151
  },
  "out": {
   "user": 2,
@@ -87,7 +87,7 @@
   "a4": 2,
   "f3": 2,
   "a3": 2,
-  "e3": 12,
+  "e3": 13,
   "b3": 30,
   "Na3": 3
  },
@@ -2091,7 +2091,7 @@
    "none": 0
   },
   "A00|Van't Kruijs Opening": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6719,25 +6719,6 @@
  },
  "recent": [
   {
-   "gid": "a1dp1ie5do8h",
-   "d": "2026-12-14T16:13:43.051Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a20zn31pytpe",
    "d": "2026-12-14T16:14:13.465Z",
    "c": {
@@ -9562,6 +9543,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aiothui2asq",
+   "d": "2026-12-14T17:10:27.844Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 133,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

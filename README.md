@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2522-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17702-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2523-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17711-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-736-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.522** |
-| 🔌 Di antaranya dari API publik | 2.386 |
-| ✅ Selesai | 2.467 |
+| 🎮 Total pertandingan | **2.523** |
+| 🔌 Di antaranya dari API publik | 2.387 |
+| ✅ Selesai | 2.468 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.702** |
-| ♟️ Total langkah dimainkan (semua game) | 293.732 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.711** |
+| ♟️ Total langkah dimainkan (semua game) | 293.865 |
 | 📖 Pembukaan berbeda yang muncul | 736 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.129× (44,8%)
+- `e4` — 1.129× (44,7%)
 - `d4` — 809× (32,1%)
 - `c4` — 207× (8,2%)
 - `Nf3` — 200× (7,9%)
@@ -86,7 +86,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `f4` — 31× (1,2%)
 - `g3` — 30× (1,2%)
 - `b3` — 30× (1,2%)
-- `e3` — 12× (0,5%)
+- `e3` — 13× (0,5%)
 - `b4` — 8× (0,3%)
 
 ## 📖 Pembukaan yang sudah dimainkan
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.10 WIB | ⚪ Putih menang | 🔌 API | Van't Kruijs Opening | 133 |
 | 15 Des 2026, 00.10 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Keres Variation | 272 |
 | 15 Des 2026, 00.10 WIB | ⚪ Putih menang | 🔌 API | French Defense: Knight Variation | 147 |
 | 15 Des 2026, 00.09 WIB | ⚫ Hitam menang | 🔌 API | Scotch Game: Modern Defense | 134 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.07 WIB | ⚫ Hitam menang | 🔌 API | Italian Game: Scotch Invitation Declined | 90 |
 | 15 Des 2026, 00.06 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Staunton Gambit, Lasker Variation | 76 |
 | 15 Des 2026, 00.06 WIB | 🤝 Seri | 🔌 API | French Defense: Exchange Variation | 171 |
-| 15 Des 2026, 00.05 WIB | ⚫ Hitam menang | 🔌 API | Slav Defense: Modern Line | 74 |
 
 ## 🗂️ Cara data disimpan
 

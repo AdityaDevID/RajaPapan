@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.10 WIB · 736 pembukaan berbeda dari 2.522 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.10 WIB · 736 pembukaan berbeda dari 2.523 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -43,10 +43,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 34 | B01 | Scandinavian Defense: Kiel Variation | **14** | 0 / 0 | 0 | 0 | 0 |
 | 35 | C40 | Elephant Gambit | **13** | 0 / 0 | 0 | 0 | 0 |
 | 36 | C00 | French Defense: St. George Defense, Three Pawn Attack | **13** | 0 / 0 | 0 | 0 | 0 |
-| 37 | A15 | English Opening: Anglo-Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
-| 38 | C44 | King's Pawn Game: Tayler Opening | **12** | 0 / 0 | 0 | 0 | 0 |
-| 39 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
-| 40 | A00 | Van't Kruijs Opening | **12** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A00 | Van't Kruijs Opening | **13** | 0 / 0 | 0 | 0 | 0 |
+| 38 | A15 | English Opening: Anglo-Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
+| 39 | C44 | King's Pawn Game: Tayler Opening | **12** | 0 / 0 | 0 | 0 | 0 |
+| 40 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
 | 41 | A80 | Dutch Defense | **11** | 2 / 0 | 0 | 0 | 2 |
 | 42 | A11 | English Opening: Caro-Kann Defensive System | **11** | 0 / 0 | 0 | 0 | 0 |
 | 43 | A05 | King's Indian Attack | **11** | 0 / 0 | 0 | 0 | 0 |
