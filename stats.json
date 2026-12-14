@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:02:33.981Z",
- "games": 1317,
- "api": 1181,
- "finished": 1262,
+ "updated": "2026-12-14T10:03:15.196Z",
+ "games": 1318,
+ "api": 1182,
+ "finished": 1263,
  "abandoned": 55,
- "plies": 147617,
- "nodes": 9253,
+ "plies": 147678,
+ "nodes": 9260,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 590,
   "1/2-1/2": 86,
-  "1-0": 586
+  "1-0": 587
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 595,
   "Nf3": 110,
-  "d4": 401,
+  "d4": 402,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4269,7 +4269,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Anglo-Slav Opening": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4711,25 +4711,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a7nfp1zn5xs",
-   "d": "2026-12-14T09:02:18.776Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a110co38jpqo",
    "d": "2026-12-14T09:02:28.795Z",
@@ -7562,6 +7543,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11gx42bdvln",
+   "d": "2026-12-14T10:03:10.674Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Anglo-Slav Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
