@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:41:48.665Z",
- "games": 954,
- "api": 819,
- "finished": 900,
+ "updated": "2026-12-14T07:41:53.632Z",
+ "games": 955,
+ "api": 820,
+ "finished": 901,
  "abandoned": 54,
- "plies": 104522,
- "nodes": 6556,
+ "plies": 104631,
+ "nodes": 6563,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 424,
   "1/2-1/2": 59,
-  "1-0": 417
+  "1-0": 418
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 412,
   "Nf3": 87,
-  "d4": 291,
+  "d4": 292,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3709,28 +3709,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D31|Queen's Gambit Declined: Charousek Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "anrmx6k5lk6",
-   "d": "2026-12-14T06:58:42.006Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 49,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ze3jbpdipr",
    "d": "2026-12-14T06:55:43.687Z",
@@ -6556,6 +6546,25 @@
     "col": "",
     "fm": "a3",
     "op": "A00|Anderssen's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a122firuzn2b",
+   "d": "2026-12-14T07:41:41.341Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Charousek Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
