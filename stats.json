@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:24:28.856Z",
- "games": 889,
- "api": 754,
- "finished": 835,
+ "updated": "2026-12-14T07:24:38.704Z",
+ "games": 890,
+ "api": 755,
+ "finished": 836,
  "abandoned": 54,
- "plies": 96977,
- "nodes": 6066,
+ "plies": 97054,
+ "nodes": 6073,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 396,
   "1/2-1/2": 59,
-  "1-0": 380
+  "1-0": 381
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 386,
+  "e4": 387,
   "Nf3": 79,
   "d4": 268,
   "Nc3": 14,
@@ -3448,28 +3448,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Valencian Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1uee1vmngbb",
-   "d": "2026-12-14T06:36:54.495Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7yn85wtnqh",
    "d": "2026-12-14T06:36:56.485Z",
@@ -6295,6 +6285,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2895pnsx3gu",
+   "d": "2026-12-14T07:24:29.346Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Valencian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
