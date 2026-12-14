@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:07:28.872Z",
- "games": 2516,
- "api": 2380,
- "finished": 2461,
+ "updated": "2026-12-14T17:08:47.739Z",
+ "games": 2517,
+ "api": 2381,
+ "finished": 2462,
  "abandoned": 55,
- "plies": 292663,
- "nodes": 17668,
+ "plies": 292892,
+ "nodes": 17677,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1136,
   "1/2-1/2": 178,
-  "1-0": 1147
+  "1-0": 1148
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 1125,
   "Nf3": 200,
   "d4": 808,
-  "Nc3": 34,
+  "Nc3": 35,
   "g3": 30,
   "d3": 4,
   "f4": 31,
@@ -3306,7 +3306,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Reversed Nimzowitsch": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6710,25 +6710,6 @@
  },
  "recent": [
   {
-   "gid": "a1cp63wgt3x7",
-   "d": "2026-12-14T16:09:50.926Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 221,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "avlm769842h",
    "d": "2026-12-14T16:09:59.197Z",
    "c": {
@@ -9553,6 +9534,25 @@
     "col": "",
     "fm": "e4",
     "op": "C56|Italian Game: Scotch Invitation Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11x1m3zj10p",
+   "d": "2026-12-14T17:08:43.056Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 229,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
     "rt": {},
     "acc": 0,
     "stars": 0,
