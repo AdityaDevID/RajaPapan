@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:56:42.604Z",
- "games": 2642,
- "api": 2506,
- "finished": 2587,
+ "updated": "2026-12-14T17:56:51.055Z",
+ "games": 2643,
+ "api": 2507,
+ "finished": 2588,
  "abandoned": 55,
- "plies": 309035,
- "nodes": 18501,
+ "plies": 309161,
+ "nodes": 18508,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1196,
+  "0-1": 1197,
   "1/2-1/2": 188,
   "1-0": 1203
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1181,
+  "e4": 1182,
   "Nf3": 213,
   "d4": 846,
   "Nc3": 37,
@@ -2694,7 +2694,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Woodchuck Variation": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "a10zsoi6sb3f",
-   "d": "2026-12-14T17:00:22.088Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Danish Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "alsvxj7ys5m",
    "d": "2026-12-14T17:00:42.153Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "e4",
     "op": "C46|Three Knights Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gisyd18gqe",
+   "d": "2026-12-14T17:56:39.120Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 126,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.56 WIB · 755 pembukaan berbeda dari 2.642 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.56 WIB · 755 pembukaan berbeda dari 2.643 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -60,17 +60,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 51 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **10** | 0 / 0 | 0 | 0 | 0 |
 | 52 | A28 | English Opening: King's English Variation, Four Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
 | 53 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 54 | D02 | Queen's Pawn Game: Anti-Torre | **10** | 1 / 0 | 0 | 1 | 0 |
-| 55 | B20 | Sicilian Defense: Myers Attack, with a4 | **10** | 0 / 0 | 0 | 0 | 0 |
-| 56 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
-| 57 | C00 | French Defense | **9** | 1 / 0 | 0 | 0 | 0 |
-| 58 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 59 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 60 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
-| 61 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 62 | B00 | Nimzowitsch Defense: Declined Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 63 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
-| 64 | B00 | Nimzowitsch Defense: Woodchuck Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 54 | B00 | Nimzowitsch Defense: Woodchuck Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 55 | D02 | Queen's Pawn Game: Anti-Torre | **10** | 1 / 0 | 0 | 1 | 0 |
+| 56 | B20 | Sicilian Defense: Myers Attack, with a4 | **10** | 0 / 0 | 0 | 0 | 0 |
+| 57 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
+| 58 | C00 | French Defense | **9** | 1 / 0 | 0 | 0 | 0 |
+| 59 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 60 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 61 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
+| 62 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 63 | B00 | Nimzowitsch Defense: Declined Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 64 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
 | 65 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
 | 66 | D02 | Queen's Pawn Game: Zukertort Variation | **9** | 0 / 1 | 0 | 0 | 1 |
 | 67 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
