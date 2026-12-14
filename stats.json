@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T03:49:11.789Z",
- "games": 447,
- "api": 312,
- "finished": 393,
+ "updated": "2026-12-14T04:02:46.088Z",
+ "games": 448,
+ "api": 313,
+ "finished": 394,
  "abandoned": 54,
- "plies": 50574,
- "nodes": 2569,
+ "plies": 50696,
+ "nodes": 2574,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 197,
+  "0-1": 198,
   "1/2-1/2": 45,
   "1-0": 151
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 197,
+  "e4": 198,
   "Nf3": 41,
   "d4": 125,
   "Nc3": 3,
@@ -1779,28 +1779,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Classical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1s6icsgky5n",
-   "d": "2026-12-13T20:49:29.123Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A27|English Opening: King's English Variation, Three Knights System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "amhdh1czdrp",
    "d": "2026-12-13T20:51:04.093Z",
@@ -4646,6 +4636,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Kiel Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1i9bfpyma2s",
+   "d": "2026-12-14T04:02:37.041Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Classical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
