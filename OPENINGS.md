@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.55 WIB · 509 pembukaan berbeda dari 1.298 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.56 WIB · 509 pembukaan berbeda dari 1.299 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -14,7 +14,7 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 5 | A20 | English Opening: King's English Variation | **19** | 2 / 0 | 0 | 0 | 1 |
 | 6 | C20 | King's Pawn Game | **19** | 0 / 0 | 0 | 0 | 0 |
 | 7 | D00 | Queen's Pawn Game | **19** | 2 / 0 | 0 | 0 | 1 |
-| 8 | E10 | Indian Defense: Anti-Nimzo-Indian | **16** | 0 / 0 | 0 | 0 | 0 |
+| 8 | E10 | Indian Defense: Anti-Nimzo-Indian | **17** | 0 / 0 | 0 | 0 | 0 |
 | 9 | A06 | Zukertort Opening | **16** | 1 / 0 | 0 | 0 | 1 |
 | 10 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 11 | A45 | Indian Defense | **14** | 2 / 0 | 0 | 0 | 1 |
