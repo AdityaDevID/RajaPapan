@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:18:16.503Z",
- "games": 869,
- "api": 734,
- "finished": 815,
+ "updated": "2026-12-14T07:18:22.188Z",
+ "games": 870,
+ "api": 735,
+ "finished": 816,
  "abandoned": 54,
- "plies": 94478,
- "nodes": 5898,
+ "plies": 94565,
+ "nodes": 5906,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 387,
   "1/2-1/2": 58,
-  "1-0": 370
+  "1-0": 371
  },
  "out": {
   "user": 2,
@@ -76,7 +76,7 @@
   "Nc3": 13,
   "g3": 5,
   "d3": 4,
-  "f4": 13,
+  "f4": 14,
   "c4": 88,
   "Nh3": 1,
   "b4": 7,
@@ -2847,7 +2847,7 @@
    "none": 0
   },
   "A02|Bird Opening: From's Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3415,25 +3415,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a123x5xoesmk",
-   "d": "2026-12-14T06:31:05.965Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Sanky-George Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ag258loob6u",
    "d": "2026-12-14T06:31:31.690Z",
@@ -6259,6 +6240,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2fg2uus93xa",
+   "d": "2026-12-14T07:18:16.513Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening: From's Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
