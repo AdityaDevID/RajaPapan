@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2018-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14265-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2019-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14269-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-655-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.018** |
-| 🔌 Di antaranya dari API publik | 1.882 |
-| ✅ Selesai | 1.963 |
+| 🎮 Total pertandingan | **2.019** |
+| 🔌 Di antaranya dari API publik | 1.883 |
+| ✅ Selesai | 1.964 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.265** |
-| ♟️ Total langkah dimainkan (semua game) | 231.609 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.269** |
+| ♟️ Total langkah dimainkan (semua game) | 231.691 |
 | 📖 Pembukaan berbeda yang muncul | 655 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 895× (44,4%)
-- `d4` — 643× (31,9%)
+- `e4` — 896× (44,4%)
+- `d4` — 643× (31,8%)
 - `Nf3` — 170× (8,4%)
 - `c4` — 170× (8,4%)
 - `Nc3` — 30× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.54 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Max Lange Defense | 82 |
 | 14 Des 2026, 20.54 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 65 |
 | 14 Des 2026, 20.53 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 88 |
 | 14 Des 2026, 20.53 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Falkbeer Variation | 117 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.52 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Marshall Defense | 95 |
 | 14 Des 2026, 20.52 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Scheveningen Variation, Tal Variation | 59 |
 | 14 Des 2026, 20.52 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Queen's Indian Formation | 116 |
-| 14 Des 2026, 20.50 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Accelerated Dragon, Maróczy Bind | 116 |
 
 ## 🗂️ Cara data disimpan
 

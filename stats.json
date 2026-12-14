@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:54:45.361Z",
- "games": 2018,
- "api": 1882,
- "finished": 1963,
+ "updated": "2026-12-14T13:54:51.230Z",
+ "games": 2019,
+ "api": 1883,
+ "finished": 1964,
  "abandoned": 55,
- "plies": 231609,
- "nodes": 14265,
+ "plies": 231691,
+ "nodes": 14269,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 917,
+  "0-1": 918,
   "1/2-1/2": 132,
   "1-0": 914
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 895,
+  "e4": 896,
   "Nf3": 170,
   "d4": 643,
   "Nc3": 30,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5990,25 +5990,6 @@
  },
  "recent": [
   {
-   "gid": "a1vxvwo925up",
-   "d": "2026-12-14T13:07:18.878Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 182,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C55|Italian Game: Two Knights Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ls7cvumsho",
    "d": "2026-12-14T13:07:32.514Z",
    "c": {
@@ -8833,6 +8814,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a97h1pdb9ko",
+   "d": "2026-12-14T13:54:38.390Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 82,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
