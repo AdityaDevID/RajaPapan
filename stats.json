@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:27:56.666Z",
- "games": 2121,
- "api": 1985,
- "finished": 2066,
+ "updated": "2026-12-14T14:28:41.839Z",
+ "games": 2122,
+ "api": 1986,
+ "finished": 2067,
  "abandoned": 55,
- "plies": 244010,
- "nodes": 14941,
+ "plies": 244105,
+ "nodes": 14948,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 968,
   "1/2-1/2": 141,
-  "1-0": 957
+  "1-0": 958
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 943,
   "Nf3": 174,
-  "d4": 681,
+  "d4": 682,
   "Nc3": 32,
   "g3": 22,
   "d3": 4,
@@ -4422,7 +4422,7 @@
    "none": 0
   },
   "A46|Yusupov-Rubinstein System": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6133,25 +6133,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1p5zwe99xz8",
-   "d": "2026-12-14T13:39:24.067Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1rtthn1nwc4",
    "d": "2026-12-14T13:39:30.893Z",
@@ -8977,6 +8958,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dp05fh46qm",
+   "d": "2026-12-14T14:28:34.739Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Yusupov-Rubinstein System",
     "rt": {},
     "acc": 0,
     "stars": 0,
