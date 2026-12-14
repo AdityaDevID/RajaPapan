@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:21:37.963Z",
- "games": 1549,
- "api": 1413,
- "finished": 1494,
+ "updated": "2026-12-14T11:21:42.481Z",
+ "games": 1550,
+ "api": 1414,
+ "finished": 1495,
  "abandoned": 55,
- "plies": 175118,
- "nodes": 10924,
+ "plies": 175283,
+ "nodes": 10931,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 706,
   "1/2-1/2": 97,
-  "1-0": 691
+  "1-0": 692
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 709,
-  "Nf3": 130,
+  "Nf3": 131,
   "d4": 472,
   "Nc3": 22,
   "g3": 14,
@@ -1704,7 +1704,7 @@
    "none": 0
   },
   "A06|Nimzo-Larsen Attack: Classical Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5171,25 +5171,6 @@
  },
  "recent": [
   {
-   "gid": "a2g1ar1acpo4",
-   "d": "2026-12-14T10:35:48.881Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a23aj0jpiajc",
    "d": "2026-12-14T10:36:21.218Z",
    "c": {
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arrb4hy3lkz",
+   "d": "2026-12-14T11:21:38.154Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 165,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
