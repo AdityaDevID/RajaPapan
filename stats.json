@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:57:05.011Z",
- "games": 601,
- "api": 466,
- "finished": 547,
+ "updated": "2026-12-14T05:57:27.317Z",
+ "games": 602,
+ "api": 467,
+ "finished": 548,
  "abandoned": 54,
- "plies": 66135,
- "nodes": 3750,
+ "plies": 66251,
+ "nodes": 3758,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 269,
+  "0-1": 270,
   "1/2-1/2": 47,
   "1-0": 231
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 260,
+  "e4": 261,
   "Nf3": 53,
   "d4": 178,
   "Nc3": 6,
@@ -1910,7 +1910,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2460,25 +2460,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a12pnewgn6bt",
-   "d": "2026-12-14T04:12:25.309Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ab2vtevxkvr",
    "d": "2026-12-14T04:13:42.640Z",
@@ -5304,6 +5285,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b8wvaoks9q",
+   "d": "2026-12-14T05:57:22.462Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

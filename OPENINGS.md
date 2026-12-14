@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 12.57 WIB · 263 pembukaan berbeda dari 601 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 12.57 WIB · 263 pembukaan berbeda dari 602 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -43,29 +43,29 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 34 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **4** | 1 / 0 | 0 | 0 | 1 |
 | 35 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 36 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 37 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 38 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 39 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 40 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 41 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 42 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
-| 43 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
-| 44 | A00 | Hungarian Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 45 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 46 | C40 | Latvian Gambit Accepted: Bilguer Variation | **3** | 1 / 0 | 0 | 0 | 0 |
-| 47 | B00 | Nimzowitsch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 48 | D30 | Queen's Gambit Declined | **3** | 0 / 0 | 0 | 0 | 0 |
-| 49 | D07 | Queen's Gambit Declined: Chigorin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 50 | D38 | Queen's Gambit Declined: Ragozin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 51 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
-| 52 | A50 | Slav Indian | **3** | 0 / 0 | 0 | 0 | 0 |
-| 53 | A00 | Van Geet Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 54 | A06 | Zukertort Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 55 | A04 | Zukertort Opening: Herrstrom Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
-| 56 | A43 | Benoni Defense: French Benoni | **2** | 0 / 0 | 0 | 0 | 0 |
-| 57 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 58 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 59 | B10 | Caro-Kann Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 37 | B10 | Caro-Kann Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 38 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 39 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 40 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 41 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 42 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 43 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 44 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
+| 45 | A00 | Hungarian Opening | **3** | 1 / 0 | 0 | 0 | 1 |
+| 46 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 47 | C40 | Latvian Gambit Accepted: Bilguer Variation | **3** | 1 / 0 | 0 | 0 | 0 |
+| 48 | B00 | Nimzowitsch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 49 | D30 | Queen's Gambit Declined | **3** | 0 / 0 | 0 | 0 | 0 |
+| 50 | D07 | Queen's Gambit Declined: Chigorin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 51 | D38 | Queen's Gambit Declined: Ragozin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 52 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
+| 53 | A50 | Slav Indian | **3** | 0 / 0 | 0 | 0 | 0 |
+| 54 | A00 | Van Geet Opening | **3** | 1 / 0 | 0 | 0 | 1 |
+| 55 | A06 | Zukertort Opening | **3** | 1 / 0 | 0 | 0 | 1 |
+| 56 | A04 | Zukertort Opening: Herrstrom Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
+| 57 | A43 | Benoni Defense: French Benoni | **2** | 0 / 0 | 0 | 0 | 0 |
+| 58 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 59 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
 | 60 | A46 | Döry Defense | **2** | 0 / 0 | 0 | 0 | 0 |
 | 61 | A80 | Dutch Defense | **2** | 2 / 0 | 0 | 0 | 2 |
 | 62 | A13 | English Opening: Agincourt Defense | **2** | 1 / 0 | 0 | 0 | 1 |
