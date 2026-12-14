@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:47:53.984Z",
- "games": 1440,
- "api": 1304,
- "finished": 1385,
+ "updated": "2026-12-14T10:48:51.455Z",
+ "games": 1441,
+ "api": 1305,
+ "finished": 1386,
  "abandoned": 55,
- "plies": 163179,
- "nodes": 10147,
+ "plies": 163269,
+ "nodes": 10154,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 644,
+  "0-1": 645,
   "1/2-1/2": 96,
   "1-0": 645
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 650,
+  "e4": 651,
   "Nf3": 121,
   "d4": 443,
   "Nc3": 20,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4955,25 +4955,6 @@
  },
  "recent": [
   {
-   "gid": "a1d7joj7pt5r",
-   "d": "2026-12-14T09:53:01.879Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 265,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a453nfqh45k",
    "d": "2026-12-14T09:53:33.121Z",
    "c": {
@@ -7798,6 +7779,25 @@
     "col": "",
     "fm": "e4",
     "op": "B28|Sicilian Defense: O'Kelly Variation, Venice System, Gambit Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "acyy98z08do",
+   "d": "2026-12-14T10:48:47.923Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

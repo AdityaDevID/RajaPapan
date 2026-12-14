@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.47 WIB · 540 pembukaan berbeda dari 1.440 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.48 WIB · 540 pembukaan berbeda dari 1.441 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -49,15 +49,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 40 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 41 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 42 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 43 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
-| 44 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 45 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 46 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 47 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
-| 48 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 49 | B23 | Sicilian Defense: Closed | **6** | 1 / 0 | 0 | 0 | 1 |
-| 50 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
-| 51 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
+| 43 | B21 | Sicilian Defense: Smith-Morra Gambit | **7** | 1 / 0 | 0 | 0 | 1 |
+| 44 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
+| 45 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 46 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 47 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 48 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
+| 49 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 50 | B23 | Sicilian Defense: Closed | **6** | 1 / 0 | 0 | 0 | 1 |
+| 51 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
 | 52 | A00 | Van Geet Opening | **6** | 1 / 0 | 0 | 0 | 1 |
 | 53 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
 | 54 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
