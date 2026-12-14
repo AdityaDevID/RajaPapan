@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:15:21.188Z",
- "games": 2695,
- "api": 2559,
- "finished": 2640,
+ "updated": "2026-12-14T18:15:38.570Z",
+ "games": 2696,
+ "api": 2560,
+ "finished": 2641,
  "abandoned": 55,
- "plies": 315246,
- "nodes": 18858,
+ "plies": 315437,
+ "nodes": 18865,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1216,
   "1/2-1/2": 192,
-  "1-0": 1232
+  "1-0": 1233
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1196,
   "Nf3": 220,
-  "d4": 869,
+  "d4": 870,
   "Nc3": 38,
   "g3": 32,
   "d3": 4,
@@ -6940,28 +6940,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E11|Bogo-Indian Defense: Wade-Smyslov Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1j46inqvoav",
-   "d": "2026-12-14T17:20:06.399Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Barnes Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agitvurw8uu",
    "d": "2026-12-14T17:20:39.922Z",
@@ -9787,6 +9777,25 @@
     "col": "",
     "fm": "d4",
     "op": "A84|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ah9u6tdwnk",
+   "d": "2026-12-14T18:15:27.772Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E11|Bogo-Indian Defense: Wade-Smyslov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
