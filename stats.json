@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:09:25.830Z",
- "games": 1708,
- "api": 1572,
- "finished": 1653,
+ "updated": "2026-12-14T12:09:49.307Z",
+ "games": 1709,
+ "api": 1573,
+ "finished": 1654,
  "abandoned": 55,
- "plies": 193910,
- "nodes": 12046,
+ "plies": 193994,
+ "nodes": 12055,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 779,
+  "0-1": 780,
   "1/2-1/2": 109,
   "1-0": 765
  },
@@ -74,7 +74,7 @@
   "Nf3": 146,
   "d4": 529,
   "Nc3": 24,
-  "g3": 15,
+  "g3": 16,
   "d3": 4,
   "f4": 23,
   "c4": 140,
@@ -5464,28 +5464,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A81|Dutch Defense: Semi-Leningrad Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2d3wic0g06o",
-   "d": "2026-12-14T11:24:45.071Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Kingside Fianchetto",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ab212t4v1qr",
    "d": "2026-12-14T11:25:00.113Z",
@@ -8311,6 +8301,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Zilbermints Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22thhvl98ag",
+   "d": "2026-12-14T12:09:45.806Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A81|Dutch Defense: Semi-Leningrad Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
