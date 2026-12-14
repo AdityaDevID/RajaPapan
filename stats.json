@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:27:40.772Z",
- "games": 705,
- "api": 570,
- "finished": 651,
+ "updated": "2026-12-14T06:27:45.826Z",
+ "games": 706,
+ "api": 571,
+ "finished": 652,
  "abandoned": 54,
- "plies": 76820,
- "nodes": 4602,
+ "plies": 76887,
+ "nodes": 4610,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 314,
   "1/2-1/2": 55,
-  "1-0": 282
+  "1-0": 283
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 306,
+  "e4": 307,
   "Nf3": 62,
   "d4": 210,
   "Nc3": 9,
@@ -2854,28 +2854,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B12|Caro-Kann Defense: Ulysses Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1kwdgd4u8kg",
-   "d": "2026-12-14T05:45:10.512Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 217,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a830t66zvug",
    "d": "2026-12-14T05:45:15.203Z",
@@ -5701,6 +5691,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1i320yczziq",
+   "d": "2026-12-14T06:27:41.212Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense: Ulysses Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
