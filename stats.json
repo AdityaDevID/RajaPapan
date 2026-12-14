@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:58:50.871Z",
- "games": 1469,
- "api": 1333,
- "finished": 1414,
+ "updated": "2026-12-14T10:59:04.841Z",
+ "games": 1470,
+ "api": 1334,
+ "finished": 1415,
  "abandoned": 55,
- "plies": 166578,
- "nodes": 10367,
+ "plies": 166708,
+ "nodes": 10372,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 664,
+  "0-1": 665,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 664,
+  "e4": 665,
   "Nf3": 125,
   "d4": 452,
   "Nc3": 20,
@@ -3261,7 +3261,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Exchange Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5017,25 +5017,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a262qg8ktd8j",
-   "d": "2026-12-14T10:03:54.543Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 202,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26qsesfn1n0",
    "d": "2026-12-14T10:04:07.735Z",
@@ -7861,6 +7842,25 @@
     "col": "",
     "fm": "d4",
     "op": "A54|Old Indian Defense: Ukrainian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aatfzq89vad",
+   "d": "2026-12-14T10:59:00.925Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
