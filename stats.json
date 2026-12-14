@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:59:02.183Z",
- "games": 1160,
- "api": 1025,
- "finished": 1106,
+ "updated": "2026-12-14T08:59:22.353Z",
+ "games": 1161,
+ "api": 1026,
+ "finished": 1107,
  "abandoned": 54,
- "plies": 129151,
- "nodes": 8102,
+ "plies": 129373,
+ "nodes": 8110,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 521,
-  "1/2-1/2": 79,
+  "1/2-1/2": 80,
   "1-0": 506
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 516,
+  "e4": 517,
   "Nf3": 101,
   "d4": 354,
   "Nc3": 15,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4261,25 +4261,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "agcebccleru",
-   "d": "2026-12-14T07:57:33.019Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense: Modern Variations",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1tusoeuerw5",
    "d": "2026-12-14T07:57:37.458Z",
@@ -7105,6 +7086,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vqf7mg8225",
+   "d": "2026-12-14T08:59:18.814Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 222,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
