@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1105-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7704-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1106-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7711-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-449-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.105** |
-| 🔌 Di antaranya dari API publik | 970 |
-| ✅ Selesai | 1.051 |
+| 🎮 Total pertandingan | **1.106** |
+| 🔌 Di antaranya dari API publik | 971 |
+| ✅ Selesai | 1.052 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.704** |
-| ♟️ Total langkah dimainkan (semua game) | 122.439 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.711** |
+| ♟️ Total langkah dimainkan (semua game) | 122.587 |
 | 📖 Pembukaan berbeda yang muncul | 449 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 483× (43,7%)
-- `d4` — 342× (31%)
+- `d4` — 343× (31%)
 - `Nf3` — 98× (8,9%)
 - `c4` — 98× (8,9%)
 - `f4` — 19× (1,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.34 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian | 148 |
 | 14 Des 2026, 15.34 WIB | ⚪ Putih menang | 🔌 API | Bogo-Indian Defense: Retreat Variation | 95 |
 | 14 Des 2026, 15.32 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack: Modern Variation | 113 |
 | 14 Des 2026, 15.32 WIB | ⚪ Putih menang | 🔌 API | Catalan Opening: Open Defense | 211 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.30 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 87 |
 | 14 Des 2026, 15.29 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense, Exchange Variation, Costa's Line | 114 |
 | 14 Des 2026, 15.29 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 138 |
-| 14 Des 2026, 15.28 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Hillbilly Attack | 86 |
 
 ## 🗂️ Cara data disimpan
 

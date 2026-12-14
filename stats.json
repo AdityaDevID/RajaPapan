@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:34:16.894Z",
- "games": 1105,
- "api": 970,
- "finished": 1051,
+ "updated": "2026-12-14T08:34:28.228Z",
+ "games": 1106,
+ "api": 971,
+ "finished": 1052,
  "abandoned": 54,
- "plies": 122439,
- "nodes": 7704,
+ "plies": 122587,
+ "nodes": 7711,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 501,
+  "0-1": 502,
   "1/2-1/2": 74,
   "1-0": 476
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 483,
   "Nf3": 98,
-  "d4": 342,
+  "d4": 343,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -1956,7 +1956,7 @@
    "none": 0
   },
   "A50|Slav Indian": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4135,25 +4135,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ae3w4cs23ti",
-   "d": "2026-12-14T07:41:48.200Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D52|Queen's Gambit Declined: Cambridge Springs Defense, Bogoljubow Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ar08coxxrhv",
    "d": "2026-12-14T07:41:57.299Z",
@@ -6979,6 +6960,25 @@
     "col": "",
     "fm": "d4",
     "op": "E11|Bogo-Indian Defense: Retreat Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a110nqhuhf04",
+   "d": "2026-12-14T08:34:24.961Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 148,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Slav Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
