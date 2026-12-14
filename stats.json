@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:31:56.127Z",
- "games": 1772,
- "api": 1636,
- "finished": 1717,
+ "updated": "2026-12-14T12:32:04.324Z",
+ "games": 1773,
+ "api": 1637,
+ "finished": 1718,
  "abandoned": 55,
- "plies": 201915,
- "nodes": 12485,
+ "plies": 202067,
+ "nodes": 12492,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 803,
+  "0-1": 804,
   "1/2-1/2": 112,
   "1-0": 802
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 805,
   "Nf3": 149,
-  "d4": 552,
+  "d4": 553,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -5599,28 +5599,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D06|Queen's Gambit Declined: Baltic Defense, Pseudo-Chigorin": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1biytnnfdex",
-   "d": "2026-12-14T11:44:22.196Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 179,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aackv4n8ou7",
    "d": "2026-12-14T11:44:30.366Z",
@@ -8446,6 +8436,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aubrp3qudkf",
+   "d": "2026-12-14T12:31:54.306Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 152,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Baltic Defense, Pseudo-Chigorin",
     "rt": {},
     "acc": 0,
     "stars": 0,
