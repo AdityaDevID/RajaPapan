@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:45:46.972Z",
- "games": 559,
- "api": 424,
- "finished": 505,
+ "updated": "2026-12-14T05:45:51.029Z",
+ "games": 560,
+ "api": 425,
+ "finished": 506,
  "abandoned": 54,
- "plies": 62166,
- "nodes": 3414,
+ "plies": 62259,
+ "nodes": 3423,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 251,
   "1/2-1/2": 46,
-  "1-0": 208
+  "1-0": 209
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 243,
   "Nf3": 51,
-  "d4": 161,
+  "d4": 162,
   "Nc3": 5,
   "g3": 4,
   "d3": 4,
@@ -1802,7 +1802,7 @@
    "none": 0
   },
   "A46|Indian Defense: Czech-Indian": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2298,25 +2298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a29jdn9qpzz7",
-   "d": "2026-12-14T02:05:51.504Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a10bbzh8zp0z",
    "d": "2026-12-14T02:07:22.685Z",
@@ -5149,6 +5130,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fe93r28etg",
+   "d": "2026-12-14T05:45:44.832Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 93,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Czech-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
