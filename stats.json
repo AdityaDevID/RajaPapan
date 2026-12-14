@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:46:31.990Z",
- "games": 2611,
- "api": 2475,
- "finished": 2556,
+ "updated": "2026-12-14T17:46:39.789Z",
+ "games": 2612,
+ "api": 2476,
+ "finished": 2557,
  "abandoned": 55,
- "plies": 305500,
- "nodes": 18287,
+ "plies": 305595,
+ "nodes": 18295,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1178,
   "1/2-1/2": 188,
-  "1-0": 1190
+  "1-0": 1191
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1170,
   "Nf3": 208,
-  "d4": 836,
+  "d4": 837,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -5043,7 +5043,7 @@
    "none": 0
   },
   "A45|Indian Defense: Tartakower Attack": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6853,25 +6853,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ykwbc2d4xu",
-   "d": "2026-12-14T16:50:32.420Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 43,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B33|Sicilian Defense: Open",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae327d3nqtw",
    "d": "2026-12-14T16:50:59.638Z",
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2xp6f3d68t",
+   "d": "2026-12-14T17:46:28.856Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Tartakower Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
