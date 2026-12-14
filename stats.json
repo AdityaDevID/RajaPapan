@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:39:57.835Z",
- "games": 1411,
- "api": 1275,
- "finished": 1356,
+ "updated": "2026-12-14T10:40:05.602Z",
+ "games": 1412,
+ "api": 1276,
+ "finished": 1357,
  "abandoned": 55,
- "plies": 159831,
- "nodes": 9921,
+ "plies": 160052,
+ "nodes": 9931,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 629,
-  "1/2-1/2": 95,
+  "1/2-1/2": 96,
   "1-0": 632
  },
  "out": {
@@ -73,7 +73,7 @@
   "e4": 634,
   "Nf3": 120,
   "d4": 437,
-  "Nc3": 18,
+  "Nc3": 19,
   "g3": 13,
   "d3": 4,
   "f4": 20,
@@ -4879,28 +4879,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a20uud9jroqh",
-   "d": "2026-12-14T09:41:33.943Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqpqc517z2r",
    "d": "2026-12-14T09:41:58.587Z",
@@ -7726,6 +7716,25 @@
     "col": "",
     "fm": "d4",
     "op": "E20|Nimzo-Indian Defense: Romanishin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ags3zpf319",
+   "d": "2026-12-14T10:40:01.896Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 221,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
