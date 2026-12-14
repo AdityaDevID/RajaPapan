@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:23:11.308Z",
- "games": 1356,
- "api": 1220,
- "finished": 1301,
+ "updated": "2026-12-14T10:23:21.207Z",
+ "games": 1357,
+ "api": 1221,
+ "finished": 1302,
  "abandoned": 55,
- "plies": 152726,
- "nodes": 9535,
+ "plies": 152921,
+ "nodes": 9541,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 607,
-  "1/2-1/2": 92,
+  "1/2-1/2": 93,
   "1-0": 602
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 610,
   "Nf3": 113,
-  "d4": 419,
+  "d4": 420,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4798,28 +4798,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E12|Queen's Indian Defense: Kasparov-Petrosian Variation, Romanishin Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "axa07f71cfi",
-   "d": "2026-12-14T09:19:32.368Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|King's Knight Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wl3yfzkg61",
    "d": "2026-12-14T09:19:27.687Z",
@@ -7645,6 +7635,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19gna5ibnvs",
+   "d": "2026-12-14T10:23:17.571Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 195,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E12|Queen's Indian Defense: Kasparov-Petrosian Variation, Romanishin Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
