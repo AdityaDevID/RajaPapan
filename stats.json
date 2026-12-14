@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:49:16.528Z",
- "games": 1443,
- "api": 1307,
- "finished": 1388,
+ "updated": "2026-12-14T10:49:26.401Z",
+ "games": 1444,
+ "api": 1308,
+ "finished": 1389,
  "abandoned": 55,
- "plies": 163571,
- "nodes": 10171,
+ "plies": 163667,
+ "nodes": 10178,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 647,
+  "0-1": 648,
   "1/2-1/2": 96,
   "1-0": 645
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 651,
+  "e4": 652,
   "Nf3": 121,
   "d4": 444,
   "Nc3": 20,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 25,
+   "n": 26,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4964,25 +4964,6 @@
  },
  "recent": [
   {
-   "gid": "as36ox9v0t9",
-   "d": "2026-12-14T09:54:37.565Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aqbf83t76xf",
    "d": "2026-12-14T09:55:22.004Z",
    "c": {
@@ -7807,6 +7788,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1nk9m0s784x",
+   "d": "2026-12-14T10:49:22.437Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
