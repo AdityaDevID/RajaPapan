@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:59:33.274Z",
- "games": 2652,
- "api": 2516,
- "finished": 2597,
+ "updated": "2026-12-14T17:59:47.020Z",
+ "games": 2653,
+ "api": 2517,
+ "finished": 2598,
  "abandoned": 55,
- "plies": 310094,
- "nodes": 18562,
+ "plies": 310172,
+ "nodes": 18571,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1201,
+  "0-1": 1202,
   "1/2-1/2": 188,
   "1-0": 1208
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1186,
   "Nf3": 214,
-  "d4": 849,
+  "d4": 850,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -6886,28 +6886,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A46|Indian Defense: Polish Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2739qcudwpt",
-   "d": "2026-12-14T17:03:38.656Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1cvt229ifk3",
    "d": "2026-12-14T17:03:55.125Z",
@@ -9733,6 +9723,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahowdkz7u7p",
+   "d": "2026-12-14T17:59:15.521Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Polish Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
