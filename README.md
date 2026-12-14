@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-480-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2714-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-481-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2725-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-196-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **480** |
-| 🔌 Di antaranya dari API publik | 345 |
-| ✅ Selesai | 426 |
+| 🎮 Total pertandingan | **481** |
+| 🔌 Di antaranya dari API publik | 346 |
+| ✅ Selesai | 427 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.714** |
-| ♟️ Total langkah dimainkan (semua game) | 54.722 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.725** |
+| ♟️ Total langkah dimainkan (semua game) | 54.787 |
 | 📖 Pembukaan berbeda yang muncul | 196 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.25 WIB | ⚪ Putih menang | 🔌 API | Grob Opening | 65 |
 | 14 Des 2026, 12.26 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Herrstrom Gambit | 84 |
 | 14 Des 2026, 12.25 WIB | ⚫ Hitam menang | 🔌 API | Réti Opening | 76 |
 | 14 Des 2026, 12.25 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Tayler Opening | 64 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.25 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 52 |
 | 14 Des 2026, 12.20 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation, Four Knights Variation | 202 |
 | 14 Des 2026, 12.17 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 79 |
-| 14 Des 2026, 12.09 WIB | ⚪ Putih menang | 🔌 API | Polish Opening | 63 |
 
 ## 🗂️ Cara data disimpan
 

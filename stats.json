@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:26:19.732Z",
- "games": 480,
- "api": 345,
- "finished": 426,
+ "updated": "2026-12-14T05:26:32.132Z",
+ "games": 481,
+ "api": 346,
+ "finished": 427,
  "abandoned": 54,
- "plies": 54722,
- "nodes": 2714,
+ "plies": 54787,
+ "nodes": 2725,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 214,
   "1/2-1/2": 46,
-  "1-0": 166
+  "1-0": 167
  },
  "out": {
   "user": 2,
@@ -82,7 +82,7 @@
   "b4": 3,
   "c3": 1,
   "h4": 2,
-  "g4": 1,
+  "g4": 2,
   "h3": 1,
   "a4": 1,
   "f3": 1
@@ -917,7 +917,7 @@
    "none": 0
   },
   "A00|Grob Opening": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1854,25 +1854,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a24g6r7itnli",
-   "d": "2026-12-13T22:08:00.692Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aipbosfqx17",
    "d": "2026-12-13T22:10:52.313Z",
@@ -4705,6 +4686,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Herrstrom Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "acffj0li8r2",
+   "d": "2026-12-14T05:25:55.334Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g4",
+    "op": "A00|Grob Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
