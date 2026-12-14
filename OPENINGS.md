@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.07 WIB · 624 pembukaan berbeda dari 1.870 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.08 WIB · 624 pembukaan berbeda dari 1.871 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -58,13 +58,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 49 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
 | 50 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 51 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 52 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 53 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 54 | A03 | Bird Opening: Dutch Variation | **7** | 4 / 0 | 0 | 0 | 3 |
-| 55 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 56 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 57 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 58 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
+| 52 | B23 | Sicilian Defense: Closed | **8** | 1 / 0 | 0 | 0 | 1 |
+| 53 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 54 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 55 | A03 | Bird Opening: Dutch Variation | **7** | 4 / 0 | 0 | 0 | 3 |
+| 56 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 57 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 58 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
 | 59 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 60 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
 | 61 | A15 | English Opening: Anglo-Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |

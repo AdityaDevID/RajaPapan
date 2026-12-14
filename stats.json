@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:07:36.373Z",
- "games": 1870,
- "api": 1734,
- "finished": 1815,
+ "updated": "2026-12-14T13:08:22.447Z",
+ "games": 1871,
+ "api": 1735,
+ "finished": 1816,
  "abandoned": 55,
- "plies": 213701,
- "nodes": 13201,
+ "plies": 213789,
+ "nodes": 13207,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 847,
+  "0-1": 848,
   "1/2-1/2": 120,
   "1-0": 848
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 841,
+  "e4": 842,
   "Nf3": 159,
   "d4": 588,
   "Nc3": 27,
@@ -138,7 +138,7 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5711,25 +5711,6 @@
  },
  "recent": [
   {
-   "gid": "aala91rik22",
-   "d": "2026-12-14T12:14:23.911Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Spielmann-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a222hrt6eznl",
    "d": "2026-12-14T12:14:32.799Z",
    "c": {
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "c4",
     "op": "E14|Queen's Indian Defense, with e3",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awlhngtwpiq",
+   "d": "2026-12-14T13:08:18.241Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,
