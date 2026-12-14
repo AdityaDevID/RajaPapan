@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:58:33.301Z",
- "games": 2201,
- "api": 2065,
- "finished": 2146,
+ "updated": "2026-12-14T14:58:37.577Z",
+ "games": 2202,
+ "api": 2066,
+ "finished": 2147,
  "abandoned": 55,
- "plies": 254556,
- "nodes": 15540,
+ "plies": 254712,
+ "nodes": 15548,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1000,
+  "0-1": 1001,
   "1/2-1/2": 148,
   "1-0": 998
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 976,
   "Nf3": 179,
-  "d4": 710,
+  "d4": 711,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 27,
+   "n": 28,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -6260,25 +6260,6 @@
  },
  "recent": [
   {
-   "gid": "a268w1kw1udb",
-   "d": "2026-12-14T14:05:21.944Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1d4oie870jq",
    "d": "2026-12-14T14:05:33.679Z",
    "c": {
@@ -9103,6 +9084,25 @@
     "col": "",
     "fm": "e4",
     "op": "B15|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a716dc5z5uj",
+   "d": "2026-12-14T14:58:30.930Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
