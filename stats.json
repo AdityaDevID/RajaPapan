@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:23:57.074Z",
- "games": 1924,
- "api": 1788,
- "finished": 1869,
+ "updated": "2026-12-14T13:24:13.513Z",
+ "games": 1925,
+ "api": 1789,
+ "finished": 1870,
  "abandoned": 55,
- "plies": 220166,
- "nodes": 13578,
+ "plies": 220286,
+ "nodes": 13587,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 872,
+  "0-1": 873,
   "1/2-1/2": 125,
   "1-0": 872
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 866,
+  "e4": 867,
   "Nf3": 162,
   "d4": 608,
   "Nc3": 29,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 49,
+   "n": 50,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5819,25 +5819,6 @@
  },
  "recent": [
   {
-   "gid": "a6532f3r6em",
-   "d": "2026-12-14T12:33:09.539Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 159,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Declined Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a77o07lvao4",
    "d": "2026-12-14T12:33:21.344Z",
    "c": {
@@ -8662,6 +8643,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Sicilian Invitation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1bfkhepcemd",
+   "d": "2026-12-14T13:24:07.050Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
