@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:14:17.874Z",
- "games": 2374,
- "api": 2238,
- "finished": 2319,
+ "updated": "2026-12-14T16:14:22.594Z",
+ "games": 2375,
+ "api": 2239,
+ "finished": 2320,
  "abandoned": 55,
- "plies": 275674,
- "nodes": 16723,
+ "plies": 275753,
+ "nodes": 16731,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1079,
   "1/2-1/2": 164,
-  "1-0": 1076
+  "1-0": 1077
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1063,
   "Nf3": 189,
-  "d4": 762,
+  "d4": 763,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -3360,7 +3360,7 @@
    "none": 0
   },
   "A81|Dutch Defense: Fianchetto Attack": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6503,25 +6503,6 @@
  },
  "recent": [
   {
-   "gid": "a7j164yu0m6",
-   "d": "2026-12-14T15:10:11.990Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|King's Knight Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a18g6fqxok2n",
    "d": "2026-12-14T15:10:29.351Z",
    "c": {
@@ -9346,6 +9327,25 @@
     "col": "",
     "fm": "e4",
     "op": "C28|Vienna Game: Stanley Variation, Three Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a63jkjcteht",
+   "d": "2026-12-14T16:14:13.519Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A81|Dutch Defense: Fianchetto Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
