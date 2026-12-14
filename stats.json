@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:18:03.905Z",
- "games": 867,
- "api": 732,
- "finished": 813,
+ "updated": "2026-12-14T07:18:09.792Z",
+ "games": 868,
+ "api": 733,
+ "finished": 814,
  "abandoned": 54,
- "plies": 94223,
- "nodes": 5881,
+ "plies": 94397,
+ "nodes": 5890,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 386,
+  "0-1": 387,
   "1/2-1/2": 58,
   "1-0": 369
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 380,
   "Nf3": 78,
-  "d4": 260,
+  "d4": 261,
   "Nc3": 13,
   "g3": 5,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3415,25 +3415,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aj4rm1bwese",
-   "d": "2026-12-14T06:30:53.832Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1u77tm4xlec",
    "d": "2026-12-14T06:31:05.168Z",
@@ -6259,6 +6240,25 @@
     "col": "",
     "fm": "f3",
     "op": "A00|Barnes Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1jodpbbswan",
+   "d": "2026-12-14T07:18:03.440Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 174,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
