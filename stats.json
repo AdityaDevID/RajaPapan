@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:57:34.692Z",
- "games": 1666,
- "api": 1530,
- "finished": 1611,
+ "updated": "2026-12-14T11:57:39.383Z",
+ "games": 1667,
+ "api": 1531,
+ "finished": 1612,
  "abandoned": 55,
- "plies": 189100,
- "nodes": 11739,
+ "plies": 189176,
+ "nodes": 11745,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 758,
+  "0-1": 759,
   "1/2-1/2": 108,
   "1-0": 745
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 759,
+  "e4": 760,
   "Nf3": 143,
   "d4": 516,
   "Nc3": 22,
@@ -2937,7 +2937,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense, Three Pawn Attack": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5350,25 +5350,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ccu6wk2760",
-   "d": "2026-12-14T11:12:11.502Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ey31gzzi3o",
    "d": "2026-12-14T11:11:56.457Z",
@@ -8194,6 +8175,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17cjygqhij5",
+   "d": "2026-12-14T11:57:32.857Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
