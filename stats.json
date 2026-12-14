@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:01:55.410Z",
- "games": 467,
- "api": 332,
- "finished": 413,
+ "updated": "2026-12-14T05:03:42.605Z",
+ "games": 468,
+ "api": 333,
+ "finished": 414,
  "abandoned": 54,
- "plies": 53336,
- "nodes": 2622,
+ "plies": 53433,
+ "nodes": 2631,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 207,
   "1/2-1/2": 45,
-  "1-0": 161
+  "1-0": 162
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 205,
   "Nf3": 44,
-  "d4": 132,
+  "d4": 133,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1797,28 +1797,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A46|Indian Defense: Czech-Indian": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1zjadigcq5a",
-   "d": "2026-12-13T21:40:31.573Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "j13ihv1jmxmd7ebg",
    "d": "2026-12-13T21:40:33.675Z",
@@ -4664,6 +4654,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29vuzkwj2kv",
+   "d": "2026-12-14T05:03:34.172Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Czech-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
