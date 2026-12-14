@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:03:39.143Z",
- "games": 625,
- "api": 490,
- "finished": 571,
+ "updated": "2026-12-14T06:04:12.734Z",
+ "games": 626,
+ "api": 491,
+ "finished": 572,
  "abandoned": 54,
- "plies": 68662,
- "nodes": 3938,
+ "plies": 68741,
+ "nodes": 3945,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 280,
   "1/2-1/2": 49,
-  "1-0": 242
+  "1-0": 243
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 270,
+  "e4": 271,
   "Nf3": 55,
   "d4": 189,
   "Nc3": 6,
@@ -2556,28 +2556,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B32|Sicilian Defense: Open": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "afv4y5j6cht",
-   "d": "2026-12-14T05:25:44.232Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|East Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "akahwthos88",
    "d": "2026-12-14T05:25:47.999Z",
@@ -5403,6 +5393,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gonp28tl18",
+   "d": "2026-12-14T06:04:09.280Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B32|Sicilian Defense: Open",
     "rt": {},
     "acc": 0,
     "stars": 0,
