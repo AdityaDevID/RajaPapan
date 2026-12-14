@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:36:15.278Z",
- "games": 1400,
- "api": 1264,
- "finished": 1345,
+ "updated": "2026-12-14T10:36:24.579Z",
+ "games": 1401,
+ "api": 1265,
+ "finished": 1346,
  "abandoned": 55,
- "plies": 158327,
- "nodes": 9840,
+ "plies": 158440,
+ "nodes": 9842,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 624,
   "1/2-1/2": 95,
-  "1-0": 626
+  "1-0": 627
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 628,
+  "e4": 629,
   "Nf3": 120,
   "d4": 433,
   "Nc3": 18,
@@ -1119,7 +1119,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4865,25 +4865,6 @@
  },
  "recent": [
   {
-   "gid": "afdxeg93rr6",
-   "d": "2026-12-14T09:37:10.862Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 149,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a237a78f2rix",
    "d": "2026-12-14T09:37:52.236Z",
    "c": {
@@ -7708,6 +7689,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23aj0jpiajc",
+   "d": "2026-12-14T10:36:21.218Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
