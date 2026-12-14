@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:06:54.336Z",
- "games": 1700,
- "api": 1564,
- "finished": 1645,
+ "updated": "2026-12-14T12:07:40.360Z",
+ "games": 1701,
+ "api": 1565,
+ "finished": 1646,
  "abandoned": 55,
- "plies": 192982,
- "nodes": 11983,
+ "plies": 193088,
+ "nodes": 11992,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 775,
+  "0-1": 776,
   "1/2-1/2": 109,
   "1-0": 761
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 773,
+  "e4": 774,
   "Nf3": 146,
   "d4": 528,
   "Nc3": 24,
@@ -678,7 +678,7 @@
    "none": 1
   },
   "B01|Scandinavian Defense": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5468,25 +5468,6 @@
  },
  "recent": [
   {
-   "gid": "a23naodk2ugt",
-   "d": "2026-12-14T11:21:51.207Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 118,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1plm8ire0ff",
    "d": "2026-12-14T11:22:32.092Z",
    "c": {
@@ -8311,6 +8292,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agrpst1e7ll",
+   "d": "2026-12-14T12:07:36.170Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
