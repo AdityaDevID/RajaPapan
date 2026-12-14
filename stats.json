@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:39:11.895Z",
- "games": 1603,
- "api": 1467,
- "finished": 1548,
+ "updated": "2026-12-14T11:39:20.230Z",
+ "games": 1604,
+ "api": 1468,
+ "finished": 1549,
  "abandoned": 55,
- "plies": 181639,
- "nodes": 11310,
+ "plies": 181755,
+ "nodes": 11316,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 733,
+  "0-1": 734,
   "1/2-1/2": 101,
   "1-0": 714
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 729,
   "Nf3": 138,
-  "d4": 492,
+  "d4": 493,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -5248,28 +5248,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D63|Queen's Gambit Declined: Orthodox Defense, Main Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a12fa1y8yime",
-   "d": "2026-12-14T10:53:36.419Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1bl7itda6sh",
    "d": "2026-12-14T10:53:30.539Z",
@@ -8095,6 +8085,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axshzplnwar",
+   "d": "2026-12-14T11:39:16.725Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D63|Queen's Gambit Declined: Orthodox Defense, Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
