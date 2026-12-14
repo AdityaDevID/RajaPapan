@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:13:39.963Z",
- "games": 1718,
- "api": 1582,
- "finished": 1663,
+ "updated": "2026-12-14T12:13:46.858Z",
+ "games": 1719,
+ "api": 1583,
+ "finished": 1664,
  "abandoned": 55,
- "plies": 195135,
- "nodes": 12115,
+ "plies": 195255,
+ "nodes": 12122,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 786,
+  "0-1": 787,
   "1/2-1/2": 109,
   "1-0": 768
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 782,
   "Nf3": 146,
-  "d4": 530,
+  "d4": 531,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 20,
+   "n": 21,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5495,25 +5495,6 @@
  },
  "recent": [
   {
-   "gid": "a1yhd2eqwb7c",
-   "d": "2026-12-14T11:27:53.923Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "acee6agyzos",
    "d": "2026-12-14T11:27:59.618Z",
    "c": {
@@ -8338,6 +8319,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A06|Zukertort Opening: Reversed Mexican Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ab94azrmycj",
+   "d": "2026-12-14T12:13:43.258Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
