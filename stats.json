@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:36:33.875Z",
- "games": 524,
- "api": 389,
- "finished": 470,
+ "updated": "2026-12-14T05:36:36.822Z",
+ "games": 525,
+ "api": 390,
+ "finished": 471,
  "abandoned": 54,
- "plies": 58787,
- "nodes": 3112,
+ "plies": 58860,
+ "nodes": 3120,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 235,
   "1/2-1/2": 46,
-  "1-0": 189
+  "1-0": 190
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 223,
+  "e4": 224,
   "Nf3": 49,
   "d4": 153,
   "Nc3": 4,
@@ -1873,7 +1873,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2099,25 +2099,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a19q6x88c9n7",
-   "d": "2026-12-14T00:32:24.711Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 150,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1daurf0nftn",
    "d": "2026-12-14T00:34:07.956Z",
@@ -4950,6 +4931,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1f3nka982d2",
+   "d": "2026-12-14T05:36:32.086Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
