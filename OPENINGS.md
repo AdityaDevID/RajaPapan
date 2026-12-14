@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.45 WIB · 680 pembukaan berbeda dari 2.167 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.46 WIB · 680 pembukaan berbeda dari 2.168 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -34,11 +34,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 25 | A50 | Slav Indian | **15** | 0 / 0 | 0 | 0 | 0 |
 | 26 | B21 | Sicilian Defense: Smith-Morra Gambit | **14** | 1 / 0 | 0 | 0 | 1 |
 | 27 | D02 | Queen's Pawn Game: Symmetrical Variation | **13** | 0 / 0 | 0 | 0 | 0 |
-| 28 | C40 | King's Knight Opening | **12** | 0 / 0 | 0 | 0 | 0 |
-| 29 | C20 | King's Pawn Game: Mengarini's Opening | **12** | 0 / 0 | 0 | 0 | 0 |
-| 30 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
-| 31 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
-| 32 | B20 | Sicilian Defense: Keres Variation | **12** | 0 / 0 | 0 | 0 | 0 |
+| 28 | B20 | Sicilian Defense: Keres Variation | **13** | 0 / 0 | 0 | 0 | 0 |
+| 29 | C40 | King's Knight Opening | **12** | 0 / 0 | 0 | 0 | 0 |
+| 30 | C20 | King's Pawn Game: Mengarini's Opening | **12** | 0 / 0 | 0 | 0 | 0 |
+| 31 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
+| 32 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
 | 33 | A80 | Dutch Defense | **11** | 2 / 0 | 0 | 0 | 2 |
 | 34 | A30 | English Opening: Symmetrical Variation | **11** | 0 / 0 | 0 | 0 | 0 |
 | 35 | C00 | French Defense: St. George Defense, Three Pawn Attack | **11** | 0 / 0 | 0 | 0 | 0 |
