@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:40:14.663Z",
- "games": 2154,
- "api": 2018,
- "finished": 2099,
+ "updated": "2026-12-14T14:40:24.222Z",
+ "games": 2155,
+ "api": 2019,
+ "finished": 2100,
  "abandoned": 55,
- "plies": 248022,
- "nodes": 15192,
+ "plies": 248237,
+ "nodes": 15201,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 981,
   "1/2-1/2": 145,
-  "1-0": 973
+  "1-0": 974
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 958,
   "Nf3": 176,
   "d4": 693,
-  "Nc3": 33,
+  "Nc3": 34,
   "g3": 23,
   "d3": 4,
   "f4": 28,
@@ -2757,7 +2757,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Tübingen Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6206,25 +6206,6 @@
  },
  "recent": [
   {
-   "gid": "aldcdmkuv1r",
-   "d": "2026-12-14T13:50:27.508Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 126,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1c64s4zo2gg",
    "d": "2026-12-14T13:50:40.591Z",
    "c": {
@@ -9049,6 +9030,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack: Sicilian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rmbzmbtre2",
+   "d": "2026-12-14T14:40:15.675Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 215,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Tübingen Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
