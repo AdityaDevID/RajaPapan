@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:34:12.625Z",
- "games": 2285,
- "api": 2149,
- "finished": 2230,
+ "updated": "2026-12-14T15:34:58.131Z",
+ "games": 2286,
+ "api": 2150,
+ "finished": 2231,
  "abandoned": 55,
- "plies": 264630,
- "nodes": 16101,
+ "plies": 264735,
+ "nodes": 16108,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1039,
   "1/2-1/2": 155,
-  "1-0": 1036
+  "1-0": 1037
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1021,
-  "Nf3": 184,
+  "Nf3": 185,
   "d4": 732,
   "Nc3": 34,
   "g3": 27,
@@ -5637,7 +5637,7 @@
    "none": 0
   },
   "A11|Réti Opening: Anglo-Slav Variation, Gurevich System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6367,25 +6367,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22hdrtkbu3p",
-   "d": "2026-12-14T14:32:58.253Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a221n82z7r9d",
    "d": "2026-12-14T14:34:14.751Z",
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "B40|Sicilian Defense: French Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rfqdfts9n4",
+   "d": "2026-12-14T15:34:54.429Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A11|Réti Opening: Anglo-Slav Variation, Gurevich System",
     "rt": {},
     "acc": 0,
     "stars": 0,

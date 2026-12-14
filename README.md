@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2285-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16101-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2286-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16108-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-697-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.285** |
-| 🔌 Di antaranya dari API publik | 2.149 |
-| ✅ Selesai | 2.230 |
+| 🎮 Total pertandingan | **2.286** |
+| 🔌 Di antaranya dari API publik | 2.150 |
+| ✅ Selesai | 2.231 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.101** |
-| ♟️ Total langkah dimainkan (semua game) | 264.630 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.108** |
+| ♟️ Total langkah dimainkan (semua game) | 264.735 |
 | 📖 Pembukaan berbeda yang muncul | 697 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,13 +81,13 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `e4` — 1.021× (44,7%)
 - `d4` — 732× (32%)
 - `c4` — 187× (8,2%)
-- `Nf3` — 184× (8,1%)
+- `Nf3` — 185× (8,1%)
 - `Nc3` — 34× (1,5%)
 - `f4` — 29× (1,3%)
 - `g3` — 27× (1,2%)
 - `b3` — 26× (1,1%)
 - `e3` — 10× (0,4%)
-- `b4` — 8× (0,4%)
+- `b4` — 8× (0,3%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.34 WIB | ⚪ Putih menang | 🔌 API | Réti Opening: Anglo-Slav Variation, Gurevich System | 105 |
 | 14 Des 2026, 22.33 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: French Variation | 135 |
 | 14 Des 2026, 22.33 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Two Knights Attack, Mindeno Variation | 230 |
 | 14 Des 2026, 22.33 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game | 68 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.31 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 115 |
 | 14 Des 2026, 22.30 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Keres Variation | 66 |
 | 14 Des 2026, 22.30 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 117 |
-| 14 Des 2026, 22.29 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense: Accelerated Panov Attack, Open Variation | 171 |
 
 ## 🗂️ Cara data disimpan
 
