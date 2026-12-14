@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:09:21.019Z",
- "games": 843,
- "api": 708,
- "finished": 789,
+ "updated": "2026-12-14T07:09:32.103Z",
+ "games": 844,
+ "api": 709,
+ "finished": 790,
  "abandoned": 54,
- "plies": 91437,
- "nodes": 5690,
+ "plies": 91594,
+ "nodes": 5697,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 370,
   "1/2-1/2": 58,
-  "1-0": 361
+  "1-0": 362
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 370,
+  "e4": 371,
   "Nf3": 75,
   "d4": 255,
   "Nc3": 12,
@@ -3351,7 +3351,7 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed, Chameleon Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3388,25 +3388,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2ci509xlihj",
-   "d": "2026-12-14T06:23:52.357Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: French Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1cublxisyew",
    "d": "2026-12-14T06:24:36.579Z",
@@ -6232,6 +6213,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Gunsberg Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azce246tbrb",
+   "d": "2026-12-14T07:09:28.400Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 157,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Chameleon Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
