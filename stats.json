@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:50:34.631Z",
- "games": 1642,
- "api": 1506,
- "finished": 1587,
+ "updated": "2026-12-14T11:50:58.810Z",
+ "games": 1643,
+ "api": 1507,
+ "finished": 1588,
  "abandoned": 55,
- "plies": 186185,
- "nodes": 11577,
+ "plies": 186364,
+ "nodes": 11584,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 749,
   "1/2-1/2": 105,
-  "1-0": 733
+  "1-0": 734
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 747,
   "Nf3": 141,
-  "d4": 507,
+  "d4": 508,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -4422,7 +4422,7 @@
    "none": 0
   },
   "A46|Yusupov-Rubinstein System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5314,25 +5314,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1yt2wayk3rv",
-   "d": "2026-12-14T11:05:47.828Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 213,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a57gpxk8xvg",
    "d": "2026-12-14T11:05:53.417Z",
@@ -8158,6 +8139,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: MacLeod Attack, Lasa Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1u8sz9jfmjn",
+   "d": "2026-12-14T11:50:54.456Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 179,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Yusupov-Rubinstein System",
     "rt": {},
     "acc": 0,
     "stars": 0,
