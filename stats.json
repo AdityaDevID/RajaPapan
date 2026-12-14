@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:51:23.863Z",
- "games": 1285,
- "api": 1149,
- "finished": 1230,
+ "updated": "2026-12-14T09:53:02.472Z",
+ "games": 1286,
+ "api": 1150,
+ "finished": 1231,
  "abandoned": 55,
- "plies": 143951,
- "nodes": 9007,
+ "plies": 144045,
+ "nodes": 9013,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 574,
+  "0-1": 575,
   "1/2-1/2": 85,
   "1-0": 571
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 582,
+  "e4": 583,
   "Nf3": 106,
   "d4": 389,
   "Nc3": 16,
@@ -3765,7 +3765,7 @@
    "none": 0
   },
   "C25|Vienna Game: Anderssen Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4630,25 +4630,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2344u2tq9oj",
-   "d": "2026-12-14T08:47:35.113Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A56|Benoni Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a53ikuf0pyb",
    "d": "2026-12-14T08:48:24.773Z",
@@ -7481,6 +7462,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1zq0jntpciq",
+   "d": "2026-12-14T09:52:58.668Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Anderssen Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
