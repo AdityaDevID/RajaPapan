@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:47:28.549Z",
- "games": 2314,
- "api": 2178,
- "finished": 2259,
+ "updated": "2026-12-14T15:47:37.706Z",
+ "games": 2315,
+ "api": 2179,
+ "finished": 2260,
  "abandoned": 55,
- "plies": 267743,
- "nodes": 16314,
+ "plies": 267833,
+ "nodes": 16319,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1053,
+  "0-1": 1054,
   "1/2-1/2": 156,
   "1-0": 1050
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1033,
+  "e4": 1034,
   "Nf3": 187,
   "d4": 741,
   "Nc3": 34,
@@ -6159,7 +6159,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Hanham Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6412,25 +6412,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "alfqx02simp",
-   "d": "2026-12-14T14:44:34.508Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 146,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqbj2m1mkz",
    "d": "2026-12-14T14:45:04.659Z",
@@ -9256,6 +9237,25 @@
     "col": "",
     "fm": "e4",
     "op": "C21|Danish Gambit Accepted",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11pw3njjorh",
+   "d": "2026-12-14T15:47:33.705Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Hanham Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
