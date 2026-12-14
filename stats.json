@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:18:04.839Z",
- "games": 2387,
- "api": 2251,
- "finished": 2332,
+ "updated": "2026-12-14T16:18:13.794Z",
+ "games": 2388,
+ "api": 2252,
+ "finished": 2333,
  "abandoned": 55,
- "plies": 276992,
- "nodes": 16815,
+ "plies": 277091,
+ "nodes": 16822,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1084,
   "1/2-1/2": 164,
-  "1-0": 1084
+  "1-0": 1085
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1069,
-  "Nf3": 191,
+  "Nf3": 192,
   "d4": 765,
   "Nc3": 34,
   "g3": 29,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 32,
+   "n": 33,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6503,25 +6503,6 @@
  },
  "recent": [
   {
-   "gid": "awd98vvgab",
-   "d": "2026-12-14T15:14:44.651Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1r43trywd5f",
    "d": "2026-12-14T15:15:08.339Z",
    "c": {
@@ -9346,6 +9327,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Max Lange Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2cuvvpvmcor",
+   "d": "2026-12-14T16:18:02.574Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
