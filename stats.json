@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:55:23.697Z",
- "games": 2331,
- "api": 2195,
- "finished": 2276,
+ "updated": "2026-12-14T15:55:35.117Z",
+ "games": 2332,
+ "api": 2196,
+ "finished": 2277,
  "abandoned": 55,
- "plies": 270374,
- "nodes": 16434,
+ "plies": 270463,
+ "nodes": 16441,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1064,
   "1/2-1/2": 159,
-  "1-0": 1053
+  "1-0": 1054
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1045,
+  "e4": 1046,
   "Nf3": 187,
   "d4": 744,
   "Nc3": 34,
@@ -6436,28 +6436,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C34|King's Gambit Accepted: Schallopp Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1wxk7vhphky",
-   "d": "2026-12-14T14:51:28.951Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 134,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1g7mwsnfb5j",
    "d": "2026-12-14T14:51:37.602Z",
@@ -9283,6 +9273,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Indian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajcyasi9mu0",
+   "d": "2026-12-14T15:55:31.235Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C34|King's Gambit Accepted: Schallopp Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
