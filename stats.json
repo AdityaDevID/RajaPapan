@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:31:24.824Z",
- "games": 500,
- "api": 365,
- "finished": 446,
+ "updated": "2026-12-14T05:31:35.071Z",
+ "games": 501,
+ "api": 366,
+ "finished": 447,
  "abandoned": 54,
- "plies": 56591,
- "nodes": 2900,
+ "plies": 56647,
+ "nodes": 2910,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 221,
+  "0-1": 222,
   "1/2-1/2": 46,
   "1-0": 179
  },
@@ -74,7 +74,7 @@
   "Nf3": 47,
   "d4": 144,
   "Nc3": 3,
-  "g3": 3,
+  "g3": 4,
   "d3": 4,
   "f4": 9,
   "c4": 59,
@@ -819,7 +819,7 @@
    "none": 0
   },
   "A00|Hungarian Opening": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1981,25 +1981,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a209err8ytvk",
-   "d": "2026-12-13T23:14:24.384Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 101,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E21|Nimzo-Indian Defense: Three Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a153hsveijzq",
    "d": "2026-12-13T23:16:19.267Z",
@@ -4832,6 +4813,25 @@
     "col": "",
     "fm": "d4",
     "op": "D45|Semi-Slav Defense: Main Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10wwpiz3ohq",
+   "d": "2026-12-14T05:31:32.110Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
