@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:01:46.630Z",
- "games": 2656,
- "api": 2520,
- "finished": 2601,
+ "updated": "2026-12-14T18:02:28.453Z",
+ "games": 2657,
+ "api": 2521,
+ "finished": 2602,
  "abandoned": 55,
- "plies": 310487,
- "nodes": 18595,
+ "plies": 310606,
+ "nodes": 18602,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1204,
   "1/2-1/2": 188,
-  "1-0": 1209
+  "1-0": 1210
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1187,
   "Nf3": 214,
-  "d4": 850,
+  "d4": 851,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -5889,7 +5889,7 @@
    "none": 0
   },
   "E11|Bogo-Indian Defense: Grünfeld Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6898,25 +6898,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a53z9vnxyg3",
-   "d": "2026-12-14T17:04:01.143Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Stonewall Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hfwyrlarcm",
    "d": "2026-12-14T17:04:37.729Z",
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8q2pyaaha9",
+   "d": "2026-12-14T18:02:23.239Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E11|Bogo-Indian Defense: Grünfeld Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
