@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:29:28.444Z",
- "games": 1765,
- "api": 1629,
- "finished": 1710,
+ "updated": "2026-12-14T12:29:32.134Z",
+ "games": 1766,
+ "api": 1630,
+ "finished": 1711,
  "abandoned": 55,
- "plies": 201086,
- "nodes": 12438,
+ "plies": 201151,
+ "nodes": 12443,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 799,
   "1/2-1/2": 111,
-  "1-0": 800
+  "1-0": 801
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 801,
+  "e4": 802,
   "Nf3": 148,
   "d4": 550,
   "Nc3": 25,
@@ -5581,28 +5581,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense: Albin-Blackburne Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "azo7pzx8xex",
-   "d": "2026-12-14T11:42:31.737Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avdv82vh4m4",
    "d": "2026-12-14T11:42:32.875Z",
@@ -8428,6 +8418,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1d2tcxbe0tu",
+   "d": "2026-12-14T12:29:25.536Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Albin-Blackburne Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
