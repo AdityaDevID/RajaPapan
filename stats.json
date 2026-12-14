@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:31:21.517Z",
- "games": 915,
- "api": 780,
- "finished": 861,
+ "updated": "2026-12-14T07:31:29.685Z",
+ "games": 916,
+ "api": 781,
+ "finished": 862,
  "abandoned": 54,
- "plies": 100103,
- "nodes": 6258,
+ "plies": 100186,
+ "nodes": 6265,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 408,
   "1/2-1/2": 59,
-  "1-0": 394
+  "1-0": 395
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 396,
   "Nf3": 82,
-  "d4": 278,
+  "d4": 279,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3556,28 +3556,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D49|Semi-Slav Defense: Meran Variation, Sozin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1x9y0pck9b3",
-   "d": "2026-12-14T06:45:20.475Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 176,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a29rgy7l98zf",
    "d": "2026-12-14T06:45:40.662Z",
@@ -6403,6 +6393,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arb9qqpsdhw",
+   "d": "2026-12-14T07:31:26.239Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D49|Semi-Slav Defense: Meran Variation, Sozin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
