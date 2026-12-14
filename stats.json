@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:24:49.262Z",
- "games": 2111,
- "api": 1975,
- "finished": 2056,
+ "updated": "2026-12-14T14:25:03.301Z",
+ "games": 2112,
+ "api": 1976,
+ "finished": 2057,
  "abandoned": 55,
- "plies": 242959,
- "nodes": 14877,
+ "plies": 243031,
+ "nodes": 14885,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 962,
+  "0-1": 963,
   "1/2-1/2": 140,
   "1-0": 954
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 937,
+  "e4": 938,
   "Nf3": 174,
   "d4": 678,
   "Nc3": 32,
@@ -3252,7 +3252,7 @@
    "none": 0
   },
   "C23|Bishop's Opening": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "arleymlifmt",
-   "d": "2026-12-14T13:35:48.868Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1qvr9mjv0vf",
    "d": "2026-12-14T13:35:35.163Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27wks7od4zt",
+   "d": "2026-12-14T14:24:57.640Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
