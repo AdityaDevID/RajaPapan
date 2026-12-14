@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:25:54.008Z",
- "games": 1088,
- "api": 953,
- "finished": 1034,
+ "updated": "2026-12-14T08:26:17.711Z",
+ "games": 1089,
+ "api": 954,
+ "finished": 1035,
  "abandoned": 54,
- "plies": 120506,
- "nodes": 7575,
+ "plies": 120638,
+ "nodes": 7583,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 494,
+  "0-1": 495,
   "1/2-1/2": 72,
   "1-0": 468
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 477,
+  "e4": 478,
   "Nf3": 97,
   "d4": 334,
   "Nc3": 15,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4099,25 +4099,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ath9482s3p7",
-   "d": "2026-12-14T07:36:50.161Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|Scotch Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avqmolug36w",
    "d": "2026-12-14T07:37:25.780Z",
@@ -6943,6 +6924,25 @@
     "col": "",
     "fm": "d4",
     "op": "A54|Old Indian Defense: Two Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17km8zldyoj",
+   "d": "2026-12-14T08:26:13.797Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 132,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
