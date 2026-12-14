@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:00:05.802Z",
- "games": 1162,
- "api": 1027,
- "finished": 1108,
+ "updated": "2026-12-14T09:00:34.268Z",
+ "games": 1163,
+ "api": 1028,
+ "finished": 1109,
  "abandoned": 54,
- "plies": 129565,
- "nodes": 8110,
+ "plies": 129644,
+ "nodes": 8116,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 522,
   "1/2-1/2": 80,
-  "1-0": 506
+  "1-0": 507
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 517,
   "Nf3": 101,
-  "d4": 354,
+  "d4": 355,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -3441,7 +3441,7 @@
    "none": 0
   },
   "D07|Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4261,25 +4261,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "axswwncpxon",
-   "d": "2026-12-14T07:57:49.037Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a131yq04vpp3",
    "d": "2026-12-14T07:57:57.860Z",
@@ -7105,6 +7086,25 @@
     "col": "",
     "fm": "c4",
     "op": "A58|Benko Gambit Accepted: Fully Accepted Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yf4c5704kf",
+   "d": "2026-12-14T09:00:26.431Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
