@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:35:15.857Z",
- "games": 2427,
- "api": 2291,
- "finished": 2372,
+ "updated": "2026-12-14T16:36:01.001Z",
+ "games": 2428,
+ "api": 2292,
+ "finished": 2373,
  "abandoned": 55,
- "plies": 282237,
- "nodes": 17095,
+ "plies": 282317,
+ "nodes": 17105,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1100,
+  "0-1": 1101,
   "1/2-1/2": 169,
   "1-0": 1103
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 11,
-  "b3": 29,
+  "b3": 30,
   "Na3": 3
  },
  "openings": {
@@ -4755,7 +4755,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Polish Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6556,25 +6556,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22q5gfodj2s",
-   "d": "2026-12-14T15:30:50.637Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "alhjcarc2cd",
    "d": "2026-12-14T15:31:22.995Z",
@@ -9400,6 +9381,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vzig1f06q9",
+   "d": "2026-12-14T16:35:46.135Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Polish Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
