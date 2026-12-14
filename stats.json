@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:31:47.882Z",
- "games": 1387,
- "api": 1251,
- "finished": 1332,
+ "updated": "2026-12-14T10:31:56.811Z",
+ "games": 1388,
+ "api": 1252,
+ "finished": 1333,
  "abandoned": 55,
- "plies": 156490,
- "nodes": 9743,
+ "plies": 156601,
+ "nodes": 9751,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 618,
   "1/2-1/2": 95,
-  "1-0": 619
+  "1-0": 620
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 623,
   "Nf3": 117,
-  "d4": 430,
+  "d4": 431,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4825,28 +4825,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2d68daivsqm",
-   "d": "2026-12-14T09:30:37.591Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g4",
-    "op": "A00|Grob Opening: Grob Gambit, Richter-Grob Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1x2sisuo0ae",
    "d": "2026-12-14T09:30:45.192Z",
@@ -7672,6 +7662,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1iumuhkx624",
+   "d": "2026-12-14T10:31:53.237Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
