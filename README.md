@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1291-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9056-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1292-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9066-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-506-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.291** |
-| 🔌 Di antaranya dari API publik | 1.155 |
-| ✅ Selesai | 1.236 |
+| 🎮 Total pertandingan | **1.292** |
+| 🔌 Di antaranya dari API publik | 1.156 |
+| ✅ Selesai | 1.237 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.056** |
-| ♟️ Total langkah dimainkan (semua game) | 144.836 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.066** |
+| ♟️ Total langkah dimainkan (semua game) | 144.988 |
 | 📖 Pembukaan berbeda yang muncul | 506 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 586× (45,4%)
+- `e4` — 587× (45,4%)
 - `d4` — 390× (30,2%)
 - `c4` — 114× (8,8%)
 - `Nf3` — 106× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.53 WIB | ⚫ Hitam menang | 🔌 API | French Defense | 152 |
 | 14 Des 2026, 16.53 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense: Modern Variation | 265 |
 | 14 Des 2026, 16.53 WIB | ⚪ Putih menang | 🔌 API | Modern Defense: Standard Line | 133 |
 | 14 Des 2026, 16.53 WIB | ⚫ Hitam menang | 🔌 API | Pirc Defense | 238 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.51 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 89 |
 | 14 Des 2026, 16.51 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Normal Variation | 123 |
 | 14 Des 2026, 16.51 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 56 |
-| 14 Des 2026, 16.50 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Colorado Countergambit Accepted | 165 |
 
 ## 🗂️ Cara data disimpan
 

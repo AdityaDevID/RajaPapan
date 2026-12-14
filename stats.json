@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:53:34.759Z",
- "games": 1291,
- "api": 1155,
- "finished": 1236,
+ "updated": "2026-12-14T09:53:46.842Z",
+ "games": 1292,
+ "api": 1156,
+ "finished": 1237,
  "abandoned": 55,
- "plies": 144836,
- "nodes": 9056,
+ "plies": 144988,
+ "nodes": 9066,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 577,
+  "0-1": 578,
   "1/2-1/2": 86,
   "1-0": 573
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 586,
+  "e4": 587,
   "Nf3": 106,
   "d4": 390,
   "Nc3": 16,
@@ -417,7 +417,7 @@
    "none": 1
   },
   "C00|French Defense": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4649,25 +4649,6 @@
  },
  "recent": [
   {
-   "gid": "antaucdox9g",
-   "d": "2026-12-14T08:51:13.879Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a17twq4y3lgd",
    "d": "2026-12-14T08:51:16.946Z",
    "c": {
@@ -7499,6 +7480,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a453nfqh45k",
+   "d": "2026-12-14T09:53:33.121Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 152,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
