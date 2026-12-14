@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.48 WIB · 620 pembukaan berbeda dari 1.816 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.48 WIB · 620 pembukaan berbeda dari 1.817 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -53,16 +53,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 44 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
 | 45 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 46 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 47 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 48 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A11 | English Opening: Caro-Kann Defensive System | **7** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 51 | C20 | King's Pawn Game: Mengarini's Opening | **7** | 0 / 0 | 0 | 0 | 0 |
-| 52 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 53 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 54 | B01 | Scandinavian Defense | **7** | 1 / 0 | 0 | 0 | 0 |
-| 55 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
-| 56 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
+| 47 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 48 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 49 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A11 | English Opening: Caro-Kann Defensive System | **7** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 52 | C20 | King's Pawn Game: Mengarini's Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 53 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 54 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 55 | B01 | Scandinavian Defense | **7** | 1 / 0 | 0 | 0 | 0 |
+| 56 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
 | 57 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 58 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
 | 59 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |

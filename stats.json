@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:48:24.490Z",
- "games": 1816,
- "api": 1680,
- "finished": 1761,
+ "updated": "2026-12-14T12:48:30.085Z",
+ "games": 1817,
+ "api": 1681,
+ "finished": 1762,
  "abandoned": 55,
- "plies": 207116,
- "nodes": 12824,
+ "plies": 207253,
+ "nodes": 12831,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 823,
   "1/2-1/2": 116,
-  "1-0": 822
+  "1-0": 823
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 823,
+  "e4": 824,
   "Nf3": 156,
   "d4": 565,
   "Nc3": 25,
@@ -840,7 +840,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Dragon": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5675,25 +5675,6 @@
  },
  "recent": [
   {
-   "gid": "a17cjygqhij5",
-   "d": "2026-12-14T11:57:32.857Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "as799x40pev",
    "d": "2026-12-14T11:57:51.294Z",
    "c": {
@@ -8518,6 +8499,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ak4wurfiavk",
+   "d": "2026-12-14T12:48:22.445Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
     "rt": {},
     "acc": 0,
     "stars": 0,
