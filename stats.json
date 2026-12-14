@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:39:11.635Z",
- "games": 1971,
- "api": 1835,
- "finished": 1916,
+ "updated": "2026-12-14T13:39:28.527Z",
+ "games": 1972,
+ "api": 1836,
+ "finished": 1917,
  "abandoned": 55,
- "plies": 225996,
- "nodes": 13899,
+ "plies": 226106,
+ "nodes": 13907,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 893,
+  "0-1": 894,
   "1/2-1/2": 127,
   "1-0": 896
  },
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 25,
-  "c4": 164,
+  "c4": 165,
   "Nh3": 1,
   "b4": 8,
   "c3": 2,
@@ -2172,7 +2172,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5900,25 +5900,6 @@
  },
  "recent": [
   {
-   "gid": "a9xm64nmewx",
-   "d": "2026-12-14T12:49:44.423Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1plxq7fdifq",
    "d": "2026-12-14T12:50:35.352Z",
    "c": {
@@ -8743,6 +8724,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1p5zwe99xz8",
+   "d": "2026-12-14T13:39:24.067Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
