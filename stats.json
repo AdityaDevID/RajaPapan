@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:40:59.813Z",
- "games": 1796,
- "api": 1660,
- "finished": 1741,
+ "updated": "2026-12-14T12:41:02.965Z",
+ "games": 1797,
+ "api": 1661,
+ "finished": 1742,
  "abandoned": 55,
- "plies": 204634,
- "nodes": 12674,
+ "plies": 204911,
+ "nodes": 12682,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 813,
-  "1/2-1/2": 115,
+  "1/2-1/2": 116,
   "1-0": 813
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 811,
   "Nf3": 154,
-  "d4": 562,
+  "d4": 563,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -4647,7 +4647,7 @@
    "none": 0
   },
   "D31|Semi-Slav Defense: Accelerated Move Order": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5665,25 +5665,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a6je8jua873",
-   "d": "2026-12-14T11:52:15.054Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A47|Pseudo Queen's Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1xbraarezaf",
    "d": "2026-12-14T11:52:13.029Z",
@@ -8509,6 +8490,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4zwohrnp7g",
+   "d": "2026-12-14T12:40:58.525Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 277,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Semi-Slav Defense: Accelerated Move Order",
     "rt": {},
     "acc": 0,
     "stars": 0,
