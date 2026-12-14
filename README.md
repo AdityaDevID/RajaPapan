@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1175-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8209-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1176-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8219-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-466-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.175** |
-| 🔌 Di antaranya dari API publik | 1.040 |
-| ✅ Selesai | 1.121 |
+| 🎮 Total pertandingan | **1.176** |
+| 🔌 Di antaranya dari API publik | 1.041 |
+| ✅ Selesai | 1.122 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.209** |
-| ♟️ Total langkah dimainkan (semua game) | 131.215 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.219** |
+| ♟️ Total langkah dimainkan (semua game) | 131.297 |
 | 📖 Pembukaan berbeda yang muncul | 466 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 526× (44,8%)
+- `e4` — 526× (44,7%)
 - `d4` — 357× (30,4%)
-- `c4` — 104× (8,9%)
+- `c4` — 105× (8,9%)
 - `Nf3` — 101× (8,6%)
 - `f4` — 19× (1,6%)
 - `Nc3` — 15× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.06 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation | 82 |
 | 14 Des 2026, 16.06 WIB | ⚪ Putih menang | 🔌 API | Hippopotamus Defense | 89 |
 | 14 Des 2026, 16.04 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | 73 |
 | 14 Des 2026, 16.04 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 104 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.02 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Old Sicilian | 174 |
 | 14 Des 2026, 16.02 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Opening | 117 |
 | 14 Des 2026, 16.02 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 247 |
-| 14 Des 2026, 16.01 WIB | ⚫ Hitam menang | 🔌 API | Philidor Defense: Exchange Variation | 86 |
 
 ## 🗂️ Cara data disimpan
 

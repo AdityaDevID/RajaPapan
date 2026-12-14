@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.06 WIB · 466 pembukaan berbeda dari 1.175 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.06 WIB · 466 pembukaan berbeda dari 1.176 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -53,25 +53,25 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 44 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
 | 45 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 46 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 47 | C00 | French Defense: St. George Defense, Three Pawn Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 48 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 49 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 51 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 52 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 53 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 54 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 55 | B23 | Sicilian Defense: Closed | **5** | 1 / 0 | 0 | 0 | 1 |
-| 56 | A00 | Van Geet Opening | **5** | 1 / 0 | 0 | 0 | 1 |
-| 57 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 58 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 59 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 60 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 61 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 62 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
-| 63 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 64 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 65 | A30 | English Opening: Symmetrical Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 47 | A30 | English Opening: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 48 | C00 | French Defense: St. George Defense, Three Pawn Attack | **5** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 50 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 52 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 53 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 54 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
+| 55 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 56 | B23 | Sicilian Defense: Closed | **5** | 1 / 0 | 0 | 0 | 1 |
+| 57 | A00 | Van Geet Opening | **5** | 1 / 0 | 0 | 0 | 1 |
+| 58 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 59 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 60 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 61 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 62 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 63 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
+| 64 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 65 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 66 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
 | 67 | A50 | Indian Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 68 | E61 | King's Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
