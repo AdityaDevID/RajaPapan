@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:20:37.290Z",
- "games": 1909,
- "api": 1773,
- "finished": 1854,
+ "updated": "2026-12-14T13:20:44.764Z",
+ "games": 1910,
+ "api": 1774,
+ "finished": 1855,
  "abandoned": 55,
- "plies": 218376,
- "nodes": 13469,
+ "plies": 218456,
+ "nodes": 13475,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 865,
+  "0-1": 866,
   "1/2-1/2": 123,
   "1-0": 866
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 861,
   "Nf3": 161,
-  "d4": 602,
+  "d4": 603,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -5788,28 +5788,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D31|Queen's Gambit Declined: Semi-Slav, Abrahams Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2oepd5fryr",
-   "d": "2026-12-14T12:27:22.592Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Max Lange Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hg7ul5jbpk",
    "d": "2026-12-14T12:27:26.890Z",
@@ -8635,6 +8625,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Labahn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wv24vq8rdj",
+   "d": "2026-12-14T13:20:32.368Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Semi-Slav, Abrahams Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
