@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:32:21.646Z",
- "games": 1581,
- "api": 1445,
- "finished": 1526,
+ "updated": "2026-12-14T11:32:52.798Z",
+ "games": 1582,
+ "api": 1446,
+ "finished": 1527,
  "abandoned": 55,
- "plies": 178978,
- "nodes": 11148,
+ "plies": 179128,
+ "nodes": 11155,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 723,
+  "0-1": 724,
   "1/2-1/2": 99,
   "1-0": 704
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 719,
   "Nf3": 135,
-  "d4": 485,
+  "d4": 486,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -5212,28 +5212,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D37|Queen's Gambit Declined: Three Knights Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a19b3hedu3hp",
-   "d": "2026-12-14T10:44:18.605Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A52|Indian Defense: Budapest Gambit Accepted, Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1v3k1t9kgy6",
    "d": "2026-12-14T10:44:33.558Z",
@@ -8059,6 +8049,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|East Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1tj389k5kq",
+   "d": "2026-12-14T11:32:49.000Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D37|Queen's Gambit Declined: Three Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
