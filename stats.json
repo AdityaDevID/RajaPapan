@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:16:53.280Z",
- "games": 2083,
- "api": 1947,
- "finished": 2028,
+ "updated": "2026-12-14T14:16:56.224Z",
+ "games": 2084,
+ "api": 1948,
+ "finished": 2029,
  "abandoned": 55,
- "plies": 239536,
- "nodes": 14690,
+ "plies": 239740,
+ "nodes": 14697,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 951,
+  "0-1": 952,
   "1/2-1/2": 135,
   "1-0": 942
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 924,
-  "Nf3": 172,
+  "Nf3": 173,
   "d4": 667,
   "Nc3": 32,
   "g3": 20,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 25,
+   "n": 26,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6098,25 +6098,6 @@
  },
  "recent": [
   {
-   "gid": "arkm9ci6gqo",
-   "d": "2026-12-14T13:26:40.192Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 162,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1pofhvnnyyg",
    "d": "2026-12-14T13:26:59.300Z",
    "c": {
@@ -8941,6 +8922,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "al8to214ahn",
+   "d": "2026-12-14T14:16:51.662Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 204,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
