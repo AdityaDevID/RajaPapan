@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:43:00.372Z",
- "games": 1619,
- "api": 1483,
- "finished": 1564,
+ "updated": "2026-12-14T11:43:04.909Z",
+ "games": 1620,
+ "api": 1484,
+ "finished": 1565,
  "abandoned": 55,
- "plies": 183661,
- "nodes": 11418,
+ "plies": 183775,
+ "nodes": 11426,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 740,
+  "0-1": 741,
   "1/2-1/2": 103,
   "1-0": 721
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 735,
   "Nf3": 140,
-  "d4": 498,
+  "d4": 499,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5270,25 +5270,6 @@
  },
  "recent": [
   {
-   "gid": "aatfzq89vad",
-   "d": "2026-12-14T10:59:00.925Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2avgx3tghkg",
    "d": "2026-12-14T10:59:19.310Z",
    "c": {
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "auyhrantbfm",
+   "d": "2026-12-14T11:43:01.113Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
