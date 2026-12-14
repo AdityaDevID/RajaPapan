@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:39:32.134Z",
- "games": 1606,
- "api": 1470,
- "finished": 1551,
+ "updated": "2026-12-14T11:40:01.154Z",
+ "games": 1607,
+ "api": 1471,
+ "finished": 1552,
  "abandoned": 55,
- "plies": 182063,
- "nodes": 11327,
+ "plies": 182279,
+ "nodes": 11334,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 734,
-  "1/2-1/2": 102,
+  "1/2-1/2": 103,
   "1-0": 715
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 730,
+  "e4": 731,
   "Nf3": 138,
   "d4": 494,
   "Nc3": 22,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 29,
+   "n": 30,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5261,25 +5261,6 @@
  },
  "recent": [
   {
-   "gid": "a1bqyl2h211y",
-   "d": "2026-12-14T10:53:55.892Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D85|Grünfeld Defense: Exchange Variation, Modern Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aco6p2txhmz",
    "d": "2026-12-14T10:54:41.655Z",
    "c": {
@@ -8104,6 +8085,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ayddvspwe20",
+   "d": "2026-12-14T11:39:56.000Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 216,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
