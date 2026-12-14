@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:12:12.937Z",
- "games": 370,
- "api": 236,
- "finished": 316,
+ "updated": "2026-12-14T00:14:16.836Z",
+ "games": 371,
+ "api": 237,
+ "finished": 317,
  "abandoned": 54,
- "plies": 39972,
- "nodes": 2285,
+ "plies": 40089,
+ "nodes": 2286,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 162,
   "1/2-1/2": 40,
-  "1-0": 114
+  "1-0": 115
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 156,
+  "e4": 157,
   "Nf3": 32,
   "d4": 109,
   "Nc3": 3,
@@ -1358,7 +1358,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Kiel Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1665,25 +1665,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a163lq32y17x",
-   "d": "2026-12-13T17:03:18.284Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 126,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20kwjazjvc1",
    "d": "2026-12-13T17:05:15.907Z",
@@ -4522,6 +4503,25 @@
     "col": "",
     "fm": "e4",
     "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15gr0u8ccey",
+   "d": "2026-12-14T00:14:09.828Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Kiel Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
