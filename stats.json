@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:46:48.926Z",
- "games": 1813,
- "api": 1677,
- "finished": 1758,
+ "updated": "2026-12-14T12:47:16.262Z",
+ "games": 1814,
+ "api": 1678,
+ "finished": 1759,
  "abandoned": 55,
- "plies": 206780,
- "nodes": 12798,
+ "plies": 206835,
+ "nodes": 12808,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 822,
   "1/2-1/2": 116,
-  "1-0": 820
+  "1-0": 821
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 822,
+  "e4": 823,
   "Nf3": 156,
   "d4": 564,
   "Nc3": 25,
@@ -5662,28 +5662,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C20|King's Pawn Game: Alapin Opening": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1u1sv0stfrh",
-   "d": "2026-12-14T11:57:09.735Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1eg9e9dqhz1",
    "d": "2026-12-14T11:57:18.955Z",
@@ -8509,6 +8499,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29uqlwskzu8",
+   "d": "2026-12-14T12:47:12.760Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Alapin Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
