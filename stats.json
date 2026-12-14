@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:10:13.061Z",
- "games": 390,
- "api": 256,
- "finished": 336,
+ "updated": "2026-12-14T01:13:28.295Z",
+ "games": 391,
+ "api": 257,
+ "finished": 337,
  "abandoned": 54,
- "plies": 42853,
- "nodes": 2373,
+ "plies": 43051,
+ "nodes": 2384,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 170,
-  "1/2-1/2": 42,
+  "1/2-1/2": 43,
   "1-0": 124
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 165,
-  "Nf3": 35,
+  "Nf3": 36,
   "d4": 114,
   "Nc3": 3,
   "g3": 3,
@@ -1680,28 +1680,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Ross Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a43zsn1isie",
-   "d": "2026-12-13T18:09:48.275Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a4qgpf0tmwr",
    "d": "2026-12-13T18:11:50.330Z",
@@ -4540,6 +4530,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1nlyfhgd41k",
+   "d": "2026-12-14T01:13:19.947Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 198,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Ross Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
