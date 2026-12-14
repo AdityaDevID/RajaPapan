@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:01:43.274Z",
- "games": 1024,
- "api": 889,
- "finished": 970,
+ "updated": "2026-12-14T08:02:32.378Z",
+ "games": 1025,
+ "api": 890,
+ "finished": 971,
  "abandoned": 54,
- "plies": 113050,
- "nodes": 7078,
+ "plies": 113111,
+ "nodes": 7088,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 459,
   "1/2-1/2": 64,
-  "1-0": 447
+  "1-0": 448
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 452,
+  "e4": 453,
   "Nf3": 89,
   "d4": 314,
   "Nc3": 14,
@@ -3898,28 +3898,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Steiner Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a171pyj6sl83",
-   "d": "2026-12-14T07:20:05.884Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 111,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D41|Queen's Gambit Declined: Semi-Tarrasch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae92iyf0wgh",
    "d": "2026-12-14T07:20:22.794Z",
@@ -6745,6 +6735,25 @@
     "col": "",
     "fm": "e4",
     "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a242azds62oj",
+   "d": "2026-12-14T08:02:25.274Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Steiner Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
