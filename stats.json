@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:54:22.778Z",
- "games": 2329,
- "api": 2193,
- "finished": 2274,
+ "updated": "2026-12-14T15:54:33.472Z",
+ "games": 2330,
+ "api": 2194,
+ "finished": 2275,
  "abandoned": 55,
- "plies": 270145,
- "nodes": 16416,
+ "plies": 270264,
+ "nodes": 16424,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1063,
   "1/2-1/2": 159,
-  "1-0": 1052
+  "1-0": 1053
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1045,
   "Nf3": 187,
-  "d4": 743,
+  "d4": 744,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -6427,28 +6427,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D01|Richter-Veresov Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aj62086ejsd",
-   "d": "2026-12-14T14:49:52.139Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 101,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2198h06dy8b",
    "d": "2026-12-14T14:51:00.247Z",
@@ -9274,6 +9264,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c8h7je5smx",
+   "d": "2026-12-14T15:54:29.356Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D01|Richter-Veresov Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
