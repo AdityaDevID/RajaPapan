@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:25:52.137Z",
- "games": 2265,
- "api": 2129,
- "finished": 2210,
+ "updated": "2026-12-14T15:26:01.002Z",
+ "games": 2266,
+ "api": 2130,
+ "finished": 2211,
  "abandoned": 55,
- "plies": 262512,
- "nodes": 15960,
+ "plies": 262591,
+ "nodes": 15963,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1027,
   "1/2-1/2": 153,
-  "1-0": 1030
+  "1-0": 1031
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1008,
+  "e4": 1009,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -255,7 +255,7 @@
    "none": 1
   },
   "C44|Scotch Game: Lolli Variation": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6359,25 +6359,6 @@
  },
  "recent": [
   {
-   "gid": "a19obrrxhlcs",
-   "d": "2026-12-14T14:26:23.439Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1yhwtx6ar34",
    "d": "2026-12-14T14:26:14.144Z",
    "c": {
@@ -9202,6 +9183,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Schlechter Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27kc4kwebo9",
+   "d": "2026-12-14T15:25:48.518Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|Scotch Game: Lolli Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
