@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:51:00.689Z",
- "games": 578,
- "api": 443,
- "finished": 524,
+ "updated": "2026-12-14T05:51:03.449Z",
+ "games": 579,
+ "api": 444,
+ "finished": 525,
  "abandoned": 54,
- "plies": 63705,
- "nodes": 3549,
+ "plies": 63771,
+ "nodes": 3556,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 259,
+  "0-1": 260,
   "1/2-1/2": 46,
   "1-0": 219
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 251,
+  "e4": 252,
   "Nf3": 51,
   "d4": 170,
   "Nc3": 5,
@@ -2367,28 +2367,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C33|King's Gambit Accepted: Bishop's Gambit, Bledow Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "axbs5mc0yuo",
-   "d": "2026-12-14T02:53:16.035Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 159,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "66z0yz0hmxmoe9f7",
    "d": "2026-12-14T02:54:16.857Z",
@@ -5221,6 +5211,25 @@
     "col": "",
     "fm": "c4",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ad9z5n99adp",
+   "d": "2026-12-14T05:50:57.974Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C33|King's Gambit Accepted: Bishop's Gambit, Bledow Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
