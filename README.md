@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1479-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10434-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1480-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10443-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-550-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 18.00 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 18.01 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.479** |
-| 🔌 Di antaranya dari API publik | 1.343 |
-| ✅ Selesai | 1.424 |
+| 🎮 Total pertandingan | **1.480** |
+| 🔌 Di antaranya dari API publik | 1.344 |
+| ✅ Selesai | 1.425 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.434** |
-| ♟️ Total langkah dimainkan (semua game) | 167.607 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.443** |
+| ♟️ Total langkah dimainkan (semua game) | 167.742 |
 | 📖 Pembukaan berbeda yang muncul | 550 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 671× (45,4%)
+- `e4` — 672× (45,4%)
 - `d4` — 454× (30,7%)
 - `Nf3` — 126× (8,5%)
 - `c4` — 124× (8,4%)
@@ -107,10 +107,10 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 9 | A06 | Zukertort Opening | **18** | 1 / 0 | 0 | 0 | 1 |
 | 10 | E10 | Indian Defense: Anti-Nimzo-Indian | **17** | 0 / 0 | 0 | 0 | 0 |
 | 11 | A40 | Queen's Pawn Game: Modern Defense | **17** | 0 / 0 | 0 | 0 | 0 |
-| 12 | A40 | Queen's Pawn Game | **16** | 0 / 0 | 0 | 0 | 0 |
-| 13 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
-| 14 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
-| 15 | C00 | French Defense: Normal Variation | **15** | 0 / 0 | 0 | 0 | 0 |
+| 12 | C00 | French Defense: Normal Variation | **16** | 0 / 0 | 0 | 0 | 0 |
+| 13 | A40 | Queen's Pawn Game | **16** | 0 / 0 | 0 | 0 | 0 |
+| 14 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
+| 15 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
 | 16 | A45 | Indian Defense: Accelerated London System | **15** | 0 / 0 | 0 | 0 | 0 |
 | 17 | A40 | Horwitz Defense | **13** | 0 / 0 | 0 | 0 | 0 |
 | 18 | B00 | Nimzowitsch Defense: Mikenas Variation | **12** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.01 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 135 |
 | 14 Des 2026, 18.00 WIB | ⚪ Putih menang | 🔌 API | Blackmar-Diemer Gambit: Lemberger Countergambit, Soller Attack | 85 |
 | 14 Des 2026, 18.00 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Hector Gambit | 77 |
 | 14 Des 2026, 18.00 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game | 53 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Falkbeer Variation | 86 |
 | 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | King's Knight Opening | 122 |
 | 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 70 |
-| 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | Philidor Defense: Exchange Variation | 130 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:00:59.559Z",
- "games": 1479,
- "api": 1343,
- "finished": 1424,
+ "updated": "2026-12-14T11:01:10.166Z",
+ "games": 1480,
+ "api": 1344,
+ "finished": 1425,
  "abandoned": 55,
- "plies": 167607,
- "nodes": 10434,
+ "plies": 167742,
+ "nodes": 10443,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 671,
   "1/2-1/2": 96,
-  "1-0": 657
+  "1-0": 658
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 671,
+  "e4": 672,
   "Nf3": 126,
   "d4": 454,
   "Nc3": 20,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5045,25 +5045,6 @@
  },
  "recent": [
   {
-   "gid": "a1ns6e5ip535",
-   "d": "2026-12-14T10:08:46.350Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 126,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D08|Queen's Gambit Declined: Albin Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2c4ewwax8nn",
    "d": "2026-12-14T10:08:58.789Z",
    "c": {
@@ -7888,6 +7869,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Blackmar-Diemer Gambit: Lemberger Countergambit, Soller Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16t5tyfcguf",
+   "d": "2026-12-14T11:01:03.659Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
