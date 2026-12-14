@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:27:07.730Z",
- "games": 1230,
- "api": 1094,
- "finished": 1175,
+ "updated": "2026-12-14T09:28:34.110Z",
+ "games": 1231,
+ "api": 1095,
+ "finished": 1176,
  "abandoned": 55,
- "plies": 137677,
- "nodes": 8606,
+ "plies": 137753,
+ "nodes": 8614,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 556,
+  "0-1": 557,
   "1/2-1/2": 84,
   "1-0": 535
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 554,
+  "e4": 555,
   "Nf3": 104,
   "d4": 375,
   "Nc3": 16,
@@ -246,7 +246,7 @@
    "none": 2
   },
   "B02|Alekhine Defense: Scandinavian Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4442,25 +4442,6 @@
  },
  "recent": [
   {
-   "gid": "a166trft69xp",
-   "d": "2026-12-14T08:22:35.931Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a28lnx3khesl",
    "d": "2026-12-14T08:23:21.226Z",
    "c": {
@@ -7292,6 +7273,25 @@
     "col": "",
     "fm": "d4",
     "op": "B06|Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6u6mle223q",
+   "d": "2026-12-14T09:28:30.275Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Scandinavian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
