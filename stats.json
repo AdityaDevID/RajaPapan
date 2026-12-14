@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:57:04.817Z",
- "games": 2645,
- "api": 2509,
- "finished": 2590,
+ "updated": "2026-12-14T17:57:37.393Z",
+ "games": 2646,
+ "api": 2510,
+ "finished": 2591,
  "abandoned": 55,
- "plies": 309386,
- "nodes": 18518,
+ "plies": 309564,
+ "nodes": 18523,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1198,
+  "0-1": 1199,
   "1/2-1/2": 188,
   "1-0": 1204
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1182,
   "Nf3": 213,
-  "d4": 847,
+  "d4": 848,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -1992,7 +1992,7 @@
    "none": 0
   },
   "D05|Queen's Pawn Game: Colle System": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "ax7s7srd86w",
-   "d": "2026-12-14T17:00:46.020Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1a296rrneq6",
    "d": "2026-12-14T17:01:22.277Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Charousek Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apdqq6qwysg",
+   "d": "2026-12-14T17:56:50.449Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 178,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D05|Queen's Pawn Game: Colle System",
     "rt": {},
     "acc": 0,
     "stars": 0,
