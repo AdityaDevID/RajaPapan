@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:33:13.480Z",
- "games": 1775,
- "api": 1639,
- "finished": 1720,
+ "updated": "2026-12-14T12:33:25.047Z",
+ "games": 1776,
+ "api": 1640,
+ "finished": 1721,
  "abandoned": 55,
- "plies": 202327,
- "nodes": 12510,
+ "plies": 202424,
+ "nodes": 12515,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 804,
   "1/2-1/2": 113,
-  "1-0": 803
+  "1-0": 804
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 807,
   "Nf3": 149,
-  "d4": 553,
+  "d4": 554,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 23,
+   "n": 24,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5612,25 +5612,6 @@
  },
  "recent": [
   {
-   "gid": "a225l6zmanru",
-   "d": "2026-12-14T11:45:01.667Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "adobpdn9qm6",
    "d": "2026-12-14T11:45:08.998Z",
    "c": {
@@ -8455,6 +8436,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Declined Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a77o07lvao4",
+   "d": "2026-12-14T12:33:21.344Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
