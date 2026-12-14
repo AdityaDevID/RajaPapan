@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:24:38.345Z",
- "games": 2559,
- "api": 2423,
- "finished": 2504,
+ "updated": "2026-12-14T17:24:48.958Z",
+ "games": 2560,
+ "api": 2424,
+ "finished": 2505,
  "abandoned": 55,
- "plies": 298614,
+ "plies": 298830,
  "nodes": 17955,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1153,
+  "0-1": 1154,
   "1/2-1/2": 185,
   "1-0": 1166
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1142,
+  "e4": 1143,
   "Nf3": 204,
   "d4": 823,
   "Nc3": 35,
@@ -327,7 +327,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 17,
+   "n": 18,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "azqfcu6nc6g",
-   "d": "2026-12-14T16:28:16.326Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aycviue97o5",
    "d": "2026-12-14T16:28:39.914Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16smkvkcvdz",
+   "d": "2026-12-14T17:24:41.553Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 216,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
     "rt": {},
     "acc": 0,
     "stars": 0,

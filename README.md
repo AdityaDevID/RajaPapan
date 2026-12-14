@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2559-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2560-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17955-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-742-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.559** |
-| 🔌 Di antaranya dari API publik | 2.423 |
-| ✅ Selesai | 2.504 |
+| 🎮 Total pertandingan | **2.560** |
+| 🔌 Di antaranya dari API publik | 2.424 |
+| ✅ Selesai | 2.505 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.955** |
-| ♟️ Total langkah dimainkan (semua game) | 298.614 |
+| ♟️ Total langkah dimainkan (semua game) | 298.830 |
 | 📖 Pembukaan berbeda yang muncul | 742 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.142× (44,6%)
-- `d4` — 823× (32,2%)
+- `e4` — 1.143× (44,6%)
+- `d4` — 823× (32,1%)
 - `c4` — 211× (8,2%)
 - `Nf3` — 204× (8%)
 - `Nc3` — 35× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 216 |
 | 15 Des 2026, 00.24 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 119 |
 | 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 100 |
 | 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 64 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.22 WIB | ⚪ Putih menang | 🔌 API | Hungarian Opening: Indian Defense | 113 |
 | 15 Des 2026, 00.22 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Attack, with e6 | 130 |
 | 15 Des 2026, 00.22 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Sicilian Invitation | 66 |
-| 15 Des 2026, 00.21 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: El Columpio Defense | 63 |
 
 ## 🗂️ Cara data disimpan
 
