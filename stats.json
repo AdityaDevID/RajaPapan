@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:55:53.598Z",
- "games": 795,
- "api": 660,
- "finished": 741,
+ "updated": "2026-12-14T06:55:57.323Z",
+ "games": 796,
+ "api": 661,
+ "finished": 742,
  "abandoned": 54,
- "plies": 86953,
- "nodes": 5321,
+ "plies": 87032,
+ "nodes": 5331,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 354,
   "1/2-1/2": 58,
-  "1-0": 329
+  "1-0": 330
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 13,
-  "c4": 80,
+  "c4": 81,
   "Nh3": 1,
   "b4": 6,
   "c3": 1,
@@ -3178,28 +3178,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A34|English Opening: Symmetrical Variation, Fianchetto Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a26ersx7nie1",
-   "d": "2026-12-14T06:09:31.294Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ap0qx6b6gxx",
    "d": "2026-12-14T06:09:45.078Z",
@@ -6025,6 +6015,25 @@
     "col": "",
     "fm": "d4",
     "op": "E00|Catalan Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aohznz7kyqc",
+   "d": "2026-12-14T06:55:47.204Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A34|English Opening: Symmetrical Variation, Fianchetto Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
