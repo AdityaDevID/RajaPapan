@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:14:28.796Z",
- "games": 2235,
- "api": 2099,
- "finished": 2180,
+ "updated": "2026-12-14T15:14:34.897Z",
+ "games": 2236,
+ "api": 2100,
+ "finished": 2181,
  "abandoned": 55,
- "plies": 258589,
- "nodes": 15781,
+ "plies": 258693,
+ "nodes": 15787,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1014,
+  "0-1": 1015,
   "1/2-1/2": 150,
   "1-0": 1016
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 993,
   "Nf3": 180,
-  "d4": 721,
+  "d4": 722,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -6301,28 +6301,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D31|Queen's Gambit Declined: Charousek Variation, Miladinovic Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a6shw8tmn8d",
-   "d": "2026-12-14T14:17:07.217Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 191,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D11|Slav Defense: Modern Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1axt1ttdjpi",
    "d": "2026-12-14T14:17:18.559Z",
@@ -9148,6 +9138,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|East Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g5xxkg1dxr",
+   "d": "2026-12-14T15:14:30.284Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Charousek Variation, Miladinovic Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
