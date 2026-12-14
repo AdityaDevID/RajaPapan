@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.41 WIB · 647 pembukaan berbeda dari 1.980 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.41 WIB · 647 pembukaan berbeda dari 1.981 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -45,16 +45,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 36 | A15 | English Opening: Anglo-Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
 | 37 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 38 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 39 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 40 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 41 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
-| 43 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 44 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 45 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 46 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 47 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 48 | C20 | King's Pawn Game: Mengarini's Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 39 | C20 | King's Pawn Game: Mengarini's Opening | **9** | 0 / 0 | 0 | 0 | 0 |
+| 40 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 41 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 42 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
+| 44 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 45 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 46 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 47 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 49 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
 | 50 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 51 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |

@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1980-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13960-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1981-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13968-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-647-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.980** |
-| 🔌 Di antaranya dari API publik | 1.844 |
-| ✅ Selesai | 1.925 |
+| 🎮 Total pertandingan | **1.981** |
+| 🔌 Di antaranya dari API publik | 1.845 |
+| ✅ Selesai | 1.926 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.960** |
-| ♟️ Total langkah dimainkan (semua game) | 226.989 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.968** |
+| ♟️ Total langkah dimainkan (semua game) | 227.063 |
 | 📖 Pembukaan berbeda yang muncul | 647 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 886× (44,7%)
+- `e4` — 887× (44,8%)
 - `d4` — 630× (31,8%)
 - `Nf3` — 166× (8,4%)
 - `c4` — 166× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.41 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 74 |
 | 14 Des 2026, 20.41 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Colle System, Grünfeld Formation | 120 |
 | 14 Des 2026, 20.41 WIB | ⚫ Hitam menang | 🔌 API | Elephant Gambit: Paulsen Countergambit | 172 |
 | 14 Des 2026, 20.41 WIB | 🤝 Seri | 🔌 API | Indian Defense | 170 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.39 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Hopton Attack | 94 |
 | 14 Des 2026, 20.39 WIB | ⚪ Putih menang | 🔌 API | English Opening: Agincourt Defense | 63 |
 | 14 Des 2026, 20.39 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense | 110 |
-| 14 Des 2026, 20.38 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 99 |
 
 ## 🗂️ Cara data disimpan
 

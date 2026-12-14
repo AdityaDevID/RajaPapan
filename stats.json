@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:41:42.553Z",
- "games": 1980,
- "api": 1844,
- "finished": 1925,
+ "updated": "2026-12-14T13:41:56.830Z",
+ "games": 1981,
+ "api": 1845,
+ "finished": 1926,
  "abandoned": 55,
- "plies": 226989,
- "nodes": 13960,
+ "plies": 227063,
+ "nodes": 13968,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 898,
+  "0-1": 899,
   "1/2-1/2": 128,
   "1-0": 899
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 886,
+  "e4": 887,
   "Nf3": 166,
   "d4": 630,
   "Nc3": 29,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5918,25 +5918,6 @@
  },
  "recent": [
   {
-   "gid": "a1x8nu1pdebr",
-   "d": "2026-12-14T12:53:37.305Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a218j15y2unh",
    "d": "2026-12-14T12:54:12.214Z",
    "c": {
@@ -8761,6 +8742,25 @@
     "col": "",
     "fm": "d4",
     "op": "D04|Queen's Pawn Game: Colle System, Grünfeld Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ab901hlsem6",
+   "d": "2026-12-14T13:41:48.357Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
