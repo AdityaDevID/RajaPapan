@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:16:40.815Z",
- "games": 1065,
- "api": 930,
- "finished": 1011,
+ "updated": "2026-12-14T08:17:11.157Z",
+ "games": 1066,
+ "api": 931,
+ "finished": 1012,
  "abandoned": 54,
- "plies": 117869,
- "nodes": 7390,
+ "plies": 117939,
+ "nodes": 7399,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 483,
+  "0-1": 484,
   "1/2-1/2": 69,
   "1-0": 459
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 3,
-  "b3": 6,
+  "b3": 7,
   "Na3": 3
  },
  "openings": {
@@ -2190,7 +2190,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Graz Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4018,25 +4018,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "arb9qqpsdhw",
-   "d": "2026-12-14T07:31:26.239Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D49|Semi-Slav Defense: Meran Variation, Sozin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1o6nfakun1i",
    "d": "2026-12-14T07:31:49.339Z",
@@ -6862,6 +6843,25 @@
     "col": "",
     "fm": "e4",
     "op": "C54|Italian Game: Classical Variation, Giuoco Pianissimo, with a6",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11fwncywfbo",
+   "d": "2026-12-14T08:17:07.838Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Graz Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
