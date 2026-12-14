@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1567-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11039-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1568-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11048-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-565-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.567** |
-| 🔌 Di antaranya dari API publik | 1.431 |
-| ✅ Selesai | 1.512 |
+| 🎮 Total pertandingan | **1.568** |
+| 🔌 Di antaranya dari API publik | 1.432 |
+| ✅ Selesai | 1.513 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.039** |
-| ♟️ Total langkah dimainkan (semua game) | 177.252 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.048** |
+| ♟️ Total langkah dimainkan (semua game) | 177.396 |
 | 📖 Pembukaan berbeda yang muncul | 565 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 - `e4` — 716× (45,7%)
 - `d4` — 478× (30,5%)
-- `Nf3` — 133× (8,5%)
+- `Nf3` — 134× (8,5%)
 - `c4` — 132× (8,4%)
 - `Nc3` — 22× (1,4%)
 - `f4` — 21× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.27 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Queenside Fianchetto Variation | 144 |
 | 14 Des 2026, 18.27 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Knights Variation, Alburt-Miles Variation | 87 |
 | 14 Des 2026, 18.27 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 58 |
 | 14 Des 2026, 18.26 WIB | ⚪ Putih menang | 🔌 API | Kádas Opening | 111 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.25 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense | 121 |
 | 14 Des 2026, 18.25 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 84 |
 | 14 Des 2026, 18.24 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Kingside Fianchetto | 59 |
-| 14 Des 2026, 18.24 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Anti-Torre | 122 |
 
 ## 🗂️ Cara data disimpan
 
