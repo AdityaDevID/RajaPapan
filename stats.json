@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:52:55.041Z",
- "games": 584,
- "api": 449,
- "finished": 530,
+ "updated": "2026-12-14T05:53:00.227Z",
+ "games": 585,
+ "api": 450,
+ "finished": 531,
  "abandoned": 54,
- "plies": 64152,
- "nodes": 3598,
+ "plies": 64197,
+ "nodes": 3605,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 262,
   "1/2-1/2": 46,
-  "1-0": 222
+  "1-0": 223
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 254,
   "Nf3": 51,
-  "d4": 172,
+  "d4": 173,
   "Nc3": 5,
   "g3": 4,
   "d3": 4,
@@ -1748,7 +1748,7 @@
    "none": 0
   },
   "D10|Slav Defense: Exchange Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2388,25 +2388,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2g9i9i8uncn",
-   "d": "2026-12-14T03:06:31.905Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A35|English Opening: Symmetrical Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26o31ezl75a",
    "d": "2026-12-14T03:11:17.346Z",
@@ -5232,6 +5213,25 @@
     "col": "",
     "fm": "e4",
     "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agy4hlx711",
+   "d": "2026-12-14T05:52:56.764Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 45,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D10|Slav Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
