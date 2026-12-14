@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:26:47.096Z",
- "games": 2408,
- "api": 2272,
- "finished": 2353,
+ "updated": "2026-12-14T16:27:10.396Z",
+ "games": 2409,
+ "api": 2273,
+ "finished": 2354,
  "abandoned": 55,
- "plies": 279317,
- "nodes": 16956,
+ "plies": 279526,
+ "nodes": 16961,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1095,
   "1/2-1/2": 166,
-  "1-0": 1092
+  "1-0": 1093
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1075,
+  "e4": 1076,
   "Nf3": 194,
   "d4": 774,
   "Nc3": 34,
@@ -5016,7 +5016,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Lion Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6520,25 +6520,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2cov8tpfhaf",
-   "d": "2026-12-14T15:23:25.327Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1fwg52r6ibx",
    "d": "2026-12-14T15:24:32.213Z",
@@ -9364,6 +9345,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1k03mu034kh",
+   "d": "2026-12-14T16:27:01.978Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 209,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Lion Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
