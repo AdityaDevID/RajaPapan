@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:50:33.890Z",
- "games": 984,
- "api": 849,
- "finished": 930,
+ "updated": "2026-12-14T07:50:40.440Z",
+ "games": 985,
+ "api": 850,
+ "finished": 931,
  "abandoned": 54,
- "plies": 107992,
- "nodes": 6779,
+ "plies": 108115,
+ "nodes": 6787,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 438,
   "1/2-1/2": 61,
-  "1-0": 431
+  "1-0": 432
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 429,
   "Nf3": 87,
-  "d4": 301,
+  "d4": 302,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3756,7 +3756,7 @@
    "none": 0
   },
   "A46|Indian Defense: London System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3820,25 +3820,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "apn58whjmec",
-   "d": "2026-12-14T07:07:15.505Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aytk9dbpe02",
    "d": "2026-12-14T07:07:25.083Z",
@@ -6664,6 +6645,25 @@
     "col": "",
     "fm": "c4",
     "op": "A27|English Opening: King's English Variation, Three Knights System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1t8vo6ibavv",
+   "d": "2026-12-14T07:50:36.994Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
