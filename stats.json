@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:31:35.071Z",
- "games": 501,
- "api": 366,
- "finished": 447,
+ "updated": "2026-12-14T05:32:00.277Z",
+ "games": 502,
+ "api": 367,
+ "finished": 448,
  "abandoned": 54,
- "plies": 56647,
- "nodes": 2910,
+ "plies": 56704,
+ "nodes": 2920,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 222,
   "1/2-1/2": 46,
-  "1-0": 179
+  "1-0": 180
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 4,
   "d3": 4,
   "f4": 9,
-  "c4": 59,
+  "c4": 60,
   "Nh3": 1,
   "b4": 4,
   "c3": 1,
@@ -1978,28 +1978,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A34|English Opening: Symmetrical Variation, Normal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a153hsveijzq",
-   "d": "2026-12-13T23:16:19.267Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 106,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|Scotch Game: Lolli Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a562a56nxkb",
    "d": "2026-12-13T23:19:56.454Z",
@@ -4832,6 +4822,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16symi5a7n0",
+   "d": "2026-12-14T05:31:56.929Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A34|English Opening: Symmetrical Variation, Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
