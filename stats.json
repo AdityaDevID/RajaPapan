@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:40:19.242Z",
- "games": 1794,
- "api": 1658,
- "finished": 1739,
+ "updated": "2026-12-14T12:40:43.070Z",
+ "games": 1795,
+ "api": 1659,
+ "finished": 1740,
  "abandoned": 55,
- "plies": 204494,
- "nodes": 12656,
+ "plies": 204549,
+ "nodes": 12666,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 813,
   "1/2-1/2": 115,
-  "1-0": 811
+  "1-0": 812
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 811,
   "Nf3": 154,
-  "d4": 560,
+  "d4": 561,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -5653,28 +5653,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A80|Dutch Defense: Kingfisher Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a9c9xp86n3f",
-   "d": "2026-12-14T11:51:34.134Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2eotcjn90v6",
    "d": "2026-12-14T11:52:04.867Z",
@@ -8500,6 +8490,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Nimzowitsch Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1bz4t9robdz",
+   "d": "2026-12-14T12:40:39.425Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Kingfisher Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
