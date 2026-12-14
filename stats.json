@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:55:57.323Z",
- "games": 796,
- "api": 661,
- "finished": 742,
+ "updated": "2026-12-14T06:55:59.941Z",
+ "games": 797,
+ "api": 662,
+ "finished": 743,
  "abandoned": 54,
- "plies": 87032,
- "nodes": 5331,
+ "plies": 87148,
+ "nodes": 5336,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 354,
+  "0-1": 355,
   "1/2-1/2": 58,
   "1-0": 330
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 349,
-  "Nf3": 71,
+  "Nf3": 72,
   "d4": 240,
   "Nc3": 10,
   "g3": 5,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 24,
+   "n": 25,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3190,25 +3190,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ap0qx6b6gxx",
-   "d": "2026-12-14T06:09:45.078Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening: Schlechter Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18j3p4fi4du",
    "d": "2026-12-14T06:09:45.777Z",
@@ -6034,6 +6015,25 @@
     "col": "",
     "fm": "c4",
     "op": "A34|English Opening: Symmetrical Variation, Fianchetto Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20a2idizlnp",
+   "d": "2026-12-14T06:55:51.617Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
