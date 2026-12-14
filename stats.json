@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:15:15.674Z",
- "games": 2239,
- "api": 2103,
- "finished": 2184,
+ "updated": "2026-12-14T15:15:44.690Z",
+ "games": 2240,
+ "api": 2104,
+ "finished": 2185,
  "abandoned": 55,
- "plies": 259045,
- "nodes": 15805,
+ "plies": 259104,
+ "nodes": 15807,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1018,
   "1/2-1/2": 150,
-  "1-0": 1016
+  "1-0": 1017
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 995,
-  "Nf3": 180,
+  "Nf3": 181,
   "d4": 723,
   "Nc3": 34,
   "g3": 24,
@@ -6285,7 +6285,7 @@
    "none": 0
   },
   "A05|King's Indian Attack: Symmetrical Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6313,25 +6313,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1fefrn5n135",
-   "d": "2026-12-14T14:18:43.254Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 244,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a16ng23jfi17",
    "d": "2026-12-14T14:18:28.364Z",
@@ -9157,6 +9138,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Paulsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akdhyi0spo4",
+   "d": "2026-12-14T15:15:38.193Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 59,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack: Symmetrical Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
