@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:40:44.716Z",
- "games": 2156,
- "api": 2020,
- "finished": 2101,
+ "updated": "2026-12-14T14:40:54.881Z",
+ "games": 2157,
+ "api": 2021,
+ "finished": 2102,
  "abandoned": 55,
- "plies": 248354,
- "nodes": 15211,
+ "plies": 248464,
+ "nodes": 15218,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 981,
+  "0-1": 982,
   "1/2-1/2": 145,
   "1-0": 975
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 958,
+  "e4": 959,
   "Nf3": 176,
   "d4": 693,
   "Nc3": 34,
@@ -2307,7 +2307,7 @@
    "none": 0
   },
   "C25|Vienna Game: Omaha Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6206,25 +6206,6 @@
  },
  "recent": [
   {
-   "gid": "a15l3t87mdiu",
-   "d": "2026-12-14T13:50:40.878Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|Rat Defense: Small Center Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ainyfq7foas",
    "d": "2026-12-14T13:50:35.203Z",
    "c": {
@@ -9049,6 +9030,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qsuu7vdy5m",
+   "d": "2026-12-14T14:40:46.163Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Omaha Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
