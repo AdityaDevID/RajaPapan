@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:58:12.318Z",
- "games": 604,
- "api": 469,
- "finished": 550,
+ "updated": "2026-12-14T05:58:14.843Z",
+ "games": 605,
+ "api": 470,
+ "finished": 551,
  "abandoned": 54,
- "plies": 66400,
- "nodes": 3777,
+ "plies": 66452,
+ "nodes": 3783,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 271,
+  "0-1": 272,
   "1/2-1/2": 47,
   "1-0": 232
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 262,
+  "e4": 263,
   "Nf3": 53,
   "d4": 179,
   "Nc3": 6,
@@ -1820,7 +1820,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2469,25 +2469,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2ahjwm1pw46",
-   "d": "2026-12-14T04:25:15.685Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Latvian Gambit Accepted: Bilguer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a29fy6m3gjux",
    "d": "2026-12-14T04:27:08.244Z",
@@ -5313,6 +5294,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ssfxk0bhfp",
+   "d": "2026-12-14T05:58:11.318Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 52,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
