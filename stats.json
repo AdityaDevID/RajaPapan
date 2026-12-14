@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:53:11.325Z",
- "games": 2186,
- "api": 2050,
- "finished": 2131,
+ "updated": "2026-12-14T14:53:15.469Z",
+ "games": 2187,
+ "api": 2051,
+ "finished": 2132,
  "abandoned": 55,
- "plies": 252473,
- "nodes": 15434,
+ "plies": 252717,
+ "nodes": 15440,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 993,
-  "1/2-1/2": 147,
+  "1/2-1/2": 148,
   "1-0": 991
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 968,
   "Nf3": 179,
-  "d4": 705,
+  "d4": 706,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 24,
+   "n": 25,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6224,25 +6224,6 @@
  },
  "recent": [
   {
-   "gid": "a12ie684l9r9",
-   "d": "2026-12-14T14:00:51.521Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D11|Slav Defense: Modern Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a284r45dwxi8",
    "d": "2026-12-14T14:01:15.682Z",
    "c": {
@@ -9067,6 +9048,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Elephant Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fys6dm6bia",
+   "d": "2026-12-14T14:53:10.539Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 244,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
