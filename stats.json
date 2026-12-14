@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:57:24.908Z",
- "games": 800,
- "api": 665,
- "finished": 746,
+ "updated": "2026-12-14T06:57:45.372Z",
+ "games": 801,
+ "api": 666,
+ "finished": 747,
  "abandoned": 54,
- "plies": 87314,
- "nodes": 5358,
+ "plies": 87369,
+ "nodes": 5362,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 356,
   "1/2-1/2": 58,
-  "1-0": 332
+  "1-0": 333
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 350,
+  "e4": 351,
   "Nf3": 72,
   "d4": 242,
   "Nc3": 10,
@@ -2865,7 +2865,7 @@
    "none": 0
   },
   "B40|Sicilian Defense: Drazic Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3208,25 +3208,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1wahpm8kyup",
-   "d": "2026-12-14T06:11:01.338Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Max Lange Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1s9mw8pchvc",
    "d": "2026-12-14T06:10:58.114Z",
@@ -6052,6 +6033,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a102w222nags",
+   "d": "2026-12-14T06:57:41.604Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: Drazic Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
