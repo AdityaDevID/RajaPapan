@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:02:18.223Z",
- "games": 1684,
- "api": 1548,
- "finished": 1629,
+ "updated": "2026-12-14T12:02:25.441Z",
+ "games": 1685,
+ "api": 1549,
+ "finished": 1630,
  "abandoned": 55,
- "plies": 190991,
- "nodes": 11868,
+ "plies": 191061,
+ "nodes": 11875,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 767,
+  "0-1": 768,
   "1/2-1/2": 108,
   "1-0": 754
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 766,
+  "e4": 767,
   "Nf3": 145,
   "d4": 520,
   "Nc3": 24,
@@ -5392,28 +5392,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C63|Ruy Lopez: Schliemann Defense, Dyckhoff Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aprh71nm3ae",
-   "d": "2026-12-14T11:17:42.816Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Liebig Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1m5uyub53u3",
    "d": "2026-12-14T11:17:46.780Z",
@@ -8239,6 +8229,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A43|Benoni Defense: Zilbermints-Benoni Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ybi4774m7w",
+   "d": "2026-12-14T12:02:20.388Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C63|Ruy Lopez: Schliemann Defense, Dyckhoff Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
