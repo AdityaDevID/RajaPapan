@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 14.38 WIB · 398 pembukaan berbeda dari 941 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 14.38 WIB · 398 pembukaan berbeda dari 942 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -89,56 +89,56 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 80 | C44 | King's Pawn Game: Tayler Opening | **3** | 0 / 0 | 0 | 0 | 0 |
 | 81 | C40 | Latvian Gambit Accepted: Bilguer Variation | **3** | 1 / 0 | 0 | 0 | 0 |
 | 82 | B00 | Nimzowitsch Defense: Woodchuck Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 83 | A00 | Polish Opening | **3** | 0 / 0 | 0 | 0 | 0 |
-| 84 | D07 | Queen's Gambit Declined: Chigorin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 85 | D06 | Queen's Gambit Declined: Marshall Defense | **3** | 0 / 1 | 0 | 0 | 0 |
-| 86 | D38 | Queen's Gambit Declined: Ragozin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 87 | D02 | Queen's Pawn Game: London System, with e6 | **3** | 0 / 0 | 0 | 0 | 0 |
-| 88 | C44 | Scotch Game | **3** | 1 / 0 | 0 | 0 | 0 |
-| 89 | B40 | Sicilian Defense: Drazic Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 90 | B20 | Sicilian Defense: Keres Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 91 | B50 | Sicilian Defense: Modern Variations | **3** | 1 / 0 | 0 | 0 | 1 |
-| 92 | A00 | Sodium Attack | **3** | 0 / 0 | 0 | 0 | 0 |
-| 93 | A04 | Zukertort Opening: Herrstrom Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
-| 94 | A56 | Benoni Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 95 | A02 | Bird Opening: From's Gambit | **2** | 0 / 0 | 0 | 0 | 0 |
-| 96 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 97 | C23 | Bishop's Opening | **2** | 0 / 0 | 0 | 0 | 0 |
-| 98 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 99 | A46 | Döry Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 100 | A10 | English Opening: Anglo-Dutch Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 101 | A15 | English Opening: Anglo-Indian Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 102 | A15 | English Opening: Anglo-Indian Defense, King's Indian Formation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 103 | A17 | English Opening: Anglo-Indian Defense, Queen's Indian Formation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 104 | A29 | English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | **2** | 0 / 0 | 0 | 0 | 0 |
-| 105 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 106 | A30 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 107 | C47 | Four Knights Game | **2** | 0 / 0 | 0 | 0 | 0 |
-| 108 | C47 | Four Knights Game: Gunsberg Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 109 | C11 | French Defense: Classical Variation, Steinitz Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 110 | C12 | French Defense: Classical, 4. Bg5 | **2** | 0 / 0 | 0 | 0 | 0 |
-| 111 | C00 | French Defense: King's Indian Attack | **2** | 1 / 0 | 0 | 0 | 1 |
-| 112 | C05 | French Defense: Tarrasch Variation, Closed Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 113 | C40 | Gunderam Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 114 | A46 | Indian Defense: Czech-Indian | **2** | 0 / 0 | 0 | 0 | 0 |
-| 115 | E00 | Indian Defense: Devin Gambit | **2** | 1 / 0 | 0 | 0 | 1 |
-| 116 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 117 | A49 | Indian Defense: Przepiorka Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 118 | E60 | Indian Defense: West Indian Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 119 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 120 | A07 | King's Indian Attack | **2** | 0 / 0 | 0 | 0 | 0 |
-| 121 | C40 | King's Knight Opening | **2** | 0 / 0 | 0 | 0 | 0 |
-| 122 | C44 | King's Knight Opening: Normal Variation | **2** | 1 / 0 | 0 | 0 | 1 |
-| 123 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
-| 124 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
-| 125 | B06 | Modern Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 126 | B06 | Modern Defense: Lizard Defense, Mittenberger Gambit | **2** | 0 / 0 | 0 | 0 | 0 |
-| 127 | B06 | Modern Defense: Two Knights Variation, Suttles Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 128 | A01 | Nimzo-Larsen Attack: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 129 | B00 | Nimzowitsch Defense: Franco-Nimzowitsch Variation | **2** | 0 / 0 | 0 | 0 | 0 |
-| 130 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **2** | 0 / 0 | 0 | 0 | 0 |
-| 131 | A41 | Old Indian Defense | **2** | 0 / 1 | 0 | 0 | 0 |
-| 132 | A53 | Old Indian Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 83 | A53 | Old Indian Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 84 | A00 | Polish Opening | **3** | 0 / 0 | 0 | 0 | 0 |
+| 85 | D07 | Queen's Gambit Declined: Chigorin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 86 | D06 | Queen's Gambit Declined: Marshall Defense | **3** | 0 / 1 | 0 | 0 | 0 |
+| 87 | D38 | Queen's Gambit Declined: Ragozin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 88 | D02 | Queen's Pawn Game: London System, with e6 | **3** | 0 / 0 | 0 | 0 | 0 |
+| 89 | C44 | Scotch Game | **3** | 1 / 0 | 0 | 0 | 0 |
+| 90 | B40 | Sicilian Defense: Drazic Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 91 | B20 | Sicilian Defense: Keres Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 92 | B50 | Sicilian Defense: Modern Variations | **3** | 1 / 0 | 0 | 0 | 1 |
+| 93 | A00 | Sodium Attack | **3** | 0 / 0 | 0 | 0 | 0 |
+| 94 | A04 | Zukertort Opening: Herrstrom Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
+| 95 | A56 | Benoni Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 96 | A02 | Bird Opening: From's Gambit | **2** | 0 / 0 | 0 | 0 | 0 |
+| 97 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 98 | C23 | Bishop's Opening | **2** | 0 / 0 | 0 | 0 | 0 |
+| 99 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 100 | A46 | Döry Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 101 | A10 | English Opening: Anglo-Dutch Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 102 | A15 | English Opening: Anglo-Indian Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 103 | A15 | English Opening: Anglo-Indian Defense, King's Indian Formation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 104 | A17 | English Opening: Anglo-Indian Defense, Queen's Indian Formation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 105 | A29 | English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | **2** | 0 / 0 | 0 | 0 | 0 |
+| 106 | A35 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 107 | A30 | English Opening: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 108 | C47 | Four Knights Game | **2** | 0 / 0 | 0 | 0 | 0 |
+| 109 | C47 | Four Knights Game: Gunsberg Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 110 | C11 | French Defense: Classical Variation, Steinitz Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 111 | C12 | French Defense: Classical, 4. Bg5 | **2** | 0 / 0 | 0 | 0 | 0 |
+| 112 | C00 | French Defense: King's Indian Attack | **2** | 1 / 0 | 0 | 0 | 1 |
+| 113 | C05 | French Defense: Tarrasch Variation, Closed Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 114 | C40 | Gunderam Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 115 | A46 | Indian Defense: Czech-Indian | **2** | 0 / 0 | 0 | 0 | 0 |
+| 116 | E00 | Indian Defense: Devin Gambit | **2** | 1 / 0 | 0 | 0 | 1 |
+| 117 | A45 | Indian Defense: Omega Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 118 | A49 | Indian Defense: Przepiorka Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 119 | E60 | Indian Defense: West Indian Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 120 | C33 | King's Gambit Accepted: Bishop's Gambit, Bogoljubow Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 121 | A07 | King's Indian Attack | **2** | 0 / 0 | 0 | 0 | 0 |
+| 122 | C40 | King's Knight Opening | **2** | 0 / 0 | 0 | 0 | 0 |
+| 123 | C44 | King's Knight Opening: Normal Variation | **2** | 1 / 0 | 0 | 0 | 1 |
+| 124 | C20 | King's Pawn Opening | **2** | 2 / 0 | 0 | 0 | 2 |
+| 125 | A00 | Mieses Opening | **2** | 2 / 0 | 0 | 0 | 0 |
+| 126 | B06 | Modern Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 127 | B06 | Modern Defense: Lizard Defense, Mittenberger Gambit | **2** | 0 / 0 | 0 | 0 | 0 |
+| 128 | B06 | Modern Defense: Two Knights Variation, Suttles Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 129 | A01 | Nimzo-Larsen Attack: Symmetrical Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 130 | B00 | Nimzowitsch Defense: Franco-Nimzowitsch Variation | **2** | 0 / 0 | 0 | 0 | 0 |
+| 131 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **2** | 0 / 0 | 0 | 0 | 0 |
+| 132 | A41 | Old Indian Defense | **2** | 0 / 1 | 0 | 0 | 0 |
 | 133 | D21 | Queen's Gambit Accepted: Normal Variation | **2** | 0 / 1 | 0 | 0 | 0 |
 | 134 | D06 | Queen's Gambit Declined: Austrian Defense, Haberditz Variation | **2** | 1 / 0 | 1 | 0 | 0 |
 | 135 | D31 | Queen's Gambit Declined: Janowski Variation | **2** | 0 / 0 | 0 | 0 | 0 |
