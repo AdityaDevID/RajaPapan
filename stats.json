@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:16:40.024Z",
- "games": 2381,
- "api": 2245,
- "finished": 2326,
+ "updated": "2026-12-14T16:16:59.232Z",
+ "games": 2382,
+ "api": 2246,
+ "finished": 2327,
  "abandoned": 55,
- "plies": 276343,
- "nodes": 16778,
+ "plies": 276475,
+ "nodes": 16784,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1081,
+  "0-1": 1082,
   "1/2-1/2": 164,
   "1-0": 1081
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1064,
+  "e4": 1065,
   "Nf3": 191,
   "d4": 764,
   "Nc3": 34,
@@ -2154,7 +2154,7 @@
    "none": 0
   },
   "C47|Four Knights Game: Gunsberg Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6503,25 +6503,6 @@
  },
  "recent": [
   {
-   "gid": "a23yftfch6m7",
-   "d": "2026-12-14T15:12:55.493Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense: Standard Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1lplen93viz",
    "d": "2026-12-14T15:13:51.490Z",
    "c": {
@@ -9346,6 +9327,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af3cc1wqueh",
+   "d": "2026-12-14T16:16:43.927Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 132,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Gunsberg Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
