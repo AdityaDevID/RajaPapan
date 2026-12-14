@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:07:31.439Z",
- "games": 2058,
- "api": 1922,
- "finished": 2003,
+ "updated": "2026-12-14T14:07:40.620Z",
+ "games": 2059,
+ "api": 1923,
+ "finished": 2004,
  "abandoned": 55,
- "plies": 236205,
- "nodes": 14526,
+ "plies": 236295,
+ "nodes": 14533,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 937,
+  "0-1": 938,
   "1/2-1/2": 133,
   "1-0": 933
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 912,
   "Nf3": 171,
-  "d4": 657,
+  "d4": 658,
   "Nc3": 32,
   "g3": 20,
   "d3": 4,
@@ -6049,28 +6049,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D70|Neo-Grünfeld Defense: with Nf3": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a5ggczv3ckm",
-   "d": "2026-12-14T13:20:30.029Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Labahn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wv24vq8rdj",
    "d": "2026-12-14T13:20:32.368Z",
@@ -8896,6 +8886,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Polish Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "algumv7g4ap",
+   "d": "2026-12-14T14:07:30.913Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D70|Neo-Grünfeld Defense: with Nf3",
     "rt": {},
     "acc": 0,
     "stars": 0,
