@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:55:30.210Z",
- "games": 2639,
- "api": 2503,
- "finished": 2584,
+ "updated": "2026-12-14T17:56:00.883Z",
+ "games": 2640,
+ "api": 2504,
+ "finished": 2585,
  "abandoned": 55,
- "plies": 308547,
- "nodes": 18484,
+ "plies": 308665,
+ "nodes": 18491,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1193,
+  "0-1": 1194,
   "1/2-1/2": 188,
   "1-0": 1203
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1180,
   "Nf3": 213,
-  "d4": 845,
+  "d4": 846,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -3279,7 +3279,7 @@
    "none": 0
   },
   "D11|Slav Defense: Modern Line": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "atxbwrha0ix",
-   "d": "2026-12-14T17:00:01.319Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening: From's Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2bm3rpb1mmb",
    "d": "2026-12-14T17:00:20.062Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack: Double Fianchetto",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29mh2i3s65p",
+   "d": "2026-12-14T17:55:53.083Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D11|Slav Defense: Modern Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
