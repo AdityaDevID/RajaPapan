@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:34:59.870Z",
- "games": 1109,
- "api": 974,
- "finished": 1055,
+ "updated": "2026-12-14T08:35:28.963Z",
+ "games": 1110,
+ "api": 975,
+ "finished": 1056,
  "abandoned": 54,
- "plies": 123005,
- "nodes": 7734,
+ "plies": 123052,
+ "nodes": 7740,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 505,
   "1/2-1/2": 74,
-  "1-0": 476
+  "1-0": 477
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 486,
+  "e4": 487,
   "Nf3": 98,
   "d4": 343,
   "Nc3": 15,
@@ -4141,28 +4141,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Kennedy Variation, Riemann Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2613xq451ar",
-   "d": "2026-12-14T07:42:30.839Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 55,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Blackmar-Diemer Gambit: Zeller Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1b4otkaooop",
    "d": "2026-12-14T07:42:35.602Z",
@@ -6988,6 +6978,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11szmhh2b8d",
+   "d": "2026-12-14T08:35:25.692Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 47,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Riemann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
