@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:29:04.192Z",
- "games": 1376,
- "api": 1240,
- "finished": 1321,
+ "updated": "2026-12-14T10:29:10.349Z",
+ "games": 1377,
+ "api": 1241,
+ "finished": 1322,
  "abandoned": 55,
- "plies": 155476,
- "nodes": 9669,
+ "plies": 155521,
+ "nodes": 9676,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 616,
   "1/2-1/2": 94,
-  "1-0": 611
+  "1-0": 612
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 619,
+  "e4": 620,
   "Nf3": 116,
   "d4": 425,
   "Nc3": 17,
@@ -4816,28 +4816,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C60|Ruy Lopez": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1s74gy9ee2m",
-   "d": "2026-12-14T09:26:21.690Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ty0l18j59",
    "d": "2026-12-14T09:26:30.605Z",
@@ -7663,6 +7653,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ac1jy0lcxf0",
+   "d": "2026-12-14T10:29:02.910Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 45,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C60|Ruy Lopez",
     "rt": {},
     "acc": 0,
     "stars": 0,
