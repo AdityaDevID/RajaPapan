@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:02:08.717Z",
- "games": 1683,
- "api": 1547,
- "finished": 1628,
+ "updated": "2026-12-14T12:02:18.223Z",
+ "games": 1684,
+ "api": 1548,
+ "finished": 1629,
  "abandoned": 55,
- "plies": 190920,
- "nodes": 11858,
+ "plies": 190991,
+ "nodes": 11868,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 767,
   "1/2-1/2": 108,
-  "1-0": 753
+  "1-0": 754
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 766,
-  "Nf3": 144,
+  "Nf3": 145,
   "d4": 520,
   "Nc3": 24,
   "g3": 15,
@@ -5383,28 +5383,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A43|Benoni Defense: Zilbermints-Benoni Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a17qmrq5ecww",
-   "d": "2026-12-14T11:17:21.265Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 194,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aprh71nm3ae",
    "d": "2026-12-14T11:17:42.816Z",
@@ -8230,6 +8220,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: Delayed Alapin Variation, with e6",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25sgz3hiuia",
+   "d": "2026-12-14T12:02:14.533Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A43|Benoni Defense: Zilbermints-Benoni Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
