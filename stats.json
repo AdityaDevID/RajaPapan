@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:48:17.880Z",
- "games": 2317,
- "api": 2181,
- "finished": 2262,
+ "updated": "2026-12-14T15:48:44.492Z",
+ "games": 2318,
+ "api": 2182,
+ "finished": 2263,
  "abandoned": 55,
- "plies": 268111,
- "nodes": 16331,
+ "plies": 268220,
+ "nodes": 16338,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1056,
   "1/2-1/2": 156,
-  "1-0": 1050
+  "1-0": 1051
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1035,
   "Nf3": 187,
-  "d4": 742,
+  "d4": 743,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 28,
+   "n": 29,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6422,25 +6422,6 @@
  },
  "recent": [
   {
-   "gid": "a1p6klr228ov",
-   "d": "2026-12-14T14:46:00.301Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 230,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22anwuhhh76",
    "d": "2026-12-14T14:46:01.958Z",
    "c": {
@@ -9265,6 +9246,25 @@
     "col": "",
     "fm": "e4",
     "op": "B28|Sicilian Defense: O'Kelly Variation, Normal System, Cortlever Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13omv8d7j77",
+   "d": "2026-12-14T15:48:40.152Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
