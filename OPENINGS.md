@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 22.03 WIB · 689 pembukaan berbeda dari 2.213 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 22.03 WIB · 689 pembukaan berbeda dari 2.214 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -45,10 +45,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 36 | C00 | French Defense: St. George Defense, Three Pawn Attack | **11** | 0 / 0 | 0 | 0 | 0 |
 | 37 | A00 | Hungarian Opening | **11** | 1 / 0 | 0 | 0 | 1 |
 | 38 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 39 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
-| 40 | A15 | English Opening: Anglo-Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
-| 41 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B06 | Modern Defense | **10** | 0 / 0 | 0 | 0 | 0 |
+| 39 | B06 | Modern Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 40 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
+| 41 | A15 | English Opening: Anglo-Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
+| 42 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 43 | A48 | Queen's Pawn Game: Barry Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 44 | A00 | Van't Kruijs Opening | **10** | 0 / 0 | 0 | 0 | 0 |
 | 45 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
