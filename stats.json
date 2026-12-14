@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:23:48.488Z",
- "games": 1218,
- "api": 1082,
- "finished": 1163,
+ "updated": "2026-12-14T09:24:10.469Z",
+ "games": 1219,
+ "api": 1083,
+ "finished": 1164,
  "abandoned": 55,
- "plies": 136124,
- "nodes": 8523,
+ "plies": 136319,
+ "nodes": 8529,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 551,
   "1/2-1/2": 84,
-  "1-0": 528
+  "1-0": 529
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 551,
+  "e4": 552,
   "Nf3": 102,
   "d4": 370,
   "Nc3": 16,
@@ -4393,28 +4393,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B21|Sicilian Defense: Morphy Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "af8l9fa6qdn",
-   "d": "2026-12-14T08:19:33.839Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a181j2w3ecse",
    "d": "2026-12-14T08:19:41.340Z",
@@ -7247,6 +7237,25 @@
     "col": "",
     "fm": "d4",
     "op": "D06|Queen's Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1tbejos1iga",
+   "d": "2026-12-14T09:24:06.598Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 195,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Morphy Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
