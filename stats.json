@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:56:46.124Z",
- "games": 2024,
- "api": 1888,
- "finished": 1969,
+ "updated": "2026-12-14T13:57:36.284Z",
+ "games": 2025,
+ "api": 1889,
+ "finished": 1970,
  "abandoned": 55,
- "plies": 232305,
- "nodes": 14299,
+ "plies": 232421,
+ "nodes": 14303,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 919,
+  "0-1": 920,
   "1/2-1/2": 132,
   "1-0": 918
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 899,
+  "e4": 900,
   "Nf3": 170,
   "d4": 645,
   "Nc3": 30,
@@ -5986,28 +5986,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C47|Four Knights Game: Scotch Variation, Oxford Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "anfnq6vv24i",
-   "d": "2026-12-14T13:08:22.220Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed, Traditional",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a23fkthl11r9",
    "d": "2026-12-14T13:04:02.509Z",
@@ -8833,6 +8823,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Queen's Knight",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rjzj8t1iu5",
+   "d": "2026-12-14T13:57:32.469Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Scotch Variation, Oxford Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
