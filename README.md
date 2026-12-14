@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1754-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12359-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1755-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12369-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-607-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.754** |
-| 🔌 Di antaranya dari API publik | 1.618 |
-| ✅ Selesai | 1.699 |
+| 🎮 Total pertandingan | **1.755** |
+| 🔌 Di antaranya dari API publik | 1.619 |
+| ✅ Selesai | 1.700 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.359** |
-| ♟️ Total langkah dimainkan (semua game) | 199.604 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.369** |
+| ♟️ Total langkah dimainkan (semua game) | 199.782 |
 | 📖 Pembukaan berbeda yang muncul | 607 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,11 +81,11 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `e4` — 797× (45,4%)
 - `d4` — 547× (31,2%)
 - `Nf3` — 147× (8,4%)
-- `c4` — 143× (8,2%)
+- `c4` — 143× (8,1%)
 - `Nc3` — 25× (1,4%)
 - `f4` — 23× (1,3%)
 - `g3` — 17× (1%)
-- `b3` — 15× (0,9%)
+- `b3` — 16× (0,9%)
 - `e3` — 8× (0,5%)
 - `b4` — 7× (0,4%)
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.25 WIB | 🤝 Seri | 🔌 API | Nimzo-Larsen Attack: Polish Variation | 178 |
 | 14 Des 2026, 19.25 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 85 |
 | 14 Des 2026, 19.24 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 135 |
 | 14 Des 2026, 19.24 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 277 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.23 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Alapin Variation | 83 |
 | 14 Des 2026, 19.22 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 69 |
 | 14 Des 2026, 19.22 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 67 |
-| 14 Des 2026, 19.20 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Fianchetto Attack | 111 |
 
 ## 🗂️ Cara data disimpan
 
