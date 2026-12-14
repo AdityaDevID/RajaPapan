@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-953-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6545-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-954-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6556-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-402-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **953** |
-| 🔌 Di antaranya dari API publik | 818 |
-| ✅ Selesai | 899 |
+| 🎮 Total pertandingan | **954** |
+| 🔌 Di antaranya dari API publik | 819 |
+| ✅ Selesai | 900 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.545** |
-| ♟️ Total langkah dimainkan (semua game) | 104.449 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.556** |
+| ♟️ Total langkah dimainkan (semua game) | 104.522 |
 | 📖 Pembukaan berbeda yang muncul | 402 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 - `e4` — 412× (43,2%)
 - `d4` — 291× (30,5%)
-- `c4` — 92× (9,7%)
+- `c4` — 92× (9,6%)
 - `Nf3` — 87× (9,1%)
 - `f4` — 17× (1,8%)
 - `Nc3` — 14× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.41 WIB | ⚪ Putih menang | 🔌 API | Anderssen's Opening | 73 |
 | 14 Des 2026, 14.41 WIB | ⚫ Hitam menang | 🔌 API | King's Knight Opening | 128 |
 | 14 Des 2026, 14.41 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Carlson Gambit | 86 |
 | 14 Des 2026, 14.41 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Knights Variation, Alburt-Miles Variation | 208 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.39 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Knight Variation, Franco-Hiva Gambit | 86 |
 | 14 Des 2026, 14.39 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Nimzowitsch Gambit | 97 |
 | 14 Des 2026, 14.39 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 87 |
-| 14 Des 2026, 14.38 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | 111 |
 
 ## 🗂️ Cara data disimpan
 
