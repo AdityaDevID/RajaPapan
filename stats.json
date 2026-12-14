@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:23:50.052Z",
- "games": 1923,
- "api": 1787,
- "finished": 1868,
+ "updated": "2026-12-14T13:23:57.074Z",
+ "games": 1924,
+ "api": 1788,
+ "finished": 1869,
  "abandoned": 55,
- "plies": 220096,
- "nodes": 13569,
+ "plies": 220166,
+ "nodes": 13578,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 871,
+  "0-1": 872,
   "1/2-1/2": 125,
   "1-0": 872
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 866,
-  "Nf3": 161,
+  "Nf3": 162,
   "d4": 608,
   "Nc3": 29,
   "g3": 17,
@@ -3630,7 +3630,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Sicilian Invitation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5818,25 +5818,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a14p67hxaxjc",
-   "d": "2026-12-14T12:32:46.893Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 101,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a6532f3r6em",
    "d": "2026-12-14T12:33:09.539Z",
@@ -8662,6 +8643,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1inde29tqc7",
+   "d": "2026-12-14T13:23:48.774Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Sicilian Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1923-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13569-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1924-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13578-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-636-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.923** |
-| 🔌 Di antaranya dari API publik | 1.787 |
-| ✅ Selesai | 1.868 |
+| 🎮 Total pertandingan | **1.924** |
+| 🔌 Di antaranya dari API publik | 1.788 |
+| ✅ Selesai | 1.869 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.569** |
-| ♟️ Total langkah dimainkan (semua game) | 220.096 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.578** |
+| ♟️ Total langkah dimainkan (semua game) | 220.166 |
 | 📖 Pembukaan berbeda yang muncul | 636 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 - `e4` — 866× (45%)
 - `d4` — 608× (31,6%)
-- `Nf3` — 161× (8,4%)
+- `Nf3` — 162× (8,4%)
 - `c4` — 158× (8,2%)
 - `Nc3` — 29× (1,5%)
 - `f4` — 24× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.23 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Sicilian Invitation | 70 |
 | 14 Des 2026, 20.23 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 99 |
 | 14 Des 2026, 20.23 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 116 |
 | 14 Des 2026, 20.22 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Closed | 165 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.22 WIB | 🤝 Seri | 🔌 API | King's Indian Defense: Normal Variation | 285 |
 | 14 Des 2026, 20.22 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 113 |
 | 14 Des 2026, 20.21 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Modern Defense | 90 |
-| 14 Des 2026, 20.21 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: London System | 141 |
 
 ## 🗂️ Cara data disimpan
 
