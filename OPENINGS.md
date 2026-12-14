@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.53 WIB · 337 pembukaan berbeda dari 787 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.53 WIB · 337 pembukaan berbeda dari 788 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -49,23 +49,23 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 40 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
 | 41 | A13 | English Opening: Agincourt Defense | **4** | 1 / 0 | 0 | 0 | 1 |
 | 42 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 43 | C00 | French Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 44 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 45 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 46 | D30 | Queen's Gambit Declined | **4** | 0 / 0 | 0 | 0 | 0 |
-| 47 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
-| 48 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
-| 49 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 50 | A00 | Van Geet Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 51 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 52 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 53 | A43 | Benoni Defense: French Benoni | **3** | 0 / 0 | 0 | 0 | 0 |
-| 54 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 55 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 56 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 57 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 58 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 59 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 43 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
+| 44 | C00 | French Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 45 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
+| 46 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 47 | D30 | Queen's Gambit Declined | **4** | 0 / 0 | 0 | 0 | 0 |
+| 48 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
+| 49 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
+| 50 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 51 | A00 | Van Geet Opening | **4** | 1 / 0 | 0 | 0 | 1 |
+| 52 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 53 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 54 | A43 | Benoni Defense: French Benoni | **3** | 0 / 0 | 0 | 0 | 0 |
+| 55 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 56 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 57 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 58 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 59 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
 | 60 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
 | 61 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
 | 62 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
