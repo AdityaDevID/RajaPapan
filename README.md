@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2345-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16533-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2346-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16541-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-708-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.345** |
-| 🔌 Di antaranya dari API publik | 2.209 |
-| ✅ Selesai | 2.290 |
+| 🎮 Total pertandingan | **2.346** |
+| 🔌 Di antaranya dari API publik | 2.210 |
+| ✅ Selesai | 2.291 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.533** |
-| ♟️ Total langkah dimainkan (semua game) | 272.088 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.541** |
+| ♟️ Total langkah dimainkan (semua game) | 272.162 |
 | 📖 Pembukaan berbeda yang muncul | 708 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.052× (44,9%)
+- `e4` — 1.052× (44,8%)
 - `d4` — 749× (31,9%)
-- `c4` — 192× (8,2%)
+- `c4` — 193× (8,2%)
 - `Nf3` — 187× (8%)
 - `Nc3` — 34× (1,4%)
 - `f4` — 29× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.01 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Hedgehog System | 74 |
 | 14 Des 2026, 23.02 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 99 |
 | 14 Des 2026, 23.02 WIB | ⚫ Hitam menang | 🔌 API | Italian Game: Giuoco Piano | 92 |
 | 14 Des 2026, 23.01 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Marshall Defense | 82 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.58 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense | 103 |
 | 14 Des 2026, 22.58 WIB | 🤝 Seri | 🔌 API | Queen's Pawn Game: London System | 200 |
 | 14 Des 2026, 22.58 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 101 |
-| 14 Des 2026, 22.58 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense | 197 |
 
 ## 🗂️ Cara data disimpan
 
