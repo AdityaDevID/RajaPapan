@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:32:25.589Z",
- "games": 503,
- "api": 368,
- "finished": 449,
+ "updated": "2026-12-14T05:32:28.151Z",
+ "games": 504,
+ "api": 369,
+ "finished": 450,
  "abandoned": 54,
- "plies": 56800,
- "nodes": 2928,
+ "plies": 56936,
+ "nodes": 2937,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 223,
+  "0-1": 224,
   "1/2-1/2": 46,
   "1-0": 180
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 217,
   "Nf3": 48,
-  "d4": 144,
+  "d4": 145,
   "Nc3": 3,
   "g3": 4,
   "d3": 4,
@@ -1863,7 +1863,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1999,25 +1999,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ayi1h7od2lt",
-   "d": "2026-12-13T23:20:54.241Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "B06|Modern Defense: Lizard Defense, Mittenberger Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "auradso3o60",
    "d": "2026-12-13T23:29:07.100Z",
@@ -4850,6 +4831,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D05|Queen's Pawn Game: Colle System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1l15p7fpi69",
+   "d": "2026-12-14T05:32:12.912Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
