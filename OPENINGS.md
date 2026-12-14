@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.04 WIB · 623 pembukaan berbeda dari 1.857 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.04 WIB · 623 pembukaan berbeda dari 1.858 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -76,22 +76,22 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 67 | C44 | King's Knight Opening: Normal Variation | **6** | 1 / 0 | 0 | 0 | 1 |
 | 68 | C44 | King's Pawn Game: Tayler Opening | **6** | 0 / 0 | 0 | 0 | 0 |
 | 69 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 70 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 71 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
-| 72 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 73 | D02 | Queen's Pawn Game: London System, with e6 | **6** | 0 / 0 | 0 | 0 | 0 |
-| 74 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 75 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
-| 76 | C25 | Vienna Game: Max Lange Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 77 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 78 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 79 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 80 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 81 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
-| 82 | A48 | London System | **5** | 0 / 0 | 0 | 0 | 0 |
-| 83 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 84 | A01 | Nimzo-Larsen Attack: Modern Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 85 | B00 | Nimzowitsch Defense: Declined Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 70 | B00 | Nimzowitsch Defense: Declined Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 71 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 72 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
+| 73 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 74 | D02 | Queen's Pawn Game: London System, with e6 | **6** | 0 / 0 | 0 | 0 | 0 |
+| 75 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 76 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
+| 77 | C25 | Vienna Game: Max Lange Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 78 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 79 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 80 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 81 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 82 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
+| 83 | A48 | London System | **5** | 0 / 0 | 0 | 0 | 0 |
+| 84 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 85 | A01 | Nimzo-Larsen Attack: Modern Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 86 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 87 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
 | 88 | B23 | Sicilian Defense: Closed, Traditional | **5** | 3 / 0 | 0 | 0 | 3 |
