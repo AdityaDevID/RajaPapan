@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:13:43.912Z",
- "games": 1059,
- "api": 924,
- "finished": 1005,
+ "updated": "2026-12-14T08:14:33.793Z",
+ "games": 1060,
+ "api": 925,
+ "finished": 1006,
  "abandoned": 54,
- "plies": 117203,
- "nodes": 7348,
+ "plies": 117277,
+ "nodes": 7355,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 481,
+  "0-1": 482,
   "1/2-1/2": 68,
   "1-0": 456
  },
@@ -73,7 +73,7 @@
   "e4": 467,
   "Nf3": 93,
   "d4": 326,
-  "Nc3": 14,
+  "Nc3": 15,
   "g3": 7,
   "d3": 4,
   "f4": 19,
@@ -3988,28 +3988,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Melleby Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1mzqhplcy6a",
-   "d": "2026-12-14T07:29:45.552Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C78|Ruy Lopez: Morphy Defense, Møller Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18ckz0u6p9f",
    "d": "2026-12-14T07:30:27.921Z",
@@ -6835,6 +6825,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12s0k6zuljl",
+   "d": "2026-12-14T08:14:30.362Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Melleby Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
