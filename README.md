@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2034-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14360-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2035-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14370-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-659-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.034** |
-| 🔌 Di antaranya dari API publik | 1.898 |
-| ✅ Selesai | 1.979 |
+| 🎮 Total pertandingan | **2.035** |
+| 🔌 Di antaranya dari API publik | 1.899 |
+| ✅ Selesai | 1.980 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.360** |
-| ♟️ Total langkah dimainkan (semua game) | 233.693 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.370** |
+| ♟️ Total langkah dimainkan (semua game) | 233.803 |
 | 📖 Pembukaan berbeda yang muncul | 659 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,13 +79,13 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 904× (44,4%)
-- `d4` — 648× (31,9%)
+- `d4` — 648× (31,8%)
 - `Nf3` — 170× (8,4%)
 - `c4` — 170× (8,4%)
 - `Nc3` — 30× (1,5%)
 - `f4` — 28× (1,4%)
 - `b3` — 21× (1%)
-- `g3` — 18× (0,9%)
+- `g3` — 19× (0,9%)
 - `e3` — 10× (0,5%)
 - `b4` — 8× (0,4%)
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.00 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, King's Indian Formation | 110 |
 | 14 Des 2026, 21.00 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Spike Variation | 84 |
 | 14 Des 2026, 20.59 WIB | ⚫ Hitam menang | 🔌 API | Bird Opening: Dutch Variation | 76 |
 | 14 Des 2026, 20.59 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Cambridge Springs Defense, Rubinstein Variation | 87 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.58 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 107 |
 | 14 Des 2026, 20.57 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation | 197 |
 | 14 Des 2026, 20.57 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense | 100 |
-| 14 Des 2026, 20.57 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Scotch Variation, Oxford Gambit | 116 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:00:09.559Z",
- "games": 2034,
- "api": 1898,
- "finished": 1979,
+ "updated": "2026-12-14T14:00:44.927Z",
+ "games": 2035,
+ "api": 1899,
+ "finished": 1980,
  "abandoned": 55,
- "plies": 233693,
- "nodes": 14360,
+ "plies": 233803,
+ "nodes": 14370,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 923,
+  "0-1": 924,
   "1/2-1/2": 133,
   "1-0": 923
  },
@@ -74,7 +74,7 @@
   "Nf3": 170,
   "d4": 648,
   "Nc3": 30,
-  "g3": 18,
+  "g3": 19,
   "d3": 4,
   "f4": 28,
   "c4": 170,
@@ -2145,7 +2145,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense, King's Indian Formation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6026,25 +6026,6 @@
  },
  "recent": [
   {
-   "gid": "a1oytaoxnsq5",
-   "d": "2026-12-14T13:12:42.882Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "asj8i4mynyo",
    "d": "2026-12-14T13:12:45.339Z",
    "c": {
@@ -8869,6 +8850,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Spike Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15aw9jo32bv",
+   "d": "2026-12-14T14:00:26.849Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A15|English Opening: Anglo-Indian Defense, King's Indian Formation",
     "rt": {},
     "acc": 0,
     "stars": 0,
