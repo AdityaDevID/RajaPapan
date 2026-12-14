@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:26:01.431Z",
- "games": 479,
- "api": 344,
- "finished": 425,
+ "updated": "2026-12-14T05:26:19.732Z",
+ "games": 480,
+ "api": 345,
+ "finished": 426,
  "abandoned": 54,
- "plies": 54638,
- "nodes": 2704,
+ "plies": 54722,
+ "nodes": 2714,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 213,
+  "0-1": 214,
   "1/2-1/2": 46,
   "1-0": 166
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 209,
-  "Nf3": 46,
+  "Nf3": 47,
   "d4": 135,
   "Nc3": 3,
   "g3": 3,
@@ -1295,7 +1295,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Herrstrom Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1854,25 +1854,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "axueot4etwc",
-   "d": "2026-12-13T22:07:12.411Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E20|Nimzo-Indian Defense: Romanishin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a24g6r7itnli",
    "d": "2026-12-13T22:08:00.692Z",
@@ -4705,6 +4686,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A09|Réti Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wugj5qvzwa",
+   "d": "2026-12-14T05:26:16.151Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Herrstrom Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-479-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2704-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-480-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2714-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-196-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **479** |
-| 🔌 Di antaranya dari API publik | 344 |
-| ✅ Selesai | 425 |
+| 🎮 Total pertandingan | **480** |
+| 🔌 Di antaranya dari API publik | 345 |
+| ✅ Selesai | 426 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.704** |
-| ♟️ Total langkah dimainkan (semua game) | 54.638 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.714** |
+| ♟️ Total langkah dimainkan (semua game) | 54.722 |
 | 📖 Pembukaan berbeda yang muncul | 196 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 209× (43,6%)
-- `d4` — 135× (28,2%)
+- `e4` — 209× (43,5%)
+- `d4` — 135× (28,1%)
 - `c4` — 59× (12,3%)
-- `Nf3` — 46× (9,6%)
+- `Nf3` — 47× (9,8%)
 - `f4` — 9× (1,9%)
 - `d3` — 4× (0,8%)
 - `Nc3` — 3× (0,6%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.26 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Herrstrom Gambit | 84 |
 | 14 Des 2026, 12.25 WIB | ⚫ Hitam menang | 🔌 API | Réti Opening | 76 |
 | 14 Des 2026, 12.25 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Tayler Opening | 64 |
 | 14 Des 2026, 12.25 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 74 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.20 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation, Four Knights Variation | 202 |
 | 14 Des 2026, 12.17 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 79 |
 | 14 Des 2026, 12.09 WIB | ⚪ Putih menang | 🔌 API | Polish Opening | 63 |
-| 14 Des 2026, 12.08 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Caro-Kann Defensive System | 220 |
 
 ## 🗂️ Cara data disimpan
 
