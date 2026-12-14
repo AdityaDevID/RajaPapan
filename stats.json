@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:09:18.688Z",
- "games": 1707,
- "api": 1571,
- "finished": 1652,
+ "updated": "2026-12-14T12:09:25.830Z",
+ "games": 1708,
+ "api": 1572,
+ "finished": 1653,
  "abandoned": 55,
- "plies": 193761,
- "nodes": 12040,
+ "plies": 193910,
+ "nodes": 12046,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 779,
   "1/2-1/2": 109,
-  "1-0": 764
+  "1-0": 765
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 776,
+  "e4": 777,
   "Nf3": 146,
   "d4": 529,
   "Nc3": 24,
@@ -1605,7 +1605,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Zilbermints Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5468,25 +5468,6 @@
  },
  "recent": [
   {
-   "gid": "a6xz5b57ay",
-   "d": "2026-12-14T11:24:17.396Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Anti-Torre",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2d3wic0g06o",
    "d": "2026-12-14T11:24:45.071Z",
    "c": {
@@ -8311,6 +8292,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aclsotjfhf9",
+   "d": "2026-12-14T12:09:19.965Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 149,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Zilbermints Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

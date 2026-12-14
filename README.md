@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1707-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12040-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1708-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12046-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-597-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.707** |
-| 🔌 Di antaranya dari API publik | 1.571 |
-| ✅ Selesai | 1.652 |
+| 🎮 Total pertandingan | **1.708** |
+| 🔌 Di antaranya dari API publik | 1.572 |
+| ✅ Selesai | 1.653 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.040** |
-| ♟️ Total langkah dimainkan (semua game) | 193.761 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.046** |
+| ♟️ Total langkah dimainkan (semua game) | 193.910 |
 | 📖 Pembukaan berbeda yang muncul | 597 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 776× (45,5%)
+- `e4` — 777× (45,5%)
 - `d4` — 529× (31%)
-- `Nf3` — 146× (8,6%)
+- `Nf3` — 146× (8,5%)
 - `c4` — 140× (8,2%)
 - `Nc3` — 24× (1,4%)
 - `f4` — 23× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.09 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Zilbermints Gambit | 149 |
 | 14 Des 2026, 19.09 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 117 |
 | 14 Des 2026, 19.09 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Accepted: Normal Variation | 105 |
 | 14 Des 2026, 19.08 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation, Normal Variation | 130 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.07 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense | 106 |
 | 14 Des 2026, 19.06 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Tayler Opening | 106 |
 | 14 Des 2026, 19.06 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 83 |
-| 14 Des 2026, 19.06 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Chigorin Variation | 78 |
 
 ## 🗂️ Cara data disimpan
 
