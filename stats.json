@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:38:51.564Z",
- "games": 2297,
- "api": 2161,
- "finished": 2242,
+ "updated": "2026-12-14T15:38:58.506Z",
+ "games": 2298,
+ "api": 2162,
+ "finished": 2243,
  "abandoned": 55,
- "plies": 266075,
- "nodes": 16184,
+ "plies": 266177,
+ "nodes": 16191,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1044,
+  "0-1": 1045,
   "1/2-1/2": 156,
   "1-0": 1042
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1026,
+  "e4": 1027,
   "Nf3": 185,
   "d4": 735,
   "Nc3": 34,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 31,
+   "n": 32,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "aq0baqwtzol",
-   "d": "2026-12-14T14:37:13.260Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 61,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A86|Dutch Defense: Fianchetto Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2cq81mh0u6z",
    "d": "2026-12-14T14:37:20.351Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahv0p7p02os",
+   "d": "2026-12-14T15:38:51.824Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
