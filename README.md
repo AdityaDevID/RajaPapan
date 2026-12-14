@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2231-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15754-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2232-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15761-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-690-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.231** |
-| 🔌 Di antaranya dari API publik | 2.095 |
-| ✅ Selesai | 2.176 |
+| 🎮 Total pertandingan | **2.232** |
+| 🔌 Di antaranya dari API publik | 2.096 |
+| ✅ Selesai | 2.177 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.754** |
-| ♟️ Total langkah dimainkan (semua game) | 257.938 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.761** |
+| ♟️ Total langkah dimainkan (semua game) | 258.015 |
 | 📖 Pembukaan berbeda yang muncul | 690 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 991× (44,4%)
+- `e4` — 992× (44,4%)
 - `d4` — 719× (32,2%)
 - `c4` — 183× (8,2%)
 - `Nf3` — 180× (8,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.12 WIB | ⚪ Putih menang | 🔌 API | Modern Defense: Standard Line | 77 |
 | 14 Des 2026, 22.12 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Falkbeer Variation | 80 |
 | 14 Des 2026, 22.12 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 110 |
 | 14 Des 2026, 22.11 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Ragozin Defense | 101 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.10 WIB | ⚫ Hitam menang | 🔌 API | King's Knight Opening | 152 |
 | 14 Des 2026, 22.10 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 128 |
 | 14 Des 2026, 22.09 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Declined Variation | 181 |
-| 14 Des 2026, 22.08 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation | 85 |
 
 ## 🗂️ Cara data disimpan
 

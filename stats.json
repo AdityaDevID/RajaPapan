@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:12:54.741Z",
- "games": 2231,
- "api": 2095,
- "finished": 2176,
+ "updated": "2026-12-14T15:12:59.771Z",
+ "games": 2232,
+ "api": 2096,
+ "finished": 2177,
  "abandoned": 55,
- "plies": 257938,
- "nodes": 15754,
+ "plies": 258015,
+ "nodes": 15761,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1014,
   "1/2-1/2": 149,
-  "1-0": 1013
+  "1-0": 1014
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 991,
+  "e4": 992,
   "Nf3": 180,
   "d4": 719,
   "Nc3": 34,
@@ -4629,7 +4629,7 @@
    "none": 0
   },
   "B06|Modern Defense: Standard Line": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6304,25 +6304,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a15w1q15k9g9",
-   "d": "2026-12-14T14:16:23.780Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 50,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C27|Vienna Game: Frankenstein-Dracula Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2106b1zvuvk",
    "d": "2026-12-14T14:16:46.659Z",
@@ -9148,6 +9129,25 @@
     "col": "",
     "fm": "e4",
     "op": "C26|Vienna Game: Falkbeer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23yftfch6m7",
+   "d": "2026-12-14T15:12:55.493Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense: Standard Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
