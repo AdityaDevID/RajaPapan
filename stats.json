@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:47:17.391Z",
- "games": 1633,
- "api": 1497,
- "finished": 1578,
+ "updated": "2026-12-14T11:47:23.854Z",
+ "games": 1634,
+ "api": 1498,
+ "finished": 1579,
  "abandoned": 55,
- "plies": 185137,
- "nodes": 11521,
+ "plies": 185212,
+ "nodes": 11524,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 746,
   "1/2-1/2": 104,
-  "1-0": 728
+  "1-0": 729
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 739,
+  "e4": 740,
   "Nf3": 141,
   "d4": 506,
   "Nc3": 22,
@@ -4287,7 +4287,7 @@
    "none": 0
   },
   "B45|Sicilian Defense: Taimanov Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5296,25 +5296,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1dcesw5zc65",
-   "d": "2026-12-14T11:02:31.701Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1x25x2t5k9p",
    "d": "2026-12-14T11:03:29.592Z",
@@ -8140,6 +8121,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "az6r1k6b7ks",
+   "d": "2026-12-14T11:47:18.339Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B45|Sicilian Defense: Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
