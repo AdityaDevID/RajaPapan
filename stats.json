@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:26:09.511Z",
- "games": 896,
- "api": 761,
- "finished": 842,
+ "updated": "2026-12-14T07:26:48.381Z",
+ "games": 897,
+ "api": 762,
+ "finished": 843,
  "abandoned": 54,
- "plies": 97795,
- "nodes": 6127,
+ "plies": 97855,
+ "nodes": 6135,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 397,
+  "0-1": 398,
   "1/2-1/2": 59,
   "1-0": 386
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 388,
   "Nf3": 80,
-  "d4": 271,
+  "d4": 272,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3493,28 +3493,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D07|Queen's Gambit Declined: Chigorin Defense, Main Line, Alekhine Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1oppobwebnj",
-   "d": "2026-12-14T06:39:00.553Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hj415bxqsd",
    "d": "2026-12-14T06:39:11.071Z",
@@ -6340,6 +6330,25 @@
     "col": "",
     "fm": "e4",
     "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1buy09ji9qk",
+   "d": "2026-12-14T07:26:44.847Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 60,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Main Line, Alekhine Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
