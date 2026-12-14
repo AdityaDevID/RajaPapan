@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1769-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12467-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1770-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12473-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-612-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.769** |
-| 🔌 Di antaranya dari API publik | 1.633 |
-| ✅ Selesai | 1.714 |
+| 🎮 Total pertandingan | **1.770** |
+| 🔌 Di antaranya dari API publik | 1.634 |
+| ✅ Selesai | 1.715 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.467** |
-| ♟️ Total langkah dimainkan (semua game) | 201.564 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.473** |
+| ♟️ Total langkah dimainkan (semua game) | 201.659 |
 | 📖 Pembukaan berbeda yang muncul | 612 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 804× (45,4%)
+- `e4` — 805× (45,5%)
 - `d4` — 551× (31,1%)
 - `Nf3` — 148× (8,4%)
 - `c4` — 145× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.31 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Two Knights Attack, Mindeno Variation | 95 |
 | 14 Des 2026, 19.31 WIB | 🤝 Seri | 🔌 API | Nimzowitsch Defense | 139 |
 | 14 Des 2026, 19.30 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Anglo-Slav Opening | 70 |
 | 14 Des 2026, 19.29 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Clam Variation, Radisch Gambit | 204 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.27 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Reversed Closed Sicilian | 81 |
 | 14 Des 2026, 19.27 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 128 |
 | 14 Des 2026, 19.27 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Pseudo-Spanish Variation | 115 |
-| 14 Des 2026, 19.27 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Max Lange Defense | 99 |
 
 ## 🗂️ Cara data disimpan
 
