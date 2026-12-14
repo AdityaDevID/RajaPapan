@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-568-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-569-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3474-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-248-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **568** |
-| 🔌 Di antaranya dari API publik | 433 |
-| ✅ Selesai | 514 |
+| 🎮 Total pertandingan | **569** |
+| 🔌 Di antaranya dari API publik | 434 |
+| ✅ Selesai | 515 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.474** |
-| ♟️ Total langkah dimainkan (semua game) | 62.989 |
+| ♟️ Total langkah dimainkan (semua game) | 63.065 |
 | 📖 Pembukaan berbeda yang muncul | 248 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 248× (43,7%)
-- `d4` — 165× (29%)
-- `c4` — 64× (11,3%)
+- `e4` — 248× (43,6%)
+- `d4` — 166× (29,2%)
+- `c4` — 64× (11,2%)
 - `Nf3` — 51× (9%)
 - `f4` — 10× (1,8%)
 - `Nc3` — 5× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.48 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Barry Attack | 76 |
 | 14 Des 2026, 12.48 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Four Knights Variation, Exchange Variation | 131 |
 | 14 Des 2026, 12.47 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 80 |
 | 14 Des 2026, 12.47 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Omaha Gambit | 67 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.46 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 80 |
 | 14 Des 2026, 12.45 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 121 |
 | 14 Des 2026, 12.45 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Czech-Indian | 93 |
-| 14 Des 2026, 12.45 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening | 125 |
 
 ## 🗂️ Cara data disimpan
 

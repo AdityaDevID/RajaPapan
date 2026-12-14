@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:48:03.787Z",
- "games": 568,
- "api": 433,
- "finished": 514,
+ "updated": "2026-12-14T05:48:11.903Z",
+ "games": 569,
+ "api": 434,
+ "finished": 515,
  "abandoned": 54,
- "plies": 62989,
+ "plies": 63065,
  "nodes": 3474,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 255,
+  "0-1": 256,
   "1/2-1/2": 46,
   "1-0": 213
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 248,
   "Nf3": 51,
-  "d4": 165,
+  "d4": 166,
   "Nc3": 5,
   "g3": 4,
   "d3": 4,
@@ -1460,7 +1460,7 @@
    "none": 0
   },
   "A48|Queen's Pawn Game: Barry Attack": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2325,25 +2325,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "axkxrtgesm6",
-   "d": "2026-12-14T02:28:32.441Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 292,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1b0zn2nskub",
    "d": "2026-12-14T02:29:41.322Z",
@@ -5176,6 +5157,25 @@
     "col": "",
     "fm": "e4",
     "op": "B45|Sicilian Defense: Four Knights Variation, Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ggr8tqa7lv",
+   "d": "2026-12-14T05:48:08.475Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|Queen's Pawn Game: Barry Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
