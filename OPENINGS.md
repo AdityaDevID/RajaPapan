@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.16 WIB · 712 pembukaan berbeda dari 2.382 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.17 WIB · 712 pembukaan berbeda dari 2.383 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -42,10 +42,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 33 | C40 | Elephant Gambit | **13** | 0 / 0 | 0 | 0 | 0 |
 | 34 | B01 | Scandinavian Defense: Kiel Variation | **13** | 0 / 0 | 0 | 0 | 0 |
 | 35 | A15 | English Opening: Anglo-Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
-| 36 | B06 | Modern Defense | **12** | 0 / 0 | 0 | 0 | 0 |
-| 37 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
-| 38 | A80 | Dutch Defense | **11** | 2 / 0 | 0 | 0 | 2 |
-| 39 | C00 | French Defense: St. George Defense, Three Pawn Attack | **11** | 0 / 0 | 0 | 0 | 0 |
+| 36 | C00 | French Defense: St. George Defense, Three Pawn Attack | **12** | 0 / 0 | 0 | 0 | 0 |
+| 37 | B06 | Modern Defense | **12** | 0 / 0 | 0 | 0 | 0 |
+| 38 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
+| 39 | A80 | Dutch Defense | **11** | 2 / 0 | 0 | 0 | 2 |
 | 40 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
 | 41 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
 | 42 | A00 | Van't Kruijs Opening | **11** | 0 / 0 | 0 | 0 | 0 |

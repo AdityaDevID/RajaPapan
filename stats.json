@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:16:59.232Z",
- "games": 2382,
- "api": 2246,
- "finished": 2327,
+ "updated": "2026-12-14T16:17:02.916Z",
+ "games": 2383,
+ "api": 2247,
+ "finished": 2328,
  "abandoned": 55,
- "plies": 276475,
- "nodes": 16784,
+ "plies": 276562,
+ "nodes": 16789,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1082,
   "1/2-1/2": 164,
-  "1-0": 1081
+  "1-0": 1082
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1065,
+  "e4": 1066,
   "Nf3": 191,
   "d4": 764,
   "Nc3": 34,
@@ -2937,7 +2937,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense, Three Pawn Attack": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6503,25 +6503,6 @@
  },
  "recent": [
   {
-   "gid": "a1lplen93viz",
-   "d": "2026-12-14T15:13:51.490Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 199,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D04|Queen's Pawn Game: Colle System, Anti-Colle",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a27warpqu53c",
    "d": "2026-12-14T15:13:53.518Z",
    "c": {
@@ -9346,6 +9327,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Gunsberg Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awwquqixtdt",
+   "d": "2026-12-14T16:16:53.896Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
