@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:28:03.734Z",
- "games": 1762,
- "api": 1626,
- "finished": 1707,
+ "updated": "2026-12-14T12:28:07.267Z",
+ "games": 1763,
+ "api": 1627,
+ "finished": 1708,
  "abandoned": 55,
- "plies": 200865,
- "nodes": 12420,
+ "plies": 200946,
+ "nodes": 12425,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 799,
   "1/2-1/2": 111,
-  "1-0": 797
+  "1-0": 798
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 23,
-  "c4": 144,
+  "c4": 145,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -1551,7 +1551,7 @@
    "none": 0
   },
   "A25|English Opening: King's English Variation, Reversed Closed Sicilian": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5585,25 +5585,6 @@
  },
  "recent": [
   {
-   "gid": "a215tfm1nynh",
-   "d": "2026-12-14T11:41:11.752Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "avrhzs79jmi",
    "d": "2026-12-14T11:41:50.453Z",
    "c": {
@@ -8428,6 +8409,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20zssumg1h1",
+   "d": "2026-12-14T12:27:57.386Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
     "rt": {},
     "acc": 0,
     "stars": 0,
