@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:09:23.541Z",
- "games": 1876,
- "api": 1740,
- "finished": 1821,
+ "updated": "2026-12-14T13:09:30.262Z",
+ "games": 1877,
+ "api": 1741,
+ "finished": 1822,
  "abandoned": 55,
- "plies": 214437,
- "nodes": 13242,
+ "plies": 214506,
+ "nodes": 13248,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 851,
   "1/2-1/2": 120,
-  "1-0": 850
+  "1-0": 851
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 845,
   "Nf3": 159,
-  "d4": 589,
+  "d4": 590,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -1344,7 +1344,7 @@
    "none": 0
   },
   "D30|Queen's Gambit Declined": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5711,25 +5711,6 @@
  },
  "recent": [
   {
-   "gid": "a1pyohcieyo8",
-   "d": "2026-12-14T12:15:23.187Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A84|Dutch Defense: Bellon Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ovgodx5zbl",
    "d": "2026-12-14T12:15:55.392Z",
    "c": {
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Accelerated Panov Attack, Open Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aixcn60wixw",
+   "d": "2026-12-14T13:09:13.400Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D30|Queen's Gambit Declined",
     "rt": {},
     "acc": 0,
     "stars": 0,

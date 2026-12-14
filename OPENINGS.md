@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.09 WIB · 624 pembukaan berbeda dari 1.876 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.09 WIB · 624 pembukaan berbeda dari 1.877 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -41,20 +41,20 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 32 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 33 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
 | 34 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 35 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 36 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 37 | D02 | Queen's Pawn Game: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 38 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
-| 39 | A80 | Dutch Defense | **8** | 2 / 0 | 0 | 0 | 2 |
-| 40 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 41 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 42 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 43 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 44 | C20 | King's Pawn Game: Mengarini's Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 45 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 46 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 47 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 48 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
+| 35 | D30 | Queen's Gambit Declined | **9** | 0 / 0 | 0 | 0 | 0 |
+| 36 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 37 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 38 | D02 | Queen's Pawn Game: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 39 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
+| 40 | A80 | Dutch Defense | **8** | 2 / 0 | 0 | 0 | 2 |
+| 41 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 42 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 43 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 44 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 45 | C20 | King's Pawn Game: Mengarini's Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 46 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 47 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
 | 49 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
 | 50 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 51 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
