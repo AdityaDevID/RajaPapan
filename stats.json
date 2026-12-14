@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:40:51.930Z",
- "games": 1257,
- "api": 1121,
- "finished": 1202,
+ "updated": "2026-12-14T09:41:12.409Z",
+ "games": 1258,
+ "api": 1122,
+ "finished": 1203,
  "abandoned": 55,
- "plies": 140780,
- "nodes": 8808,
+ "plies": 140941,
+ "nodes": 8816,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 565,
   "1/2-1/2": 85,
-  "1-0": 552
+  "1-0": 553
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 569,
+  "e4": 570,
   "Nf3": 104,
   "d4": 381,
   "Nc3": 16,
@@ -4510,28 +4510,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B40|Sicilian Defense: French Variation, Westerinen Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2eq8ggxe87b",
-   "d": "2026-12-14T08:34:47.428Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C26|Vienna Game: Falkbeer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25qveeendbe",
    "d": "2026-12-14T08:34:47.185Z",
@@ -7364,6 +7354,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6qfbcbsepn",
+   "d": "2026-12-14T09:41:07.953Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 161,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: French Variation, Westerinen Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
