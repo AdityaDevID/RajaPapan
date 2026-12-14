@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:09:33.526Z",
- "games": 2065,
- "api": 1929,
- "finished": 2010,
+ "updated": "2026-12-14T14:09:49.322Z",
+ "games": 2066,
+ "api": 1930,
+ "finished": 2011,
  "abandoned": 55,
- "plies": 236893,
- "nodes": 14581,
+ "plies": 237177,
+ "nodes": 14588,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 942,
-  "1/2-1/2": 133,
+  "1/2-1/2": 134,
   "1-0": 935
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 914,
   "Nf3": 171,
-  "d4": 661,
+  "d4": 662,
   "Nc3": 32,
   "g3": 20,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 20,
+   "n": 21,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6071,25 +6071,6 @@
  },
  "recent": [
   {
-   "gid": "a1zh6guein3j",
-   "d": "2026-12-14T13:22:08.730Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "an5vl1wtppz",
    "d": "2026-12-14T13:22:06.310Z",
    "c": {
@@ -8914,6 +8895,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17pwst56wqv",
+   "d": "2026-12-14T14:09:03.086Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 284,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
