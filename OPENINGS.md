@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 22.21 WIB · 694 pembukaan berbeda dari 2.251 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 22.21 WIB · 694 pembukaan berbeda dari 2.252 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -28,10 +28,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 19 | B00 | Nimzowitsch Defense | **17** | 0 / 0 | 0 | 0 | 0 |
 | 20 | B00 | Nimzowitsch Defense: Mikenas Variation | **17** | 0 / 0 | 0 | 0 | 0 |
 | 21 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **17** | 0 / 0 | 0 | 0 | 0 |
-| 22 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **16** | 3 / 0 | 0 | 0 | 2 |
-| 23 | A50 | Slav Indian | **16** | 0 / 0 | 0 | 0 | 0 |
-| 24 | A05 | Zukertort Opening | **16** | 0 / 0 | 0 | 0 | 0 |
-| 25 | A43 | Benoni Defense: French Benoni | **15** | 0 / 0 | 0 | 0 | 0 |
+| 22 | A43 | Benoni Defense: French Benoni | **16** | 0 / 0 | 0 | 0 | 0 |
+| 23 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **16** | 3 / 0 | 0 | 0 | 2 |
+| 24 | A50 | Slav Indian | **16** | 0 / 0 | 0 | 0 | 0 |
+| 25 | A05 | Zukertort Opening | **16** | 0 / 0 | 0 | 0 | 0 |
 | 26 | D02 | Queen's Pawn Game: Symmetrical Variation | **14** | 0 / 0 | 0 | 0 | 0 |
 | 27 | B20 | Sicilian Defense: Keres Variation | **14** | 0 / 0 | 0 | 0 | 0 |
 | 28 | B21 | Sicilian Defense: Smith-Morra Gambit | **14** | 1 / 0 | 0 | 0 | 1 |

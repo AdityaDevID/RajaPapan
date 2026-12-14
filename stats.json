@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:21:05.702Z",
- "games": 2251,
- "api": 2115,
- "finished": 2196,
+ "updated": "2026-12-14T15:21:26.115Z",
+ "games": 2252,
+ "api": 2116,
+ "finished": 2197,
  "abandoned": 55,
- "plies": 260810,
- "nodes": 15877,
+ "plies": 260988,
+ "nodes": 15882,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1021,
+  "0-1": 1022,
   "1/2-1/2": 152,
   "1-0": 1023
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 998,
   "Nf3": 183,
-  "d4": 726,
+  "d4": 727,
   "Nc3": 34,
   "g3": 25,
   "d3": 4,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6341,25 +6341,6 @@
  },
  "recent": [
   {
-   "gid": "a2b1trqpdm4x",
-   "d": "2026-12-14T14:22:31.100Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2qwbq4tzbx",
    "d": "2026-12-14T14:22:49.823Z",
    "c": {
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D41|Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xpoupd0jdl",
+   "d": "2026-12-14T15:21:18.489Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 178,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
