@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:24:42.042Z",
- "games": 1928,
- "api": 1792,
- "finished": 1873,
+ "updated": "2026-12-14T13:25:28.140Z",
+ "games": 1929,
+ "api": 1793,
+ "finished": 1874,
  "abandoned": 55,
- "plies": 220621,
- "nodes": 13605,
+ "plies": 220693,
+ "nodes": 13613,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 875,
+  "0-1": 876,
   "1/2-1/2": 125,
   "1-0": 873
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 869,
+  "e4": 870,
   "Nf3": 162,
   "d4": 609,
   "Nc3": 29,
@@ -5824,28 +5824,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: Toikkanen Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ad68w68n3f4",
-   "d": "2026-12-14T12:35:25.859Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1d4n7w0xkrv",
    "d": "2026-12-14T12:35:27.817Z",
@@ -8671,6 +8661,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a132xljpg7ro",
+   "d": "2026-12-14T13:25:23.446Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Toikkanen Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
