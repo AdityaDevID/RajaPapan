@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:45:05.694Z",
- "games": 1626,
- "api": 1490,
- "finished": 1571,
+ "updated": "2026-12-14T11:45:12.797Z",
+ "games": 1627,
+ "api": 1491,
+ "finished": 1572,
  "abandoned": 55,
- "plies": 184349,
- "nodes": 11473,
+ "plies": 184564,
+ "nodes": 11481,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 745,
-  "1/2-1/2": 103,
+  "1/2-1/2": 104,
   "1-0": 723
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 736,
   "Nf3": 141,
-  "d4": 503,
+  "d4": 504,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -5275,28 +5275,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E14|Queen's Indian Defense: Spassky System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a5c36glc5a1",
-   "d": "2026-12-14T11:00:25.661Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 53,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26sbfzm4h1",
    "d": "2026-12-14T11:00:50.373Z",
@@ -8122,6 +8112,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adobpdn9qm6",
+   "d": "2026-12-14T11:45:08.998Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 215,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E14|Queen's Indian Defense: Spassky System",
     "rt": {},
     "acc": 0,
     "stars": 0,
