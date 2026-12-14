@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:56:40.745Z",
- "games": 432,
- "api": 297,
- "finished": 378,
+ "updated": "2026-12-14T03:02:21.010Z",
+ "games": 433,
+ "api": 298,
+ "finished": 379,
  "abandoned": 54,
- "plies": 47971,
- "nodes": 2517,
+ "plies": 48267,
+ "nodes": 2519,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 190,
+  "0-1": 191,
   "1/2-1/2": 44,
   "1-0": 144
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 188,
+  "e4": 189,
   "Nf3": 40,
   "d4": 122,
   "Nc3": 3,
@@ -1752,28 +1752,18 @@
    "draw": 0,
    "bot": 1,
    "none": 0
+  },
+  "C49|Four Knights Game: Spanish Variation, Symmetrical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a25tok1ukwyy",
-   "d": "2026-12-13T20:11:06.536Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1iahk90ilbk",
    "d": "2026-12-13T20:12:42.928Z",
@@ -4619,6 +4609,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28wyofzua1z",
+   "d": "2026-12-14T03:02:10.752Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 296,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
