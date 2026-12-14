@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:18:21.149Z",
- "games": 2706,
- "api": 2570,
- "finished": 2651,
+ "updated": "2026-12-14T18:18:28.284Z",
+ "games": 2707,
+ "api": 2571,
+ "finished": 2652,
  "abandoned": 55,
- "plies": 316601,
- "nodes": 18937,
+ "plies": 316660,
+ "nodes": 18944,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1218,
   "1/2-1/2": 192,
-  "1-0": 1241
+  "1-0": 1242
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1202,
+  "e4": 1203,
   "Nf3": 221,
   "d4": 872,
   "Nc3": 39,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 19,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6980,25 +6980,6 @@
  },
  "recent": [
   {
-   "gid": "aw4r8gg5t0p",
-   "d": "2026-12-14T17:24:21.217Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a29yhh1nk0ti",
    "d": "2026-12-14T17:24:28.954Z",
    "c": {
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apchp4jvynq",
+   "d": "2026-12-14T18:18:23.905Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 59,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
