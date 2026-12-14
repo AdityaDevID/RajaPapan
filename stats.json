@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:36:59.136Z",
- "games": 2431,
- "api": 2295,
- "finished": 2376,
+ "updated": "2026-12-14T16:37:13.871Z",
+ "games": 2432,
+ "api": 2296,
+ "finished": 2377,
  "abandoned": 55,
- "plies": 282735,
- "nodes": 17120,
+ "plies": 282821,
+ "nodes": 17124,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1101,
+  "0-1": 1102,
   "1/2-1/2": 170,
   "1-0": 1105
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1081,
+  "e4": 1082,
   "Nf3": 196,
   "d4": 783,
   "Nc3": 34,
@@ -6571,28 +6571,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B28|Sicilian Defense: O'Kelly Variation, Normal System, Smith-Morra Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "al4u3ck3psb",
-   "d": "2026-12-14T15:33:08.727Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Wheeler Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1sbpqk3vyts",
    "d": "2026-12-14T15:33:23.882Z",
@@ -9418,6 +9408,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order Accepted",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3usai2iv8d",
+   "d": "2026-12-14T16:36:57.293Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Normal System, Smith-Morra Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
