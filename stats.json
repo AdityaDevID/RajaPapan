@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:10:03.502Z",
- "games": 847,
- "api": 712,
- "finished": 793,
+ "updated": "2026-12-14T07:10:09.463Z",
+ "games": 848,
+ "api": 713,
+ "finished": 794,
  "abandoned": 54,
- "plies": 91780,
- "nodes": 5720,
+ "plies": 91900,
+ "nodes": 5726,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 371,
+  "0-1": 372,
   "1/2-1/2": 58,
   "1-0": 364
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 373,
+  "e4": 374,
   "Nf3": 75,
   "d4": 255,
   "Nc3": 12,
@@ -2775,7 +2775,7 @@
    "none": 0
   },
   "C05|French Defense: Tarrasch Variation, Closed Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3397,25 +3397,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1gpnui7e97l",
-   "d": "2026-12-14T06:25:31.066Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Marshall Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fqpcdqroo4",
    "d": "2026-12-14T06:25:38.196Z",
@@ -6241,6 +6222,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11hrfsywvcg",
+   "d": "2026-12-14T07:10:06.105Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C05|French Defense: Tarrasch Variation, Closed Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
