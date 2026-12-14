@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:12:18.198Z",
- "games": 2073,
- "api": 1937,
- "finished": 2018,
+ "updated": "2026-12-14T14:12:33.558Z",
+ "games": 2074,
+ "api": 1938,
+ "finished": 2019,
  "abandoned": 55,
- "plies": 238349,
- "nodes": 14625,
+ "plies": 238438,
+ "nodes": 14634,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 946,
   "1/2-1/2": 135,
-  "1-0": 937
+  "1-0": 938
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 20,
   "d3": 4,
   "f4": 28,
-  "c4": 172,
+  "c4": 173,
   "Nh3": 1,
   "b4": 8,
   "c3": 2,
@@ -2172,7 +2172,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6080,25 +6080,6 @@
  },
  "recent": [
   {
-   "gid": "a1inde29tqc7",
-   "d": "2026-12-14T13:23:48.774Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Sicilian Invitation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1bfkhepcemd",
    "d": "2026-12-14T13:24:07.050Z",
    "c": {
@@ -8923,6 +8904,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit Accepted, Pin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7zjdxj95lg",
+   "d": "2026-12-14T14:12:29.743Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

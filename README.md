@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2073-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14625-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2074-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14634-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-665-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.073** |
-| 🔌 Di antaranya dari API publik | 1.937 |
-| ✅ Selesai | 2.018 |
+| 🎮 Total pertandingan | **2.074** |
+| 🔌 Di antaranya dari API publik | 1.938 |
+| ✅ Selesai | 2.019 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.625** |
-| ♟️ Total langkah dimainkan (semua game) | 238.349 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.634** |
+| ♟️ Total langkah dimainkan (semua game) | 238.438 |
 | 📖 Pembukaan berbeda yang muncul | 665 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 - `e4` — 919× (44,3%)
 - `d4` — 664× (32%)
-- `c4` — 172× (8,3%)
+- `c4` — 173× (8,3%)
 - `Nf3` — 171× (8,2%)
 - `Nc3` — 32× (1,5%)
 - `f4` — 28× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.12 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Indian Defense | 89 |
 | 14 Des 2026, 21.12 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit Accepted, Pin Defense | 128 |
 | 14 Des 2026, 21.12 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 159 |
 | 14 Des 2026, 21.11 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Janowski Variation | 118 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.09 WIB | 🤝 Seri | 🔌 API | Bishop's Opening | 232 |
 | 14 Des 2026, 21.09 WIB | 🤝 Seri | 🔌 API | Indian Defense: Accelerated London System | 284 |
 | 14 Des 2026, 21.09 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Modern Defense | 106 |
-| 14 Des 2026, 21.09 WIB | ⚪ Putih menang | 🔌 API | Modern Defense: Averbakh System | 107 |
 
 ## 🗂️ Cara data disimpan
 
