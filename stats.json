@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:30:17.443Z",
- "games": 374,
- "api": 240,
- "finished": 320,
+ "updated": "2026-12-14T00:32:32.894Z",
+ "games": 375,
+ "api": 241,
+ "finished": 321,
  "abandoned": 54,
- "plies": 40629,
- "nodes": 2302,
+ "plies": 40779,
+ "nodes": 2305,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 163,
+  "0-1": 164,
   "1/2-1/2": 40,
   "1-0": 117
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 159,
   "Nf3": 32,
-  "d4": 110,
+  "d4": 111,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1674,25 +1674,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2fbwr7bm6co",
-   "d": "2026-12-13T17:12:09.329Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 154,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Romanishin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a224xfrj4cle",
    "d": "2026-12-13T17:13:43.598Z",
@@ -4531,6 +4512,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19q6x88c9n7",
+   "d": "2026-12-14T00:32:24.711Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
