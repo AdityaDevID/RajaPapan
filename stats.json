@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:13:41.871Z",
- "games": 1524,
- "api": 1388,
- "finished": 1469,
+ "updated": "2026-12-14T11:13:56.944Z",
+ "games": 1525,
+ "api": 1389,
+ "finished": 1470,
  "abandoned": 55,
- "plies": 172245,
- "nodes": 10753,
+ "plies": 172513,
+ "nodes": 10760,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 690,
+  "0-1": 691,
   "1/2-1/2": 96,
   "1-0": 683
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 696,
+  "e4": 697,
   "Nf3": 128,
   "d4": 466,
   "Nc3": 21,
@@ -5122,28 +5122,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ac9it08tdej",
-   "d": "2026-12-14T10:28:36.870Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 101,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1u3l86rmcwu",
    "d": "2026-12-14T10:29:00.814Z",
@@ -7969,6 +7959,25 @@
     "col": "",
     "fm": "g3",
     "op": "D34|Tarrasch Defense: Prague Variation, Main Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ao12q0ega1v",
+   "d": "2026-12-14T11:13:34.696Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 268,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
