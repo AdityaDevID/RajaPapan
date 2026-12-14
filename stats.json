@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:04:00.524Z",
- "games": 2046,
- "api": 1910,
- "finished": 1991,
+ "updated": "2026-12-14T14:04:08.279Z",
+ "games": 2047,
+ "api": 1911,
+ "finished": 1992,
  "abandoned": 55,
- "plies": 235005,
- "nodes": 14444,
+ "plies": 235107,
+ "nodes": 14452,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 931,
+  "0-1": 932,
   "1/2-1/2": 133,
   "1-0": 927
  },
@@ -74,7 +74,7 @@
   "Nf3": 170,
   "d4": 656,
   "Nc3": 31,
-  "g3": 19,
+  "g3": 20,
   "d3": 4,
   "f4": 28,
   "c4": 170,
@@ -6040,28 +6040,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Hungarian Opening: Reversed Alekhine": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a106ubffxmpf",
-   "d": "2026-12-14T13:15:56.910Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 151,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a17ytgerqwge",
    "d": "2026-12-14T13:16:20.230Z",
@@ -8887,6 +8877,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1z63v7dbqvn",
+   "d": "2026-12-14T14:03:45.659Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening: Reversed Alekhine",
     "rt": {},
     "acc": 0,
     "stars": 0,
