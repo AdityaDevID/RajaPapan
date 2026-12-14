@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:58:14.843Z",
- "games": 605,
- "api": 470,
- "finished": 551,
+ "updated": "2026-12-14T05:58:46.870Z",
+ "games": 606,
+ "api": 471,
+ "finished": 552,
  "abandoned": 54,
- "plies": 66452,
- "nodes": 3783,
+ "plies": 66611,
+ "nodes": 3792,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 272,
-  "1/2-1/2": 47,
+  "1/2-1/2": 48,
   "1-0": 232
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 263,
   "Nf3": 53,
-  "d4": 179,
+  "d4": 180,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -2466,28 +2466,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D06|Queen's Gambit Declined: Marshall Defense, Tan Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a29fy6m3gjux",
-   "d": "2026-12-14T04:27:08.244Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aitk8u7mppp",
    "d": "2026-12-14T04:31:58.685Z",
@@ -5313,6 +5303,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ftg5buamfy",
+   "d": "2026-12-14T05:58:42.869Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 159,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Marshall Defense, Tan Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
