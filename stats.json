@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:22:35.912Z",
- "games": 885,
- "api": 750,
- "finished": 831,
+ "updated": "2026-12-14T07:22:42.584Z",
+ "games": 886,
+ "api": 751,
+ "finished": 832,
  "abandoned": 54,
- "plies": 96589,
- "nodes": 6031,
+ "plies": 96693,
+ "nodes": 6040,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 394,
+  "0-1": 395,
   "1/2-1/2": 59,
   "1-0": 378
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 385,
   "Nf3": 79,
-  "d4": 267,
+  "d4": 268,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3439,28 +3439,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D07|Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "au501bapnir",
-   "d": "2026-12-14T06:36:26.396Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A60|Benoni Defense: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ec39bwuwis",
    "d": "2026-12-14T06:36:40.422Z",
@@ -6286,6 +6276,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "E04|Catalan Opening: Open Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29xg3weduiq",
+   "d": "2026-12-14T07:22:38.786Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
