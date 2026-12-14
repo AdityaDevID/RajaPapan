@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:30:34.375Z",
- "games": 2277,
- "api": 2141,
- "finished": 2222,
+ "updated": "2026-12-14T15:30:57.079Z",
+ "games": 2278,
+ "api": 2142,
+ "finished": 2223,
  "abandoned": 55,
- "plies": 263795,
- "nodes": 16048,
+ "plies": 263861,
+ "nodes": 16056,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1034,
+  "0-1": 1035,
   "1/2-1/2": 155,
   "1-0": 1033
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1015,
+  "e4": 1016,
   "Nf3": 183,
   "d4": 731,
   "Nc3": 34,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "aj9wxevzc3m",
-   "d": "2026-12-14T14:29:56.070Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a24wmpy52i3w",
    "d": "2026-12-14T14:30:11.802Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22q5gfodj2s",
+   "d": "2026-12-14T15:30:50.637Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
