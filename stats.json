@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:33:16.701Z",
- "games": 1955,
- "api": 1819,
- "finished": 1900,
+ "updated": "2026-12-14T13:33:24.100Z",
+ "games": 1956,
+ "api": 1820,
+ "finished": 1901,
  "abandoned": 55,
- "plies": 224026,
- "nodes": 13789,
+ "plies": 224167,
+ "nodes": 13795,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 887,
   "1/2-1/2": 127,
-  "1-0": 886
+  "1-0": 887
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 877,
   "Nf3": 166,
-  "d4": 619,
+  "d4": 620,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -5860,28 +5860,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D80|Grünfeld Defense: Stockholm Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "anr9tjinerr",
-   "d": "2026-12-14T12:44:11.715Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 174,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1e56hgbmo8u",
    "d": "2026-12-14T12:44:20.920Z",
@@ -8707,6 +8697,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: Drazic Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16l7s6a6t8f",
+   "d": "2026-12-14T13:33:19.865Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D80|Grünfeld Defense: Stockholm Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
