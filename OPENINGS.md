@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.45 WIB · 578 pembukaan berbeda dari 1.629 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.45 WIB · 578 pembukaan berbeda dari 1.630 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -58,20 +58,20 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 49 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
 | 50 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
 | 51 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 52 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
-| 53 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 54 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
-| 55 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 56 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 57 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 58 | C20 | King's Pawn Game: Mengarini's Opening | **6** | 0 / 0 | 0 | 0 | 0 |
-| 59 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 60 | A53 | Old Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 61 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 62 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 63 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 64 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
-| 65 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A00 | Van't Kruijs Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 53 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
+| 54 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 55 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
+| 56 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 57 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 58 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 59 | C20 | King's Pawn Game: Mengarini's Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 60 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 61 | A53 | Old Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 62 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 63 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 64 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 65 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
 | 66 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 67 | A15 | English Opening: Anglo-Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 68 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
