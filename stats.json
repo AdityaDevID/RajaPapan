@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:33:44.447Z",
- "games": 2134,
- "api": 1998,
- "finished": 2079,
+ "updated": "2026-12-14T14:33:57.869Z",
+ "games": 2135,
+ "api": 1999,
+ "finished": 2080,
  "abandoned": 55,
- "plies": 245478,
- "nodes": 15034,
+ "plies": 245601,
+ "nodes": 15042,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 972,
   "1/2-1/2": 143,
-  "1-0": 964
+  "1-0": 965
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 951,
+  "e4": 952,
   "Nf3": 174,
   "d4": 684,
   "Nc3": 33,
@@ -4332,7 +4332,7 @@
    "none": 0
   },
   "B22|Sicilian Defense: Alapin Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6169,25 +6169,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1uy3ph30twu",
-   "d": "2026-12-14T13:43:30.044Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2e85uh6gbxg",
    "d": "2026-12-14T13:43:26.334Z",
@@ -9013,6 +8994,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense: Hanham Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ar1jsctkmj2",
+   "d": "2026-12-14T14:33:54.089Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B22|Sicilian Defense: Alapin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
