@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:59:56.298Z",
- "games": 812,
- "api": 677,
- "finished": 758,
+ "updated": "2026-12-14T07:00:01.098Z",
+ "games": 813,
+ "api": 678,
+ "finished": 759,
  "abandoned": 54,
- "plies": 88377,
- "nodes": 5445,
+ "plies": 88448,
+ "nodes": 5454,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 343
+  "1-0": 344
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 355,
+  "e4": 356,
   "Nf3": 74,
   "d4": 245,
   "Nc3": 11,
@@ -3259,28 +3259,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense: Exchange Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ajav9l93zm5",
-   "d": "2026-12-14T06:14:21.427Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2cb56gnk7rt",
    "d": "2026-12-14T06:14:26.335Z",
@@ -6106,6 +6096,25 @@
     "col": "",
     "fm": "e4",
     "op": "C23|Bishop's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avh26bgaf7g",
+   "d": "2026-12-14T06:59:45.416Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
