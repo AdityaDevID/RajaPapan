@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-909-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6223-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-910-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6225-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-384-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **909** |
-| 🔌 Di antaranya dari API publik | 774 |
-| ✅ Selesai | 855 |
+| 🎮 Total pertandingan | **910** |
+| 🔌 Di antaranya dari API publik | 775 |
+| ✅ Selesai | 856 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.223** |
-| ♟️ Total langkah dimainkan (semua game) | 99.356 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.225** |
+| ♟️ Total langkah dimainkan (semua game) | 99.429 |
 | 📖 Pembukaan berbeda yang muncul | 384 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,14 +78,14 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 393× (43,2%)
-- `d4` — 276× (30,4%)
+- `e4` — 394× (43,3%)
+- `d4` — 276× (30,3%)
 - `c4` — 92× (10,1%)
 - `Nf3` — 81× (8,9%)
-- `f4` — 15× (1,7%)
+- `f4` — 15× (1,6%)
 - `Nc3` — 14× (1,5%)
 - `b4` — 7× (0,8%)
-- `g3` — 5× (0,6%)
+- `g3` — 5× (0,5%)
 - `d3` — 4× (0,4%)
 - `g4` — 4× (0,4%)
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.29 WIB | ⚪ Putih menang | 🔌 API | Ruy Lopez: Morphy Defense, Møller Variation | 73 |
 | 14 Des 2026, 14.29 WIB | ⚫ Hitam menang | 🔌 API | Center Game: Berger Variation | 124 |
 | 14 Des 2026, 14.29 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense | 166 |
 | 14 Des 2026, 14.29 WIB | ⚪ Putih menang | 🔌 API | King's Gambit Declined: Falkbeer Countergambit, Blackburne Attack | 85 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Normal Variation | 112 |
 | 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 78 |
 | 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Symmetrical Variation | 190 |
-| 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | Rubinstein Opening | 78 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:29:43.867Z",
- "games": 909,
- "api": 774,
- "finished": 855,
+ "updated": "2026-12-14T07:29:49.335Z",
+ "games": 910,
+ "api": 775,
+ "finished": 856,
  "abandoned": 54,
- "plies": 99356,
- "nodes": 6223,
+ "plies": 99429,
+ "nodes": 6225,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 405,
   "1/2-1/2": 59,
-  "1-0": 391
+  "1-0": 392
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 393,
+  "e4": 394,
   "Nf3": 81,
   "d4": 276,
   "Nc3": 14,
@@ -318,7 +318,7 @@
    "none": 1
   },
   "C78|Ruy Lopez: Morphy Defense, Møller Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3551,25 +3551,6 @@
  },
  "recent": [
   {
-   "gid": "a2737o0ej7cz",
-   "d": "2026-12-14T06:41:57.014Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ajplbdffq5x",
    "d": "2026-12-14T06:43:18.258Z",
    "c": {
@@ -6394,6 +6375,25 @@
     "col": "",
     "fm": "e4",
     "op": "C22|Center Game: Berger Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mzqhplcy6a",
+   "d": "2026-12-14T07:29:45.552Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C78|Ruy Lopez: Morphy Defense, Møller Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
