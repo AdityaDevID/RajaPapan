@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:35:53.512Z",
- "games": 1397,
- "api": 1261,
- "finished": 1342,
+ "updated": "2026-12-14T10:36:00.507Z",
+ "games": 1398,
+ "api": 1262,
+ "finished": 1343,
  "abandoned": 55,
- "plies": 157904,
- "nodes": 9814,
+ "plies": 158057,
+ "nodes": 9822,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 624,
   "1/2-1/2": 95,
-  "1-0": 623
+  "1-0": 624
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 628,
-  "Nf3": 118,
+  "Nf3": 119,
   "d4": 433,
   "Nc3": 17,
   "g3": 13,
@@ -3099,7 +3099,7 @@
    "none": 0
   },
   "A07|King's Indian Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4864,25 +4864,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "augfllvx7uf",
-   "d": "2026-12-14T09:35:40.336Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 250,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a5ujdebejrq",
    "d": "2026-12-14T09:35:52.315Z",
@@ -7708,6 +7689,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Spike Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21q0p59v9o1",
+   "d": "2026-12-14T10:35:56.838Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
