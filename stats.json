@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:56:18.258Z",
- "games": 1004,
- "api": 869,
- "finished": 950,
+ "updated": "2026-12-14T07:56:34.338Z",
+ "games": 1005,
+ "api": 870,
+ "finished": 951,
  "abandoned": 54,
- "plies": 110668,
- "nodes": 6934,
+ "plies": 110760,
+ "nodes": 6942,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 447,
+  "0-1": 448,
   "1/2-1/2": 63,
   "1-0": 440
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 441,
+  "e4": 442,
   "Nf3": 88,
   "d4": 306,
   "Nc3": 14,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3874,25 +3874,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1fqn1rkznv6",
-   "d": "2026-12-14T07:13:01.222Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1vt4fb483i9",
    "d": "2026-12-14T07:13:05.710Z",
@@ -6718,6 +6699,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1dfrlysfl6",
+   "d": "2026-12-14T07:56:29.896Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
