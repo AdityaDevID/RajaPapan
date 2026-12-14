@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1219-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1220-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8529-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-479-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.219** |
-| 🔌 Di antaranya dari API publik | 1.083 |
-| ✅ Selesai | 1.164 |
+| 🎮 Total pertandingan | **1.220** |
+| 🔌 Di antaranya dari API publik | 1.084 |
+| ✅ Selesai | 1.165 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.529** |
-| ♟️ Total langkah dimainkan (semua game) | 136.319 |
+| ♟️ Total langkah dimainkan (semua game) | 136.419 |
 | 📖 Pembukaan berbeda yang muncul | 479 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 552× (45,3%)
-- `d4` — 370× (30,4%)
+- `e4` — 552× (45,2%)
+- `d4` — 371× (30,4%)
 - `c4` — 107× (8,8%)
 - `Nf3` — 102× (8,4%)
 - `f4` — 19× (1,6%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.24 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Barry Attack | 100 |
 | 14 Des 2026, 16.24 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Morphy Gambit | 195 |
 | 14 Des 2026, 16.23 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit | 104 |
 | 14 Des 2026, 16.23 WIB | ⚫ Hitam menang | 🔌 API | Center Game: Normal Variation | 66 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.21 WIB | ⚫ Hitam menang | 🔌 API | London System | 136 |
 | 14 Des 2026, 16.21 WIB | 🤝 Seri | 🔌 API | King's Gambit Accepted: Bishop's Gambit, Maurian Defense | 185 |
 | 14 Des 2026, 16.20 WIB | 🤝 Seri | 🔌 API | Scandinavian Defense: Panov Transfer | 135 |
-| 14 Des 2026, 16.20 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 143 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:24:10.469Z",
- "games": 1219,
- "api": 1083,
- "finished": 1164,
+ "updated": "2026-12-14T09:24:16.429Z",
+ "games": 1220,
+ "api": 1084,
+ "finished": 1165,
  "abandoned": 55,
- "plies": 136319,
+ "plies": 136419,
  "nodes": 8529,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 551,
+  "0-1": 552,
   "1/2-1/2": 84,
   "1-0": 529
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 552,
   "Nf3": 102,
-  "d4": 370,
+  "d4": 371,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -1461,7 +1461,7 @@
    "none": 0
   },
   "A48|Queen's Pawn Game: Barry Attack": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4406,25 +4406,6 @@
  },
  "recent": [
   {
-   "gid": "a181j2w3ecse",
-   "d": "2026-12-14T08:19:41.340Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D80|Grünfeld Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ayk21kei278",
    "d": "2026-12-14T08:20:24.772Z",
    "c": {
@@ -7256,6 +7237,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Morphy Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a35z3cbjoyf",
+   "d": "2026-12-14T09:24:07.469Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|Queen's Pawn Game: Barry Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
