@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:01:18.182Z",
- "games": 1481,
- "api": 1345,
- "finished": 1426,
+ "updated": "2026-12-14T11:02:07.127Z",
+ "games": 1482,
+ "api": 1346,
+ "finished": 1427,
  "abandoned": 55,
- "plies": 167825,
- "nodes": 10452,
+ "plies": 167927,
+ "nodes": 10457,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 671,
+  "0-1": 672,
   "1/2-1/2": 96,
   "1-0": 659
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 673,
   "Nf3": 126,
-  "d4": 454,
+  "d4": 455,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 21,
+   "n": 22,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5045,25 +5045,6 @@
  },
  "recent": [
   {
-   "gid": "a27ywikks946",
-   "d": "2026-12-14T10:10:08.122Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 191,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Richter Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "axkdxk6k8y7",
    "d": "2026-12-14T10:10:12.253Z",
    "c": {
@@ -7888,6 +7869,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae2qzsropj5",
+   "d": "2026-12-14T11:02:03.068Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
