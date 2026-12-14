@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:38:14.104Z",
- "games": 745,
- "api": 610,
- "finished": 691,
+ "updated": "2026-12-14T06:39:03.773Z",
+ "games": 746,
+ "api": 611,
+ "finished": 692,
  "abandoned": 54,
- "plies": 80935,
- "nodes": 4933,
+ "plies": 81008,
+ "nodes": 4941,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 333,
   "1/2-1/2": 55,
-  "1-0": 303
+  "1-0": 304
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 324,
+  "e4": 325,
   "Nf3": 69,
   "d4": 221,
   "Nc3": 9,
@@ -2989,28 +2989,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Modern Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a21rtouqkpve",
-   "d": "2026-12-14T05:56:20.479Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ehoc1eh131",
    "d": "2026-12-14T05:56:25.084Z",
@@ -5836,6 +5826,25 @@
     "col": "",
     "fm": "f4",
     "op": "A03|Bird Opening: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1b61nnwq70t",
+   "d": "2026-12-14T06:38:59.715Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
