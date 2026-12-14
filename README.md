@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2460-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17315-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2461-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17325-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-724-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.460** |
-| 🔌 Di antaranya dari API publik | 2.324 |
-| ✅ Selesai | 2.405 |
+| 🎮 Total pertandingan | **2.461** |
+| 🔌 Di antaranya dari API publik | 2.325 |
+| ✅ Selesai | 2.406 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.315** |
-| ♟️ Total langkah dimainkan (semua game) | 285.958 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.325** |
+| ♟️ Total langkah dimainkan (semua game) | 286.036 |
 | 📖 Pembukaan berbeda yang muncul | 724 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,7 +81,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `e4` — 1.097× (44,6%)
 - `d4` — 788× (32%)
 - `c4` — 205× (8,3%)
-- `Nf3` — 198× (8%)
+- `Nf3` — 199× (8,1%)
 - `Nc3` — 34× (1,4%)
 - `g3` — 30× (1,2%)
 - `b3` — 30× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.49 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 78 |
 | 14 Des 2026, 23.49 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 103 |
 | 14 Des 2026, 23.49 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 91 |
 | 14 Des 2026, 23.48 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 103 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.46 WIB | ⚪ Putih menang | 🔌 API | Réti Opening | 153 |
 | 14 Des 2026, 23.46 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 67 |
 | 14 Des 2026, 23.46 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 202 |
-| 14 Des 2026, 23.45 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Hedgehog System | 86 |
 
 ## 🗂️ Cara data disimpan
 
