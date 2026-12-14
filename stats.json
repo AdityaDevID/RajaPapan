@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:30:31.993Z",
- "games": 496,
- "api": 361,
- "finished": 442,
+ "updated": "2026-12-14T05:30:35.473Z",
+ "games": 497,
+ "api": 362,
+ "finished": 443,
  "abandoned": 54,
- "plies": 56261,
- "nodes": 2863,
+ "plies": 56367,
+ "nodes": 2872,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 219,
+  "0-1": 220,
   "1/2-1/2": 46,
   "1-0": 177
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 215,
+  "e4": 216,
   "Nf3": 47,
   "d4": 142,
   "Nc3": 3,
@@ -1818,7 +1818,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1963,25 +1963,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a6fuezr7lna",
-   "d": "2026-12-13T22:57:46.730Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 142,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Anglo-Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1xlsboksuvg",
    "d": "2026-12-13T22:59:52.640Z",
@@ -4814,6 +4795,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26dj7oqvk7p",
+   "d": "2026-12-14T05:30:29.273Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,

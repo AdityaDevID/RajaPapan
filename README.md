@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-496-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2863-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-497-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2872-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-208-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **496** |
-| 🔌 Di antaranya dari API publik | 361 |
-| ✅ Selesai | 442 |
+| 🎮 Total pertandingan | **497** |
+| 🔌 Di antaranya dari API publik | 362 |
+| ✅ Selesai | 443 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.863** |
-| ♟️ Total langkah dimainkan (semua game) | 56.261 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.872** |
+| ♟️ Total langkah dimainkan (semua game) | 56.367 |
 | 📖 Pembukaan berbeda yang muncul | 208 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 215× (43,3%)
+- `e4` — 216× (43,5%)
 - `d4` — 142× (28,6%)
 - `c4` — 59× (11,9%)
 - `Nf3` — 47× (9,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.30 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 106 |
 | 14 Des 2026, 12.30 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 115 |
 | 14 Des 2026, 12.30 WIB | ⚫ Hitam menang | 🔌 API | Old Indian Defense | 228 |
 | 14 Des 2026, 12.29 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Janowski Variation | 59 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.28 WIB | ⚪ Putih menang | 🔌 API | Anderssen's Opening | 57 |
 | 14 Des 2026, 12.28 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 69 |
 | 14 Des 2026, 12.28 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 97 |
-| 14 Des 2026, 12.27 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Exchange Variation, Positional Variation | 53 |
 
 ## 🗂️ Cara data disimpan
 
