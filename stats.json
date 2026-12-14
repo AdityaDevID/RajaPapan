@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:28:34.110Z",
- "games": 1231,
- "api": 1095,
- "finished": 1176,
+ "updated": "2026-12-14T09:28:37.915Z",
+ "games": 1232,
+ "api": 1096,
+ "finished": 1177,
  "abandoned": 55,
- "plies": 137753,
- "nodes": 8614,
+ "plies": 137826,
+ "nodes": 8622,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 557,
   "1/2-1/2": 84,
-  "1-0": 535
+  "1-0": 536
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 10,
   "d3": 4,
   "f4": 19,
-  "c4": 109,
+  "c4": 110,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -579,7 +579,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 18,
+   "n": 19,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -4442,25 +4442,6 @@
  },
  "recent": [
   {
-   "gid": "a28lnx3khesl",
-   "d": "2026-12-14T08:23:21.226Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D30|Queen's Gambit Declined",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1jzv7e1sh5a",
    "d": "2026-12-14T08:24:30.950Z",
    "c": {
@@ -7292,6 +7273,25 @@
     "col": "",
     "fm": "e4",
     "op": "B02|Alekhine Defense: Scandinavian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azm6bew0rvq",
+   "d": "2026-12-14T09:28:32.528Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
