@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T03:15:17.402Z",
- "games": 438,
- "api": 303,
- "finished": 384,
+ "updated": "2026-12-14T03:17:25.447Z",
+ "games": 439,
+ "api": 304,
+ "finished": 385,
  "abandoned": 54,
- "plies": 48990,
- "nodes": 2541,
+ "plies": 49112,
+ "nodes": 2542,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 193,
+  "0-1": 194,
   "1/2-1/2": 44,
   "1-0": 147
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 191,
   "Nf3": 40,
-  "d4": 124,
+  "d4": 125,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1457,7 +1457,7 @@
    "none": 0
   },
   "A48|Queen's Pawn Game: Barry Attack": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1773,25 +1773,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a28ms9vmsg6j",
-   "d": "2026-12-13T20:28:37.123Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 233,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aq8k74sq8yp",
    "d": "2026-12-13T20:29:50.774Z",
@@ -4637,6 +4618,25 @@
     "col": "",
     "fm": "d4",
     "op": "D03|Queen's Pawn Game: Torre Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ikemo1li84",
+   "d": "2026-12-14T03:17:16.100Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|Queen's Pawn Game: Barry Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
