@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:34:24.216Z",
- "games": 2425,
- "api": 2289,
- "finished": 2370,
+ "updated": "2026-12-14T16:34:32.756Z",
+ "games": 2426,
+ "api": 2290,
+ "finished": 2371,
  "abandoned": 55,
- "plies": 282045,
- "nodes": 17084,
+ "plies": 282170,
+ "nodes": 17088,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1100,
   "1/2-1/2": 169,
-  "1-0": 1101
+  "1-0": 1102
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1078,
+  "e4": 1079,
   "Nf3": 196,
   "d4": 781,
   "Nc3": 34,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6557,25 +6557,6 @@
  },
  "recent": [
   {
-   "gid": "a2axdm6dcn0c",
-   "d": "2026-12-14T15:29:46.899Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 171,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack, Open Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "abfqww0s79e",
    "d": "2026-12-14T15:30:26.692Z",
    "c": {
@@ -9400,6 +9381,25 @@
     "col": "",
     "fm": "c4",
     "op": "A70|Benoni Defense: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aspfr4k77ah",
+   "d": "2026-12-14T16:34:27.500Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
