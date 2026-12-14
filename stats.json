@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:17:37.457Z",
- "games": 2385,
- "api": 2249,
- "finished": 2330,
+ "updated": "2026-12-14T16:17:58.910Z",
+ "games": 2386,
+ "api": 2250,
+ "finished": 2331,
  "abandoned": 55,
- "plies": 276718,
- "nodes": 16802,
+ "plies": 276797,
+ "nodes": 16808,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1084,
   "1/2-1/2": 164,
-  "1-0": 1082
+  "1-0": 1083
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1067,
+  "e4": 1068,
   "Nf3": 191,
   "d4": 765,
   "Nc3": 34,
@@ -4971,7 +4971,7 @@
    "none": 0
   },
   "C31|King's Gambit Declined: Falkbeer Countergambit, Modern Transfer": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6502,25 +6502,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2g5xxkg1dxr",
-   "d": "2026-12-14T15:14:30.284Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D31|Queen's Gambit Declined: Charousek Variation, Miladinovic Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1men6isaku5",
    "d": "2026-12-14T15:14:25.212Z",
@@ -9346,6 +9327,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense: Modern Variations",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sv3nn5jp9s",
+   "d": "2026-12-14T16:17:54.915Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Modern Transfer",
     "rt": {},
     "acc": 0,
     "stars": 0,
