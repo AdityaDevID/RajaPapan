@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:51:17.060Z",
- "games": 1284,
- "api": 1148,
- "finished": 1229,
+ "updated": "2026-12-14T09:51:23.863Z",
+ "games": 1285,
+ "api": 1149,
+ "finished": 1230,
  "abandoned": 55,
- "plies": 143862,
- "nodes": 9000,
+ "plies": 143951,
+ "nodes": 9007,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 574,
   "1/2-1/2": 85,
-  "1-0": 570
+  "1-0": 571
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 582,
   "Nf3": 106,
-  "d4": 388,
+  "d4": 389,
   "Nc3": 16,
   "g3": 12,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4630,25 +4630,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a13sjqrk9p0f",
-   "d": "2026-12-14T08:47:30.409Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 148,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Kiel Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2344u2tq9oj",
    "d": "2026-12-14T08:47:35.113Z",
@@ -7481,6 +7462,25 @@
     "col": "",
     "fm": "d4",
     "op": "A84|Dutch Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1f65lmal5mp",
+   "d": "2026-12-14T09:51:20.365Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
