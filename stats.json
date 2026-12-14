@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:09:52.486Z",
- "games": 1044,
- "api": 909,
- "finished": 990,
+ "updated": "2026-12-14T08:10:13.811Z",
+ "games": 1045,
+ "api": 910,
+ "finished": 991,
  "abandoned": 54,
- "plies": 115105,
- "nodes": 7236,
+ "plies": 115205,
+ "nodes": 7242,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 473,
+  "0-1": 474,
   "1/2-1/2": 66,
   "1-0": 451
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 462,
   "Nf3": 91,
-  "d4": 320,
+  "d4": 321,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3973,25 +3973,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aq47b5ldupq",
-   "d": "2026-12-14T07:26:00.922Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a50r0ufihhm",
    "d": "2026-12-14T07:26:02.701Z",
@@ -6817,6 +6798,25 @@
     "col": "",
     "fm": "e4",
     "op": "C10|French Defense: Paulsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a250poinl9e7",
+   "d": "2026-12-14T08:10:09.694Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
