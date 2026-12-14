@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:21:05.856Z",
- "games": 416,
- "api": 282,
- "finished": 362,
+ "updated": "2026-12-14T02:22:32.889Z",
+ "games": 417,
+ "api": 283,
+ "finished": 363,
  "abandoned": 54,
- "plies": 46236,
- "nodes": 2468,
+ "plies": 46326,
+ "nodes": 2474,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 181,
+  "0-1": 182,
   "1/2-1/2": 44,
   "1-0": 137
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 179,
+  "e4": 180,
   "Nf3": 39,
   "d4": 118,
   "Nc3": 3,
@@ -1725,28 +1725,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C68|Ruy Lopez: Exchange Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a22srm0zkakk",
-   "d": "2026-12-13T19:30:54.438Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 266,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aindugrdcxa",
    "d": "2026-12-13T19:34:20.488Z",
@@ -4585,6 +4575,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mz34vxvarl",
+   "d": "2026-12-14T02:22:24.939Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C68|Ruy Lopez: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
