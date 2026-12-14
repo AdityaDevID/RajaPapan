@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:25:50.632Z",
- "games": 1367,
- "api": 1231,
- "finished": 1312,
+ "updated": "2026-12-14T10:26:32.913Z",
+ "games": 1368,
+ "api": 1232,
+ "finished": 1313,
  "abandoned": 55,
- "plies": 154436,
- "nodes": 9602,
+ "plies": 154514,
+ "nodes": 9609,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 611,
+  "0-1": 612,
   "1/2-1/2": 94,
   "1-0": 607
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 617,
+  "e4": 618,
   "Nf3": 115,
   "d4": 421,
   "Nc3": 17,
@@ -2496,7 +2496,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4801,25 +4801,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1sa313zz8ov",
-   "d": "2026-12-14T09:23:44.971Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1tbejos1iga",
    "d": "2026-12-14T09:24:06.598Z",
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajgit2asl3h",
+   "d": "2026-12-14T10:26:28.970Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
