@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:11:47.209Z",
- "games": 1512,
- "api": 1376,
- "finished": 1457,
+ "updated": "2026-12-14T11:11:53.575Z",
+ "games": 1513,
+ "api": 1377,
+ "finished": 1458,
  "abandoned": 55,
- "plies": 171207,
- "nodes": 10659,
+ "plies": 171309,
+ "nodes": 10664,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 686,
+  "0-1": 687,
   "1/2-1/2": 96,
   "1-0": 675
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 690,
+  "e4": 691,
   "Nf3": 126,
   "d4": 465,
   "Nc3": 21,
@@ -840,7 +840,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Dragon": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5099,25 +5099,6 @@
  },
  "recent": [
   {
-   "gid": "aujyugfa0dk",
-   "d": "2026-12-14T10:25:12.571Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 159,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1umhg71vm76",
    "d": "2026-12-14T10:25:23.202Z",
    "c": {
@@ -7942,6 +7923,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Blackmar-Diemer Gambit: Zeller Defense, Soller Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29ciu73mfgv",
+   "d": "2026-12-14T11:10:30.550Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
     "rt": {},
     "acc": 0,
     "stars": 0,
