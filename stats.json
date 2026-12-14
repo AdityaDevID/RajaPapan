@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:09:05.931Z",
- "games": 450,
- "api": 315,
- "finished": 396,
+ "updated": "2026-12-14T04:10:56.737Z",
+ "games": 451,
+ "api": 316,
+ "finished": 397,
  "abandoned": 54,
- "plies": 51043,
+ "plies": 51158,
  "nodes": 2585,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 199,
   "1/2-1/2": 45,
-  "1-0": 152
+  "1-0": 153
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 199,
+  "e4": 200,
   "Nf3": 42,
   "d4": 125,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 36,
+   "n": 37,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aq6q2yu8m0j",
-   "d": "2026-12-13T20:55:25.981Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ljinnqivz7",
    "d": "2026-12-13T20:57:53.250Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "e4",
     "op": "C45|Scotch Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a194beypum7d",
+   "d": "2026-12-14T04:10:47.825Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
