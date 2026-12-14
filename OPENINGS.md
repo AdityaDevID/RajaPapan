@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.10 WIB · 711 pembukaan berbeda dari 2.368 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.11 WIB · 711 pembukaan berbeda dari 2.369 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -71,16 +71,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 62 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 63 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 64 | D07 | Queen's Gambit Declined: Chigorin Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 65 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 66 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 67 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
-| 68 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 69 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 70 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **7** | 0 / 0 | 0 | 0 | 0 |
-| 71 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
-| 72 | A48 | London System | **7** | 0 / 0 | 0 | 0 | 0 |
-| 73 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 74 | D02 | Queen's Pawn Game: Zukertort Variation | **7** | 0 / 1 | 0 | 0 | 1 |
+| 65 | D02 | Queen's Pawn Game: Zukertort Variation | **8** | 0 / 1 | 0 | 0 | 1 |
+| 66 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 67 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 68 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
+| 69 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 70 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 71 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **7** | 0 / 0 | 0 | 0 | 0 |
+| 72 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
+| 73 | A48 | London System | **7** | 0 / 0 | 0 | 0 | 0 |
+| 74 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 75 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 76 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 77 | A06 | Zukertort Opening: Tennison Gambit | **7** | 1 / 1 | 0 | 0 | 1 |
