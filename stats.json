@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:39:25.920Z",
- "games": 1255,
- "api": 1119,
- "finished": 1200,
+ "updated": "2026-12-14T09:40:37.217Z",
+ "games": 1256,
+ "api": 1120,
+ "finished": 1201,
  "abandoned": 55,
- "plies": 140523,
- "nodes": 8794,
+ "plies": 140715,
+ "nodes": 8801,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 564,
+  "0-1": 565,
   "1/2-1/2": 85,
   "1-0": 551
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 567,
+  "e4": 568,
   "Nf3": 104,
   "d4": 381,
   "Nc3": 16,
@@ -2928,7 +2928,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4513,25 +4513,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a110nqhuhf04",
-   "d": "2026-12-14T08:34:24.961Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 148,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Slav Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "armnzy20jhj",
    "d": "2026-12-14T08:34:45.864Z",
@@ -7364,6 +7345,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Accelerated Panov Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awnio62r1rw",
+   "d": "2026-12-14T09:40:33.579Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 192,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
