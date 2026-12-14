@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:20:14.952Z",
- "games": 2391,
- "api": 2255,
- "finished": 2336,
+ "updated": "2026-12-14T16:20:46.357Z",
+ "games": 2392,
+ "api": 2256,
+ "finished": 2337,
  "abandoned": 55,
- "plies": 277497,
- "nodes": 16842,
+ "plies": 277668,
+ "nodes": 16850,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1084,
   "1/2-1/2": 166,
-  "1-0": 1086
+  "1-0": 1087
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1071,
   "Nf3": 192,
-  "d4": 766,
+  "d4": 767,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 29,
+   "n": 30,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6512,25 +6512,6 @@
  },
  "recent": [
   {
-   "gid": "arfst79ct7b",
-   "d": "2026-12-14T15:16:07.514Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 267,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A07|King's Indian Attack: Pachman System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "alfkoi1hu10",
    "d": "2026-12-14T15:16:24.614Z",
    "c": {
@@ -9355,6 +9336,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Knight Opening: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1h62cdnn33t",
+   "d": "2026-12-14T16:20:25.595Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 171,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
