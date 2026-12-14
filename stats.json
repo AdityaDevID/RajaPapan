@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:12:34.074Z",
- "games": 1338,
- "api": 1202,
- "finished": 1283,
+ "updated": "2026-12-14T10:13:45.371Z",
+ "games": 1339,
+ "api": 1203,
+ "finished": 1284,
  "abandoned": 55,
- "plies": 150301,
- "nodes": 9396,
+ "plies": 150426,
+ "nodes": 9404,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 599,
   "1/2-1/2": 89,
-  "1-0": 595
+  "1-0": 596
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 604,
+  "e4": 605,
   "Nf3": 112,
   "d4": 410,
   "Nc3": 17,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 27,
+   "n": 28,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4756,25 +4756,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22hppxu5cnt",
-   "d": "2026-12-14T09:10:36.524Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Queen's Knight",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1lmwem78hzd",
    "d": "2026-12-14T09:10:47.222Z",
@@ -7600,6 +7581,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Charousek Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b1bf6cn9zg",
+   "d": "2026-12-14T10:13:41.448Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
