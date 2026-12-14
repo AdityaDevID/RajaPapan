@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:14:34.250Z",
- "games": 1342,
- "api": 1206,
- "finished": 1287,
+ "updated": "2026-12-14T10:15:02.169Z",
+ "games": 1343,
+ "api": 1207,
+ "finished": 1288,
  "abandoned": 55,
- "plies": 150972,
- "nodes": 9424,
+ "plies": 151218,
+ "nodes": 9435,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 600,
-  "1/2-1/2": 90,
+  "1/2-1/2": 91,
   "1-0": 597
  },
  "out": {
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 6,
-  "b3": 12,
+  "b3": 13,
   "Na3": 3
  },
  "openings": {
@@ -4753,28 +4753,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A01|Nimzo-Larsen Attack: Polish Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a13vqin2h470",
-   "d": "2026-12-14T09:12:45.124Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A06|Zukertort Opening: Reversed Mexican Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ahru5nj5b80",
    "d": "2026-12-14T09:12:45.611Z",
@@ -7600,6 +7590,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1jql301kefw",
+   "d": "2026-12-14T10:14:58.050Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 246,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Polish Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
