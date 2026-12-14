@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:18:22.188Z",
- "games": 870,
- "api": 735,
- "finished": 816,
+ "updated": "2026-12-14T07:18:35.781Z",
+ "games": 871,
+ "api": 736,
+ "finished": 817,
  "abandoned": 54,
- "plies": 94565,
- "nodes": 5906,
+ "plies": 94671,
+ "nodes": 5915,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 387,
+  "0-1": 388,
   "1/2-1/2": 58,
   "1-0": 371
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 381,
+  "e4": 382,
   "Nf3": 78,
   "d4": 261,
   "Nc3": 13,
@@ -3412,28 +3412,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C23|Bishop's Opening: Boi Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ag258loob6u",
-   "d": "2026-12-14T06:31:31.690Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C70|Ruy Lopez: Morphy Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2g45b4j07fu",
    "d": "2026-12-14T06:32:00.150Z",
@@ -6259,6 +6249,25 @@
     "col": "",
     "fm": "f4",
     "op": "A02|Bird Opening: From's Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14yjj5e79uq",
+   "d": "2026-12-14T07:18:32.384Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening: Boi Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
