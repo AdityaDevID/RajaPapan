@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:03:49.789Z",
- "games": 1688,
- "api": 1552,
- "finished": 1633,
+ "updated": "2026-12-14T12:04:06.614Z",
+ "games": 1689,
+ "api": 1553,
+ "finished": 1634,
  "abandoned": 55,
- "plies": 191371,
- "nodes": 11895,
+ "plies": 191516,
+ "nodes": 11904,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 769,
   "1/2-1/2": 108,
-  "1-0": 756
+  "1-0": 757
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 770,
   "Nf3": 145,
-  "d4": 520,
+  "d4": 521,
   "Nc3": 24,
   "g3": 15,
   "d3": 4,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5423,25 +5423,6 @@
  },
  "recent": [
   {
-   "gid": "avc4tvbuiyl",
-   "d": "2026-12-14T11:18:04.770Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Kiel Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "arelhsxvd4z",
    "d": "2026-12-14T11:18:14.457Z",
    "c": {
@@ -8266,6 +8247,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|Scotch Game: Scotch Gambit, Göring Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "artghypy9rr",
+   "d": "2026-12-14T12:04:02.776Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 145,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
