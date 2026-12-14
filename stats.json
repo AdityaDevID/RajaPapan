@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:46:40.108Z",
- "games": 2453,
- "api": 2317,
- "finished": 2398,
+ "updated": "2026-12-14T16:46:46.887Z",
+ "games": 2454,
+ "api": 2318,
+ "finished": 2399,
  "abandoned": 55,
- "plies": 285069,
- "nodes": 17270,
+ "plies": 285222,
+ "nodes": 17278,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1110,
   "1/2-1/2": 171,
-  "1-0": 1117
+  "1-0": 1118
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1093,
-  "Nf3": 196,
+  "Nf3": 197,
   "d4": 788,
   "Nc3": 34,
   "g3": 30,
@@ -1848,7 +1848,7 @@
    "none": 0
   },
   "A09|Réti Opening": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6611,25 +6611,6 @@
  },
  "recent": [
   {
-   "gid": "ajo030s7aep",
-   "d": "2026-12-14T15:40:56.654Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "altdups0qqc",
    "d": "2026-12-14T15:41:48.666Z",
    "c": {
@@ -9454,6 +9435,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1b84atwvop9",
+   "d": "2026-12-14T16:46:37.235Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A09|Réti Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
