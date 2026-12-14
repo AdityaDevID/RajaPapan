@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:23:24.417Z",
- "games": 1082,
- "api": 947,
- "finished": 1028,
+ "updated": "2026-12-14T08:24:34.509Z",
+ "games": 1083,
+ "api": 948,
+ "finished": 1029,
  "abandoned": 54,
- "plies": 119708,
- "nodes": 7529,
+ "plies": 119782,
+ "nodes": 7536,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 490,
+  "0-1": 491,
   "1/2-1/2": 71,
   "1-0": 467
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 475,
   "Nf3": 96,
-  "d4": 332,
+  "d4": 333,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -4060,28 +4060,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D82|Grünfeld Defense: Brinckmann Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a15j6wqmpkpx",
-   "d": "2026-12-14T07:35:25.603Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D25|Queen's Gambit Accepted: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1pg3d3tyit7",
    "d": "2026-12-14T07:35:26.769Z",
@@ -6907,6 +6897,25 @@
     "col": "",
     "fm": "d4",
     "op": "D30|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1jzv7e1sh5a",
+   "d": "2026-12-14T08:24:30.950Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D82|Grünfeld Defense: Brinckmann Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
