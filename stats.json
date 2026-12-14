@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:44:07.441Z",
- "games": 2602,
- "api": 2466,
- "finished": 2547,
+ "updated": "2026-12-14T17:44:15.745Z",
+ "games": 2603,
+ "api": 2467,
+ "finished": 2548,
  "abandoned": 55,
- "plies": 304681,
- "nodes": 18223,
+ "plies": 304723,
+ "nodes": 18228,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1172,
+  "0-1": 1173,
   "1/2-1/2": 188,
   "1-0": 1187
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1166,
+  "e4": 1167,
   "Nf3": 207,
   "d4": 832,
   "Nc3": 37,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 17,
+   "n": 18,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "a2epmwtvxbnu",
-   "d": "2026-12-14T16:46:36.151Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1b84atwvop9",
    "d": "2026-12-14T16:46:37.235Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "d4",
     "op": "A84|Dutch Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anxqyh584uw",
+   "d": "2026-12-14T17:44:04.618Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 42,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
