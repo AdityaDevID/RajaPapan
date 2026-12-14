@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:10:34.141Z",
- "games": 1046,
- "api": 911,
- "finished": 992,
+ "updated": "2026-12-14T08:10:46.150Z",
+ "games": 1047,
+ "api": 912,
+ "finished": 993,
  "abandoned": 54,
- "plies": 115243,
- "nodes": 7243,
+ "plies": 115353,
+ "nodes": 7251,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 475,
+  "0-1": 476,
   "1/2-1/2": 66,
   "1-0": 451
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 462,
+  "e4": 463,
   "Nf3": 91,
   "d4": 322,
   "Nc3": 14,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3973,25 +3973,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1buy09ji9qk",
-   "d": "2026-12-14T07:26:44.847Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 60,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Main Line, Alekhine Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae0wmpoz7ig",
    "d": "2026-12-14T07:26:56.273Z",
@@ -6817,6 +6798,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a129tfuz5zry",
+   "d": "2026-12-14T08:10:28.886Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
