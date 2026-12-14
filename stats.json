@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:22:09.694Z",
- "games": 2397,
- "api": 2261,
- "finished": 2342,
+ "updated": "2026-12-14T16:22:18.302Z",
+ "games": 2398,
+ "api": 2262,
+ "finished": 2343,
  "abandoned": 55,
- "plies": 278260,
- "nodes": 16885,
+ "plies": 278363,
+ "nodes": 16893,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1087,
   "1/2-1/2": 166,
-  "1-0": 1089
+  "1-0": 1090
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1073,
   "Nf3": 192,
-  "d4": 767,
+  "d4": 768,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -6508,28 +6508,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A55|Old Indian Defense: Normal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a117i6ipl00x",
-   "d": "2026-12-14T15:19:11.544Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ahx9nsqh789",
    "d": "2026-12-14T15:19:32.538Z",
@@ -9355,6 +9345,25 @@
     "col": "",
     "fm": "Nh3",
     "op": "A00|Amar Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wrflcr26s6",
+   "d": "2026-12-14T16:22:08.055Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A55|Old Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
