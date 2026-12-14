@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:50:48.196Z",
- "games": 1447,
- "api": 1311,
- "finished": 1392,
+ "updated": "2026-12-14T10:51:09.983Z",
+ "games": 1448,
+ "api": 1312,
+ "finished": 1393,
  "abandoned": 55,
- "plies": 164016,
- "nodes": 10205,
+ "plies": 164140,
+ "nodes": 10213,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 650,
+  "0-1": 651,
   "1/2-1/2": 96,
   "1-0": 646
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 653,
+  "e4": 654,
   "Nf3": 122,
   "d4": 445,
   "Nc3": 20,
@@ -3027,7 +3027,7 @@
    "none": 0
   },
   "B06|Modern Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4972,25 +4972,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1vwmqp82qm4",
-   "d": "2026-12-14T09:55:21.376Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 44,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Battambang Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aznfy7h6uzy",
    "d": "2026-12-14T09:55:51.778Z",
@@ -7816,6 +7797,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aezsr19xcij",
+   "d": "2026-12-14T10:51:05.935Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
