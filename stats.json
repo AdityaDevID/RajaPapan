@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:16:56.224Z",
- "games": 2084,
- "api": 1948,
- "finished": 2029,
+ "updated": "2026-12-14T14:17:11.844Z",
+ "games": 2085,
+ "api": 1949,
+ "finished": 2030,
  "abandoned": 55,
- "plies": 239740,
- "nodes": 14697,
+ "plies": 239852,
+ "nodes": 14706,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 952,
+  "0-1": 953,
   "1/2-1/2": 135,
   "1-0": 942
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 924,
+  "e4": 925,
   "Nf3": 173,
   "d4": 667,
   "Nc3": 32,
@@ -3027,7 +3027,7 @@
    "none": 0
   },
   "B06|Modern Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6098,25 +6098,6 @@
  },
  "recent": [
   {
-   "gid": "a1pofhvnnyyg",
-   "d": "2026-12-14T13:26:59.300Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 182,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E61|King's Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a44hyo4cze2",
    "d": "2026-12-14T13:27:38.567Z",
    "c": {
@@ -8941,6 +8922,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28bqppmoed2",
+   "d": "2026-12-14T14:17:06.399Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
