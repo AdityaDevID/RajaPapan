@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:32:50.453Z",
- "games": 1774,
- "api": 1638,
- "finished": 1719,
+ "updated": "2026-12-14T12:33:13.480Z",
+ "games": 1775,
+ "api": 1639,
+ "finished": 1720,
  "abandoned": 55,
- "plies": 202168,
- "nodes": 12501,
+ "plies": 202327,
+ "nodes": 12510,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 804,
-  "1/2-1/2": 112,
+  "1/2-1/2": 113,
   "1-0": 803
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 806,
+  "e4": 807,
   "Nf3": 149,
   "d4": 553,
   "Nc3": 25,
@@ -1884,7 +1884,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Declined Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5612,25 +5612,6 @@
  },
  "recent": [
   {
-   "gid": "a18dchzl8vhk",
-   "d": "2026-12-14T11:44:52.313Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Torre Attack: Classical Defense, Nimzowitsch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a225l6zmanru",
    "d": "2026-12-14T11:45:01.667Z",
    "c": {
@@ -8455,6 +8436,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6532f3r6em",
+   "d": "2026-12-14T12:33:09.539Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 159,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Declined Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
