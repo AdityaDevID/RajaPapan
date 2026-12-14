@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:41:54.217Z",
- "games": 1614,
- "api": 1478,
- "finished": 1559,
+ "updated": "2026-12-14T11:42:23.753Z",
+ "games": 1615,
+ "api": 1479,
+ "finished": 1560,
  "abandoned": 55,
- "plies": 183051,
- "nodes": 11377,
+ "plies": 183173,
+ "nodes": 11383,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 737,
+  "0-1": 738,
   "1/2-1/2": 103,
   "1-0": 719
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 733,
   "Nf3": 139,
-  "d4": 497,
+  "d4": 498,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -3927,7 +3927,7 @@
    "none": 0
   },
   "A84|Dutch Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5269,25 +5269,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1d7ccr6e7qe",
-   "d": "2026-12-14T10:57:17.339Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 172,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Danish Gambit Accepted: Svenonius Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "arw3i4ogmp6",
    "d": "2026-12-14T10:57:27.208Z",
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9ujvrrfcyl",
+   "d": "2026-12-14T11:42:20.138Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A84|Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
