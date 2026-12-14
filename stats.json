@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:07:04.879Z",
- "games": 1329,
- "api": 1193,
- "finished": 1274,
+ "updated": "2026-12-14T10:08:52.612Z",
+ "games": 1330,
+ "api": 1194,
+ "finished": 1275,
  "abandoned": 55,
- "plies": 149300,
- "nodes": 9327,
+ "plies": 149426,
+ "nodes": 9336,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 596,
-  "1/2-1/2": 87,
+  "1/2-1/2": 88,
   "1-0": 591
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 600,
   "Nf3": 110,
-  "d4": 407,
+  "d4": 408,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4717,28 +4717,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D08|Queen's Gambit Declined: Albin Countergambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a12zw8hn2nng",
-   "d": "2026-12-14T09:07:17.280Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B45|Sicilian Defense: Taimanov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1xhq70dircn",
    "d": "2026-12-14T09:08:12.426Z",
@@ -7571,6 +7561,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Janowski Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ns6e5ip535",
+   "d": "2026-12-14T10:08:46.350Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 126,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D08|Queen's Gambit Declined: Albin Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
