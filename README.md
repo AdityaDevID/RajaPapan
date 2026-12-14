@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2641-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18492-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2642-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18501-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-755-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.641** |
-| 🔌 Di antaranya dari API publik | 2.505 |
-| ✅ Selesai | 2.586 |
+| 🎮 Total pertandingan | **2.642** |
+| 🔌 Di antaranya dari API publik | 2.506 |
+| ✅ Selesai | 2.587 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.492** |
-| ♟️ Total langkah dimainkan (semua game) | 308.953 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.501** |
+| ♟️ Total langkah dimainkan (semua game) | 309.035 |
 | 📖 Pembukaan berbeda yang muncul | 755 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.180× (44,7%)
+- `e4` — 1.181× (44,7%)
 - `d4` — 846× (32%)
 - `c4` — 217× (8,2%)
 - `Nf3` — 213× (8,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.56 WIB | ⚫ Hitam menang | 🔌 API | Three Knights Opening | 82 |
 | 15 Des 2026, 00.56 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation | 288 |
 | 15 Des 2026, 00.55 WIB | ⚫ Hitam menang | 🔌 API | Slav Defense: Modern Line | 118 |
 | 15 Des 2026, 00.55 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Attack: Double Fianchetto | 126 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.54 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Accepted: Janowski-Larsen Variation | 142 |
 | 15 Des 2026, 00.53 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Queenside Fianchetto Variation | 85 |
 | 15 Des 2026, 00.53 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 85 |
-| 15 Des 2026, 00.52 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Torre Attack | 184 |
 
 ## 🗂️ Cara data disimpan
 
