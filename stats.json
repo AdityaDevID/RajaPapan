@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:00:08.429Z",
- "games": 1847,
- "api": 1711,
- "finished": 1792,
+ "updated": "2026-12-14T13:00:21.770Z",
+ "games": 1848,
+ "api": 1712,
+ "finished": 1793,
  "abandoned": 55,
- "plies": 210804,
- "nodes": 13052,
+ "plies": 210908,
+ "nodes": 13060,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 838,
+  "0-1": 839,
   "1/2-1/2": 119,
   "1-0": 835
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 832,
   "Nf3": 159,
-  "d4": 579,
+  "d4": 580,
   "Nc3": 26,
   "g3": 17,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 27,
+   "n": 28,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "aehr8jjamux",
-   "d": "2026-12-14T12:06:00.337Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Chigorin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a15t4d3uy8ku",
    "d": "2026-12-14T12:06:26.539Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Tartakower Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27b5o49or92",
+   "d": "2026-12-14T13:00:07.548Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
