@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:11:04.598Z",
- "games": 651,
- "api": 516,
- "finished": 597,
+ "updated": "2026-12-14T06:11:08.020Z",
+ "games": 652,
+ "api": 517,
+ "finished": 598,
  "abandoned": 54,
- "plies": 71463,
- "nodes": 4161,
+ "plies": 71532,
+ "nodes": 4170,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 292,
   "1/2-1/2": 52,
-  "1-0": 253
+  "1-0": 254
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 278,
   "Nf3": 58,
-  "d4": 197,
+  "d4": 198,
   "Nc3": 7,
   "g3": 5,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2686,25 +2686,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a16symi5a7n0",
-   "d": "2026-12-14T05:31:56.929Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 57,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A34|English Opening: Symmetrical Variation, Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ap93arbiuft",
    "d": "2026-12-14T05:32:21.833Z",
@@ -5530,6 +5511,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Max Lange Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1s9mw8pchvc",
+   "d": "2026-12-14T06:10:58.114Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
