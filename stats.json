@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:18:02.631Z",
- "games": 1205,
- "api": 1069,
- "finished": 1150,
+ "updated": "2026-12-14T09:18:42.854Z",
+ "games": 1206,
+ "api": 1070,
+ "finished": 1151,
  "abandoned": 55,
- "plies": 134520,
- "nodes": 8425,
+ "plies": 134650,
+ "nodes": 8433,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 542,
+  "0-1": 543,
   "1/2-1/2": 82,
   "1-0": 526
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 543,
   "Nf3": 102,
-  "d4": 366,
+  "d4": 367,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4351,25 +4351,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1s0tsdwnsq3",
-   "d": "2026-12-14T08:13:16.299Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 140,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1gv8wa8z3h5",
    "d": "2026-12-14T08:13:26.881Z",
@@ -7202,6 +7183,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajcp2v2scdw",
+   "d": "2026-12-14T09:18:36.803Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
