@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:24:14.614Z",
- "games": 2556,
- "api": 2420,
- "finished": 2501,
+ "updated": "2026-12-14T17:24:27.863Z",
+ "games": 2557,
+ "api": 2421,
+ "finished": 2502,
  "abandoned": 55,
- "plies": 298331,
- "nodes": 17936,
+ "plies": 298395,
+ "nodes": 17940,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1151,
+  "0-1": 1152,
   "1/2-1/2": 185,
   "1-0": 1165
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1140,
+  "e4": 1141,
   "Nf3": 204,
   "d4": 822,
   "Nc3": 35,
@@ -327,7 +327,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 16,
+   "n": 17,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "a12zgju75e5c",
-   "d": "2026-12-14T16:26:20.912Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Slav Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22htn37t2pk",
    "d": "2026-12-14T16:26:38.817Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aw4r8gg5t0p",
+   "d": "2026-12-14T17:24:21.217Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
     "rt": {},
     "acc": 0,
     "stars": 0,
