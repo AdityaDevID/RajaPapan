@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:25:41.780Z",
- "games": 699,
- "api": 564,
- "finished": 645,
+ "updated": "2026-12-14T06:25:53.177Z",
+ "games": 700,
+ "api": 565,
+ "finished": 646,
  "abandoned": 54,
- "plies": 76270,
- "nodes": 4555,
+ "plies": 76391,
+ "nodes": 4564,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 310,
   "1/2-1/2": 55,
-  "1-0": 280
+  "1-0": 281
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 303,
-  "Nf3": 60,
+  "Nf3": 61,
   "d4": 210,
   "Nc3": 9,
   "g3": 5,
@@ -2836,28 +2836,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A05|Zukertort Opening: Quiet System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ns8g6a0hgs",
-   "d": "2026-12-14T05:43:27.827Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acq183110dw",
    "d": "2026-12-14T05:43:32.669Z",
@@ -5683,6 +5673,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af5rs8037u6",
+   "d": "2026-12-14T06:25:37.348Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening: Quiet System",
     "rt": {},
     "acc": 0,
     "stars": 0,
