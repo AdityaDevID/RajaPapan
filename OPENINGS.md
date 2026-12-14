@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.11 WIB · 759 pembukaan berbeda dari 2.687 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.12 WIB · 759 pembukaan berbeda dari 2.688 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -55,14 +55,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 46 | A48 | Queen's Pawn Game: Barry Attack | **12** | 0 / 0 | 0 | 0 | 0 |
 | 47 | B23 | Sicilian Defense: Closed | **12** | 1 / 0 | 0 | 0 | 1 |
 | 48 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **11** | 0 / 0 | 0 | 0 | 0 |
-| 49 | B00 | Nimzowitsch Defense: Woodchuck Variation | **11** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A53 | Old Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 51 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
-| 52 | A03 | Bird Opening: Dutch Variation | **10** | 4 / 0 | 0 | 0 | 3 |
-| 53 | A28 | English Opening: King's English Variation, Four Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 54 | C00 | French Defense | **10** | 1 / 0 | 0 | 0 | 0 |
-| 55 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 56 | A50 | Indian Defense: Normal Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A50 | Indian Defense: Normal Variation | **11** | 0 / 0 | 0 | 0 | 0 |
+| 50 | B00 | Nimzowitsch Defense: Woodchuck Variation | **11** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A53 | Old Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 52 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
+| 53 | A03 | Bird Opening: Dutch Variation | **10** | 4 / 0 | 0 | 0 | 3 |
+| 54 | A28 | English Opening: King's English Variation, Four Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 55 | C00 | French Defense | **10** | 1 / 0 | 0 | 0 | 0 |
+| 56 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
 | 57 | D02 | Queen's Pawn Game: Anti-Torre | **10** | 1 / 0 | 0 | 1 | 0 |
 | 58 | B20 | Sicilian Defense: Myers Attack, with a4 | **10** | 0 / 0 | 0 | 0 | 0 |
 | 59 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
