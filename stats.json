@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:13:35.321Z",
- "games": 1195,
- "api": 1059,
- "finished": 1140,
+ "updated": "2026-12-14T09:15:26.885Z",
+ "games": 1196,
+ "api": 1060,
+ "finished": 1141,
  "abandoned": 55,
- "plies": 133518,
- "nodes": 8359,
+ "plies": 133610,
+ "nodes": 8365,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 536,
+  "0-1": 537,
   "1/2-1/2": 82,
   "1-0": 522
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 537,
-  "Nf3": 101,
+  "Nf3": 102,
   "d4": 363,
   "Nc3": 16,
   "g3": 10,
@@ -1326,7 +1326,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4343,25 +4343,6 @@
  },
  "recent": [
   {
-   "gid": "a16o38gsibtj",
-   "d": "2026-12-14T08:10:29.974Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 38,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a129tfuz5zry",
    "d": "2026-12-14T08:10:28.886Z",
    "c": {
@@ -7193,6 +7174,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akwfk3qlrt0",
+   "d": "2026-12-14T09:15:22.464Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
