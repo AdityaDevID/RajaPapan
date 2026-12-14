@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1790-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12631-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1791-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12639-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-618-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.790** |
-| 🔌 Di antaranya dari API publik | 1.654 |
-| ✅ Selesai | 1.735 |
+| 🎮 Total pertandingan | **1.791** |
+| 🔌 Di antaranya dari API publik | 1.655 |
+| ✅ Selesai | 1.736 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.631** |
-| ♟️ Total langkah dimainkan (semua game) | 204.002 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.639** |
+| ♟️ Total langkah dimainkan (semua game) | 204.122 |
 | 📖 Pembukaan berbeda yang muncul | 618 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 809× (45,2%)
+- `e4` — 810× (45,2%)
 - `d4` — 559× (31,2%)
 - `Nf3` — 154× (8,6%)
 - `c4` — 146× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.39 WIB | ⚫ Hitam menang | 🔌 API | French Defense | 120 |
 | 14 Des 2026, 19.39 WIB | ⚫ Hitam menang | 🔌 API | English Defense | 122 |
 | 14 Des 2026, 19.38 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Drill Variation | 88 |
 | 14 Des 2026, 19.37 WIB | ⚪ Putih menang | 🔌 API | Réti Opening: Anglo-Slav Variation, Gurevich System | 153 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.36 WIB | ⚪ Putih menang | 🔌 API | French Defense: Paulsen Variation | 53 |
 | 14 Des 2026, 19.36 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Krause Variation | 70 |
 | 14 Des 2026, 19.36 WIB | ⚪ Putih menang | 🔌 API | Blackmar-Diemer Gambit: Netherlands Variation | 67 |
-| 14 Des 2026, 19.35 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 134 |
 
 ## 🗂️ Cara data disimpan
 

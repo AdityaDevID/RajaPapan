@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:39:32.554Z",
- "games": 1790,
- "api": 1654,
- "finished": 1735,
+ "updated": "2026-12-14T12:39:41.902Z",
+ "games": 1791,
+ "api": 1655,
+ "finished": 1736,
  "abandoned": 55,
- "plies": 204002,
- "nodes": 12631,
+ "plies": 204122,
+ "nodes": 12639,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 811,
+  "0-1": 812,
   "1/2-1/2": 114,
   "1-0": 810
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 809,
+  "e4": 810,
   "Nf3": 154,
   "d4": 559,
   "Nc3": 25,
@@ -417,7 +417,7 @@
    "none": 1
   },
   "C00|French Defense": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5657,25 +5657,6 @@
  },
  "recent": [
   {
-   "gid": "a3bwgda9zpq",
-   "d": "2026-12-14T11:50:20.009Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 157,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C23|Bishop's Opening: Boi Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a18hd3alcq61",
    "d": "2026-12-14T11:50:31.078Z",
    "c": {
@@ -8500,6 +8481,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|English Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajcwum9fnxj",
+   "d": "2026-12-14T12:39:35.341Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
