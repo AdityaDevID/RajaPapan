@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:43:03.316Z",
- "games": 1423,
- "api": 1287,
- "finished": 1368,
+ "updated": "2026-12-14T10:43:09.719Z",
+ "games": 1424,
+ "api": 1288,
+ "finished": 1369,
  "abandoned": 55,
- "plies": 161225,
- "nodes": 10013,
+ "plies": 161367,
+ "nodes": 10020,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 637,
+  "0-1": 638,
   "1/2-1/2": 96,
   "1-0": 635
  },
@@ -77,7 +77,7 @@
   "g3": 13,
   "d3": 4,
   "f4": 20,
-  "c4": 120,
+  "c4": 121,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -642,7 +642,7 @@
    "none": 1
   },
   "A13|English Opening: Agincourt Defense": {
-   "n": 9,
+   "n": 10,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4910,25 +4910,6 @@
  },
  "recent": [
   {
-   "gid": "a1vd6niwep2f",
-   "d": "2026-12-14T09:45:37.873Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C12|French Defense: McCutcheon Variation, Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ass5iffypfg",
    "d": "2026-12-14T09:46:07.561Z",
    "c": {
@@ -7753,6 +7734,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avmnugz01ca",
+   "d": "2026-12-14T10:40:50.822Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 142,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A13|English Opening: Agincourt Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
