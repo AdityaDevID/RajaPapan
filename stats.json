@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T03:19:37.240Z",
- "games": 440,
- "api": 305,
- "finished": 386,
+ "updated": "2026-12-14T03:23:09.346Z",
+ "games": 441,
+ "api": 306,
+ "finished": 387,
  "abandoned": 54,
- "plies": 49235,
+ "plies": 49427,
  "nodes": 2548,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 194,
+  "0-1": 195,
   "1/2-1/2": 44,
   "1-0": 148
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 192,
+  "e4": 193,
   "Nf3": 40,
   "d4": 125,
   "Nc3": 3,
@@ -125,7 +125,7 @@
    "none": 0
   },
   "C45|Scotch Game: Romanishin Variation": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1782,25 +1782,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1fe3giui3bg",
-   "d": "2026-12-13T20:33:27.697Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 187,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "apq3487sysd",
    "d": "2026-12-13T20:36:17.292Z",
@@ -4646,6 +4627,25 @@
     "col": "",
     "fm": "e4",
     "op": "B13|Caro-Kann Defense: Panov Attack, Modern Defense, Mieses Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mf1pjj7gno",
+   "d": "2026-12-14T03:22:59.227Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 192,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
