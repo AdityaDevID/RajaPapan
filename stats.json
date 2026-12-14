@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:02:32.378Z",
- "games": 1025,
- "api": 890,
- "finished": 971,
+ "updated": "2026-12-14T08:03:19.318Z",
+ "games": 1026,
+ "api": 891,
+ "finished": 972,
  "abandoned": 54,
- "plies": 113111,
- "nodes": 7088,
+ "plies": 113163,
+ "nodes": 7094,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 459,
+  "0-1": 460,
   "1/2-1/2": 64,
   "1-0": 448
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 453,
+  "e4": 454,
   "Nf3": 89,
   "d4": 314,
   "Nc3": 14,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3910,25 +3910,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ae92iyf0wgh",
-   "d": "2026-12-14T07:20:22.794Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ak7478e4wsa",
    "d": "2026-12-14T07:20:32.306Z",
@@ -6754,6 +6735,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Steiner Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1lfp5wwr7x3",
+   "d": "2026-12-14T08:03:15.399Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 52,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
