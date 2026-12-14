@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:43:40.192Z",
- "games": 762,
- "api": 627,
- "finished": 708,
+ "updated": "2026-12-14T06:44:14.199Z",
+ "games": 763,
+ "api": 628,
+ "finished": 709,
  "abandoned": 54,
- "plies": 82740,
- "nodes": 5073,
+ "plies": 82811,
+ "nodes": 5081,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 339,
   "1/2-1/2": 55,
-  "1-0": 314
+  "1-0": 315
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 334,
+  "e4": 335,
   "Nf3": 69,
   "d4": 226,
   "Nc3": 10,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3055,25 +3055,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ae5ho0uoh46",
-   "d": "2026-12-14T06:00:44.272Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1o2ne8fdw2e",
    "d": "2026-12-14T06:00:46.550Z",
@@ -5899,6 +5880,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2csihcfk1m",
+   "d": "2026-12-14T06:44:10.521Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
