@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:10:45.351Z",
- "games": 2227,
- "api": 2091,
- "finished": 2172,
+ "updated": "2026-12-14T15:10:54.109Z",
+ "games": 2228,
+ "api": 2092,
+ "finished": 2173,
  "abandoned": 55,
- "plies": 257513,
- "nodes": 15730,
+ "plies": 257647,
+ "nodes": 15739,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1011,
+  "0-1": 1012,
   "1/2-1/2": 149,
   "1-0": 1012
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 989,
   "Nf3": 180,
-  "d4": 717,
+  "d4": 718,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 25,
+   "n": 26,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6305,25 +6305,6 @@
  },
  "recent": [
   {
-   "gid": "a1dm9rxero4h",
-   "d": "2026-12-14T14:13:56.062Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 197,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1fv26kml0cd",
    "d": "2026-12-14T14:14:02.623Z",
    "c": {
@@ -9148,6 +9129,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1umb3i30fzd",
+   "d": "2026-12-14T15:10:36.467Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 134,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
