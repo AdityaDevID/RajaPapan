@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:39:46.146Z",
- "games": 2300,
- "api": 2164,
- "finished": 2245,
+ "updated": "2026-12-14T15:39:52.626Z",
+ "games": 2301,
+ "api": 2165,
+ "finished": 2246,
  "abandoned": 55,
- "plies": 266382,
- "nodes": 16208,
+ "plies": 266458,
+ "nodes": 16214,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1046,
+  "0-1": 1047,
   "1/2-1/2": 156,
   "1-0": 1043
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1028,
+  "e4": 1029,
   "Nf3": 185,
   "d4": 736,
   "Nc3": 34,
@@ -750,7 +750,7 @@
    "none": 0
   },
   "B20|Sicilian Defense": {
-   "n": 5,
+   "n": 6,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "asq5acw3ixn",
-   "d": "2026-12-14T14:38:10.064Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a287tm8cj308",
    "d": "2026-12-14T14:38:57.884Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xf2hrh4hnv",
+   "d": "2026-12-14T15:39:44.635Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
