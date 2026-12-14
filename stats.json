@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:00:57.089Z",
- "games": 815,
- "api": 680,
- "finished": 761,
+ "updated": "2026-12-14T07:01:13.073Z",
+ "games": 816,
+ "api": 681,
+ "finished": 762,
  "abandoned": 54,
- "plies": 88597,
- "nodes": 5473,
+ "plies": 88683,
+ "nodes": 5481,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 358,
+  "0-1": 359,
   "1/2-1/2": 58,
   "1-0": 345
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 356,
+  "e4": 357,
   "Nf3": 74,
   "d4": 245,
   "Nc3": 11,
@@ -3286,28 +3286,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B43|Sicilian Defense: Kan Variation, Wing Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a7259mnydtz",
-   "d": "2026-12-14T06:15:46.916Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C77|Ruy Lopez: Morphy Defense, Tarrasch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a27w6kcbvbph",
    "d": "2026-12-14T06:15:51.246Z",
@@ -6133,6 +6123,25 @@
     "col": "",
     "fm": "c4",
     "op": "D11|Slav Defense: Modern Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a153kofa3qxy",
+   "d": "2026-12-14T07:01:09.586Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B43|Sicilian Defense: Kan Variation, Wing Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
