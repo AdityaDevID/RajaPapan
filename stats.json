@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:28:17.760Z",
- "games": 2566,
- "api": 2430,
- "finished": 2511,
+ "updated": "2026-12-14T17:28:43.554Z",
+ "games": 2567,
+ "api": 2431,
+ "finished": 2512,
  "abandoned": 55,
- "plies": 299693,
- "nodes": 17998,
+ "plies": 299840,
+ "nodes": 18005,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1156,
   "1/2-1/2": 186,
-  "1-0": 1169
+  "1-0": 1170
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1145,
+  "e4": 1146,
   "Nf3": 205,
   "d4": 824,
   "Nc3": 36,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 37,
+   "n": 38,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6800,25 +6800,6 @@
  },
  "recent": [
   {
-   "gid": "anasvbrubqg",
-   "d": "2026-12-14T16:30:44.638Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack, Grünfeld Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a100bl8nl0q",
    "d": "2026-12-14T16:31:25.492Z",
    "c": {
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aelnh2n6qc8",
+   "d": "2026-12-14T17:28:39.218Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,

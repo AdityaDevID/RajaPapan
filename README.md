@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2566-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17998-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2567-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18005-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-745-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.566** |
-| 🔌 Di antaranya dari API publik | 2.430 |
-| ✅ Selesai | 2.511 |
+| 🎮 Total pertandingan | **2.567** |
+| 🔌 Di antaranya dari API publik | 2.431 |
+| ✅ Selesai | 2.512 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.998** |
-| ♟️ Total langkah dimainkan (semua game) | 299.693 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.005** |
+| ♟️ Total langkah dimainkan (semua game) | 299.840 |
 | 📖 Pembukaan berbeda yang muncul | 745 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.145× (44,6%)
+- `e4` — 1.146× (44,6%)
 - `d4` — 824× (32,1%)
 - `c4` — 211× (8,2%)
 - `Nf3` — 205× (8%)
@@ -102,7 +102,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 4 | D00 | Queen's Pawn Game | **41** | 2 / 0 | 0 | 0 | 1 |
 | 5 | A40 | Queen's Pawn Game: Modern Defense | **41** | 0 / 0 | 0 | 0 | 0 |
 | 6 | A40 | Horwitz Defense | **38** | 0 / 0 | 0 | 0 | 0 |
-| 7 | C20 | King's Pawn Game | **37** | 0 / 0 | 0 | 0 | 0 |
+| 7 | C20 | King's Pawn Game | **38** | 0 / 0 | 0 | 0 | 0 |
 | 8 | C00 | French Defense: Normal Variation | **35** | 0 / 0 | 0 | 0 | 0 |
 | 9 | A06 | Zukertort Opening | **35** | 1 / 0 | 0 | 0 | 1 |
 | 10 | A40 | Queen's Pawn Game | **33** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.28 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game | 147 |
 | 15 Des 2026, 00.28 WIB | ⚪ Putih menang | 🔌 API | Van't Kruijs Opening | 167 |
 | 15 Des 2026, 00.27 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Pfeiffer Gambit | 94 |
 | 15 Des 2026, 00.27 WIB | 🤝 Seri | 🔌 API | Semi-Slav Defense: Chigorin Defense | 282 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 216 |
 | 15 Des 2026, 00.24 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 119 |
 | 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 100 |
-| 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 64 |
 
 ## 🗂️ Cara data disimpan
 
