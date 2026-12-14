@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:39:47.816Z",
- "games": 946,
- "api": 811,
- "finished": 892,
+ "updated": "2026-12-14T07:39:58.467Z",
+ "games": 947,
+ "api": 812,
+ "finished": 893,
  "abandoned": 54,
- "plies": 103510,
- "nodes": 6490,
+ "plies": 103596,
+ "nodes": 6495,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 418,
+  "0-1": 419,
   "1/2-1/2": 59,
   "1-0": 415
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 409,
+  "e4": 410,
   "Nf3": 86,
   "d4": 289,
   "Nc3": 14,
@@ -2199,7 +2199,7 @@
    "none": 0
   },
   "C00|French Defense: Knight Variation, Franco-Hiva Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3694,25 +3694,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a20a2idizlnp",
-   "d": "2026-12-14T06:55:51.617Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a27gkgohikqj",
    "d": "2026-12-14T06:56:22.345Z",
@@ -6538,6 +6519,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Nimzowitsch Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a77o88eabye",
+   "d": "2026-12-14T07:39:54.408Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Knight Variation, Franco-Hiva Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
