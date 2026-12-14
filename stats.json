@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:54:40.964Z",
- "games": 1294,
- "api": 1158,
- "finished": 1239,
+ "updated": "2026-12-14T09:55:26.439Z",
+ "games": 1295,
+ "api": 1159,
+ "finished": 1240,
  "abandoned": 55,
- "plies": 145178,
- "nodes": 9083,
+ "plies": 145241,
+ "nodes": 9090,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 578,
   "1/2-1/2": 86,
-  "1-0": 575
+  "1-0": 576
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 587,
+  "e4": 588,
   "Nf3": 107,
   "d4": 391,
   "Nc3": 16,
@@ -4654,28 +4654,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense: Hanham Variation, Delmar Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aei77sxi87t",
-   "d": "2026-12-14T08:51:43.613Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 157,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A84|Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ax1is84m3b",
    "d": "2026-12-14T08:52:20.276Z",
@@ -7508,6 +7498,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqbf83t76xf",
+   "d": "2026-12-14T09:55:22.004Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Hanham Variation, Delmar Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
