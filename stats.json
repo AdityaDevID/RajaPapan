@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:37:45.568Z",
- "games": 1787,
- "api": 1651,
- "finished": 1732,
+ "updated": "2026-12-14T12:37:51.353Z",
+ "games": 1788,
+ "api": 1652,
+ "finished": 1733,
  "abandoned": 55,
- "plies": 203639,
- "nodes": 12606,
+ "plies": 203792,
+ "nodes": 12614,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 809,
   "1/2-1/2": 114,
-  "1-0": 809
+  "1-0": 810
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 809,
-  "Nf3": 153,
+  "Nf3": 154,
   "d4": 558,
   "Nc3": 25,
   "g3": 17,
@@ -5635,28 +5635,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A11|Réti Opening: Anglo-Slav Variation, Gurevich System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a5mnsidgbhd",
-   "d": "2026-12-14T11:48:05.293Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C32|King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18qd6uzwmys",
    "d": "2026-12-14T11:49:45.295Z",
@@ -8482,6 +8472,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Defense: Kingside Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10391yfl1gn",
+   "d": "2026-12-14T12:37:27.535Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A11|Réti Opening: Anglo-Slav Variation, Gurevich System",
     "rt": {},
     "acc": 0,
     "stars": 0,
