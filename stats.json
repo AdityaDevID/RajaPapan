@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:29:53.177Z",
- "games": 1574,
- "api": 1438,
- "finished": 1519,
+ "updated": "2026-12-14T11:30:34.042Z",
+ "games": 1575,
+ "api": 1439,
+ "finished": 1520,
  "abandoned": 55,
- "plies": 178088,
- "nodes": 11090,
+ "plies": 178194,
+ "nodes": 11098,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 718,
+  "0-1": 719,
   "1/2-1/2": 99,
   "1-0": 702
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 718,
   "Nf3": 134,
-  "d4": 481,
+  "d4": 482,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -5194,28 +5194,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E90|King's Indian Defense: Larsen Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ox88mi4o5",
-   "d": "2026-12-14T10:43:16.892Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae8wa59eeck",
    "d": "2026-12-14T10:40:57.081Z",
@@ -8041,6 +8031,25 @@
     "col": "",
     "fm": "d4",
     "op": "B13|Caro-Kann Defense: Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18k3bb24857",
+   "d": "2026-12-14T11:30:17.949Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E90|King's Indian Defense: Larsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
