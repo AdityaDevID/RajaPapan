@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:44:04.250Z",
- "games": 2448,
- "api": 2312,
- "finished": 2393,
+ "updated": "2026-12-14T16:44:33.124Z",
+ "games": 2449,
+ "api": 2313,
+ "finished": 2394,
  "abandoned": 55,
- "plies": 284413,
- "nodes": 17234,
+ "plies": 284623,
+ "nodes": 17243,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1108,
-  "1/2-1/2": 170,
+  "1/2-1/2": 171,
   "1-0": 1115
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1091,
+  "e4": 1092,
   "Nf3": 196,
   "d4": 788,
   "Nc3": 34,
@@ -6598,28 +6598,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Réti-Spielmann Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1edygzt89fk",
-   "d": "2026-12-14T15:38:54.975Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 139,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ap2w5soho4i",
    "d": "2026-12-14T15:39:41.913Z",
@@ -9445,6 +9435,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a289fm9zq3x6",
+   "d": "2026-12-14T16:44:28.753Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 210,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Réti-Spielmann Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
