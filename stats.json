@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:17:22.575Z",
- "games": 472,
- "api": 337,
- "finished": 418,
+ "updated": "2026-12-14T05:20:49.335Z",
+ "games": 473,
+ "api": 338,
+ "finished": 419,
  "abandoned": 54,
- "plies": 53876,
- "nodes": 2651,
+ "plies": 54078,
+ "nodes": 2654,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 208,
+  "0-1": 209,
   "1/2-1/2": 45,
   "1-0": 165
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 58,
+  "c4": 59,
   "Nh3": 1,
   "b4": 3,
   "c3": 1,
@@ -1718,7 +1718,7 @@
    "none": 0
   },
   "A35|English Opening: Symmetrical Variation, Four Knights Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1818,25 +1818,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1dn5umkromc",
-   "d": "2026-12-13T21:49:49.292Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 170,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a10ix0bglsxn",
    "d": "2026-12-13T21:51:15.388Z",
@@ -4669,6 +4650,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afpqwmwkm0m",
+   "d": "2026-12-14T05:20:40.488Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 202,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A35|English Opening: Symmetrical Variation, Four Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
