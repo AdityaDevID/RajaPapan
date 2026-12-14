@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:48:57.382Z",
- "games": 2003,
- "api": 1867,
- "finished": 1948,
+ "updated": "2026-12-14T13:50:32.504Z",
+ "games": 2004,
+ "api": 1868,
+ "finished": 1949,
  "abandoned": 55,
- "plies": 229849,
- "nodes": 14142,
+ "plies": 230061,
+ "nodes": 14152,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 911,
-  "1/2-1/2": 130,
+  "1/2-1/2": 131,
   "1-0": 907
  },
  "out": {
@@ -74,7 +74,7 @@
   "Nf3": 168,
   "d4": 640,
   "Nc3": 29,
-  "g3": 17,
+  "g3": 18,
   "d3": 4,
   "f4": 27,
   "c4": 168,
@@ -5941,28 +5941,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Hungarian Opening: Indian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a254vtaltay7",
-   "d": "2026-12-14T13:02:14.667Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b4",
-    "op": "A00|Polish Opening: Outflank Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "adpg9p8o9cv",
    "d": "2026-12-14T13:02:32.670Z",
@@ -8788,6 +8778,25 @@
     "col": "",
     "fm": "d4",
     "op": "D30|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1o8x10viipp",
+   "d": "2026-12-14T13:50:26.873Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 212,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening: Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
