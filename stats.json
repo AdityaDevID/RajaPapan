@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:55:36.585Z",
- "games": 1834,
- "api": 1698,
- "finished": 1779,
+ "updated": "2026-12-14T12:55:42.007Z",
+ "games": 1835,
+ "api": 1699,
+ "finished": 1780,
  "abandoned": 55,
- "plies": 209439,
- "nodes": 12954,
+ "plies": 209589,
+ "nodes": 12960,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 828,
+  "0-1": 829,
   "1/2-1/2": 119,
   "1-0": 832
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 830,
   "Nf3": 159,
-  "d4": 571,
+  "d4": 572,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -1290,7 +1290,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 20,
+   "n": 21,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a1ybi4774m7w",
-   "d": "2026-12-14T12:02:20.388Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C63|Ruy Lopez: Schliemann Defense, Dyckhoff Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ae13pwdgtve",
    "d": "2026-12-14T12:03:23.027Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xcvttju71b",
+   "d": "2026-12-14T12:55:37.908Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
