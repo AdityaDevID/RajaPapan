@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:43:59.080Z",
- "games": 1987,
- "api": 1851,
- "finished": 1932,
+ "updated": "2026-12-14T13:44:09.018Z",
+ "games": 1988,
+ "api": 1852,
+ "finished": 1933,
  "abandoned": 55,
- "plies": 227665,
- "nodes": 14020,
+ "plies": 227768,
+ "nodes": 14028,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 903,
   "1/2-1/2": 128,
-  "1-0": 901
+  "1-0": 902
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 887,
-  "Nf3": 166,
+  "Nf3": 167,
   "d4": 633,
   "Nc3": 29,
   "g3": 17,
@@ -5914,28 +5914,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A08|King's Indian Attack: Sicilian Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ahexr6dou6a",
-   "d": "2026-12-14T12:55:57.001Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11ji420xwie",
    "d": "2026-12-14T12:56:04.629Z",
@@ -8761,6 +8751,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22j3u0l8lyr",
+   "d": "2026-12-14T13:44:03.090Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A08|King's Indian Attack: Sicilian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
