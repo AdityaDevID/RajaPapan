@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.50 WIB · 651 pembukaan berbeda dari 2.004 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.50 WIB · 651 pembukaan berbeda dari 2.005 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -42,15 +42,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 33 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 34 | D02 | Queen's Pawn Game: Symmetrical Variation | **10** | 0 / 0 | 0 | 0 | 0 |
 | 35 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A15 | English Opening: Anglo-Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 37 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 38 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 39 | C20 | King's Pawn Game: Mengarini's Opening | **9** | 0 / 0 | 0 | 0 | 0 |
-| 40 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 41 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 42 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 43 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
-| 44 | A00 | Van't Kruijs Opening | **9** | 0 / 0 | 0 | 0 | 0 |
+| 36 | A00 | Van't Kruijs Opening | **10** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A15 | English Opening: Anglo-Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 38 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 39 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 40 | C20 | King's Pawn Game: Mengarini's Opening | **9** | 0 / 0 | 0 | 0 | 0 |
+| 41 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 42 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 43 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 44 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
 | 45 | A02 | Bird Opening | **8** | 2 / 0 | 0 | 0 | 2 |
 | 46 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
 | 47 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
