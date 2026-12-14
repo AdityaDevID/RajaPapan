@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:53:14.693Z",
- "games": 1652,
- "api": 1516,
- "finished": 1597,
+ "updated": "2026-12-14T11:53:28.764Z",
+ "games": 1653,
+ "api": 1517,
+ "finished": 1598,
  "abandoned": 55,
- "plies": 187535,
- "nodes": 11638,
+ "plies": 187580,
+ "nodes": 11646,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 752,
   "1/2-1/2": 106,
-  "1-0": 739
+  "1-0": 740
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 752,
+  "e4": 753,
   "Nf3": 142,
   "d4": 511,
   "Nc3": 22,
@@ -5320,28 +5320,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: Goldman Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a22rqdqhgdf7",
-   "d": "2026-12-14T11:08:06.299Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a9vz37u56mk",
    "d": "2026-12-14T11:08:20.868Z",
@@ -8167,6 +8157,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Anti-Torre",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28yr8es2n4i",
+   "d": "2026-12-14T11:53:21.429Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 45,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Goldman Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
