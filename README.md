@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1812-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12790-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1813-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12798-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-619-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.812** |
-| 🔌 Di antaranya dari API publik | 1.676 |
-| ✅ Selesai | 1.757 |
+| 🎮 Total pertandingan | **1.813** |
+| 🔌 Di antaranya dari API publik | 1.677 |
+| ✅ Selesai | 1.758 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.790** |
-| ♟️ Total langkah dimainkan (semua game) | 206.714 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.798** |
+| ♟️ Total langkah dimainkan (semua game) | 206.780 |
 | 📖 Pembukaan berbeda yang muncul | 619 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 821× (45,3%)
+- `e4` — 822× (45,3%)
 - `d4` — 564× (31,1%)
 - `Nf3` — 156× (8,6%)
 - `c4` — 148× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.46 WIB | ⚫ Hitam menang | 🔌 API | French Defense | 66 |
 | 14 Des 2026, 19.46 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 173 |
 | 14 Des 2026, 19.45 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 54 |
 | 14 Des 2026, 19.45 WIB | ⚫ Hitam menang | 🔌 API | Clemenz Opening | 180 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.44 WIB | ⚫ Hitam menang | 🔌 API | Philidor Defense | 174 |
 | 14 Des 2026, 19.42 WIB | ⚫ Hitam menang | 🔌 API | King's Gambit Declined: Falkbeer Countergambit, Modern Transfer | 60 |
 | 14 Des 2026, 19.42 WIB | ⚪ Putih menang | 🔌 API | English Opening: Agincourt Defense | 191 |
-| 14 Des 2026, 19.41 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 183 |
 
 ## 🗂️ Cara data disimpan
 
