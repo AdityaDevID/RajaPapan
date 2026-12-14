@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:52:23.719Z",
- "games": 991,
- "api": 856,
- "finished": 937,
+ "updated": "2026-12-14T07:53:01.252Z",
+ "games": 992,
+ "api": 857,
+ "finished": 938,
  "abandoned": 54,
- "plies": 108891,
- "nodes": 6834,
+ "plies": 108988,
+ "nodes": 6839,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 441,
   "1/2-1/2": 62,
-  "1-0": 434
+  "1-0": 435
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 431,
   "Nf3": 87,
-  "d4": 305,
+  "d4": 306,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -1767,7 +1767,7 @@
    "none": 0
   },
   "D03|Queen's Pawn Game: Torre Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3838,25 +3838,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1yehycbrr6h",
-   "d": "2026-12-14T07:09:01.445Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 261,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1v0pqbajw6w",
    "d": "2026-12-14T07:09:17.378Z",
@@ -6682,6 +6663,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amkpeu4dfd1",
+   "d": "2026-12-14T07:52:57.765Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D03|Queen's Pawn Game: Torre Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
