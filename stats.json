@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:02:19.157Z",
- "games": 2212,
- "api": 2076,
- "finished": 2157,
+ "updated": "2026-12-14T15:03:21.929Z",
+ "games": 2213,
+ "api": 2077,
+ "finished": 2158,
  "abandoned": 55,
- "plies": 255884,
- "nodes": 15625,
+ "plies": 256046,
+ "nodes": 15632,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1005,
+  "0-1": 1006,
   "1/2-1/2": 149,
   "1-0": 1003
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 980,
   "Nf3": 180,
-  "d4": 713,
+  "d4": 714,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6296,25 +6296,6 @@
  },
  "recent": [
   {
-   "gid": "av169f7w2xx",
-   "d": "2026-12-14T14:08:55.876Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C55|Italian Game: Two Knights Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22sqviqxtug",
    "d": "2026-12-14T14:09:17.559Z",
    "c": {
@@ -9139,6 +9120,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack: Symmetrical Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "antr97p54hx",
+   "d": "2026-12-14T15:03:15.132Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 162,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
