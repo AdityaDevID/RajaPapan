@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:26:44.889Z",
- "games": 1932,
- "api": 1796,
- "finished": 1877,
+ "updated": "2026-12-14T13:26:50.450Z",
+ "games": 1933,
+ "api": 1797,
+ "finished": 1878,
  "abandoned": 55,
- "plies": 220988,
- "nodes": 13630,
+ "plies": 221117,
+ "nodes": 13639,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 878,
   "1/2-1/2": 125,
-  "1-0": 874
+  "1-0": 875
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 871,
+  "e4": 872,
   "Nf3": 162,
   "d4": 610,
   "Nc3": 29,
@@ -3126,7 +3126,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Myers Attack, with a4": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5836,25 +5836,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1lj12yt5ncb",
-   "d": "2026-12-14T12:36:24.569Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Krause Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1zw7mv0fdly",
    "d": "2026-12-14T12:36:44.817Z",
@@ -8680,6 +8661,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense, King's Indian Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "attmgfsp3s",
+   "d": "2026-12-14T13:26:35.747Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 129,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Myers Attack, with a4",
     "rt": {},
     "acc": 0,
     "stars": 0,
