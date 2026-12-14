@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:31:04.417Z",
- "games": 1240,
- "api": 1104,
- "finished": 1185,
+ "updated": "2026-12-14T09:31:45.490Z",
+ "games": 1241,
+ "api": 1105,
+ "finished": 1186,
  "abandoned": 55,
- "plies": 138739,
- "nodes": 8680,
+ "plies": 138814,
+ "nodes": 8691,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 560,
   "1/2-1/2": 84,
-  "1-0": 541
+  "1-0": 542
  },
  "out": {
   "user": 2,
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 4,
-  "b3": 10,
+  "b3": 11,
   "Na3": 3
  },
  "openings": {
@@ -4474,28 +4474,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A01|Nimzo-Larsen Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1624ptxqlxs",
-   "d": "2026-12-14T08:26:32.556Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1it684ba4kf",
    "d": "2026-12-14T08:26:46.554Z",
@@ -7328,6 +7318,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|Scotch Game: Benima Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sj2cjou2wt",
+   "d": "2026-12-14T09:31:42.089Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
