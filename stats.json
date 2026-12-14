@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:17:57.808Z",
- "games": 1537,
- "api": 1401,
- "finished": 1482,
+ "updated": "2026-12-14T11:18:07.782Z",
+ "games": 1538,
+ "api": 1402,
+ "finished": 1483,
  "abandoned": 55,
- "plies": 173821,
- "nodes": 10846,
+ "plies": 173936,
+ "nodes": 10854,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 699,
   "1/2-1/2": 96,
-  "1-0": 687
+  "1-0": 688
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 702,
+  "e4": 703,
   "Nf3": 129,
   "d4": 469,
   "Nc3": 22,
@@ -120,7 +120,7 @@
    "none": 0
   },
   "C44|King's Knight Opening: Normal Variation": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5162,25 +5162,6 @@
  },
  "recent": [
   {
-   "gid": "a1iumuhkx624",
-   "d": "2026-12-14T10:31:53.237Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 111,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "atgxrnwm9c4",
    "d": "2026-12-14T10:32:21.158Z",
    "c": {
@@ -8005,6 +7986,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10f5aqj3vm0",
+   "d": "2026-12-14T11:18:03.487Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Knight Opening: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
