@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:21:28.171Z",
- "games": 1075,
- "api": 940,
- "finished": 1021,
+ "updated": "2026-12-14T08:21:35.073Z",
+ "games": 1076,
+ "api": 941,
+ "finished": 1022,
  "abandoned": 54,
- "plies": 119027,
- "nodes": 7473,
+ "plies": 119088,
+ "nodes": 7478,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 487,
   "1/2-1/2": 70,
-  "1-0": 464
+  "1-0": 465
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 473,
+  "e4": 474,
   "Nf3": 96,
   "d4": 329,
   "Nc3": 15,
@@ -2433,7 +2433,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4054,25 +4054,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1v89015oodz",
-   "d": "2026-12-14T07:33:29.028Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1mindrw168i",
    "d": "2026-12-14T07:33:46.867Z",
@@ -6898,6 +6879,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a85soyz3fiv",
+   "d": "2026-12-14T08:21:30.289Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
