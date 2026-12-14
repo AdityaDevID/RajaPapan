@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:32:01.956Z",
- "games": 1580,
- "api": 1444,
- "finished": 1525,
+ "updated": "2026-12-14T11:32:21.646Z",
+ "games": 1581,
+ "api": 1445,
+ "finished": 1526,
  "abandoned": 55,
- "plies": 178870,
- "nodes": 11140,
+ "plies": 178978,
+ "nodes": 11148,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 722,
+  "0-1": 723,
   "1/2-1/2": 99,
   "1-0": 704
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 719,
   "Nf3": 135,
-  "d4": 484,
+  "d4": 485,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -1830,7 +1830,7 @@
    "none": 0
   },
   "A48|East Indian Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5216,25 +5216,6 @@
  },
  "recent": [
   {
-   "gid": "a1q7jxabqttf",
-   "d": "2026-12-14T10:44:02.490Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 138,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Brick Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a19b3hedu3hp",
    "d": "2026-12-14T10:44:18.605Z",
    "c": {
@@ -8059,6 +8040,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1nnk7c4b0ha",
+   "d": "2026-12-14T11:32:17.695Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|East Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
