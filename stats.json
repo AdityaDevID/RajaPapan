@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:45:07.628Z",
- "games": 554,
- "api": 419,
- "finished": 500,
+ "updated": "2026-12-14T05:45:11.006Z",
+ "games": 555,
+ "api": 420,
+ "finished": 501,
  "abandoned": 54,
- "plies": 61641,
- "nodes": 3368,
+ "plies": 61708,
+ "nodes": 3379,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 251,
   "1/2-1/2": 46,
-  "1-0": 203
+  "1-0": 204
  },
  "out": {
   "user": 2,
@@ -79,7 +79,7 @@
   "f4": 10,
   "c4": 64,
   "Nh3": 1,
-  "b4": 4,
+  "b4": 5,
   "c3": 1,
   "h4": 2,
   "g4": 2,
@@ -2277,28 +2277,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Polish Opening, with d5": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a14jt4kzrzyw",
-   "d": "2026-12-14T01:50:03.585Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 181,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1yioz0d59pi",
    "d": "2026-12-14T01:59:17.178Z",
@@ -5131,6 +5121,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: French Connection",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axwmfgj4w0v",
+   "d": "2026-12-14T05:45:07.602Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b4",
+    "op": "A00|Polish Opening, with d5",
     "rt": {},
     "acc": 0,
     "stars": 0,
