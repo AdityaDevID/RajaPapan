@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:22:35.707Z",
- "games": 1552,
- "api": 1416,
- "finished": 1497,
+ "updated": "2026-12-14T11:22:55.163Z",
+ "games": 1553,
+ "api": 1417,
+ "finished": 1498,
  "abandoned": 55,
- "plies": 175517,
- "nodes": 10940,
+ "plies": 175605,
+ "nodes": 10946,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 708,
+  "0-1": 709,
   "1/2-1/2": 97,
   "1-0": 692
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 710,
   "Nf3": 131,
-  "d4": 473,
+  "d4": 474,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -1524,7 +1524,7 @@
    "none": 0
   },
   "E61|King's Indian Defense": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5171,25 +5171,6 @@
  },
  "recent": [
   {
-   "gid": "a2d1g34kzpwp",
-   "d": "2026-12-14T10:36:55.240Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 252,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "am669d9k2y1",
    "d": "2026-12-14T10:37:03.378Z",
    "c": {
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hmq4w4bwnx",
+   "d": "2026-12-14T11:22:51.206Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E61|King's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
