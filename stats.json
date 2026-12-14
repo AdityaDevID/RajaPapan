@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:21:30.613Z",
- "games": 1354,
- "api": 1218,
- "finished": 1299,
+ "updated": "2026-12-14T10:22:54.957Z",
+ "games": 1355,
+ "api": 1219,
+ "finished": 1300,
  "abandoned": 55,
- "plies": 152446,
- "nodes": 9517,
+ "plies": 152596,
+ "nodes": 9528,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 605,
+  "0-1": 606,
   "1/2-1/2": 92,
   "1-0": 602
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 609,
+  "e4": 610,
   "Nf3": 113,
   "d4": 418,
   "Nc3": 17,
@@ -4780,28 +4780,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Borg Defense: Borg Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1c1ghpz3p4y",
-   "d": "2026-12-14T09:17:59.087Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajcp2v2scdw",
    "d": "2026-12-14T09:18:36.803Z",
@@ -7627,6 +7617,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Knight Opening: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8s3g6t8rwo",
+   "d": "2026-12-14T10:22:50.083Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Borg Defense: Borg Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
