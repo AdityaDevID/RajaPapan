@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:06:34.479Z",
- "games": 1178,
- "api": 1043,
- "finished": 1124,
+ "updated": "2026-12-14T09:07:15.241Z",
+ "games": 1179,
+ "api": 1044,
+ "finished": 1125,
  "abandoned": 54,
- "plies": 131475,
- "nodes": 8233,
+ "plies": 131564,
+ "nodes": 8240,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 528,
   "1/2-1/2": 81,
-  "1-0": 515
+  "1-0": 516
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 527,
+  "e4": 528,
   "Nf3": 101,
   "d4": 358,
   "Nc3": 15,
@@ -4008,7 +4008,7 @@
    "none": 0
   },
   "C54|Italian Game: Classical Variation, Giuoco Pianissimo, with a6": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4288,25 +4288,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "av03b4ffkrw",
-   "d": "2026-12-14T08:04:55.245Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 128,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aa9ra0ok4a0",
    "d": "2026-12-14T08:05:04.856Z",
@@ -7132,6 +7113,25 @@
     "col": "",
     "fm": "d4",
     "op": "D11|Slav Defense: Modern Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yqouvjrdx1",
+   "d": "2026-12-14T09:07:10.179Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C54|Italian Game: Classical Variation, Giuoco Pianissimo, with a6",
     "rt": {},
     "acc": 0,
     "stars": 0,
