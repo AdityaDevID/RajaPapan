@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:43:49.828Z",
- "games": 552,
- "api": 417,
- "finished": 498,
+ "updated": "2026-12-14T05:44:41.455Z",
+ "games": 553,
+ "api": 418,
+ "finished": 499,
  "abandoned": 54,
- "plies": 61323,
- "nodes": 3349,
+ "plies": 61379,
+ "nodes": 3358,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 249,
+  "0-1": 250,
   "1/2-1/2": 46,
   "1-0": 203
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 239,
+  "e4": 240,
   "Nf3": 51,
   "d4": 160,
   "Nc3": 4,
@@ -2259,28 +2259,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C01|French Defense: Exchange Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "augk2hp5ulr",
-   "d": "2026-12-14T01:44:23.028Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Panov Transfer",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aq1ljygmr60",
    "d": "2026-12-14T01:47:00.146Z",
@@ -5113,6 +5103,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Horwitz Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4jes808f4q",
+   "d": "2026-12-14T05:44:37.974Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C01|French Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
