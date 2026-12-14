@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.58 WIB · 585 pembukaan berbeda dari 1.673 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.59 WIB · 585 pembukaan berbeda dari 1.674 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -26,8 +26,8 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 17 | B10 | Caro-Kann Defense | **15** | 0 / 0 | 0 | 0 | 0 |
 | 18 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
 | 19 | A13 | English Opening: Agincourt Defense | **14** | 1 / 0 | 0 | 0 | 1 |
-| 20 | B00 | Nimzowitsch Defense | **13** | 0 / 0 | 0 | 0 | 0 |
-| 21 | B00 | Nimzowitsch Defense: Mikenas Variation | **13** | 0 / 0 | 0 | 0 | 0 |
+| 20 | B00 | Nimzowitsch Defense: Mikenas Variation | **14** | 0 / 0 | 0 | 0 | 0 |
+| 21 | B00 | Nimzowitsch Defense | **13** | 0 / 0 | 0 | 0 | 0 |
 | 22 | A05 | Zukertort Opening | **13** | 0 / 0 | 0 | 0 | 0 |
 | 23 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **12** | 0 / 0 | 0 | 0 | 0 |
 | 24 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
