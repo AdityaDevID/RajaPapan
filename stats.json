@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:11:54.771Z",
- "games": 2229,
- "api": 2093,
- "finished": 2174,
+ "updated": "2026-12-14T15:12:45.270Z",
+ "games": 2230,
+ "api": 2094,
+ "finished": 2175,
  "abandoned": 55,
- "plies": 257748,
- "nodes": 15741,
+ "plies": 257858,
+ "nodes": 15747,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1012,
+  "0-1": 1013,
   "1/2-1/2": 149,
   "1-0": 1013
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 989,
+  "e4": 990,
   "Nf3": 180,
   "d4": 719,
   "Nc3": 34,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 35,
+   "n": 36,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6305,25 +6305,6 @@
  },
  "recent": [
   {
-   "gid": "afuc0ub8ql0",
-   "d": "2026-12-14T14:15:07.261Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "agui871luhl",
    "d": "2026-12-14T14:15:30.207Z",
    "c": {
@@ -9148,6 +9129,25 @@
     "col": "",
     "fm": "d4",
     "op": "D38|Queen's Gambit Declined: Ragozin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "al196hr6lxg",
+   "d": "2026-12-14T15:12:41.312Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
