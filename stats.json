@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:41:06.645Z",
- "games": 1977,
- "api": 1841,
- "finished": 1922,
+ "updated": "2026-12-14T13:41:25.948Z",
+ "games": 1978,
+ "api": 1842,
+ "finished": 1923,
  "abandoned": 55,
- "plies": 226527,
- "nodes": 13940,
+ "plies": 226697,
+ "nodes": 13947,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 896,
-  "1/2-1/2": 127,
+  "1/2-1/2": 128,
   "1-0": 899
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 885,
   "Nf3": 166,
-  "d4": 628,
+  "d4": 629,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 23,
+   "n": 24,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5909,25 +5909,6 @@
  },
  "recent": [
   {
-   "gid": "a1mmprnfylp9",
-   "d": "2026-12-14T12:52:11.679Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "E14|Queen's Indian Defense, with e3",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ap71yv05km4",
    "d": "2026-12-14T12:52:20.210Z",
    "c": {
@@ -8752,6 +8733,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1usvdhl4mxt",
+   "d": "2026-12-14T13:41:22.061Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 170,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
