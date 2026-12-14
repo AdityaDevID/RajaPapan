@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:05:06.194Z",
- "games": 2510,
- "api": 2374,
- "finished": 2455,
+ "updated": "2026-12-14T17:05:31.215Z",
+ "games": 2511,
+ "api": 2375,
+ "finished": 2456,
  "abandoned": 55,
- "plies": 292045,
- "nodes": 17630,
+ "plies": 292153,
+ "nodes": 17637,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1132,
+  "0-1": 1133,
   "1/2-1/2": 177,
   "1-0": 1146
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1122,
   "Nf3": 200,
-  "d4": 805,
+  "d4": 806,
   "Nc3": 34,
   "g3": 30,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 26,
+   "n": 27,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6692,25 +6692,6 @@
  },
  "recent": [
   {
-   "gid": "a13ghy6zzrhc",
-   "d": "2026-12-14T16:07:54.365Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A60|Benoni Defense: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a89tvimdyty",
    "d": "2026-12-14T16:07:56.072Z",
    "c": {
@@ -9535,6 +9516,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ac4llgfwl1o",
+   "d": "2026-12-14T17:05:25.535Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
