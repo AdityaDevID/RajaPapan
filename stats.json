@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:25:36.062Z",
- "games": 1222,
- "api": 1086,
- "finished": 1167,
+ "updated": "2026-12-14T09:25:38.690Z",
+ "games": 1223,
+ "api": 1087,
+ "finished": 1168,
  "abandoned": 55,
- "plies": 136682,
- "nodes": 8548,
+ "plies": 136775,
+ "nodes": 8554,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 553,
   "1/2-1/2": 84,
-  "1-0": 530
+  "1-0": 531
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 552,
   "Nf3": 103,
-  "d4": 371,
+  "d4": 372,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -4411,28 +4411,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E14|Queen's Indian Defense, with e3": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1se5brw79h8",
-   "d": "2026-12-14T08:20:59.042Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 118,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening: Reversed Norwegian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "at5zi7lrkx1",
    "d": "2026-12-14T08:21:22.177Z",
@@ -7265,6 +7255,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adbw8ygs1vt",
+   "d": "2026-12-14T09:25:35.141Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 93,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E14|Queen's Indian Defense, with e3",
     "rt": {},
     "acc": 0,
     "stars": 0,
