@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.00 WIB · 587 pembukaan berbeda dari 1.681 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.01 WIB · 587 pembukaan berbeda dari 1.682 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -49,17 +49,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 40 | D02 | Queen's Pawn Game: Anti-Torre | **8** | 1 / 0 | 0 | 1 | 0 |
 | 41 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
 | 42 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 43 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 44 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 45 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 46 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 47 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 48 | A53 | Old Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 49 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 50 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
-| 51 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
-| 52 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 53 | A00 | Van't Kruijs Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 43 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 44 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 45 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 46 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 47 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 48 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A53 | Old Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 50 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 51 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
+| 52 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
+| 53 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 54 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
 | 55 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
 | 56 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
