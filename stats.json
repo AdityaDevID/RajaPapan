@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:03:31.381Z",
- "games": 2041,
- "api": 1905,
- "finished": 1986,
+ "updated": "2026-12-14T14:03:39.324Z",
+ "games": 2042,
+ "api": 1906,
+ "finished": 1987,
  "abandoned": 55,
- "plies": 234478,
- "nodes": 14410,
+ "plies": 234577,
+ "nodes": 14417,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 929,
   "1/2-1/2": 133,
-  "1-0": 924
+  "1-0": 925
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 905,
   "Nf3": 170,
-  "d4": 652,
+  "d4": 653,
   "Nc3": 31,
   "g3": 19,
   "d3": 4,
@@ -3873,7 +3873,7 @@
    "none": 0
   },
   "D10|Slav Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6034,25 +6034,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a95jriyuxe7",
-   "d": "2026-12-14T13:14:20.996Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 174,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aiveqp39qpc",
    "d": "2026-12-14T13:14:41.882Z",
@@ -8878,6 +8859,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14xnwu9g8hh",
+   "d": "2026-12-14T14:03:22.603Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D10|Slav Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
