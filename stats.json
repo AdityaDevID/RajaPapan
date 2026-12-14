@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:14:02.339Z",
- "games": 660,
- "api": 525,
- "finished": 606,
+ "updated": "2026-12-14T06:14:07.078Z",
+ "games": 661,
+ "api": 526,
+ "finished": 607,
  "abandoned": 54,
- "plies": 72174,
- "nodes": 4240,
+ "plies": 72242,
+ "nodes": 4246,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 296,
+  "0-1": 297,
   "1/2-1/2": 52,
   "1-0": 258
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 284,
+  "e4": 285,
   "Nf3": 58,
   "d4": 199,
   "Nc3": 8,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2713,25 +2713,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a24raiqibvog",
-   "d": "2026-12-14T05:33:31.103Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 149,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a10egu8jm5p0",
    "d": "2026-12-14T05:33:37.526Z",
@@ -5557,6 +5538,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a726wfeqmw",
+   "d": "2026-12-14T06:13:58.689Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
