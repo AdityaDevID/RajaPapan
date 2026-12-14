@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2570-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18022-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2571-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18029-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-745-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.570** |
-| 🔌 Di antaranya dari API publik | 2.434 |
-| ✅ Selesai | 2.515 |
+| 🎮 Total pertandingan | **2.571** |
+| 🔌 Di antaranya dari API publik | 2.435 |
+| ✅ Selesai | 2.516 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.022** |
-| ♟️ Total langkah dimainkan (semua game) | 300.260 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.029** |
+| ♟️ Total langkah dimainkan (semua game) | 300.345 |
 | 📖 Pembukaan berbeda yang muncul | 745 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,10 +79,10 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 1.149× (44,7%)
-- `d4` — 824× (32,1%)
+- `d4` — 824× (32%)
 - `c4` — 211× (8,2%)
 - `Nf3` — 205× (8%)
-- `Nc3` — 36× (1,4%)
+- `Nc3` — 37× (1,4%)
 - `g3` — 31× (1,2%)
 - `f4` — 31× (1,2%)
 - `b3` — 30× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.30 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening: Tübingen Gambit | 85 |
 | 15 Des 2026, 00.29 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game | 74 |
 | 15 Des 2026, 00.29 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Hammer Gambit | 129 |
 | 15 Des 2026, 00.29 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 217 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.27 WIB | 🤝 Seri | 🔌 API | Semi-Slav Defense: Chigorin Defense | 282 |
 | 15 Des 2026, 00.27 WIB | ⚪ Putih menang | 🔌 API | Petrov's Defense: Modern Attack, Center Attack | 93 |
 | 15 Des 2026, 00.25 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Advance Variation | 110 |
-| 15 Des 2026, 00.25 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 117 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:30:31.849Z",
- "games": 2570,
- "api": 2434,
- "finished": 2515,
+ "updated": "2026-12-14T17:30:50.582Z",
+ "games": 2571,
+ "api": 2435,
+ "finished": 2516,
  "abandoned": 55,
- "plies": 300260,
- "nodes": 18022,
+ "plies": 300345,
+ "nodes": 18029,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1157,
   "1/2-1/2": 186,
-  "1-0": 1172
+  "1-0": 1173
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 1149,
   "Nf3": 205,
   "d4": 824,
-  "Nc3": 36,
+  "Nc3": 37,
   "g3": 31,
   "d3": 4,
   "f4": 31,
@@ -2757,7 +2757,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Tübingen Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6800,25 +6800,6 @@
  },
  "recent": [
   {
-   "gid": "andvjvqcf36",
-   "d": "2026-12-14T16:32:36.938Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 263,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2cvc5h030o5",
    "d": "2026-12-14T16:33:29.342Z",
    "c": {
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qnrjf7r0tq",
+   "d": "2026-12-14T17:30:45.730Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Tübingen Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
