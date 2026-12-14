@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1444-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10178-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1445-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10185-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-541-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.444** |
-| 🔌 Di antaranya dari API publik | 1.308 |
-| ✅ Selesai | 1.389 |
+| 🎮 Total pertandingan | **1.445** |
+| 🔌 Di antaranya dari API publik | 1.309 |
+| ✅ Selesai | 1.390 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.178** |
-| ♟️ Total langkah dimainkan (semua game) | 163.667 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.185** |
+| ♟️ Total langkah dimainkan (semua game) | 163.823 |
 | 📖 Pembukaan berbeda yang muncul | 541 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 652× (45,2%)
+- `e4` — 653× (45,2%)
 - `d4` — 444× (30,7%)
 - `c4` — 123× (8,5%)
 - `Nf3` — 121× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.49 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Max Lange Defense | 156 |
 | 14 Des 2026, 17.49 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 96 |
 | 14 Des 2026, 17.49 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Modern Variation | 40 |
 | 14 Des 2026, 17.49 WIB | ⚫ Hitam menang | 🔌 API | Semi-Slav Defense: Meran Variation | 262 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.46 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 83 |
 | 14 Des 2026, 17.46 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 134 |
 | 14 Des 2026, 17.46 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 97 |
-| 14 Des 2026, 17.46 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 115 |
 
 ## 🗂️ Cara data disimpan
 

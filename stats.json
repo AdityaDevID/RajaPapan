@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:49:26.401Z",
- "games": 1444,
- "api": 1308,
- "finished": 1389,
+ "updated": "2026-12-14T10:49:34.804Z",
+ "games": 1445,
+ "api": 1309,
+ "finished": 1390,
  "abandoned": 55,
- "plies": 163667,
- "nodes": 10178,
+ "plies": 163823,
+ "nodes": 10185,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 648,
+  "0-1": 649,
   "1/2-1/2": 96,
   "1-0": 645
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 652,
+  "e4": 653,
   "Nf3": 121,
   "d4": 444,
   "Nc3": 20,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4963,25 +4963,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aqbf83t76xf",
-   "d": "2026-12-14T09:55:22.004Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Hanham Variation, Delmar Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wh45v3yn6a",
    "d": "2026-12-14T09:55:25.322Z",
@@ -7807,6 +7788,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13f3xuqmldo",
+   "d": "2026-12-14T10:49:31.065Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
