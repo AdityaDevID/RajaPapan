@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:25:54.844Z",
- "games": 2113,
- "api": 1977,
- "finished": 2058,
+ "updated": "2026-12-14T14:26:13.622Z",
+ "games": 2114,
+ "api": 1978,
+ "finished": 2059,
  "abandoned": 55,
- "plies": 243085,
- "nodes": 14891,
+ "plies": 243265,
+ "nodes": 14892,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 964,
-  "1/2-1/2": 140,
+  "1/2-1/2": 141,
   "1-0": 954
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 938,
+  "e4": 939,
   "Nf3": 174,
   "d4": 679,
   "Nc3": 32,
@@ -327,7 +327,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 15,
+   "n": 16,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "a1k3bou9ipdb",
-   "d": "2026-12-14T13:36:05.003Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 158,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a29ekva8wazi",
    "d": "2026-12-14T13:36:12.137Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1612q6ghaei",
+   "d": "2026-12-14T14:26:07.048Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 180,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
     "rt": {},
     "acc": 0,
     "stars": 0,
