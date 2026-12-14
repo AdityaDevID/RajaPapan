@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:06:37.999Z",
- "games": 634,
- "api": 499,
- "finished": 580,
+ "updated": "2026-12-14T06:06:43.138Z",
+ "games": 635,
+ "api": 500,
+ "finished": 581,
  "abandoned": 54,
- "plies": 69553,
- "nodes": 4017,
+ "plies": 69655,
+ "nodes": 4027,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 285,
+  "0-1": 286,
   "1/2-1/2": 50,
   "1-0": 245
  },
@@ -82,7 +82,7 @@
   "b4": 6,
   "c3": 1,
   "h4": 2,
-  "g4": 2,
+  "g4": 3,
   "h3": 1,
   "a4": 1,
   "f3": 1,
@@ -2602,28 +2602,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Grob Opening: Grob Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2b5k2yqg61n",
-   "d": "2026-12-14T05:27:37.569Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26eeje3771c",
    "d": "2026-12-14T05:27:40.709Z",
@@ -5449,6 +5439,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense: Hopton Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a913yd7b4nt",
+   "d": "2026-12-14T06:06:39.267Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g4",
+    "op": "A00|Grob Opening: Grob Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
