@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:41:56.416Z",
- "games": 756,
- "api": 621,
- "finished": 702,
+ "updated": "2026-12-14T06:42:27.793Z",
+ "games": 757,
+ "api": 622,
+ "finished": 703,
  "abandoned": 54,
- "plies": 82123,
- "nodes": 5022,
+ "plies": 82207,
+ "nodes": 5032,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 338,
+  "0-1": 339,
   "1/2-1/2": 55,
   "1-0": 309
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 329,
+  "e4": 330,
   "Nf3": 69,
   "d4": 225,
   "Nc3": 10,
@@ -3025,28 +3025,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B06|Modern Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "at8hfhknm0p",
-   "d": "2026-12-14T05:59:03.195Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense: Krejcik Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2aeemg5ad03",
    "d": "2026-12-14T05:59:01.073Z",
@@ -5872,6 +5862,25 @@
     "col": "",
     "fm": "d4",
     "op": "D16|Slav Defense: Alapin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a267ldtz3c2d",
+   "d": "2026-12-14T06:42:24.428Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
