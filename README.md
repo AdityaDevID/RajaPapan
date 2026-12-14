@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1740-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12253-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1741-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12261-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-605-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.740** |
-| 🔌 Di antaranya dari API publik | 1.604 |
-| ✅ Selesai | 1.685 |
+| 🎮 Total pertandingan | **1.741** |
+| 🔌 Di antaranya dari API publik | 1.605 |
+| ✅ Selesai | 1.686 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.253** |
-| ♟️ Total langkah dimainkan (semua game) | 197.999 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.261** |
+| ♟️ Total langkah dimainkan (semua game) | 198.075 |
 | 📖 Pembukaan berbeda yang muncul | 605 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 790× (45,4%)
+- `e4` — 791× (45,4%)
 - `d4` — 540× (31%)
 - `Nf3` — 147× (8,4%)
 - `c4` — 143× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.19 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Anderssen Defense | 76 |
 | 14 Des 2026, 19.19 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 141 |
 | 14 Des 2026, 19.19 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Mikenas-Carls Variation | 178 |
 | 14 Des 2026, 19.19 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch | 107 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.17 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Tartakower Attack | 82 |
 | 14 Des 2026, 19.17 WIB | ⚫ Hitam menang | 🔌 API | Scotch Game: Schmidt Variation | 154 |
 | 14 Des 2026, 19.17 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Accepted: Normal Variation | 91 |
-| 14 Des 2026, 19.16 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 125 |
 
 ## 🗂️ Cara data disimpan
 

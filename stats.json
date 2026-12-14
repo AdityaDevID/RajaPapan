@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:19:35.133Z",
- "games": 1740,
- "api": 1604,
- "finished": 1685,
+ "updated": "2026-12-14T12:19:39.942Z",
+ "games": 1741,
+ "api": 1605,
+ "finished": 1686,
  "abandoned": 55,
- "plies": 197999,
- "nodes": 12253,
+ "plies": 198075,
+ "nodes": 12261,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 794,
+  "0-1": 795,
   "1/2-1/2": 109,
   "1-0": 782
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 790,
+  "e4": 791,
   "Nf3": 147,
   "d4": 540,
   "Nc3": 25,
@@ -3765,7 +3765,7 @@
    "none": 0
   },
   "C25|Vienna Game: Anderssen Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5539,25 +5539,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ya529hynpf",
-   "d": "2026-12-14T11:35:22.812Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D45|Semi-Slav Defense: Accelerated Meran Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1dp06ndvbnc",
    "d": "2026-12-14T11:35:15.126Z",
@@ -8383,6 +8364,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cyawwj5w3",
+   "d": "2026-12-14T12:19:22.280Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Anderssen Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
