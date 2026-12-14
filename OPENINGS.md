@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.37 WIB · 721 pembukaan berbeda dari 2.437 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.38 WIB · 721 pembukaan berbeda dari 2.438 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -66,19 +66,19 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 57 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
 | 58 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
 | 59 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 60 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
-| 61 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 62 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 63 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 64 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 65 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 66 | D02 | Queen's Pawn Game: Zukertort Variation | **8** | 0 / 1 | 0 | 0 | 1 |
-| 67 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 68 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 69 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
-| 70 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 71 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 72 | C25 | Vienna Game: Max Lange Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 60 | C25 | Vienna Game: Max Lange Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 61 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
+| 62 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 63 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 64 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 65 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 66 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 67 | D02 | Queen's Pawn Game: Zukertort Variation | **8** | 0 / 1 | 0 | 0 | 1 |
+| 68 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 69 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 70 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
+| 71 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 72 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
 | 73 | A06 | Zukertort Opening: Tennison Gambit | **8** | 1 / 1 | 0 | 0 | 1 |
 | 74 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
 | 75 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |

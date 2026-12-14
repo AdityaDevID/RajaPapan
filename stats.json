@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:37:52.654Z",
- "games": 2437,
- "api": 2301,
- "finished": 2382,
+ "updated": "2026-12-14T16:38:01.336Z",
+ "games": 2438,
+ "api": 2302,
+ "finished": 2383,
  "abandoned": 55,
- "plies": 283380,
- "nodes": 17154,
+ "plies": 283440,
+ "nodes": 17160,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1104,
+  "0-1": 1105,
   "1/2-1/2": 170,
   "1-0": 1108
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1085,
+  "e4": 1086,
   "Nf3": 196,
   "d4": 785,
   "Nc3": 34,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6584,25 +6584,6 @@
  },
  "recent": [
   {
-   "gid": "a16a6i00yw6r",
-   "d": "2026-12-14T15:35:50.249Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1kagm9kqlrf",
    "d": "2026-12-14T15:36:09.826Z",
    "c": {
@@ -9427,6 +9408,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a205ctabhi4",
+   "d": "2026-12-14T16:37:50.201Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 60,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
