@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:22:14.317Z",
- "games": 1916,
- "api": 1780,
- "finished": 1861,
+ "updated": "2026-12-14T13:22:18.873Z",
+ "games": 1917,
+ "api": 1781,
+ "finished": 1862,
  "abandoned": 55,
- "plies": 219151,
- "nodes": 13520,
+ "plies": 219436,
+ "nodes": 13526,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 869,
-  "1/2-1/2": 124,
+  "1/2-1/2": 125,
   "1-0": 868
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 863,
   "Nf3": 161,
-  "d4": 605,
+  "d4": 606,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -3009,7 +3009,7 @@
    "none": 0
   },
   "E70|King's Indian Defense: Normal Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5800,25 +5800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "awvul50jz3a",
-   "d": "2026-12-14T12:29:57.195Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 204,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Clam Variation, Radisch Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agxsg6dea5l",
    "d": "2026-12-14T12:30:45.378Z",
@@ -8644,6 +8625,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "an5vl1wtppz",
+   "d": "2026-12-14T13:22:06.310Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 285,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E70|King's Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
