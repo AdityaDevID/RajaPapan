@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:29:38.078Z",
- "games": 1381,
- "api": 1245,
- "finished": 1326,
+ "updated": "2026-12-14T10:29:53.871Z",
+ "games": 1382,
+ "api": 1246,
+ "finished": 1327,
  "abandoned": 55,
- "plies": 155841,
- "nodes": 9704,
+ "plies": 155913,
+ "nodes": 9712,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 616,
+  "0-1": 617,
   "1/2-1/2": 94,
   "1-0": 616
  },
@@ -77,7 +77,7 @@
   "g3": 13,
   "d3": 4,
   "f4": 20,
-  "c4": 117,
+  "c4": 118,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -2415,7 +2415,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense, King's Knight Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4828,25 +4828,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "azm6bew0rvq",
-   "d": "2026-12-14T09:28:32.528Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a27fqjy5i2dp",
    "d": "2026-12-14T09:29:04.777Z",
@@ -7672,6 +7653,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gv66vw56o0",
+   "d": "2026-12-14T10:29:50.154Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
