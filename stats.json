@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:24:27.498Z",
- "games": 2403,
- "api": 2267,
- "finished": 2348,
+ "updated": "2026-12-14T16:25:08.653Z",
+ "games": 2404,
+ "api": 2268,
+ "finished": 2349,
  "abandoned": 55,
- "plies": 278837,
- "nodes": 16923,
+ "plies": 278907,
+ "nodes": 16931,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1090,
+  "0-1": 1091,
   "1/2-1/2": 166,
   "1-0": 1092
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1075,
-  "Nf3": 192,
+  "Nf3": 193,
   "d4": 771,
   "Nc3": 34,
   "g3": 29,
@@ -5637,7 +5637,7 @@
    "none": 0
   },
   "A11|Réti Opening: Anglo-Slav Variation, Gurevich System": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6520,25 +6520,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a8s3o3qmlh4",
-   "d": "2026-12-14T15:22:08.422Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ac7aodrgcul",
    "d": "2026-12-14T15:22:27.285Z",
@@ -9364,6 +9345,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25ucw90dgkj",
+   "d": "2026-12-14T16:25:00.656Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A11|Réti Opening: Anglo-Slav Variation, Gurevich System",
     "rt": {},
     "acc": 0,
     "stars": 0,
