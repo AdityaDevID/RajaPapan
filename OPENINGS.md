@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.49 WIB · 621 pembukaan berbeda dari 1.819 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.49 WIB · 621 pembukaan berbeda dari 1.820 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -47,18 +47,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 38 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
 | 39 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 40 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 41 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 43 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 44 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
-| 45 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 46 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 47 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 48 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 49 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A11 | English Opening: Caro-Kann Defensive System | **7** | 0 / 0 | 0 | 0 | 0 |
-| 51 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 52 | C20 | King's Pawn Game: Mengarini's Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 41 | C20 | King's Pawn Game: Mengarini's Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 42 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 44 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 45 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
+| 46 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 47 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 48 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 49 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 50 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A11 | English Opening: Caro-Kann Defensive System | **7** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 53 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 54 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
 | 55 | B01 | Scandinavian Defense | **7** | 1 / 0 | 0 | 0 | 0 |

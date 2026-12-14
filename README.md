@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1819-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12843-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1820-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12851-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-621-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.819** |
-| 🔌 Di antaranya dari API publik | 1.683 |
-| ✅ Selesai | 1.764 |
+| 🎮 Total pertandingan | **1.820** |
+| 🔌 Di antaranya dari API publik | 1.684 |
+| ✅ Selesai | 1.765 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.843** |
-| ♟️ Total langkah dimainkan (semua game) | 207.565 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.851** |
+| ♟️ Total langkah dimainkan (semua game) | 207.664 |
 | 📖 Pembukaan berbeda yang muncul | 621 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 826× (45,4%)
-- `d4` — 565× (31,1%)
+- `e4` — 827× (45,4%)
+- `d4` — 565× (31%)
 - `Nf3` — 156× (8,6%)
 - `c4` — 149× (8,2%)
 - `Nc3` — 25× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.49 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 99 |
 | 14 Des 2026, 19.49 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Anderssen Defense | 117 |
 | 14 Des 2026, 19.49 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Bronstein Variation | 195 |
 | 14 Des 2026, 19.48 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 137 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.46 WIB | ⚫ Hitam menang | 🔌 API | French Defense | 66 |
 | 14 Des 2026, 19.46 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 173 |
 | 14 Des 2026, 19.45 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 54 |
-| 14 Des 2026, 19.45 WIB | ⚫ Hitam menang | 🔌 API | Clemenz Opening | 180 |
 
 ## 🗂️ Cara data disimpan
 

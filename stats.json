@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:49:16.759Z",
- "games": 1819,
- "api": 1683,
- "finished": 1764,
+ "updated": "2026-12-14T12:49:24.784Z",
+ "games": 1820,
+ "api": 1684,
+ "finished": 1765,
  "abandoned": 55,
- "plies": 207565,
- "nodes": 12843,
+ "plies": 207664,
+ "nodes": 12851,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 823,
   "1/2-1/2": 116,
-  "1-0": 825
+  "1-0": 826
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 826,
+  "e4": 827,
   "Nf3": 156,
   "d4": 565,
   "Nc3": 25,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5684,25 +5684,6 @@
  },
  "recent": [
   {
-   "gid": "a1riv4my8asf",
-   "d": "2026-12-14T11:58:11.374Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Declined Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "an0dy4aw6y4",
    "d": "2026-12-14T11:58:14.007Z",
    "c": {
@@ -8527,6 +8508,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Anderssen Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aexvz2bxqoo",
+   "d": "2026-12-14T12:49:20.968Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
