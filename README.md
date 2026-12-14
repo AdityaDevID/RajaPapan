@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2667-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2668-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18679-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-756-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.667** |
-| 🔌 Di antaranya dari API publik | 2.531 |
-| ✅ Selesai | 2.612 |
+| 🎮 Total pertandingan | **2.668** |
+| 🔌 Di antaranya dari API publik | 2.532 |
+| ✅ Selesai | 2.613 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.679** |
-| ♟️ Total langkah dimainkan (semua game) | 311.903 |
+| ♟️ Total langkah dimainkan (semua game) | 311.978 |
 | 📖 Pembukaan berbeda yang muncul | 756 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.188× (44,5%)
+- `e4` — 1.189× (44,6%)
 - `d4` — 856× (32,1%)
 - `c4` — 219× (8,2%)
 - `Nf3` — 218× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 01.07 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 75 |
 | 15 Des 2026, 01.07 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 161 |
 | 15 Des 2026, 01.07 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense | 74 |
 | 15 Des 2026, 01.06 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Indian Defense, King's Knight Variation | 101 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 01.04 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: Old Benoni | 86 |
 | 15 Des 2026, 01.03 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation | 149 |
 | 15 Des 2026, 01.02 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Keres Variation | 225 |
-| 15 Des 2026, 01.02 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack: Keres Variation | 99 |
 
 ## 🗂️ Cara data disimpan
 

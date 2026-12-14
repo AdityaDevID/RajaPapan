@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:07:18.387Z",
- "games": 2667,
- "api": 2531,
- "finished": 2612,
+ "updated": "2026-12-14T18:07:26.733Z",
+ "games": 2668,
+ "api": 2532,
+ "finished": 2613,
  "abandoned": 55,
- "plies": 311903,
+ "plies": 311978,
  "nodes": 18679,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1207,
   "1/2-1/2": 188,
-  "1-0": 1217
+  "1-0": 1218
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1188,
+  "e4": 1189,
   "Nf3": 218,
   "d4": 856,
   "Nc3": 37,
@@ -1362,7 +1362,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Kiel Variation": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "aeth8o1ol5h",
-   "d": "2026-12-14T17:08:58.255Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 170,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D05|Queen's Pawn Game: Colle System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2f0hoc3nq6k",
    "d": "2026-12-14T17:09:14.403Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apvhfir4qlt",
+   "d": "2026-12-14T18:07:08.608Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Kiel Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
