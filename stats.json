@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:46:12.457Z",
- "games": 2169,
- "api": 2033,
- "finished": 2114,
+ "updated": "2026-12-14T14:47:09.405Z",
+ "games": 2170,
+ "api": 2034,
+ "finished": 2115,
  "abandoned": 55,
- "plies": 249988,
- "nodes": 15306,
+ "plies": 250143,
+ "nodes": 15312,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 985,
   "1/2-1/2": 146,
-  "1-0": 983
+  "1-0": 984
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 962,
   "Nf3": 176,
-  "d4": 701,
+  "d4": 702,
   "Nc3": 34,
   "g3": 23,
   "d3": 4,
@@ -1470,7 +1470,7 @@
    "none": 0
   },
   "D07|Queen's Gambit Declined: Chigorin Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "awqt5lvs0nl",
-   "d": "2026-12-14T13:55:33.909Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Apocalypse Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1muy71tzf8l",
    "d": "2026-12-14T13:56:00.908Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2gkpmcohlzu",
+   "d": "2026-12-14T14:47:04.645Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 155,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
