@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:35:29.794Z",
- "games": 377,
- "api": 243,
- "finished": 323,
+ "updated": "2026-12-14T00:37:19.237Z",
+ "games": 378,
+ "api": 244,
+ "finished": 324,
  "abandoned": 54,
- "plies": 40946,
- "nodes": 2322,
+ "plies": 41055,
+ "nodes": 2326,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 165,
   "1/2-1/2": 40,
-  "1-0": 118
+  "1-0": 119
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 159,
   "Nf3": 33,
-  "d4": 111,
+  "d4": 112,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1259,7 +1259,7 @@
    "none": 0
   },
   "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1674,25 +1674,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2cacu5xmsu4",
-   "d": "2026-12-13T17:18:11.667Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Kiel Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "as2tfda6aho",
    "d": "2026-12-13T17:20:33.677Z",
@@ -4531,6 +4512,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Anti-Torre",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c2a17zkkog",
+   "d": "2026-12-14T00:37:07.791Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
