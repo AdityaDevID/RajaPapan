@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:56:34.874Z",
- "games": 2483,
- "api": 2347,
- "finished": 2428,
+ "updated": "2026-12-14T16:56:43.166Z",
+ "games": 2484,
+ "api": 2348,
+ "finished": 2429,
  "abandoned": 55,
- "plies": 288714,
- "nodes": 17474,
+ "plies": 288795,
+ "nodes": 17479,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1123,
   "1/2-1/2": 173,
-  "1-0": 1132
+  "1-0": 1133
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1108,
   "Nf3": 200,
-  "d4": 795,
+  "d4": 796,
   "Nc3": 34,
   "g3": 30,
   "d3": 4,
@@ -3009,7 +3009,7 @@
    "none": 0
   },
   "E70|King's Indian Defense: Normal Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6638,25 +6638,6 @@
  },
  "recent": [
   {
-   "gid": "a24shvijny02",
-   "d": "2026-12-14T15:57:43.939Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ahvhbvg9a58",
    "d": "2026-12-14T15:57:38.339Z",
    "c": {
@@ -9481,6 +9462,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1suifl6pdof",
+   "d": "2026-12-14T16:56:39.137Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E70|King's Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
