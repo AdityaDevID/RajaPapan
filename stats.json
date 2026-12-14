@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:59:50.548Z",
- "games": 1311,
- "api": 1175,
- "finished": 1256,
+ "updated": "2026-12-14T09:59:59.282Z",
+ "games": 1312,
+ "api": 1176,
+ "finished": 1257,
  "abandoned": 55,
- "plies": 146852,
- "nodes": 9210,
+ "plies": 146972,
+ "nodes": 9216,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 587,
+  "0-1": 588,
   "1/2-1/2": 86,
   "1-0": 583
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 592,
+  "e4": 593,
   "Nf3": 109,
   "d4": 399,
   "Nc3": 17,
@@ -3801,7 +3801,7 @@
    "none": 0
   },
   "C10|French Defense: Paulsen Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4702,25 +4702,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27hfenvy99q",
-   "d": "2026-12-14T08:59:42.027Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 192,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A58|Benko Gambit Accepted: Fully Accepted Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1yf4c5704kf",
    "d": "2026-12-14T09:00:26.431Z",
@@ -7553,6 +7534,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a105d3tr3u7s",
+   "d": "2026-12-14T09:59:55.873Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

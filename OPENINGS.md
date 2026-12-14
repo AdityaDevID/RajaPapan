@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.59 WIB · 512 pembukaan berbeda dari 1.311 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.59 WIB · 512 pembukaan berbeda dari 1.312 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -78,32 +78,32 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 69 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 70 | C02 | French Defense: Advance Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 71 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
-| 72 | C00 | French Defense: Queen's Knight | **4** | 0 / 0 | 0 | 0 | 0 |
-| 73 | E61 | King's Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 74 | C44 | King's Pawn Game: Tayler Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 75 | A06 | Nimzo-Larsen Attack: Classical Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 76 | A53 | Old Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 77 | B00 | Pirc Defense | **4** | 1 / 0 | 0 | 0 | 0 |
-| 78 | D07 | Queen's Gambit Declined: Chigorin Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 79 | D02 | Queen's Pawn Game: London System, with e6 | **4** | 0 / 0 | 0 | 0 | 0 |
-| 80 | D02 | Queen's Pawn Game: Zukertort Variation | **4** | 0 / 1 | 0 | 0 | 1 |
-| 81 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
-| 82 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 83 | B50 | Sicilian Defense: Modern Variations | **4** | 1 / 0 | 0 | 0 | 1 |
-| 84 | D11 | Slav Defense: Modern Line | **4** | 0 / 0 | 0 | 0 | 0 |
-| 85 | C25 | Vienna Game: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 86 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 87 | A56 | Benoni Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 88 | B10 | Caro-Kann Defense: Accelerated Panov Attack | **3** | 0 / 0 | 0 | 0 | 0 |
-| 89 | A81 | Dutch Defense: Fianchetto Attack | **3** | 0 / 0 | 0 | 0 | 0 |
-| 90 | C40 | Elephant Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
-| 91 | A10 | English Opening: Anglo-Dutch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 92 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 93 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 94 | A10 | English Opening: Great Snake Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 95 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 96 | C00 | French Defense | **3** | 1 / 0 | 0 | 0 | 0 |
-| 97 | C10 | French Defense: Paulsen Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 72 | C10 | French Defense: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 73 | C00 | French Defense: Queen's Knight | **4** | 0 / 0 | 0 | 0 | 0 |
+| 74 | E61 | King's Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 75 | C44 | King's Pawn Game: Tayler Opening | **4** | 0 / 0 | 0 | 0 | 0 |
+| 76 | A06 | Nimzo-Larsen Attack: Classical Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 77 | A53 | Old Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 78 | B00 | Pirc Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 79 | D07 | Queen's Gambit Declined: Chigorin Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 80 | D02 | Queen's Pawn Game: London System, with e6 | **4** | 0 / 0 | 0 | 0 | 0 |
+| 81 | D02 | Queen's Pawn Game: Zukertort Variation | **4** | 0 / 1 | 0 | 0 | 1 |
+| 82 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
+| 83 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 84 | B50 | Sicilian Defense: Modern Variations | **4** | 1 / 0 | 0 | 0 | 1 |
+| 85 | D11 | Slav Defense: Modern Line | **4** | 0 / 0 | 0 | 0 | 0 |
+| 86 | C25 | Vienna Game: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 87 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 88 | A56 | Benoni Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 89 | B10 | Caro-Kann Defense: Accelerated Panov Attack | **3** | 0 / 0 | 0 | 0 | 0 |
+| 90 | A81 | Dutch Defense: Fianchetto Attack | **3** | 0 / 0 | 0 | 0 | 0 |
+| 91 | C40 | Elephant Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
+| 92 | A10 | English Opening: Anglo-Dutch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 93 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 94 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 95 | A10 | English Opening: Great Snake Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 96 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 97 | C00 | French Defense | **3** | 1 / 0 | 0 | 0 | 0 |
 | 98 | C00 | French Defense: St. George Defense | **3** | 0 / 0 | 0 | 0 | 0 |
 | 99 | C00 | French Defense: Two Knights Variation | **3** | 1 / 0 | 0 | 0 | 0 |
 | 100 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
