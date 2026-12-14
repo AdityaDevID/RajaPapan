@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:54:23.142Z",
- "games": 1293,
- "api": 1157,
- "finished": 1238,
+ "updated": "2026-12-14T09:54:40.964Z",
+ "games": 1294,
+ "api": 1158,
+ "finished": 1239,
  "abandoned": 55,
- "plies": 145061,
- "nodes": 9074,
+ "plies": 145178,
+ "nodes": 9083,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 578,
   "1/2-1/2": 86,
-  "1-0": 574
+  "1-0": 575
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 587,
-  "Nf3": 106,
+  "Nf3": 107,
   "d4": 391,
   "Nc3": 16,
   "g3": 13,
@@ -3225,7 +3225,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: St. George Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4657,25 +4657,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1chngshzphr",
-   "d": "2026-12-14T08:51:18.227Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 23,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B13|Caro-Kann Defense: Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aei77sxi87t",
    "d": "2026-12-14T08:51:43.613Z",
@@ -7508,6 +7489,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Semi-Slav Defense: Accelerated Move Order",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "as36ox9v0t9",
+   "d": "2026-12-14T09:54:37.565Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
