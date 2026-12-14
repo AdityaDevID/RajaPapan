@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:37:28.014Z",
- "games": 2149,
- "api": 2013,
- "finished": 2094,
+ "updated": "2026-12-14T14:37:39.860Z",
+ "games": 2150,
+ "api": 2014,
+ "finished": 2095,
  "abandoned": 55,
- "plies": 247361,
- "nodes": 15159,
+ "plies": 247438,
+ "nodes": 15164,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 979,
   "1/2-1/2": 144,
-  "1-0": 971
+  "1-0": 972
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 957,
   "Nf3": 175,
-  "d4": 690,
+  "d4": 691,
   "Nc3": 33,
   "g3": 23,
   "d3": 4,
@@ -6193,28 +6193,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A83|Dutch Defense: Staunton Gambit, Chigorin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a25mie3pqv2w",
-   "d": "2026-12-14T13:47:37.696Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 196,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1eb19l455hw",
    "d": "2026-12-14T13:48:07.809Z",
@@ -9040,6 +9030,25 @@
     "col": "",
     "fm": "c4",
     "op": "A21|English Opening: King's English Variation, Reversed Sicilian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anox0wb030d",
+   "d": "2026-12-14T14:37:36.304Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A83|Dutch Defense: Staunton Gambit, Chigorin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
