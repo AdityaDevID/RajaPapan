@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:55:51.983Z",
- "games": 465,
- "api": 330,
- "finished": 411,
+ "updated": "2026-12-14T05:00:24.118Z",
+ "games": 466,
+ "api": 331,
+ "finished": 412,
  "abandoned": 54,
- "plies": 53005,
+ "plies": 53249,
  "nodes": 2620,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 206,
+  "0-1": 207,
   "1/2-1/2": 45,
   "1-0": 160
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 56,
+  "c4": 57,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1439,7 +1439,7 @@
    "none": 0
   },
   "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1g8cp9qynbi",
-   "d": "2026-12-13T21:29:40.923Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 138,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Latvian Gambit Accepted: Bilguer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "atjs78fw7mw",
    "d": "2026-12-13T21:39:10.117Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1jr4x7rpxa8",
+   "d": "2026-12-14T05:00:13.781Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 244,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
