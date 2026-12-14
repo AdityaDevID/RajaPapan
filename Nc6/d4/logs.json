@@ -1,7 +1,7 @@
 {
- "count": 10,
+ "count": 11,
  "results": {
-  "1-0": 10
+  "1-0": 11
  },
  "games": [
   {
@@ -1833,6 +1833,88 @@
     "points": 0,
     "acc": 0,
     "opening": "Nimzowitsch Defense: Mikenas Variation",
+    "eco": "B00"
+   }
+  },
+  {
+   "date": "2026-12-14T06:22:32.950Z",
+   "gid": "a1ahefa7mrx9",
+   "src": "api",
+   "end": "mate",
+   "result": "1-0",
+   "moves": [
+    "e4",
+    "Nc6",
+    "d4",
+    "e6",
+    "c3",
+    "e5",
+    "d5",
+    "Nb8",
+    "h3",
+    "Bc5",
+    "b4",
+    "Bd6",
+    "Nf3",
+    "Qe7",
+    "Bg5",
+    "f6",
+    "Be3",
+    "c6",
+    "Nbd2",
+    "Bc7",
+    "Bc4",
+    "Qd8",
+    "O-O",
+    "Bb6",
+    "d6",
+    "g6",
+    "Qb3",
+    "Ne7",
+    "Bf7+",
+    "Kf8",
+    "Bh6#"
+   ],
+   "ratings": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 0,
+    "points": 0,
+    "acc": 0,
+    "opening": "Nimzowitsch Defense",
     "eco": "B00"
    }
   }
