@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:23:46.635Z",
- "games": 2555,
- "api": 2419,
- "finished": 2500,
+ "updated": "2026-12-14T17:24:14.614Z",
+ "games": 2556,
+ "api": 2420,
+ "finished": 2501,
  "abandoned": 55,
- "plies": 298187,
- "nodes": 17928,
+ "plies": 298331,
+ "nodes": 17936,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1150,
+  "0-1": 1151,
   "1/2-1/2": 185,
   "1-0": 1165
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1140,
   "Nf3": 204,
-  "d4": 821,
+  "d4": 822,
   "Nc3": 35,
   "g3": 31,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 19,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "agofep2g75a",
-   "d": "2026-12-14T16:25:49.264Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12zgju75e5c",
    "d": "2026-12-14T16:26:20.912Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahjuid058fg",
+   "d": "2026-12-14T17:24:10.696Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
