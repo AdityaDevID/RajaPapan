@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:39:26.152Z",
- "games": 1605,
- "api": 1469,
- "finished": 1550,
+ "updated": "2026-12-14T11:39:32.134Z",
+ "games": 1606,
+ "api": 1470,
+ "finished": 1551,
  "abandoned": 55,
- "plies": 182006,
- "nodes": 11324,
+ "plies": 182063,
+ "nodes": 11327,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 734,
   "1/2-1/2": 102,
-  "1-0": 714
+  "1-0": 715
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 729,
+  "e4": 730,
   "Nf3": 138,
   "d4": 494,
   "Nc3": 22,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 20,
+   "n": 21,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5261,25 +5261,6 @@
  },
  "recent": [
   {
-   "gid": "a1ih8oowwagn",
-   "d": "2026-12-14T10:53:39.841Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1bqyl2h211y",
    "d": "2026-12-14T10:53:55.892Z",
    "c": {
@@ -8104,6 +8085,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Queen's Indian Accelerated",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12tir1vkyou",
+   "d": "2026-12-14T11:39:10.432Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
