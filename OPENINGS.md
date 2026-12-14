@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.20 WIB · 564 pembukaan berbeda dari 1.546 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.21 WIB · 564 pembukaan berbeda dari 1.547 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -56,18 +56,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 47 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 48 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
 | 49 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 50 | C00 | French Defense: St. George Defense, Three Pawn Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 51 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 52 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 53 | B06 | Modern Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 54 | A53 | Old Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 55 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
-| 56 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 57 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 58 | B23 | Sicilian Defense: Closed | **6** | 1 / 0 | 0 | 0 | 1 |
-| 59 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
-| 60 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 61 | A80 | Dutch Defense | **5** | 2 / 0 | 0 | 0 | 2 |
+| 50 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
+| 51 | C00 | French Defense: St. George Defense, Three Pawn Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 53 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 54 | B06 | Modern Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 55 | A53 | Old Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 56 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
+| 57 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 58 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 59 | B23 | Sicilian Defense: Closed | **6** | 1 / 0 | 0 | 0 | 1 |
+| 60 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 61 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 62 | A15 | English Opening: Anglo-Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 63 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 64 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
