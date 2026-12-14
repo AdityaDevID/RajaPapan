@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:22:58.662Z",
- "games": 2256,
- "api": 2120,
- "finished": 2201,
+ "updated": "2026-12-14T15:23:05.017Z",
+ "games": 2257,
+ "api": 2121,
+ "finished": 2202,
  "abandoned": 55,
- "plies": 261375,
- "nodes": 15905,
+ "plies": 261536,
+ "nodes": 15911,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1023,
   "1/2-1/2": 152,
-  "1-0": 1026
+  "1-0": 1027
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1000,
+  "e4": 1001,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -5808,7 +5808,7 @@
    "none": 0
   },
   "B24|Sicilian Defense: Closed": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6340,25 +6340,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1fv7dg1gca7",
-   "d": "2026-12-14T14:23:46.043Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a132u4j47zod",
    "d": "2026-12-14T14:23:54.241Z",
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening: Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dl9dpjl7dc",
+   "d": "2026-12-14T15:22:52.197Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 161,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B24|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,
