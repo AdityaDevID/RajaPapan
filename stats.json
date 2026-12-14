@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:53:28.764Z",
- "games": 1653,
- "api": 1517,
- "finished": 1598,
+ "updated": "2026-12-14T11:53:34.491Z",
+ "games": 1654,
+ "api": 1518,
+ "finished": 1599,
  "abandoned": 55,
- "plies": 187580,
- "nodes": 11646,
+ "plies": 187833,
+ "nodes": 11651,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 752,
-  "1/2-1/2": 106,
+  "1/2-1/2": 107,
   "1-0": 740
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 753,
+  "e4": 754,
   "Nf3": 142,
   "d4": 511,
   "Nc3": 22,
@@ -2019,7 +2019,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Pterodactyl": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5333,25 +5333,6 @@
  },
  "recent": [
   {
-   "gid": "a9vz37u56mk",
-   "d": "2026-12-14T11:08:20.868Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C26|Vienna Game: Falkbeer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a13naeooxd2m",
    "d": "2026-12-14T11:08:52.300Z",
    "c": {
@@ -8176,6 +8157,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Goldman Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9tivpkdfu9",
+   "d": "2026-12-14T11:53:28.391Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 253,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
     "rt": {},
     "acc": 0,
     "stars": 0,
