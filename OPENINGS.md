@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.51 WIB · 754 pembukaan berbeda dari 2.627 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.51 WIB · 754 pembukaan berbeda dari 2.628 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -72,13 +72,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 63 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
 | 64 | B00 | Nimzowitsch Defense: Woodchuck Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 65 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 66 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
-| 67 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
-| 68 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 69 | C00 | French Defense: St. George Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 70 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 71 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
-| 72 | D02 | Queen's Pawn Game: Zukertort Variation | **8** | 0 / 1 | 0 | 0 | 1 |
+| 66 | D02 | Queen's Pawn Game: Zukertort Variation | **9** | 0 / 1 | 0 | 0 | 1 |
+| 67 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
+| 68 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
+| 69 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 70 | C00 | French Defense: St. George Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 71 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 72 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
 | 73 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 74 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
 | 75 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |

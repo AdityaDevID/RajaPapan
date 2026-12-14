@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2627-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18400-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2628-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18408-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-754-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.627** |
-| 🔌 Di antaranya dari API publik | 2.491 |
-| ✅ Selesai | 2.572 |
+| 🎮 Total pertandingan | **2.628** |
+| 🔌 Di antaranya dari API publik | 2.492 |
+| ✅ Selesai | 2.573 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.400** |
-| ♟️ Total langkah dimainkan (semua game) | 307.170 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.408** |
+| ♟️ Total langkah dimainkan (semua game) | 307.234 |
 | 📖 Pembukaan berbeda yang muncul | 754 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 1.177× (44,8%)
-- `d4` — 842× (32,1%)
+- `d4` — 843× (32,1%)
 - `c4` — 215× (8,2%)
 - `Nf3` — 209× (8%)
 - `Nc3` — 37× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.51 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 64 |
 | 15 Des 2026, 00.51 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 127 |
 | 15 Des 2026, 00.51 WIB | ⚪ Putih menang | 🔌 API | Slav Defense: Exchange Variation | 53 |
 | 15 Des 2026, 00.51 WIB | ⚫ Hitam menang | 🔌 API | Petrov's Defense: Karklins-Martinovsky Variation | 126 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.50 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 135 |
 | 15 Des 2026, 00.49 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Chigorin Variation | 124 |
 | 15 Des 2026, 00.47 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Dzindzi-Indian Defense | 79 |
-| 15 Des 2026, 00.47 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Normal Variation | 130 |
 
 ## 🗂️ Cara data disimpan
 
