@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:41:41.807Z",
- "games": 1123,
- "api": 988,
- "finished": 1069,
+ "updated": "2026-12-14T08:41:49.326Z",
+ "games": 1124,
+ "api": 989,
+ "finished": 1070,
  "abandoned": 54,
- "plies": 124622,
- "nodes": 7840,
+ "plies": 124759,
+ "nodes": 7846,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 508,
   "1/2-1/2": 77,
-  "1-0": 484
+  "1-0": 485
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 494,
+  "e4": 495,
   "Nf3": 100,
   "d4": 347,
   "Nc3": 15,
@@ -4186,28 +4186,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C22|Center Game: Hall Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a4k3ptsgxro",
-   "d": "2026-12-14T07:46:14.942Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "arv25ifb5ns",
    "d": "2026-12-14T07:46:58.340Z",
@@ -7033,6 +7023,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18zvl3n6pvm",
+   "d": "2026-12-14T08:41:46.070Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C22|Center Game: Hall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
