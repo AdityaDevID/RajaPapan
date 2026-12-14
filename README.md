@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-647-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4130-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-648-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4139-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-287-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **647** |
-| 🔌 Di antaranya dari API publik | 512 |
-| ✅ Selesai | 593 |
+| 🎮 Total pertandingan | **648** |
+| 🔌 Di antaranya dari API publik | 513 |
+| ✅ Selesai | 594 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.130** |
-| ♟️ Total langkah dimainkan (semua game) | 71.072 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.139** |
+| ♟️ Total langkah dimainkan (semua game) | 71.213 |
 | 📖 Pembukaan berbeda yang muncul | 287 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 277× (42,8%)
-- `d4` — 196× (30,3%)
-- `c4` — 68× (10,5%)
+- `e4` — 277× (42,7%)
+- `d4` — 196× (30,2%)
+- `c4` — 69× (10,6%)
 - `Nf3` — 58× (9%)
 - `f4` — 11× (1,7%)
 - `Nc3` — 7× (1,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.09 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Indian Defense | 141 |
 | 14 Des 2026, 13.09 WIB | ⚪ Putih menang | 🔌 API | Bird Opening: Schlechter Gambit | 93 |
 | 14 Des 2026, 13.09 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Dutch Variation | 105 |
 | 14 Des 2026, 13.09 WIB | ⚫ Hitam menang | 🔌 API | Benko Gambit: Zaitsev System | 96 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.07 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Apocalypse Attack | 68 |
 | 14 Des 2026, 13.08 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 95 |
 | 14 Des 2026, 13.07 WIB | 🤝 Seri | 🔌 API | Zukertort Opening | 198 |
-| 14 Des 2026, 13.06 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 61 |
 
 ## 🗂️ Cara data disimpan
 
