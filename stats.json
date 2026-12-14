@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:41:20.748Z",
- "games": 1259,
- "api": 1123,
- "finished": 1204,
+ "updated": "2026-12-14T09:41:24.599Z",
+ "games": 1260,
+ "api": 1124,
+ "finished": 1205,
  "abandoned": 55,
- "plies": 141120,
- "nodes": 8827,
+ "plies": 141237,
+ "nodes": 8836,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 565,
   "1/2-1/2": 85,
-  "1-0": 554
+  "1-0": 555
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 570,
-  "Nf3": 105,
+  "Nf3": 106,
   "d4": 381,
   "Nc3": 16,
   "g3": 10,
@@ -4528,28 +4528,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D02|Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a11szmhh2b8d",
-   "d": "2026-12-14T08:35:25.692Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 47,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Riemann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aiw4zmo16xh",
    "d": "2026-12-14T08:35:57.368Z",
@@ -7382,6 +7372,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Ware Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d7x26q8zbk",
+   "d": "2026-12-14T09:41:18.679Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
     "rt": {},
     "acc": 0,
     "stars": 0,
