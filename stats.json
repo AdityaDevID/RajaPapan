@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:55:22.542Z",
- "games": 2638,
- "api": 2502,
- "finished": 2583,
+ "updated": "2026-12-14T17:55:30.210Z",
+ "games": 2639,
+ "api": 2503,
+ "finished": 2584,
  "abandoned": 55,
- "plies": 308421,
- "nodes": 18476,
+ "plies": 308547,
+ "nodes": 18484,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1192,
+  "0-1": 1193,
   "1/2-1/2": 188,
   "1-0": 1203
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1180,
-  "Nf3": 212,
+  "Nf3": 213,
   "d4": 845,
   "Nc3": 37,
   "g3": 32,
@@ -6528,7 +6528,7 @@
    "none": 0
   },
   "A07|King's Indian Attack: Double Fianchetto": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6889,25 +6889,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a11yej0n8yar",
-   "d": "2026-12-14T16:59:01.882Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "atxbwrha0ix",
    "d": "2026-12-14T17:00:01.319Z",
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Slav Invitation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vea8zeyx6o",
+   "d": "2026-12-14T17:55:12.631Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 126,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack: Double Fianchetto",
     "rt": {},
     "acc": 0,
     "stars": 0,
