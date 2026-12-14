@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:37:14.960Z",
- "games": 1251,
- "api": 1115,
- "finished": 1196,
+ "updated": "2026-12-14T09:37:57.595Z",
+ "games": 1252,
+ "api": 1116,
+ "finished": 1197,
  "abandoned": 55,
- "plies": 139978,
- "nodes": 8765,
+ "plies": 140211,
+ "nodes": 8772,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 563,
   "1/2-1/2": 85,
-  "1-0": 548
+  "1-0": 549
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 564,
+  "e4": 565,
   "Nf3": 104,
   "d4": 380,
   "Nc3": 16,
@@ -4492,28 +4492,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C61|Ruy Lopez: Bird Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2bnbct0bsko",
-   "d": "2026-12-14T08:31:54.720Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 49,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Zurich Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a182y2yk9upz",
    "d": "2026-12-14T08:32:17.698Z",
@@ -7346,6 +7336,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a237a78f2rix",
+   "d": "2026-12-14T09:37:52.236Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 233,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C61|Ruy Lopez: Bird Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
