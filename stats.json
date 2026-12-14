@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:30:34.042Z",
- "games": 1575,
- "api": 1439,
- "finished": 1520,
+ "updated": "2026-12-14T11:30:48.513Z",
+ "games": 1576,
+ "api": 1440,
+ "finished": 1521,
  "abandoned": 55,
- "plies": 178194,
- "nodes": 11098,
+ "plies": 178298,
+ "nodes": 11104,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 719,
+  "0-1": 720,
   "1/2-1/2": 99,
   "1-0": 702
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 718,
   "Nf3": 134,
-  "d4": 482,
+  "d4": 483,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -1524,7 +1524,7 @@
    "none": 0
   },
   "E61|King's Indian Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5207,25 +5207,6 @@
  },
  "recent": [
   {
-   "gid": "ae8wa59eeck",
-   "d": "2026-12-14T10:40:57.081Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 224,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2dauonbu7wg",
    "d": "2026-12-14T10:43:37.192Z",
    "c": {
@@ -8050,6 +8031,25 @@
     "col": "",
     "fm": "d4",
     "op": "E90|King's Indian Defense: Larsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1n6itx92zxv",
+   "d": "2026-12-14T11:30:32.244Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E61|King's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
