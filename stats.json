@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:12:37.414Z",
- "games": 1716,
- "api": 1580,
- "finished": 1661,
+ "updated": "2026-12-14T12:13:14.499Z",
+ "games": 1717,
+ "api": 1581,
+ "finished": 1662,
  "abandoned": 55,
- "plies": 194958,
- "nodes": 12096,
+ "plies": 195052,
+ "nodes": 12106,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 785,
+  "0-1": 786,
   "1/2-1/2": 109,
   "1-0": 767
  },
@@ -74,7 +74,7 @@
   "Nf3": 146,
   "d4": 530,
   "Nc3": 24,
-  "g3": 16,
+  "g3": 17,
   "d3": 4,
   "f4": 23,
   "c4": 141,
@@ -822,7 +822,7 @@
    "none": 0
   },
   "A00|Hungarian Opening": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5495,25 +5495,6 @@
  },
  "recent": [
   {
-   "gid": "a1q64r1bbzge",
-   "d": "2026-12-14T11:27:22.468Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "af3y0eap5kb",
    "d": "2026-12-14T11:27:49.550Z",
    "c": {
@@ -8338,6 +8319,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1koga10adbi",
+   "d": "2026-12-14T12:13:10.902Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

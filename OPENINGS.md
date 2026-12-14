@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.12 WIB · 600 pembukaan berbeda dari 1.716 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.13 WIB · 600 pembukaan berbeda dari 1.717 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -45,12 +45,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 36 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 37 | A30 | English Opening: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 38 | C00 | French Defense: St. George Defense, Three Pawn Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 39 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 40 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
-| 41 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 43 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 44 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 39 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 40 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 41 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
+| 42 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 44 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
 | 45 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 46 | C20 | King's Pawn Game: Mengarini's Opening | **7** | 0 / 0 | 0 | 0 | 0 |
 | 47 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
