@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:00:55.074Z",
- "games": 1478,
- "api": 1342,
- "finished": 1423,
+ "updated": "2026-12-14T11:00:59.559Z",
+ "games": 1479,
+ "api": 1343,
+ "finished": 1424,
  "abandoned": 55,
- "plies": 167522,
- "nodes": 10428,
+ "plies": 167607,
+ "nodes": 10434,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 671,
   "1/2-1/2": 96,
-  "1-0": 656
+  "1-0": 657
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 671,
   "Nf3": 126,
-  "d4": 453,
+  "d4": 454,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -5032,28 +5032,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Blackmar-Diemer Gambit: Lemberger Countergambit, Soller Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1dwr1o6xgn",
-   "d": "2026-12-14T10:07:01.596Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D31|Queen's Gambit Declined: Janowski Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ns6e5ip535",
    "d": "2026-12-14T10:08:46.350Z",
@@ -7879,6 +7869,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Hector Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15bkxruev5c",
+   "d": "2026-12-14T11:00:55.866Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Blackmar-Diemer Gambit: Lemberger Countergambit, Soller Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
