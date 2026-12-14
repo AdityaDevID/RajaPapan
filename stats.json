@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:17:41.477Z",
- "games": 2536,
- "api": 2400,
- "finished": 2481,
+ "updated": "2026-12-14T17:18:03.646Z",
+ "games": 2537,
+ "api": 2401,
+ "finished": 2482,
  "abandoned": 55,
- "plies": 295518,
- "nodes": 17796,
+ "plies": 295760,
+ "nodes": 17803,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1144,
-  "1/2-1/2": 182,
+  "1/2-1/2": 183,
   "1-0": 1155
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1133,
+  "e4": 1134,
   "Nf3": 200,
   "d4": 815,
   "Nc3": 35,
@@ -5457,7 +5457,7 @@
    "none": 0
   },
   "C00|French Defense: Chigorin Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6745,25 +6745,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ard27gb7w9a",
-   "d": "2026-12-14T16:17:54.758Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 195,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Max Lange Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2cuvvpvmcor",
    "d": "2026-12-14T16:18:02.574Z",
@@ -9589,6 +9570,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1z0c36wxjfb",
+   "d": "2026-12-14T17:17:59.303Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 242,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Chigorin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
