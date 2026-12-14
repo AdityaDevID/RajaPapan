@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:58:34.243Z",
- "games": 804,
- "api": 669,
- "finished": 750,
+ "updated": "2026-12-14T06:58:45.487Z",
+ "games": 805,
+ "api": 670,
+ "finished": 751,
  "abandoned": 54,
- "plies": 87567,
- "nodes": 5381,
+ "plies": 87616,
+ "nodes": 5390,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 335
+  "1-0": 336
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 353,
-  "Nf3": 72,
+  "Nf3": 73,
   "d4": 243,
   "Nc3": 10,
   "g3": 5,
@@ -3099,7 +3099,7 @@
    "none": 0
   },
   "A07|King's Indian Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3217,25 +3217,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1raxmf5rpq0",
-   "d": "2026-12-14T06:11:40.821Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Tayler Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1xkhklku2l0",
    "d": "2026-12-14T06:11:51.280Z",
@@ -6061,6 +6042,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, Herford Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anrmx6k5lk6",
+   "d": "2026-12-14T06:58:42.006Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 49,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,

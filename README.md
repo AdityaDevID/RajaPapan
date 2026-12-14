@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-804-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5381-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-805-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5390-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-347-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **804** |
-| 🔌 Di antaranya dari API publik | 669 |
-| ✅ Selesai | 750 |
+| 🎮 Total pertandingan | **805** |
+| 🔌 Di antaranya dari API publik | 670 |
+| ✅ Selesai | 751 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.381** |
-| ♟️ Total langkah dimainkan (semua game) | 87.567 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.390** |
+| ♟️ Total langkah dimainkan (semua game) | 87.616 |
 | 📖 Pembukaan berbeda yang muncul | 347 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,7 +81,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 - `e4` — 353× (43,9%)
 - `d4` — 243× (30,2%)
 - `c4` — 81× (10,1%)
-- `Nf3` — 72× (9%)
+- `Nf3` — 73× (9,1%)
 - `f4` — 13× (1,6%)
 - `Nc3` — 10× (1,2%)
 - `b4` — 6× (0,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.58 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 49 |
 | 14 Des 2026, 13.58 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Herford Gambit | 51 |
 | 14 Des 2026, 13.58 WIB | ⚪ Putih menang | 🔌 API | King's Indian Defense | 49 |
 | 14 Des 2026, 13.56 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 98 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.56 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 72 |
 | 14 Des 2026, 13.55 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 116 |
 | 14 Des 2026, 13.55 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Fianchetto Variation | 79 |
-| 14 Des 2026, 13.55 WIB | ⚫ Hitam menang | 🔌 API | Catalan Opening | 82 |
 
 ## 🗂️ Cara data disimpan
 
