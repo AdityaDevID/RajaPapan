@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:25:09.699Z",
- "games": 2261,
- "api": 2125,
- "finished": 2206,
+ "updated": "2026-12-14T15:25:25.598Z",
+ "games": 2262,
+ "api": 2126,
+ "finished": 2207,
  "abandoned": 55,
- "plies": 261954,
- "nodes": 15941,
+ "plies": 262080,
+ "nodes": 15944,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1025,
+  "0-1": 1026,
   "1/2-1/2": 153,
   "1-0": 1028
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1004,
+  "e4": 1005,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -6337,28 +6337,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C86|Ruy Lopez: Closed, Worrall Attack, Castling Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a27wks7od4zt",
-   "d": "2026-12-14T14:24:57.640Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C23|Bishop's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a29d379qd2c9",
    "d": "2026-12-14T14:25:49.466Z",
@@ -9184,6 +9174,25 @@
     "col": "",
     "fm": "e4",
     "op": "A06|Zukertort Opening: Tennison Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arutx3p0aen",
+   "d": "2026-12-14T15:25:19.006Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 126,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C86|Ruy Lopez: Closed, Worrall Attack, Castling Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
