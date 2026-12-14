@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:28:16.283Z",
- "games": 2270,
- "api": 2134,
- "finished": 2215,
+ "updated": "2026-12-14T15:28:21.721Z",
+ "games": 2271,
+ "api": 2135,
+ "finished": 2216,
  "abandoned": 55,
- "plies": 262875,
- "nodes": 15996,
+ "plies": 262924,
+ "nodes": 16002,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1031,
   "1/2-1/2": 153,
-  "1-0": 1031
+  "1-0": 1032
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1010,
+  "e4": 1011,
   "Nf3": 183,
   "d4": 730,
   "Nc3": 34,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "aag1zl0h675",
-   "d": "2026-12-14T14:27:52.287Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Mengarini's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2dp05fh46qm",
    "d": "2026-12-14T14:28:34.739Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "d4",
     "op": "D21|Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2bscv854mnt",
+   "d": "2026-12-14T15:28:16.603Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 49,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
