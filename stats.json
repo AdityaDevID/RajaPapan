@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:27:50.955Z",
- "games": 487,
- "api": 352,
- "finished": 433,
+ "updated": "2026-12-14T05:28:10.891Z",
+ "games": 488,
+ "api": 353,
+ "finished": 434,
  "abandoned": 54,
- "plies": 55219,
- "nodes": 2775,
+ "plies": 55316,
+ "nodes": 2785,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 216,
   "1/2-1/2": 46,
-  "1-0": 171
+  "1-0": 172
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 211,
+  "e4": 212,
   "Nf3": 47,
   "d4": 139,
   "Nc3": 3,
@@ -1896,28 +1896,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Normal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a27b7f4907kz",
-   "d": "2026-12-13T22:28:16.703Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Mexican Defense: Horsefly Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "awxo9d03lrg",
    "d": "2026-12-13T22:31:59.913Z",
@@ -4750,6 +4740,25 @@
     "col": "",
     "fm": "d4",
     "op": "D35|Queen's Gambit Declined: Exchange Variation, Positional Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anitaqprbsa",
+   "d": "2026-12-14T05:28:06.980Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
