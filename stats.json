@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:34:52.716Z",
- "games": 1958,
- "api": 1822,
- "finished": 1903,
+ "updated": "2026-12-14T13:34:59.096Z",
+ "games": 1959,
+ "api": 1823,
+ "finished": 1904,
  "abandoned": 55,
- "plies": 224462,
- "nodes": 13808,
+ "plies": 224600,
+ "nodes": 13814,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 888,
+  "0-1": 889,
   "1/2-1/2": 127,
   "1-0": 888
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 878,
+  "e4": 879,
   "Nf3": 166,
   "d4": 620,
   "Nc3": 29,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 9,
+   "n": 10,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5873,25 +5873,6 @@
  },
  "recent": [
   {
-   "gid": "a7nvn2b0k33",
-   "d": "2026-12-14T12:45:03.862Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Pirc Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a14a054l59ph",
    "d": "2026-12-14T12:45:19.209Z",
    "c": {
@@ -8716,6 +8697,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15dd681c7tn",
+   "d": "2026-12-14T13:34:54.480Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 138,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
