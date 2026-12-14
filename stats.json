@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:24:40.678Z",
- "games": 695,
- "api": 560,
- "finished": 641,
+ "updated": "2026-12-14T06:24:48.226Z",
+ "games": 696,
+ "api": 561,
+ "finished": 642,
  "abandoned": 54,
- "plies": 75711,
- "nodes": 4522,
+ "plies": 75791,
+ "nodes": 4530,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 309,
+  "0-1": 310,
   "1/2-1/2": 54,
   "1-0": 278
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 302,
+  "e4": 303,
   "Nf3": 60,
   "d4": 208,
   "Nc3": 9,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2839,25 +2839,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "axrmq30v4we",
-   "d": "2026-12-14T05:42:38.196Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Center Game: Ross Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hgws2q7s9i",
    "d": "2026-12-14T05:42:38.872Z",
@@ -5683,6 +5664,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Great Snake Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2auqvxklok6",
+   "d": "2026-12-14T06:24:44.702Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
