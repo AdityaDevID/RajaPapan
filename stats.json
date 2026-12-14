@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:11:23.759Z",
- "games": 1883,
- "api": 1747,
- "finished": 1828,
+ "updated": "2026-12-14T13:11:55.719Z",
+ "games": 1884,
+ "api": 1748,
+ "finished": 1829,
  "abandoned": 55,
- "plies": 215230,
- "nodes": 13280,
+ "plies": 215382,
+ "nodes": 13288,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 855,
+  "0-1": 856,
   "1/2-1/2": 120,
   "1-0": 853
  },
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 24,
-  "c4": 154,
+  "c4": 155,
   "Nh3": 1,
   "b4": 8,
   "c3": 2,
@@ -5716,28 +5716,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D37|Queen's Gambit Declined: Harrwitz Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a38a1wsejs4",
-   "d": "2026-12-14T12:17:30.268Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Tartakower Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a80mb22ee2p",
    "d": "2026-12-14T12:17:27.213Z",
@@ -8563,6 +8553,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aex4fsmbj20",
+   "d": "2026-12-14T13:11:51.682Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 152,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "D37|Queen's Gambit Declined: Harrwitz Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
