@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:45:07.254Z",
- "games": 968,
- "api": 833,
- "finished": 914,
+ "updated": "2026-12-14T07:45:29.697Z",
+ "games": 969,
+ "api": 834,
+ "finished": 915,
  "abandoned": 54,
- "plies": 106036,
- "nodes": 6664,
+ "plies": 106194,
+ "nodes": 6672,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 432,
+  "0-1": 433,
   "1/2-1/2": 60,
   "1-0": 422
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 418,
+  "e4": 419,
   "Nf3": 87,
   "d4": 297,
   "Nc3": 14,
@@ -3772,28 +3772,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1c0gnn1z02c",
-   "d": "2026-12-14T07:01:46.798Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1cjke8pdugs",
    "d": "2026-12-14T07:01:49.443Z",
@@ -6619,6 +6609,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "asq02to7xef",
+   "d": "2026-12-14T07:45:25.438Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 158,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
