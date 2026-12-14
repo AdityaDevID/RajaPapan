@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:03:48.050Z",
- "games": 2044,
- "api": 1908,
- "finished": 1989,
+ "updated": "2026-12-14T14:03:53.637Z",
+ "games": 2045,
+ "api": 1909,
+ "finished": 1990,
  "abandoned": 55,
- "plies": 234788,
- "nodes": 14431,
+ "plies": 234898,
+ "nodes": 14436,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 930,
+  "0-1": 931,
   "1/2-1/2": 133,
   "1-0": 926
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 905,
+  "e4": 906,
   "Nf3": 170,
   "d4": 655,
   "Nc3": 31,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 25,
+   "n": 26,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6044,25 +6044,6 @@
  },
  "recent": [
   {
-   "gid": "a1ng1cean8m6",
-   "d": "2026-12-14T13:15:16.542Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack, with e6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ag7esrzux6o",
    "d": "2026-12-14T13:15:36.353Z",
    "c": {
@@ -8887,6 +8868,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense: Czech Variation, with Nf3",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14xtnwktmn9",
+   "d": "2026-12-14T14:03:44.235Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
