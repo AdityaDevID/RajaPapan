@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:38:38.958Z",
- "games": 943,
- "api": 808,
- "finished": 889,
+ "updated": "2026-12-14T07:38:44.959Z",
+ "games": 944,
+ "api": 809,
+ "finished": 890,
  "abandoned": 54,
- "plies": 103215,
- "nodes": 6471,
+ "plies": 103326,
+ "nodes": 6477,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 418,
   "1/2-1/2": 59,
-  "1-0": 412
+  "1-0": 413
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 406,
+  "e4": 407,
   "Nf3": 86,
   "d4": 289,
   "Nc3": 14,
@@ -2136,7 +2136,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3685,25 +3685,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "azqai4imydb",
-   "d": "2026-12-14T06:55:26.820Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Blumenfeld Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aid9x0gbf68",
    "d": "2026-12-14T06:55:49.621Z",
@@ -6529,6 +6510,25 @@
     "col": "",
     "fm": "e4",
     "op": "B02|Alekhine Defense: Spielmann Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ankr5d6wp5i",
+   "d": "2026-12-14T07:38:19.828Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
