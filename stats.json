@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:40:26.111Z",
- "games": 752,
- "api": 617,
- "finished": 698,
+ "updated": "2026-12-14T06:40:38.632Z",
+ "games": 753,
+ "api": 618,
+ "finished": 699,
  "abandoned": 54,
- "plies": 81703,
- "nodes": 4996,
+ "plies": 81853,
+ "nodes": 5000,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 336,
+  "0-1": 337,
   "1/2-1/2": 55,
   "1-0": 307
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 328,
+  "e4": 329,
   "Nf3": 69,
   "d4": 222,
   "Nc3": 10,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3010,25 +3010,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1z3vqndvmuv",
-   "d": "2026-12-14T05:57:40.598Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2eq3jomovvv",
    "d": "2026-12-14T05:58:08.826Z",
@@ -5854,6 +5835,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense, King's Indian Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "alf1td1ivb",
+   "d": "2026-12-14T06:40:34.976Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
