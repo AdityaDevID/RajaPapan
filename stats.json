@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:08:16.586Z",
- "games": 369,
- "api": 235,
- "finished": 315,
+ "updated": "2026-12-14T00:12:12.937Z",
+ "games": 370,
+ "api": 236,
+ "finished": 316,
  "abandoned": 54,
- "plies": 39750,
- "nodes": 2282,
+ "plies": 39972,
+ "nodes": 2285,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 161,
+  "0-1": 162,
   "1/2-1/2": 40,
   "1-0": 114
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 155,
+  "e4": 156,
   "Nf3": 32,
   "d4": 109,
   "Nc3": 3,
@@ -665,7 +665,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1665,25 +1665,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a9nqtu1lztx",
-   "d": "2026-12-13T17:01:06.057Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a163lq32y17x",
    "d": "2026-12-13T17:03:18.284Z",
@@ -4522,6 +4503,25 @@
     "col": "",
     "fm": "d4",
     "op": "D30|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqin08bm7tf",
+   "d": "2026-12-14T00:12:02.740Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 222,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
