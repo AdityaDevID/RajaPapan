@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2333-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16447-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2334-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16455-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-706-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.333** |
-| 🔌 Di antaranya dari API publik | 2.197 |
-| ✅ Selesai | 2.278 |
+| 🎮 Total pertandingan | **2.334** |
+| 🔌 Di antaranya dari API publik | 2.198 |
+| ✅ Selesai | 2.279 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.447** |
-| ♟️ Total langkah dimainkan (semua game) | 270.573 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.455** |
+| ♟️ Total langkah dimainkan (semua game) | 270.664 |
 | 📖 Pembukaan berbeda yang muncul | 706 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -86,7 +86,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `f4` — 29× (1,2%)
 - `g3` — 28× (1,2%)
 - `b3` — 28× (1,2%)
-- `e3` — 10× (0,4%)
+- `e3` — 11× (0,5%)
 - `b4` — 8× (0,3%)
 
 ## 📖 Pembukaan yang sudah dimainkan
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.57 WIB | ⚪ Putih menang | 🔌 API | Van't Kruijs Opening | 91 |
 | 14 Des 2026, 22.56 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Agincourt Defense | 110 |
 | 14 Des 2026, 22.55 WIB | ⚪ Putih menang | 🔌 API | King's Gambit Accepted: Schallopp Defense | 89 |
 | 14 Des 2026, 22.55 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Indian Variation | 110 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.54 WIB | ⚫ Hitam menang | 🔌 API | Alekhine Defense: Normal Variation | 134 |
 | 14 Des 2026, 22.53 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense: Modern Variation | 62 |
 | 14 Des 2026, 22.53 WIB | 🤝 Seri | 🔌 API | King's Pawn Game: Mengarini's Opening | 248 |
-| 14 Des 2026, 22.53 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation | 132 |
 
 ## 🗂️ Cara data disimpan
 
