@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:21:35.804Z",
- "games": 2099,
- "api": 1963,
- "finished": 2044,
+ "updated": "2026-12-14T14:21:52.282Z",
+ "games": 2100,
+ "api": 1964,
+ "finished": 2045,
  "abandoned": 55,
- "plies": 241672,
- "nodes": 14791,
+ "plies": 241785,
+ "nodes": 14798,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 957,
   "1/2-1/2": 139,
-  "1-0": 948
+  "1-0": 949
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 932,
+  "e4": 933,
   "Nf3": 174,
   "d4": 672,
   "Nc3": 32,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 26,
+   "n": 27,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6116,25 +6116,6 @@
  },
  "recent": [
   {
-   "gid": "a2evsocdqszf",
-   "d": "2026-12-14T13:31:55.659Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 218,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Indian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "at13z8zv2oh",
    "d": "2026-12-14T13:31:57.940Z",
    "c": {
@@ -8959,6 +8940,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29j045nemy",
+   "d": "2026-12-14T14:21:43.164Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
