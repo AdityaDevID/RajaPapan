@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:52:39.470Z",
- "games": 2470,
- "api": 2334,
- "finished": 2415,
+ "updated": "2026-12-14T16:52:52.438Z",
+ "games": 2471,
+ "api": 2335,
+ "finished": 2416,
  "abandoned": 55,
- "plies": 287029,
- "nodes": 17384,
+ "plies": 287325,
+ "nodes": 17391,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1117,
+  "0-1": 1118,
   "1/2-1/2": 172,
   "1-0": 1126
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1103,
+  "e4": 1104,
   "Nf3": 199,
   "d4": 789,
   "Nc3": 34,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6629,25 +6629,6 @@
  },
  "recent": [
   {
-   "gid": "a1ofvqu5k8bl",
-   "d": "2026-12-14T15:50:57.452Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 258,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aya639emgu2",
    "d": "2026-12-14T15:52:26.434Z",
    "c": {
@@ -9472,6 +9453,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2fthk78enk9",
+   "d": "2026-12-14T16:52:48.651Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 296,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
