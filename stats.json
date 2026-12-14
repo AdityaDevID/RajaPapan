@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:55:26.975Z",
- "games": 1658,
- "api": 1522,
- "finished": 1603,
+ "updated": "2026-12-14T11:55:43.111Z",
+ "games": 1659,
+ "api": 1523,
+ "finished": 1604,
  "abandoned": 55,
- "plies": 188231,
- "nodes": 11684,
+ "plies": 188453,
+ "nodes": 11694,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 752,
+  "0-1": 753,
   "1/2-1/2": 107,
   "1-0": 744
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 756,
-  "Nf3": 142,
+  "Nf3": 143,
   "d4": 512,
   "Nc3": 22,
   "g3": 15,
@@ -3630,7 +3630,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Sicilian Invitation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5341,25 +5341,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aorqlju5mop",
-   "d": "2026-12-14T11:09:51.381Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B32|Sicilian Defense: Open",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25rkph9ku6p",
    "d": "2026-12-14T11:10:05.854Z",
@@ -8185,6 +8166,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3vaxgcs66s",
+   "d": "2026-12-14T11:55:39.114Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 222,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Sicilian Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,
