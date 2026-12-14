@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:19:37.393Z",
- "games": 1069,
- "api": 934,
- "finished": 1015,
+ "updated": "2026-12-14T08:19:44.355Z",
+ "games": 1070,
+ "api": 935,
+ "finished": 1016,
  "abandoned": 54,
- "plies": 118418,
- "nodes": 7424,
+ "plies": 118507,
+ "nodes": 7431,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 484,
   "1/2-1/2": 70,
-  "1-0": 461
+  "1-0": 462
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 471,
   "Nf3": 94,
-  "d4": 328,
+  "d4": 329,
   "Nc3": 15,
   "g3": 7,
   "d3": 4,
@@ -4024,28 +4024,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D80|Grünfeld Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aw1cr9a6mzw",
-   "d": "2026-12-14T07:32:26.682Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening: Horsefly Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aoww9f0vfhg",
    "d": "2026-12-14T07:32:32.280Z",
@@ -6871,6 +6861,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a181j2w3ecse",
+   "d": "2026-12-14T08:19:41.340Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D80|Grünfeld Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
