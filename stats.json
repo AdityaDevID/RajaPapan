@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:34:14.336Z",
- "games": 1957,
- "api": 1821,
- "finished": 1902,
+ "updated": "2026-12-14T13:34:52.716Z",
+ "games": 1958,
+ "api": 1822,
+ "finished": 1903,
  "abandoned": 55,
- "plies": 224332,
- "nodes": 13801,
+ "plies": 224462,
+ "nodes": 13808,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 887,
+  "0-1": 888,
   "1/2-1/2": 127,
   "1-0": 888
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 877,
+  "e4": 878,
   "Nf3": 166,
   "d4": 620,
   "Nc3": 29,
@@ -2433,7 +2433,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5873,25 +5873,6 @@
  },
  "recent": [
   {
-   "gid": "a1co1veb58o2",
-   "d": "2026-12-14T12:44:26.681Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a7nvn2b0k33",
    "d": "2026-12-14T12:45:03.862Z",
    "c": {
@@ -8716,6 +8697,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2gcxaw0ljn8",
+   "d": "2026-12-14T13:34:48.869Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
