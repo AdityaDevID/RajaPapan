@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:04:53.203Z",
- "games": 1859,
- "api": 1723,
- "finished": 1804,
+ "updated": "2026-12-14T13:05:48.002Z",
+ "games": 1860,
+ "api": 1724,
+ "finished": 1805,
  "abandoned": 55,
- "plies": 212123,
- "nodes": 13131,
+ "plies": 212303,
+ "nodes": 13141,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 843,
-  "1/2-1/2": 119,
+  "1/2-1/2": 120,
   "1-0": 842
  },
  "out": {
@@ -73,7 +73,7 @@
   "e4": 837,
   "Nf3": 159,
   "d4": 584,
-  "Nc3": 26,
+  "Nc3": 27,
   "g3": 17,
   "d3": 4,
   "f4": 24,
@@ -1758,7 +1758,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Symmetrical Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a1edyddsc3a2",
-   "d": "2026-12-14T12:10:03.696Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A11|English Opening: Caro-Kann Defensive System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "anl50uplvy7",
    "d": "2026-12-14T12:10:25.663Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "E20|Nimzo-Indian Defense: Romanishin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ab93a110qw3",
+   "d": "2026-12-14T13:05:43.096Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 180,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "C49|Four Knights Game: Spanish Variation, Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
