@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:33:39.269Z",
- "games": 1391,
- "api": 1255,
- "finished": 1336,
+ "updated": "2026-12-14T10:33:46.143Z",
+ "games": 1392,
+ "api": 1256,
+ "finished": 1337,
  "abandoned": 55,
- "plies": 157238,
- "nodes": 9765,
+ "plies": 157332,
+ "nodes": 9773,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 620,
+  "0-1": 621,
   "1/2-1/2": 95,
   "1-0": 621
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 625,
   "Nf3": 118,
-  "d4": 431,
+  "d4": 432,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 16,
+   "n": 17,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -4838,25 +4838,6 @@
  },
  "recent": [
   {
-   "gid": "a1noswt1i5lf",
-   "d": "2026-12-14T09:32:03.750Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 139,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1077etpmg8p",
    "d": "2026-12-14T09:32:27.959Z",
    "c": {
@@ -7681,6 +7662,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g3tsw7mtua",
+   "d": "2026-12-14T10:33:38.102Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
