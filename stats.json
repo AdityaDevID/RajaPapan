@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:18:19.121Z",
- "games": 1737,
- "api": 1601,
- "finished": 1682,
+ "updated": "2026-12-14T12:19:24.308Z",
+ "games": 1738,
+ "api": 1602,
+ "finished": 1683,
  "abandoned": 55,
- "plies": 197573,
- "nodes": 12229,
+ "plies": 197680,
+ "nodes": 12236,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 793,
   "1/2-1/2": 109,
-  "1-0": 780
+  "1-0": 781
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 790,
   "Nf3": 146,
-  "d4": 539,
+  "d4": 540,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -5518,28 +5518,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D30|Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1toteeeaec",
-   "d": "2026-12-14T11:34:12.851Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 249,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1muuhkeyaa6",
    "d": "2026-12-14T11:34:30.513Z",
@@ -8365,6 +8355,25 @@
     "col": "",
     "fm": "d4",
     "op": "D38|Queen's Gambit Declined: Ragozin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1j3ff6pzzwl",
+   "d": "2026-12-14T12:19:20.548Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 107,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D30|Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch",
     "rt": {},
     "acc": 0,
     "stars": 0,
