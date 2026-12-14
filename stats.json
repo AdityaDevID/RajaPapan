@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:13:05.253Z",
- "games": 1518,
- "api": 1382,
- "finished": 1463,
+ "updated": "2026-12-14T11:13:10.250Z",
+ "games": 1519,
+ "api": 1383,
+ "finished": 1464,
  "abandoned": 55,
- "plies": 171727,
- "nodes": 10699,
+ "plies": 171767,
+ "nodes": 10708,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 688,
+  "0-1": 689,
   "1/2-1/2": 96,
   "1-0": 679
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 694,
-  "Nf3": 126,
+  "Nf3": 127,
   "d4": 466,
   "Nc3": 21,
   "g3": 13,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 18,
+   "n": 19,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5108,25 +5108,6 @@
  },
  "recent": [
   {
-   "gid": "aw8muqxvjn3",
-   "d": "2026-12-14T10:26:29.635Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Krause Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1t1nmia9jxd",
    "d": "2026-12-14T10:27:16.524Z",
    "c": {
@@ -7951,6 +7932,25 @@
     "col": "",
     "fm": "e4",
     "op": "C57|Italian Game: Two Knights Defense, Ulvestad Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20pwn9i0wof",
+   "d": "2026-12-14T11:13:03.150Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
