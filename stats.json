@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:39:36.208Z",
- "games": 535,
- "api": 400,
- "finished": 481,
+ "updated": "2026-12-14T05:39:43.200Z",
+ "games": 536,
+ "api": 401,
+ "finished": 482,
  "abandoned": 54,
- "plies": 59717,
- "nodes": 3203,
+ "plies": 59831,
+ "nodes": 3213,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 240,
+  "0-1": 241,
   "1/2-1/2": 46,
   "1-0": 195
  },
@@ -77,7 +77,7 @@
   "g3": 4,
   "d3": 4,
   "f4": 10,
-  "c4": 63,
+  "c4": 64,
   "Nh3": 1,
   "b4": 4,
   "c3": 1,
@@ -2168,28 +2168,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A15|English Opening: Anglo-Indian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1szicosv1ev",
-   "d": "2026-12-14T00:58:48.722Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1od9py8zm4r",
    "d": "2026-12-14T01:03:58.014Z",
@@ -5022,6 +5012,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Zaire Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rply2q2fez",
+   "d": "2026-12-14T05:39:37.342Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
