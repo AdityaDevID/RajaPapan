@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1139-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7949-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1140-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7959-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-458-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.139** |
-| 🔌 Di antaranya dari API publik | 1.004 |
-| ✅ Selesai | 1.085 |
+| 🎮 Total pertandingan | **1.140** |
+| 🔌 Di antaranya dari API publik | 1.005 |
+| ✅ Selesai | 1.086 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.949** |
-| ♟️ Total langkah dimainkan (semua game) | 126.492 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.959** |
+| ♟️ Total langkah dimainkan (semua game) | 126.603 |
 | 📖 Pembukaan berbeda yang muncul | 458 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,7 +81,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 - `e4` — 504× (44,2%)
 - `d4` — 351× (30,8%)
 - `Nf3` — 100× (8,8%)
-- `c4` — 99× (8,7%)
+- `c4` — 100× (8,8%)
 - `f4` — 19× (1,7%)
 - `Nc3` — 15× (1,3%)
 - `g3` — 10× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.49 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Dutch Defense | 111 |
 | 14 Des 2026, 15.49 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense: Mieses-Kotrč Variation | 68 |
 | 14 Des 2026, 15.48 WIB | ⚪ Putih menang | 🔌 API | East Indian Defense | 119 |
 | 14 Des 2026, 15.48 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack: Dutch Variation | 151 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.46 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Normal Variation | 120 |
 | 14 Des 2026, 15.46 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Keres Variation | 134 |
 | 14 Des 2026, 15.45 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 164 |
-| 14 Des 2026, 15.44 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Hillbilly Attack | 241 |
 
 ## 🗂️ Cara data disimpan
 

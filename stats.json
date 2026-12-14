@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:49:05.733Z",
- "games": 1139,
- "api": 1004,
- "finished": 1085,
+ "updated": "2026-12-14T08:49:19.786Z",
+ "games": 1140,
+ "api": 1005,
+ "finished": 1086,
  "abandoned": 54,
- "plies": 126492,
- "nodes": 7949,
+ "plies": 126603,
+ "nodes": 7959,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 516,
   "1/2-1/2": 77,
-  "1-0": 492
+  "1-0": 493
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 10,
   "d3": 4,
   "f4": 19,
-  "c4": 99,
+  "c4": 100,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -1542,7 +1542,7 @@
    "none": 0
   },
   "A10|English Opening: Anglo-Dutch Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4216,25 +4216,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22gu4hu4pp7",
-   "d": "2026-12-14T07:51:34.844Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1g5ihxtjguv",
    "d": "2026-12-14T07:52:20.124Z",
@@ -7060,6 +7041,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Mieses-Kotrč Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axvm7maqwnx",
+   "d": "2026-12-14T08:49:16.497Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A10|English Opening: Anglo-Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
