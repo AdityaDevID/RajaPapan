@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:58:59.663Z",
- "games": 1308,
- "api": 1172,
- "finished": 1253,
+ "updated": "2026-12-14T09:59:21.187Z",
+ "games": 1309,
+ "api": 1173,
+ "finished": 1254,
  "abandoned": 55,
- "plies": 146539,
- "nodes": 9195,
+ "plies": 146606,
+ "nodes": 9203,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 587,
   "1/2-1/2": 86,
-  "1-0": 580
+  "1-0": 581
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 591,
   "Nf3": 109,
-  "d4": 397,
+  "d4": 398,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4690,28 +4690,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A53|Old Indian Defense: Czech Variation, with Nc3": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1uq2bnerpir",
-   "d": "2026-12-14T08:58:29.517Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 147,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "alraw0831il",
    "d": "2026-12-14T08:58:59.157Z",
@@ -7544,6 +7534,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D30|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1t7184bz5da",
+   "d": "2026-12-14T09:59:17.302Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A53|Old Indian Defense: Czech Variation, with Nc3",
     "rt": {},
     "acc": 0,
     "stars": 0,
