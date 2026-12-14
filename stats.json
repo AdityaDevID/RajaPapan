@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:10:36.847Z",
- "games": 650,
- "api": 515,
- "finished": 596,
+ "updated": "2026-12-14T06:11:04.598Z",
+ "games": 651,
+ "api": 516,
+ "finished": 597,
  "abandoned": 54,
- "plies": 71368,
- "nodes": 4153,
+ "plies": 71463,
+ "nodes": 4161,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 292,
   "1/2-1/2": 52,
-  "1-0": 252
+  "1-0": 253
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 277,
+  "e4": 278,
   "Nf3": 58,
   "d4": 197,
   "Nc3": 7,
@@ -2674,28 +2674,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C25|Vienna Game: Max Lange Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a10wwpiz3ohq",
-   "d": "2026-12-14T05:31:32.110Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a16symi5a7n0",
    "d": "2026-12-14T05:31:56.929Z",
@@ -5521,6 +5511,25 @@
     "col": "",
     "fm": "g4",
     "op": "A00|Grob Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wahpm8kyup",
+   "d": "2026-12-14T06:11:01.338Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
