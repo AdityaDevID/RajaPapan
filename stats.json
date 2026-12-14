@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:31:13.311Z",
- "games": 913,
- "api": 778,
- "finished": 859,
+ "updated": "2026-12-14T07:31:18.261Z",
+ "games": 914,
+ "api": 779,
+ "finished": 860,
  "abandoned": 54,
- "plies": 99736,
- "nodes": 6248,
+ "plies": 99900,
+ "nodes": 6252,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 407,
+  "0-1": 408,
   "1/2-1/2": 59,
   "1-0": 393
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 395,
-  "Nf3": 81,
+  "Nf3": 82,
   "d4": 278,
   "Nc3": 14,
   "g3": 5,
@@ -156,7 +156,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Anti-Torre": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3560,25 +3560,6 @@
  },
  "recent": [
   {
-   "gid": "auakemmn62o",
-   "d": "2026-12-14T06:44:25.019Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: Pin Variation, Koch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2a77b9jcg8w",
    "d": "2026-12-14T06:44:35.176Z",
    "c": {
@@ -6403,6 +6384,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Breyer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1e2s0ejjqob",
+   "d": "2026-12-14T07:30:53.261Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 164,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Anti-Torre",
     "rt": {},
     "acc": 0,
     "stars": 0,
