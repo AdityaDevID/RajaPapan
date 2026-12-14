@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:56:57.177Z",
- "games": 2644,
- "api": 2508,
- "finished": 2589,
+ "updated": "2026-12-14T17:57:04.817Z",
+ "games": 2645,
+ "api": 2509,
+ "finished": 2590,
  "abandoned": 55,
- "plies": 309285,
- "nodes": 18516,
+ "plies": 309386,
+ "nodes": 18518,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1198,
   "1/2-1/2": 188,
-  "1-0": 1203
+  "1-0": 1204
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1182,
   "Nf3": 213,
-  "d4": 846,
+  "d4": 847,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -3711,7 +3711,7 @@
    "none": 0
   },
   "D31|Queen's Gambit Declined: Charousek Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "a1de6cgbigsz",
-   "d": "2026-12-14T17:00:33.358Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ax7s7srd86w",
    "d": "2026-12-14T17:00:46.020Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a106z7e7al9q",
+   "d": "2026-12-14T17:56:54.057Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Charousek Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
