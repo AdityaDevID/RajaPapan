@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:28:10.891Z",
- "games": 488,
- "api": 353,
- "finished": 434,
+ "updated": "2026-12-14T05:28:15.691Z",
+ "games": 489,
+ "api": 354,
+ "finished": 435,
  "abandoned": 54,
- "plies": 55316,
- "nodes": 2785,
+ "plies": 55385,
+ "nodes": 2795,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 216,
   "1/2-1/2": 46,
-  "1-0": 172
+  "1-0": 173
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 212,
+  "e4": 213,
   "Nf3": 47,
   "d4": 139,
   "Nc3": 3,
@@ -1905,28 +1905,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "awxo9d03lrg",
-   "d": "2026-12-13T22:31:59.913Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 196,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a168enbq3rdq",
    "d": "2026-12-13T22:35:04.816Z",
@@ -4759,6 +4749,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d860xkjf3n",
+   "d": "2026-12-14T05:28:10.304Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
