@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:46:46.887Z",
- "games": 2454,
- "api": 2318,
- "finished": 2399,
+ "updated": "2026-12-14T16:46:53.546Z",
+ "games": 2455,
+ "api": 2319,
+ "finished": 2400,
  "abandoned": 55,
- "plies": 285222,
- "nodes": 17278,
+ "plies": 285396,
+ "nodes": 17282,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1110,
+  "0-1": 1111,
   "1/2-1/2": 171,
   "1-0": 1118
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1093,
+  "e4": 1094,
   "Nf3": 197,
   "d4": 788,
   "Nc3": 34,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6611,25 +6611,6 @@
  },
  "recent": [
   {
-   "gid": "altdups0qqc",
-   "d": "2026-12-14T15:41:48.666Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "azxfyerxv11",
    "d": "2026-12-14T15:42:32.810Z",
    "c": {
@@ -9454,6 +9435,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A09|Réti Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1g5kwonf131",
+   "d": "2026-12-14T16:46:49.651Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 174,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
