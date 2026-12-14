@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:38:27.910Z",
- "games": 1970,
- "api": 1834,
- "finished": 1915,
+ "updated": "2026-12-14T13:39:11.635Z",
+ "games": 1971,
+ "api": 1835,
+ "finished": 1916,
  "abandoned": 55,
- "plies": 225897,
- "nodes": 13890,
+ "plies": 225996,
+ "nodes": 13899,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 893,
   "1/2-1/2": 127,
-  "1-0": 895
+  "1-0": 896
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 883,
+  "e4": 884,
   "Nf3": 166,
   "d4": 625,
   "Nc3": 29,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 10,
+   "n": 11,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5900,25 +5900,6 @@
  },
  "recent": [
   {
-   "gid": "a1c80r8ir1u1",
-   "d": "2026-12-14T12:49:44.715Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a9xm64nmewx",
    "d": "2026-12-14T12:49:44.423Z",
    "c": {
@@ -8743,6 +8724,25 @@
     "col": "",
     "fm": "c4",
     "op": "A34|English Opening: Symmetrical Variation, Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a276n16kfges",
+   "d": "2026-12-14T13:38:42.974Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
