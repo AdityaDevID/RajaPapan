@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:14:32.007Z",
- "games": 2531,
- "api": 2395,
- "finished": 2476,
+ "updated": "2026-12-14T17:14:43.349Z",
+ "games": 2532,
+ "api": 2396,
+ "finished": 2477,
  "abandoned": 55,
- "plies": 294944,
- "nodes": 17767,
+ "plies": 295020,
+ "nodes": 17774,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1141,
+  "0-1": 1142,
   "1/2-1/2": 182,
   "1-0": 1153
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1132,
+  "e4": 1133,
   "Nf3": 200,
   "d4": 813,
   "Nc3": 35,
@@ -6733,28 +6733,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B15|Caro-Kann Defense: Forgacs Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "af3cc1wqueh",
-   "d": "2026-12-14T16:16:43.927Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 132,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Gunsberg Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "awwquqixtdt",
    "d": "2026-12-14T16:16:53.896Z",
@@ -9580,6 +9570,25 @@
     "col": "",
     "fm": "e4",
     "op": "C50|Italian Game: Giuoco Pianissimo, Dubois Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xnd4zcy8kq",
+   "d": "2026-12-14T17:14:39.271Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B15|Caro-Kann Defense: Forgacs Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
