@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:29:07.826Z",
- "games": 1097,
- "api": 962,
- "finished": 1043,
+ "updated": "2026-12-14T08:29:38.432Z",
+ "games": 1098,
+ "api": 963,
+ "finished": 1044,
  "abandoned": 54,
- "plies": 121389,
- "nodes": 7643,
+ "plies": 121503,
+ "nodes": 7651,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 500,
+  "0-1": 501,
   "1/2-1/2": 73,
   "1-0": 470
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 481,
   "Nf3": 98,
-  "d4": 337,
+  "d4": 338,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -4105,28 +4105,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation, Costa's Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a20jt1qwdi03",
-   "d": "2026-12-14T07:39:22.605Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1u35zrobpyq",
    "d": "2026-12-14T07:40:14.608Z",
@@ -6952,6 +6942,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10uq7ubehdk",
+   "d": "2026-12-14T08:29:34.236Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation, Costa's Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
