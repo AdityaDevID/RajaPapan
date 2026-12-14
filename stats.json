@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:24:32.918Z",
- "games": 2558,
- "api": 2422,
- "finished": 2503,
+ "updated": "2026-12-14T17:24:38.345Z",
+ "games": 2559,
+ "api": 2423,
+ "finished": 2504,
  "abandoned": 55,
- "plies": 298495,
- "nodes": 17948,
+ "plies": 298614,
+ "nodes": 17955,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1153,
   "1/2-1/2": 185,
-  "1-0": 1165
+  "1-0": 1166
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1142,
   "Nf3": 204,
-  "d4": 822,
+  "d4": 823,
   "Nc3": 35,
   "g3": 31,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 20,
+   "n": 21,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "a1k03mu034kh",
-   "d": "2026-12-14T16:27:01.978Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 209,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Lion Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "azqfcu6nc6g",
    "d": "2026-12-14T16:28:16.326Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2p7aoncr2a",
+   "d": "2026-12-14T17:24:34.488Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
