@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1266-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8882-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1267-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8890-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-497-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.266** |
-| 🔌 Di antaranya dari API publik | 1.130 |
-| ✅ Selesai | 1.211 |
+| 🎮 Total pertandingan | **1.267** |
+| 🔌 Di antaranya dari API publik | 1.131 |
+| ✅ Selesai | 1.212 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.882** |
-| ♟️ Total langkah dimainkan (semua game) | 141.892 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.890** |
+| ♟️ Total langkah dimainkan (semua game) | 141.966 |
 | 📖 Pembukaan berbeda yang muncul | 497 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 572× (45,2%)
+- `e4` — 572× (45,1%)
 - `d4` — 384× (30,3%)
 - `c4` — 113× (8,9%)
 - `Nf3` — 106× (8,4%)
@@ -87,7 +87,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `b3` — 11× (0,9%)
 - `g3` — 10× (0,8%)
 - `b4` — 7× (0,6%)
-- `g4` — 5× (0,4%)
+- `e3` — 6× (0,5%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.42 WIB | ⚫ Hitam menang | 🔌 API | Van't Kruijs Opening | 74 |
 | 14 Des 2026, 16.42 WIB | ⚫ Hitam menang | 🔌 API | Grünfeld Defense: Exchange Variation, Modern Exchange Variation, Kramnik's Line | 110 |
 | 14 Des 2026, 16.42 WIB | ⚫ Hitam menang | 🔌 API | Van't Kruijs Opening | 130 |
 | 14 Des 2026, 16.42 WIB | ⚫ Hitam menang | 🔌 API | Ruy Lopez: Berlin Defense, Improved Steinitz Defense | 102 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.41 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan | 117 |
 | 14 Des 2026, 16.41 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Ware Defense | 179 |
 | 14 Des 2026, 16.41 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: French Variation, Westerinen Attack | 161 |
-| 14 Des 2026, 16.40 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 65 |
 
 ## 🗂️ Cara data disimpan
 

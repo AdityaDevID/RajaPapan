@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:42:38.822Z",
- "games": 1266,
- "api": 1130,
- "finished": 1211,
+ "updated": "2026-12-14T09:42:55.365Z",
+ "games": 1267,
+ "api": 1131,
+ "finished": 1212,
  "abandoned": 55,
- "plies": 141892,
- "nodes": 8882,
+ "plies": 141966,
+ "nodes": 8890,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 568,
+  "0-1": 569,
   "1/2-1/2": 85,
   "1-0": 558
  },
@@ -87,7 +87,7 @@
   "a4": 1,
   "f3": 2,
   "a3": 2,
-  "e3": 5,
+  "e3": 6,
   "b3": 11,
   "Na3": 3
  },
@@ -2091,7 +2091,7 @@
    "none": 0
   },
   "A00|Van't Kruijs Opening": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4567,25 +4567,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ajoto8tg9qs",
-   "d": "2026-12-14T08:39:30.974Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 188,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Scotch Variation Accepted, Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2bmhjled6l8",
    "d": "2026-12-14T08:40:02.369Z",
@@ -7418,6 +7399,25 @@
     "col": "",
     "fm": "d4",
     "op": "D85|Grünfeld Defense: Exchange Variation, Modern Exchange Variation, Kramnik's Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9sd3m4ftxr",
+   "d": "2026-12-14T09:42:51.527Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
