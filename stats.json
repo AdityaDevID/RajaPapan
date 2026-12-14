@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:32:39.021Z",
- "games": 922,
- "api": 787,
- "finished": 868,
+ "updated": "2026-12-14T07:32:42.574Z",
+ "games": 923,
+ "api": 788,
+ "finished": 869,
  "abandoned": 54,
- "plies": 101032,
- "nodes": 6314,
+ "plies": 101259,
+ "nodes": 6322,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 410,
   "1/2-1/2": 59,
-  "1-0": 399
+  "1-0": 400
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 398,
-  "Nf3": 82,
+  "Nf3": 83,
   "d4": 281,
   "Nc3": 14,
   "g3": 5,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 13,
+   "n": 14,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3595,25 +3595,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1qxyt9d2cb5",
-   "d": "2026-12-14T06:48:06.549Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C02|French Defense: Advance Variation, Paulsen Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "azofsaogj4s",
    "d": "2026-12-14T06:48:19.900Z",
@@ -6439,6 +6420,25 @@
     "col": "",
     "fm": "f4",
     "op": "A03|Bird Opening: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1brm9hous8m",
+   "d": "2026-12-14T07:32:39.494Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 227,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
