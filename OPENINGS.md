@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.22 WIB · 635 pembukaan berbeda dari 1.919 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.22 WIB · 635 pembukaan berbeda dari 1.920 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -37,13 +37,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 28 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
 | 29 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 30 | E61 | King's Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
-| 31 | D02 | Queen's Pawn Game: Symmetrical Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 32 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 33 | A80 | Dutch Defense | **9** | 2 / 0 | 0 | 0 | 2 |
-| 34 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 35 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 36 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 37 | D30 | Queen's Gambit Declined | **9** | 0 / 0 | 0 | 0 | 0 |
+| 31 | D30 | Queen's Gambit Declined | **10** | 0 / 0 | 0 | 0 | 0 |
+| 32 | D02 | Queen's Pawn Game: Symmetrical Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 33 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 34 | A80 | Dutch Defense | **9** | 2 / 0 | 0 | 0 | 2 |
+| 35 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 36 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 37 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 38 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
 | 39 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
 | 40 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |

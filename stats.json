@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:22:43.505Z",
- "games": 1919,
- "api": 1783,
- "finished": 1864,
+ "updated": "2026-12-14T13:22:52.923Z",
+ "games": 1920,
+ "api": 1784,
+ "finished": 1865,
  "abandoned": 55,
- "plies": 219635,
- "nodes": 13546,
+ "plies": 219716,
+ "nodes": 13554,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 870,
   "1/2-1/2": 125,
-  "1-0": 869
+  "1-0": 870
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 863,
   "Nf3": 161,
-  "d4": 607,
+  "d4": 608,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -1344,7 +1344,7 @@
    "none": 0
   },
   "D30|Queen's Gambit Declined": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5810,25 +5810,6 @@
  },
  "recent": [
   {
-   "gid": "a1jlwrqg5yl9",
-   "d": "2026-12-14T12:31:14.406Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "avwzaeooqbm",
    "d": "2026-12-14T12:31:26.759Z",
    "c": {
@@ -8653,6 +8634,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Myers Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rvaa3u4xo1",
+   "d": "2026-12-14T13:22:48.718Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D30|Queen's Gambit Declined",
     "rt": {},
     "acc": 0,
     "stars": 0,
