@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:58:01.393Z",
- "games": 802,
- "api": 667,
- "finished": 748,
+ "updated": "2026-12-14T06:58:18.433Z",
+ "games": 803,
+ "api": 668,
+ "finished": 749,
  "abandoned": 54,
- "plies": 87467,
- "nodes": 5369,
+ "plies": 87516,
+ "nodes": 5374,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 333
+  "1-0": 334
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 352,
   "Nf3": 72,
-  "d4": 242,
+  "d4": 243,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -1524,7 +1524,7 @@
    "none": 0
   },
   "E61|King's Indian Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3208,25 +3208,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "an4ily9y88s",
-   "d": "2026-12-14T06:11:23.598Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 55,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avzyf3yopqy",
    "d": "2026-12-14T06:11:40.479Z",
@@ -6052,6 +6033,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahfivlgqgte",
+   "d": "2026-12-14T06:58:13.635Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 49,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E61|King's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
