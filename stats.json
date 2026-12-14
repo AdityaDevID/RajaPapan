@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:27:52.868Z",
- "games": 903,
- "api": 768,
- "finished": 849,
+ "updated": "2026-12-14T07:27:56.334Z",
+ "games": 904,
+ "api": 769,
+ "finished": 850,
  "abandoned": 54,
- "plies": 98535,
- "nodes": 6182,
+ "plies": 98704,
+ "nodes": 6188,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 402,
   "1/2-1/2": 59,
-  "1-0": 388
+  "1-0": 389
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 391,
-  "Nf3": 80,
+  "Nf3": 81,
   "d4": 274,
   "Nc3": 14,
   "g3": 5,
@@ -1704,7 +1704,7 @@
    "none": 0
   },
   "A06|Nimzo-Larsen Attack: Classical Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3523,25 +3523,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a15nirnjr9bq",
-   "d": "2026-12-14T06:40:40.024Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E70|King's Indian Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25kwvp8st2g",
    "d": "2026-12-14T06:41:27.655Z",
@@ -6367,6 +6348,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amvrzd1wna5",
+   "d": "2026-12-14T07:27:52.321Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 169,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
