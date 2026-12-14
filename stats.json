@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:31:10.561Z",
- "games": 1768,
- "api": 1632,
- "finished": 1713,
+ "updated": "2026-12-14T12:31:18.335Z",
+ "games": 1769,
+ "api": 1633,
+ "finished": 1714,
  "abandoned": 55,
- "plies": 201425,
- "nodes": 12459,
+ "plies": 201564,
+ "nodes": 12467,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 801,
-  "1/2-1/2": 111,
+  "1/2-1/2": 112,
   "1-0": 801
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 803,
+  "e4": 804,
   "Nf3": 148,
   "d4": 551,
   "Nc3": 25,
@@ -1875,7 +1875,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5603,25 +5603,6 @@
  },
  "recent": [
   {
-   "gid": "a18xrjbzce1c",
-   "d": "2026-12-14T11:42:56.388Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 267,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "auyhrantbfm",
    "d": "2026-12-14T11:43:01.113Z",
    "c": {
@@ -8446,6 +8427,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Anglo-Slav Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27pi5a0lred",
+   "d": "2026-12-14T12:31:12.879Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 139,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
