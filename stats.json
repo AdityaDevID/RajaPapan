@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:43:58.454Z",
- "games": 1428,
- "api": 1292,
- "finished": 1373,
+ "updated": "2026-12-14T10:44:05.952Z",
+ "games": 1429,
+ "api": 1293,
+ "finished": 1374,
  "abandoned": 55,
- "plies": 161876,
- "nodes": 10054,
+ "plies": 161995,
+ "nodes": 10062,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 639,
   "1/2-1/2": 96,
-  "1-0": 638
+  "1-0": 639
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 13,
   "d3": 4,
   "f4": 21,
-  "c4": 121,
+  "c4": 122,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -4915,28 +4915,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D31|Queen's Gambit Declined: Alapin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "auiduw4ao26",
-   "d": "2026-12-14T09:47:15.003Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1rfc3d65ux4",
    "d": "2026-12-14T09:49:55.164Z",
@@ -7762,6 +7752,25 @@
     "col": "",
     "fm": "e4",
     "op": "C21|Center Game: Ross Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26mhcwczels",
+   "d": "2026-12-14T10:43:50.606Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "D31|Queen's Gambit Declined: Alapin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
