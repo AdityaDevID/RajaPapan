@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:07:35.363Z",
- "games": 2669,
- "api": 2533,
- "finished": 2614,
+ "updated": "2026-12-14T18:08:01.648Z",
+ "games": 2670,
+ "api": 2534,
+ "finished": 2615,
  "abandoned": 55,
- "plies": 312056,
- "nodes": 18685,
+ "plies": 312291,
+ "nodes": 18691,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1208,
-  "1/2-1/2": 188,
+  "1/2-1/2": 189,
   "1-0": 1218
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1189,
+  "e4": 1190,
   "Nf3": 219,
   "d4": 856,
   "Nc3": 37,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 37,
+   "n": 38,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "aobh1oskljj",
-   "d": "2026-12-14T17:09:52.707Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 134,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ayb8xtep4tw",
    "d": "2026-12-14T17:10:06.844Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "atgtzz2t4wh",
+   "d": "2026-12-14T18:07:57.146Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 235,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
