@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:11:17.319Z",
- "games": 1882,
- "api": 1746,
- "finished": 1827,
+ "updated": "2026-12-14T13:11:23.759Z",
+ "games": 1883,
+ "api": 1747,
+ "finished": 1828,
  "abandoned": 55,
- "plies": 215016,
- "nodes": 13275,
+ "plies": 215230,
+ "nodes": 13280,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 854,
+  "0-1": 855,
   "1/2-1/2": 120,
   "1-0": 853
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 849,
   "Nf3": 159,
-  "d4": 591,
+  "d4": 592,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 35,
+   "n": 36,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5720,25 +5720,6 @@
  },
  "recent": [
   {
-   "gid": "a2dqlcdrwwh9",
-   "d": "2026-12-14T12:17:27.176Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 154,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Schmidt Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a38a1wsejs4",
    "d": "2026-12-14T12:17:30.268Z",
    "c": {
@@ -8563,6 +8544,25 @@
     "col": "",
     "fm": "e4",
     "op": "C11|French Defense: Classical Variation, Shirov-Anand Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "asfbe8pjxch",
+   "d": "2026-12-14T13:11:19.756Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 214,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
