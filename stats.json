@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:08:20.288Z",
- "games": 2672,
- "api": 2536,
- "finished": 2617,
+ "updated": "2026-12-14T18:08:27.468Z",
+ "games": 2673,
+ "api": 2537,
+ "finished": 2618,
  "abandoned": 55,
- "plies": 312621,
- "nodes": 18703,
+ "plies": 312831,
+ "nodes": 18707,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1208,
-  "1/2-1/2": 189,
+  "1/2-1/2": 190,
   "1-0": 1220
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1191,
   "Nf3": 219,
-  "d4": 857,
+  "d4": 858,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -2244,7 +2244,7 @@
    "none": 0
   },
   "A40|Slav Indian: Kudischewitsch Gambit": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6908,25 +6908,6 @@
  },
  "recent": [
   {
-   "gid": "aiothui2asq",
-   "d": "2026-12-14T17:10:27.844Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 133,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "asi2u6nfyn1",
    "d": "2026-12-14T17:10:58.601Z",
    "c": {
@@ -9751,6 +9732,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed, Traditional",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4um854pt40",
+   "d": "2026-12-14T18:08:14.765Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 210,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Slav Indian: Kudischewitsch Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
