@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:03:10.894Z",
- "games": 823,
- "api": 688,
- "finished": 769,
+ "updated": "2026-12-14T07:03:13.507Z",
+ "games": 824,
+ "api": 689,
+ "finished": 770,
  "abandoned": 54,
- "plies": 89386,
- "nodes": 5539,
+ "plies": 89495,
+ "nodes": 5547,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 363,
   "1/2-1/2": 58,
-  "1-0": 348
+  "1-0": 349
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 359,
   "Nf3": 75,
-  "d4": 249,
+  "d4": 250,
   "Nc3": 11,
   "g3": 5,
   "d3": 4,
@@ -3295,28 +3295,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D20|Queen's Gambit Accepted: Accelerated Mannheim Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "agsm3a8z096",
-   "d": "2026-12-14T06:18:13.081Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C05|French Defense: Tarrasch Variation, Closed Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2xgk9v5l0m",
    "d": "2026-12-14T06:18:31.120Z",
@@ -6142,6 +6132,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18bhr3baqnr",
+   "d": "2026-12-14T07:03:07.293Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D20|Queen's Gambit Accepted: Accelerated Mannheim Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
