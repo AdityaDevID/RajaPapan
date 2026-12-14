@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:29:18.307Z",
- "games": 1571,
- "api": 1435,
- "finished": 1516,
+ "updated": "2026-12-14T11:29:28.085Z",
+ "games": 1572,
+ "api": 1436,
+ "finished": 1517,
  "abandoned": 55,
- "plies": 177774,
- "nodes": 11070,
+ "plies": 177935,
+ "nodes": 11077,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 717,
   "1/2-1/2": 99,
-  "1-0": 700
+  "1-0": 701
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 717,
+  "e4": 718,
   "Nf3": 134,
   "d4": 479,
   "Nc3": 22,
@@ -138,7 +138,7 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5198,25 +5198,6 @@
  },
  "recent": [
   {
-   "gid": "a1h2nm1tpryx",
-   "d": "2026-12-14T10:42:52.867Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Austrian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a24sgtffb40h",
    "d": "2026-12-14T10:42:56.837Z",
    "c": {
@@ -8041,6 +8022,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: El Columpio Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a912mwrqt7o",
+   "d": "2026-12-14T11:29:24.484Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 161,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,
