@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:19:39.645Z",
- "games": 1208,
- "api": 1072,
- "finished": 1153,
+ "updated": "2026-12-14T09:20:03.270Z",
+ "games": 1209,
+ "api": 1073,
+ "finished": 1154,
  "abandoned": 55,
- "plies": 134807,
- "nodes": 8448,
+ "plies": 135043,
+ "nodes": 8455,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 544,
+  "0-1": 545,
   "1/2-1/2": 82,
   "1-0": 527
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 544,
+  "e4": 545,
   "Nf3": 102,
   "d4": 367,
   "Nc3": 16,
@@ -2568,7 +2568,7 @@
    "none": 0
   },
   "C02|French Defense: Advance Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4351,25 +4351,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2bt2ysmh1mf",
-   "d": "2026-12-14T08:13:40.138Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 236,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Mengarini's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a12s0k6zuljl",
    "d": "2026-12-14T08:14:30.362Z",
@@ -7202,6 +7183,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a275oljf75b8",
+   "d": "2026-12-14T09:19:49.943Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 236,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C02|French Defense: Advance Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
