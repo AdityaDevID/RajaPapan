@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:31:21.645Z",
- "games": 2573,
- "api": 2437,
- "finished": 2518,
+ "updated": "2026-12-14T17:31:31.169Z",
+ "games": 2574,
+ "api": 2438,
+ "finished": 2519,
  "abandoned": 55,
- "plies": 300532,
- "nodes": 18045,
+ "plies": 300700,
+ "nodes": 18048,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1158,
+  "0-1": 1159,
   "1/2-1/2": 186,
   "1-0": 1174
  },
@@ -77,7 +77,7 @@
   "g3": 31,
   "d3": 4,
   "f4": 31,
-  "c4": 211,
+  "c4": 212,
   "Nh3": 3,
   "b4": 8,
   "c3": 2,
@@ -1245,7 +1245,7 @@
    "none": 0
   },
   "A17|English Opening: Anglo-Indian Defense, Hedgehog System": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6800,25 +6800,6 @@
  },
  "recent": [
   {
-   "gid": "atg9w4x1s3v",
-   "d": "2026-12-14T16:33:59.162Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Lazard Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a14wmk434kf1",
    "d": "2026-12-14T16:34:18.831Z",
    "c": {
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avqexweaytv",
+   "d": "2026-12-14T17:31:26.865Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 168,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2573-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18045-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2574-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18048-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-745-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.573** |
-| 🔌 Di antaranya dari API publik | 2.437 |
-| ✅ Selesai | 2.518 |
+| 🎮 Total pertandingan | **2.574** |
+| 🔌 Di antaranya dari API publik | 2.438 |
+| ✅ Selesai | 2.519 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.045** |
-| ♟️ Total langkah dimainkan (semua game) | 300.532 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.048** |
+| ♟️ Total langkah dimainkan (semua game) | 300.700 |
 | 📖 Pembukaan berbeda yang muncul | 745 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 - `e4` — 1.150× (44,7%)
 - `d4` — 824× (32%)
-- `c4` — 211× (8,2%)
+- `c4` — 212× (8,2%)
 - `Nf3` — 206× (8%)
 - `Nc3` — 37× (1,4%)
 - `g3` — 31× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.31 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Hedgehog System | 168 |
 | 15 Des 2026, 00.31 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Attack | 74 |
 | 15 Des 2026, 00.28 WIB | ⚪ Putih menang | 🔌 API | French Defense | 113 |
 | 15 Des 2026, 00.30 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening: Tübingen Gambit | 85 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.28 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game | 147 |
 | 15 Des 2026, 00.28 WIB | ⚪ Putih menang | 🔌 API | Van't Kruijs Opening | 167 |
 | 15 Des 2026, 00.27 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Pfeiffer Gambit | 94 |
-| 15 Des 2026, 00.27 WIB | 🤝 Seri | 🔌 API | Semi-Slav Defense: Chigorin Defense | 282 |
 
 ## 🗂️ Cara data disimpan
 
