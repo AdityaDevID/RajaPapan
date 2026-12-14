@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:44:31.960Z",
- "games": 403,
- "api": 269,
- "finished": 349,
+ "updated": "2026-12-14T01:47:09.159Z",
+ "games": 404,
+ "api": 270,
+ "finished": 350,
  "abandoned": 54,
- "plies": 44471,
- "nodes": 2405,
+ "plies": 44633,
+ "nodes": 2410,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 175,
+  "0-1": 176,
   "1/2-1/2": 44,
   "1-0": 130
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 173,
   "Nf3": 36,
-  "d4": 117,
+  "d4": 118,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1701,25 +1701,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a153nr24js79",
-   "d": "2026-12-13T18:39:47.182Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 276,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Great Snake Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "asnjkk5h7k",
    "d": "2026-12-13T18:49:19.917Z",
@@ -4558,6 +4539,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Panov Transfer",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aq1ljygmr60",
+   "d": "2026-12-14T01:47:00.146Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 162,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
