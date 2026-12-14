@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:07:59.939Z",
- "games": 639,
- "api": 504,
- "finished": 585,
+ "updated": "2026-12-14T06:08:25.249Z",
+ "games": 640,
+ "api": 505,
+ "finished": 586,
  "abandoned": 54,
- "plies": 70278,
- "nodes": 4058,
+ "plies": 70373,
+ "nodes": 4067,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 287,
   "1/2-1/2": 52,
-  "1-0": 246
+  "1-0": 247
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 276,
   "Nf3": 57,
-  "d4": 191,
+  "d4": 192,
   "Nc3": 7,
   "g3": 5,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2632,25 +2632,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1scm52yk3ks",
-   "d": "2026-12-14T05:28:19.390Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 57,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "a3",
-    "op": "A00|Anderssen's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2da4pkjzxp0",
    "d": "2026-12-14T05:28:43.837Z",
@@ -5476,6 +5457,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qtfeq0x2s",
+   "d": "2026-12-14T06:08:21.491Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
