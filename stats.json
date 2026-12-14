@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:18:27.253Z",
- "games": 2389,
- "api": 2253,
- "finished": 2334,
+ "updated": "2026-12-14T16:18:54.250Z",
+ "games": 2390,
+ "api": 2254,
+ "finished": 2335,
  "abandoned": 55,
- "plies": 277266,
- "nodes": 16830,
+ "plies": 277422,
+ "nodes": 16836,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1084,
-  "1/2-1/2": 165,
+  "1/2-1/2": 166,
   "1-0": 1085
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1069,
+  "e4": 1070,
   "Nf3": 192,
   "d4": 766,
   "Nc3": 34,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6512,25 +6512,6 @@
  },
  "recent": [
   {
-   "gid": "akdhyi0spo4",
-   "d": "2026-12-14T15:15:38.193Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack: Symmetrical Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aghrgb2biyt",
    "d": "2026-12-14T15:15:55.515Z",
    "c": {
@@ -9355,6 +9336,25 @@
     "col": "",
     "fm": "d4",
     "op": "B08|Pirc Defense: Classical Variation, Quiet System, Czech Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ssxgj1v4k4",
+   "d": "2026-12-14T16:18:50.039Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
