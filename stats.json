@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:22:23.655Z",
- "games": 688,
- "api": 553,
- "finished": 634,
+ "updated": "2026-12-14T06:22:36.654Z",
+ "games": 689,
+ "api": 554,
+ "finished": 635,
  "abandoned": 54,
- "plies": 75055,
- "nodes": 4466,
+ "plies": 75086,
+ "nodes": 4472,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 304,
   "1/2-1/2": 54,
-  "1-0": 276
+  "1-0": 277
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 297,
+  "e4": 298,
   "Nf3": 59,
   "d4": 208,
   "Nc3": 9,
@@ -1875,7 +1875,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2830,25 +2830,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "afevmxjrtoc",
-   "d": "2026-12-14T05:40:05.104Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 191,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Graz Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "abjjsu8zbqa",
    "d": "2026-12-14T05:40:25.680Z",
@@ -5674,6 +5655,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ahefa7mrx9",
+   "d": "2026-12-14T06:22:32.950Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 31,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

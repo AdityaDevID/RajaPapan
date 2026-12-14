@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.22 WIB · 304 pembukaan berbeda dari 688 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.22 WIB · 304 pembukaan berbeda dari 689 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -41,30 +41,30 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 32 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 33 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
 | 34 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 35 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
-| 36 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
-| 37 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 38 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **4** | 1 / 0 | 0 | 0 | 1 |
-| 39 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 40 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 41 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 42 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 43 | A80 | Dutch Defense | **3** | 2 / 0 | 0 | 0 | 2 |
-| 44 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 45 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 46 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 47 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
-| 48 | C00 | French Defense: Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 49 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 51 | A40 | Horwitz Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 52 | A45 | Indian Defense: Accelerated London System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 53 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 54 | A00 | Kádas Opening | **3** | 2 / 0 | 0 | 0 | 2 |
-| 55 | C20 | King's Pawn Game: Leonardis Variation | **3** | 1 / 0 | 0 | 0 | 0 |
-| 56 | C44 | King's Pawn Game: Tayler Opening | **3** | 0 / 0 | 0 | 0 | 0 |
-| 57 | C40 | Latvian Gambit Accepted: Bilguer Variation | **3** | 1 / 0 | 0 | 0 | 0 |
-| 58 | B00 | Nimzowitsch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 35 | B00 | Nimzowitsch Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 36 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 37 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
+| 38 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 39 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **4** | 1 / 0 | 0 | 0 | 1 |
+| 40 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 41 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 42 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 43 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 44 | A80 | Dutch Defense | **3** | 2 / 0 | 0 | 0 | 2 |
+| 45 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 46 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 47 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 48 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 49 | C00 | French Defense: Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 50 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
+| 52 | A40 | Horwitz Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 53 | A45 | Indian Defense: Accelerated London System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 54 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 55 | A00 | Kádas Opening | **3** | 2 / 0 | 0 | 0 | 2 |
+| 56 | C20 | King's Pawn Game: Leonardis Variation | **3** | 1 / 0 | 0 | 0 | 0 |
+| 57 | C44 | King's Pawn Game: Tayler Opening | **3** | 0 / 0 | 0 | 0 | 0 |
+| 58 | C40 | Latvian Gambit Accepted: Bilguer Variation | **3** | 1 / 0 | 0 | 0 | 0 |
 | 59 | A00 | Polish Opening | **3** | 0 / 0 | 0 | 0 | 0 |
 | 60 | D30 | Queen's Gambit Declined | **3** | 0 / 0 | 0 | 0 | 0 |
 | 61 | D07 | Queen's Gambit Declined: Chigorin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
