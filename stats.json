@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:38:02.029Z",
- "games": 1968,
- "api": 1832,
- "finished": 1913,
+ "updated": "2026-12-14T13:38:20.929Z",
+ "games": 1969,
+ "api": 1833,
+ "finished": 1914,
  "abandoned": 55,
- "plies": 225745,
- "nodes": 13872,
+ "plies": 225830,
+ "nodes": 13881,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 893,
   "1/2-1/2": 127,
-  "1-0": 893
+  "1-0": 894
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 25,
-  "c4": 162,
+  "c4": 163,
   "Nh3": 1,
   "b4": 8,
   "c3": 2,
@@ -5887,28 +5887,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E11|Bogo-Indian Defense: Grünfeld Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aui3btbztot",
-   "d": "2026-12-14T12:49:12.952Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Anderssen Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aexvz2bxqoo",
    "d": "2026-12-14T12:49:20.968Z",
@@ -8734,6 +8724,25 @@
     "col": "",
     "fm": "e4",
     "op": "B25|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aloq14g4icq",
+   "d": "2026-12-14T13:38:15.876Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "E11|Bogo-Indian Defense: Grünfeld Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
