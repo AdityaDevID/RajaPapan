@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:52:27.182Z",
- "games": 1648,
- "api": 1512,
- "finished": 1593,
+ "updated": "2026-12-14T11:52:43.609Z",
+ "games": 1649,
+ "api": 1513,
+ "finished": 1594,
  "abandoned": 55,
- "plies": 186834,
- "nodes": 11613,
+ "plies": 187030,
+ "nodes": 11619,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 750,
+  "0-1": 751,
   "1/2-1/2": 105,
   "1-0": 738
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 750,
+  "e4": 751,
   "Nf3": 141,
   "d4": 510,
   "Nc3": 22,
@@ -705,7 +705,7 @@
    "none": 1
   },
   "C20|King's Pawn Game: Leonardis Variation": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5315,25 +5315,6 @@
  },
  "recent": [
   {
-   "gid": "a2e8ernwo1s3",
-   "d": "2026-12-14T11:07:25.081Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 228,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Declined Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ppofc2ymk1",
    "d": "2026-12-14T11:07:28.757Z",
    "c": {
@@ -8158,6 +8139,25 @@
     "col": "",
     "fm": "e4",
     "op": "B02|Alekhine Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26ub1hzq9tw",
+   "d": "2026-12-14T11:52:39.928Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 196,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Leonardis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
