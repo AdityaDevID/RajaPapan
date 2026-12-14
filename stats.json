@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:20:26.252Z",
- "games": 2713,
- "api": 2577,
- "finished": 2658,
+ "updated": "2026-12-14T18:21:02.613Z",
+ "games": 2714,
+ "api": 2578,
+ "finished": 2659,
  "abandoned": 55,
- "plies": 317396,
- "nodes": 18983,
+ "plies": 317501,
+ "nodes": 18991,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1220,
   "1/2-1/2": 192,
-  "1-0": 1246
+  "1-0": 1247
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1206,
   "Nf3": 221,
-  "d4": 874,
+  "d4": 875,
   "Nc3": 39,
   "g3": 32,
   "d3": 4,
@@ -5043,7 +5043,7 @@
    "none": 0
   },
   "A45|Indian Defense: Tartakower Attack": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6979,25 +6979,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ax8mofeywy6",
-   "d": "2026-12-14T17:27:38.075Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 282,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D46|Semi-Slav Defense: Chigorin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a77ty78va0d",
    "d": "2026-12-14T17:27:57.338Z",
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vhuwrusq7r",
+   "d": "2026-12-14T18:20:55.696Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Tartakower Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,

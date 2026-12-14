@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.20 WIB · 765 pembukaan berbeda dari 2.713 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.21 WIB · 765 pembukaan berbeda dari 2.714 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -91,19 +91,19 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 82 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
 | 83 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 84 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
-| 85 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 86 | A01 | Nimzo-Larsen Attack: Modern Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 87 | D38 | Queen's Gambit Declined: Ragozin Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 88 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
-| 89 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 90 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 91 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 92 | A40 | English Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 93 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 94 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 95 | C00 | French Defense: Knight Variation | **6** | 1 / 0 | 0 | 0 | 1 |
-| 96 | A46 | Indian Defense: Spielmann-Indian | **6** | 0 / 0 | 0 | 0 | 0 |
-| 97 | A45 | Indian Defense: Tartakower Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 85 | A45 | Indian Defense: Tartakower Attack | **7** | 0 / 0 | 0 | 0 | 0 |
+| 86 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 87 | A01 | Nimzo-Larsen Attack: Modern Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 88 | D38 | Queen's Gambit Declined: Ragozin Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 89 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
+| 90 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 91 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 92 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 93 | A40 | English Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 94 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 95 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 96 | C00 | French Defense: Knight Variation | **6** | 1 / 0 | 0 | 0 | 1 |
+| 97 | A46 | Indian Defense: Spielmann-Indian | **6** | 0 / 0 | 0 | 0 | 0 |
 | 98 | E60 | Indian Defense: West Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
 | 99 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
 | 100 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
