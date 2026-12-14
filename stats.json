@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:11:22.524Z",
- "games": 2071,
- "api": 1935,
- "finished": 2016,
+ "updated": "2026-12-14T14:12:05.264Z",
+ "games": 2072,
+ "api": 1936,
+ "finished": 2017,
  "abandoned": 55,
- "plies": 238062,
+ "plies": 238221,
  "nodes": 14621,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 945,
   "1/2-1/2": 135,
-  "1-0": 936
+  "1-0": 937
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 917,
+  "e4": 918,
   "Nf3": 171,
   "d4": 664,
   "Nc3": 32,
@@ -1119,7 +1119,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6071,25 +6071,6 @@
  },
  "recent": [
   {
-   "gid": "a7kfh4cj5qw",
-   "d": "2026-12-14T13:23:03.225Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ajc77ts9egd",
    "d": "2026-12-14T13:23:44.980Z",
    "c": {
@@ -8914,6 +8895,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Janowski Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fr2e6s2pkh",
+   "d": "2026-12-14T14:12:00.641Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 159,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
