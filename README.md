@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-407-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2425-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-408-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2427-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-180-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 09.01 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 09.02 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **407** |
-| 🔌 Di antaranya dari API publik | 273 |
-| ✅ Selesai | 353 |
+| 🎮 Total pertandingan | **408** |
+| 🔌 Di antaranya dari API publik | 274 |
+| ✅ Selesai | 354 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.425** |
-| ♟️ Total langkah dimainkan (semua game) | 45.105 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.427** |
+| ♟️ Total langkah dimainkan (semua game) | 45.188 |
 | 📖 Pembukaan berbeda yang muncul | 180 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 175× (43%)
-- `d4` — 118× (29%)
+- `e4` — 176× (43,1%)
+- `d4` — 118× (28,9%)
 - `c4` — 48× (11,8%)
 - `Nf3` — 37× (9,1%)
 - `f4` — 9× (2,2%)
@@ -101,8 +101,8 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 3 | D02 | Queen's Pawn Game: London System | **13** | 0 / 0 | 0 | 0 | 0 |
 | 4 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
 | 5 | E10 | Indian Defense: Anti-Nimzo-Indian | **11** | 0 / 0 | 0 | 0 | 0 |
-| 6 | A20 | English Opening: King's English Variation | **9** | 2 / 0 | 0 | 0 | 1 |
-| 7 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 6 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 7 | A20 | English Opening: King's English Variation | **9** | 2 / 0 | 0 | 0 | 1 |
 | 8 | B01 | Scandinavian Defense: Kiel Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 9 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 10 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **7** | 1 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 09.02 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 83 |
 | 14 Des 2026, 09.01 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed, Anti-Sveshnikov Variation | 104 |
 | 14 Des 2026, 08.59 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 187 |
 | 14 Des 2026, 08.50 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack: Classical Variation | 181 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 08.40 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 151 |
 | 14 Des 2026, 08.37 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Knights Variation | 112 |
 | 14 Des 2026, 08.35 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 89 |
-| 14 Des 2026, 08.28 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 79 |
 
 ## 🗂️ Cara data disimpan
 
