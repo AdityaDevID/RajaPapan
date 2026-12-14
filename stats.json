@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:32:41.890Z",
- "games": 422,
- "api": 288,
- "finished": 368,
+ "updated": "2026-12-14T02:33:38.464Z",
+ "games": 423,
+ "api": 289,
+ "finished": 369,
  "abandoned": 54,
- "plies": 46897,
+ "plies": 46955,
  "nodes": 2489,
  "accSum": 7199,
  "accN": 81,
@@ -14,7 +14,7 @@
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 184,
+  "0-1": 185,
   "1/2-1/2": 44,
   "1-0": 140
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 183,
   "Nf3": 40,
-  "d4": 119,
+  "d4": 120,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1457,7 +1457,7 @@
    "none": 0
   },
   "A48|Queen's Pawn Game: Barry Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1737,25 +1737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "arbmqzkyj1q",
-   "d": "2026-12-13T19:45:17.725Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1q616klv4g7",
    "d": "2026-12-13T19:47:29.476Z",
@@ -4594,6 +4575,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2eqefedj99a",
+   "d": "2026-12-14T02:33:28.337Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|Queen's Pawn Game: Barry Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
