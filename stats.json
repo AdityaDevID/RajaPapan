@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:02:48.899Z",
- "games": 2500,
- "api": 2364,
- "finished": 2445,
+ "updated": "2026-12-14T17:03:38.955Z",
+ "games": 2501,
+ "api": 2365,
+ "finished": 2446,
  "abandoned": 55,
- "plies": 290577,
- "nodes": 17575,
+ "plies": 290752,
+ "nodes": 17583,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1129,
   "1/2-1/2": 175,
-  "1-0": 1141
+  "1-0": 1142
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1116,
+  "e4": 1117,
   "Nf3": 200,
   "d4": 801,
   "Nc3": 34,
@@ -6661,28 +6661,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B02|Alekhine Defense: The Squirrel": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a5ubrx4vys2",
-   "d": "2026-12-14T16:03:50.368Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B24|Sicilian Defense: Closed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a209f6y0bqxv",
    "d": "2026-12-14T16:04:18.942Z",
@@ -9508,6 +9498,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dunsbgrv0d",
+   "d": "2026-12-14T17:03:17.799Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 175,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: The Squirrel",
     "rt": {},
     "acc": 0,
     "stars": 0,
