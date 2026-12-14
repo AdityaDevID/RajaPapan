@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:52:43.780Z",
- "games": 2013,
- "api": 1877,
- "finished": 1958,
+ "updated": "2026-12-14T13:52:49.840Z",
+ "games": 2014,
+ "api": 1878,
+ "finished": 1959,
  "abandoned": 55,
- "plies": 231128,
- "nodes": 14226,
+ "plies": 231255,
+ "nodes": 14235,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 915,
   "1/2-1/2": 132,
-  "1-0": 911
+  "1-0": 912
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 893,
-  "Nf3": 168,
+  "Nf3": 169,
   "d4": 642,
   "Nc3": 30,
   "g3": 18,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 23,
+   "n": 24,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5990,25 +5990,6 @@
  },
  "recent": [
   {
-   "gid": "ad3dkz6nlg",
-   "d": "2026-12-14T13:06:05.045Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 173,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Queen's Indian Accelerated",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1qxnjqu968p",
    "d": "2026-12-14T13:06:26.965Z",
    "c": {
@@ -8833,6 +8814,25 @@
     "col": "",
     "fm": "e4",
     "op": "B22|Sicilian Defense: Alapin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sonk56yrnn",
+   "d": "2026-12-14T13:52:39.578Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 127,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
