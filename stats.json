@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:35:55.688Z",
- "games": 1249,
- "api": 1113,
- "finished": 1194,
+ "updated": "2026-12-14T09:36:48.441Z",
+ "games": 1250,
+ "api": 1114,
+ "finished": 1195,
  "abandoned": 55,
- "plies": 139722,
- "nodes": 8748,
+ "plies": 139829,
+ "nodes": 8758,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 563,
   "1/2-1/2": 85,
-  "1-0": 546
+  "1-0": 547
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 10,
   "d3": 4,
   "f4": 19,
-  "c4": 112,
+  "c4": 113,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -4483,28 +4483,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A16|English Opening: Anglo-Grünfeld Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ax4muemvhph",
-   "d": "2026-12-14T08:31:12.699Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "anln5z2hiue",
    "d": "2026-12-14T08:31:39.633Z",
@@ -7337,6 +7327,25 @@
     "col": "",
     "fm": "d4",
     "op": "A47|Pseudo Queen's Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1bsdcr58vdq",
+   "d": "2026-12-14T09:36:42.081Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 107,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A16|English Opening: Anglo-Grünfeld Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
