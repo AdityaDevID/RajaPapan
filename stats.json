@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:41:19.807Z",
- "games": 1611,
- "api": 1475,
- "finished": 1556,
+ "updated": "2026-12-14T11:41:24.336Z",
+ "games": 1612,
+ "api": 1476,
+ "finished": 1557,
  "abandoned": 55,
- "plies": 182680,
- "nodes": 11359,
+ "plies": 182787,
+ "nodes": 11361,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 737,
   "1/2-1/2": 103,
-  "1-0": 716
+  "1-0": 717
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 732,
-  "Nf3": 138,
+  "Nf3": 139,
   "d4": 497,
   "Nc3": 22,
   "g3": 14,
@@ -1326,7 +1326,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5270,25 +5270,6 @@
  },
  "recent": [
   {
-   "gid": "a14xzo78cw2n",
-   "d": "2026-12-14T10:55:47.523Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 148,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22tmkkmfr67",
    "d": "2026-12-14T10:56:35.276Z",
    "c": {
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Elephant Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ar6pww1mfzb",
+   "d": "2026-12-14T11:41:17.429Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 107,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,

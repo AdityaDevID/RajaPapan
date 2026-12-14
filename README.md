@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1611-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11359-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1612-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11361-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-575-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.611** |
-| 🔌 Di antaranya dari API publik | 1.475 |
-| ✅ Selesai | 1.556 |
+| 🎮 Total pertandingan | **1.612** |
+| 🔌 Di antaranya dari API publik | 1.476 |
+| ✅ Selesai | 1.557 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.359** |
-| ♟️ Total langkah dimainkan (semua game) | 182.680 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.361** |
+| ♟️ Total langkah dimainkan (semua game) | 182.787 |
 | 📖 Pembukaan berbeda yang muncul | 575 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,8 +79,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 732× (45,4%)
-- `d4` — 497× (30,9%)
-- `Nf3` — 138× (8,6%)
+- `d4` — 497× (30,8%)
+- `Nf3` — 139× (8,6%)
 - `c4` — 135× (8,4%)
 - `Nc3` — 22× (1,4%)
 - `f4` — 22× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.41 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 107 |
 | 14 Des 2026, 18.41 WIB | ⚫ Hitam menang | 🔌 API | Elephant Gambit | 98 |
 | 14 Des 2026, 18.40 WIB | ⚫ Hitam menang | 🔌 API | Neo-Grünfeld Defense: Goglidze Attack | 142 |
 | 14 Des 2026, 18.40 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 67 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.39 WIB | 🤝 Seri | 🔌 API | Queen's Indian Accelerated | 251 |
 | 14 Des 2026, 18.39 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Orthodox Defense, Main Line | 116 |
 | 14 Des 2026, 18.39 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 124 |
-| 14 Des 2026, 18.38 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Agincourt Defense | 190 |
 
 ## 🗂️ Cara data disimpan
 
