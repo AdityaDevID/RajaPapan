@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:23:36.859Z",
- "games": 2105,
- "api": 1969,
- "finished": 2050,
+ "updated": "2026-12-14T14:23:51.221Z",
+ "games": 2106,
+ "api": 1970,
+ "finished": 2051,
  "abandoned": 55,
- "plies": 242373,
- "nodes": 14834,
+ "plies": 242432,
+ "nodes": 14841,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 960,
   "1/2-1/2": 139,
-  "1-0": 951
+  "1-0": 952
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 936,
+  "e4": 937,
   "Nf3": 174,
   "d4": 673,
   "Nc3": 32,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "a16l7s6a6t8f",
-   "d": "2026-12-14T13:33:19.865Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 141,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D80|Grünfeld Defense: Stockholm Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2e9uoaxqhmy",
    "d": "2026-12-14T13:33:59.739Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1f4sb0mxl9w",
+   "d": "2026-12-14T14:23:44.646Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 59,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
