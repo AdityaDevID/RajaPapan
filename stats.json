@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:39:32.523Z",
- "games": 1409,
- "api": 1273,
- "finished": 1354,
+ "updated": "2026-12-14T10:39:37.171Z",
+ "games": 1410,
+ "api": 1274,
+ "finished": 1355,
  "abandoned": 55,
- "plies": 159555,
- "nodes": 9907,
+ "plies": 159689,
+ "nodes": 9914,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 627,
+  "0-1": 628,
   "1/2-1/2": 95,
   "1-0": 632
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 633,
+  "e4": 634,
   "Nf3": 120,
   "d4": 436,
   "Nc3": 18,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 24,
+   "n": 25,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4883,25 +4883,6 @@
  },
  "recent": [
   {
-   "gid": "a2d7x26q8zbk",
-   "d": "2026-12-14T09:41:18.679Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a31md8bs5f8",
    "d": "2026-12-14T09:41:29.418Z",
    "c": {
@@ -7726,6 +7707,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Mexican Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ac2and62knz",
+   "d": "2026-12-14T10:39:17.532Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 134,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
