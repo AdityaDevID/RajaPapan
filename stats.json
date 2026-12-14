@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:50:40.815Z",
- "games": 428,
- "api": 294,
- "finished": 374,
+ "updated": "2026-12-14T02:53:26.264Z",
+ "games": 429,
+ "api": 295,
+ "finished": 375,
  "abandoned": 54,
- "plies": 47601,
- "nodes": 2500,
+ "plies": 47760,
+ "nodes": 2504,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 188,
   "1/2-1/2": 44,
-  "1-0": 142
+  "1-0": 143
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 185,
+  "e4": 186,
   "Nf3": 40,
   "d4": 122,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 32,
+   "n": 33,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1746,25 +1746,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a25rrp6fmqea",
-   "d": "2026-12-13T20:01:38.827Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1i0r9eh3y60",
    "d": "2026-12-13T20:05:55.206Z",
@@ -4603,6 +4584,25 @@
     "col": "",
     "fm": "e4",
     "op": "C11|French Defense: Classical Variation, Steinitz Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axbs5mc0yuo",
+   "d": "2026-12-14T02:53:16.035Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 159,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
