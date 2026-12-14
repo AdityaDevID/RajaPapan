@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:42:48.738Z",
- "games": 2160,
- "api": 2024,
- "finished": 2105,
+ "updated": "2026-12-14T14:42:55.029Z",
+ "games": 2161,
+ "api": 2025,
+ "finished": 2106,
  "abandoned": 55,
- "plies": 248757,
- "nodes": 15243,
+ "plies": 248842,
+ "nodes": 15248,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 982,
   "1/2-1/2": 145,
-  "1-0": 978
+  "1-0": 979
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 960,
   "Nf3": 176,
-  "d4": 694,
+  "d4": 695,
   "Nc3": 34,
   "g3": 23,
   "d3": 4,
@@ -1497,7 +1497,7 @@
    "none": 0
   },
   "A50|Indian Defense: Normal Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "a1t7z1fgucrn",
-   "d": "2026-12-14T13:52:23.664Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "B82|Sicilian Defense: Scheveningen Variation, Tal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "au15vxkolde",
    "d": "2026-12-14T13:52:34.259Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ssjbemjh6d",
+   "d": "2026-12-14T14:42:49.529Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
