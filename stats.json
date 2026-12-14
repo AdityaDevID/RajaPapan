@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:26:54.736Z",
- "games": 2118,
- "api": 1982,
- "finished": 2063,
+ "updated": "2026-12-14T14:27:03.743Z",
+ "games": 2119,
+ "api": 1983,
+ "finished": 2064,
  "abandoned": 55,
- "plies": 243725,
- "nodes": 14918,
+ "plies": 243829,
+ "nodes": 14928,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 966,
+  "0-1": 967,
   "1/2-1/2": 141,
   "1-0": 956
  },
@@ -74,7 +74,7 @@
   "Nf3": 174,
   "d4": 681,
   "Nc3": 32,
-  "g3": 21,
+  "g3": 22,
   "d3": 4,
   "f4": 28,
   "c4": 174,
@@ -822,7 +822,7 @@
    "none": 0
   },
   "A00|Hungarian Opening": {
-   "n": 9,
+   "n": 10,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "aloq14g4icq",
-   "d": "2026-12-14T13:38:15.876Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "E11|Bogo-Indian Defense: Grünfeld Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "axwi8cdbd9",
    "d": "2026-12-14T13:38:16.128Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Zukertort Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b3usi9evax",
+   "d": "2026-12-14T14:26:52.520Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
