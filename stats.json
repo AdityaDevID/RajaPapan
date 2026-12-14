@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:40:07.293Z",
- "games": 751,
- "api": 616,
- "finished": 697,
+ "updated": "2026-12-14T06:40:26.111Z",
+ "games": 752,
+ "api": 617,
+ "finished": 698,
  "abandoned": 54,
- "plies": 81586,
- "nodes": 4987,
+ "plies": 81703,
+ "nodes": 4996,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 336,
   "1/2-1/2": 55,
-  "1-0": 306
+  "1-0": 307
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 13,
-  "c4": 77,
+  "c4": 78,
   "Nh3": 1,
   "b4": 6,
   "c3": 1,
@@ -2145,7 +2145,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense, King's Indian Formation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3010,25 +3010,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2b8wvaoks9q",
-   "d": "2026-12-14T05:57:22.462Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1z3vqndvmuv",
    "d": "2026-12-14T05:57:40.598Z",
@@ -5854,6 +5835,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "av2hms06b17",
+   "d": "2026-12-14T06:40:22.678Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense, King's Indian Formation",
     "rt": {},
     "acc": 0,
     "stars": 0,
