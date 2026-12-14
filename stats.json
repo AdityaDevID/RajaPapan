@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:13:37.557Z",
- "games": 659,
- "api": 524,
- "finished": 605,
+ "updated": "2026-12-14T06:14:02.339Z",
+ "games": 660,
+ "api": 525,
+ "finished": 606,
  "abandoned": 54,
- "plies": 72116,
- "nodes": 4232,
+ "plies": 72174,
+ "nodes": 4240,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 295,
+  "0-1": 296,
   "1/2-1/2": 52,
   "1-0": 258
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 283,
+  "e4": 284,
   "Nf3": 58,
   "d4": 199,
   "Nc3": 8,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2713,25 +2713,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aypsfiz1gue",
-   "d": "2026-12-14T05:32:59.332Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 94,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a24raiqibvog",
    "d": "2026-12-14T05:33:31.103Z",
@@ -5557,6 +5538,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Laroche Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15rftxez4d9",
+   "d": "2026-12-14T06:13:58.349Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
