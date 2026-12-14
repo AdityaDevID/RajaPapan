@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:06:53.749Z",
- "games": 1496,
- "api": 1360,
- "finished": 1441,
+ "updated": "2026-12-14T11:07:15.065Z",
+ "games": 1497,
+ "api": 1361,
+ "finished": 1442,
  "abandoned": 55,
- "plies": 169428,
- "nodes": 10552,
+ "plies": 169528,
+ "nodes": 10560,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 677,
+  "0-1": 678,
   "1/2-1/2": 96,
   "1-0": 668
  },
@@ -73,7 +73,7 @@
   "e4": 681,
   "Nf3": 126,
   "d4": 459,
-  "Nc3": 20,
+  "Nc3": 21,
   "g3": 13,
   "d3": 4,
   "f4": 21,
@@ -390,7 +390,7 @@
    "none": 0
   },
   "A00|Van Geet Opening": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5081,25 +5081,6 @@
  },
  "recent": [
   {
-   "gid": "atrrd8599o0",
-   "d": "2026-12-14T10:17:22.369Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D20|Queen's Gambit Accepted: Schwartz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a11rj47c5blt",
    "d": "2026-12-14T10:18:23.451Z",
    "c": {
@@ -7924,6 +7905,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "athfuxhg8lj",
+   "d": "2026-12-14T11:07:10.092Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
