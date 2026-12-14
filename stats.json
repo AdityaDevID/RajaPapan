@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:17:02.613Z",
- "games": 672,
- "api": 537,
- "finished": 618,
+ "updated": "2026-12-14T06:17:48.536Z",
+ "games": 673,
+ "api": 538,
+ "finished": 619,
  "abandoned": 54,
- "plies": 73445,
- "nodes": 4337,
+ "plies": 73556,
+ "nodes": 4345,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 301,
   "1/2-1/2": 53,
-  "1-0": 264
+  "1-0": 265
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 290,
+  "e4": 291,
   "Nf3": 58,
   "d4": 201,
   "Nc3": 9,
@@ -2764,28 +2764,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B12|Caro-Kann Defense: Mieses Attack, Landau Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1wl0axbgwb1",
-   "d": "2026-12-14T05:35:55.333Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 45,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System, with e6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fe804jyonx",
    "d": "2026-12-14T05:36:28.950Z",
@@ -5611,6 +5601,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aove7b5i1hm",
+   "d": "2026-12-14T06:17:45.161Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense: Mieses Attack, Landau Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
