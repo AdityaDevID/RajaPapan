@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.09 WIB · 597 pembukaan berbeda dari 1.706 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.09 WIB · 597 pembukaan berbeda dari 1.707 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -52,23 +52,23 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 43 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
 | 44 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 45 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 46 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 47 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 48 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A53 | Old Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 50 | B01 | Scandinavian Defense | **7** | 1 / 0 | 0 | 0 | 0 |
-| 51 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 52 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
-| 53 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
-| 54 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 55 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
-| 56 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 57 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
-| 58 | A15 | English Opening: Anglo-Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 59 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 60 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 61 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 62 | C20 | King's Pawn Game: Mengarini's Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 46 | C20 | King's Pawn Game: Mengarini's Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 47 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 48 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 49 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A53 | Old Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 51 | B01 | Scandinavian Defense | **7** | 1 / 0 | 0 | 0 | 0 |
+| 52 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 53 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
+| 54 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
+| 55 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 56 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
+| 57 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 58 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
+| 59 | A15 | English Opening: Anglo-Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 60 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 61 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 62 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 63 | C44 | King's Pawn Game: Tayler Opening | **6** | 0 / 0 | 0 | 0 | 0 |
 | 64 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 65 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
