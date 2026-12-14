@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:41:25.317Z",
- "games": 1420,
- "api": 1284,
- "finished": 1365,
+ "updated": "2026-12-14T10:41:36.693Z",
+ "games": 1421,
+ "api": 1285,
+ "finished": 1366,
  "abandoned": 55,
- "plies": 160879,
- "nodes": 9989,
+ "plies": 161047,
+ "nodes": 9998,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 634,
+  "0-1": 635,
   "1/2-1/2": 96,
   "1-0": 635
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 639,
+  "e4": 640,
   "Nf3": 120,
   "d4": 439,
   "Nc3": 20,
@@ -4897,28 +4897,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: Accelerated Panov Attack, Open Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aggnxvi4t7j",
-   "d": "2026-12-14T09:44:31.565Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Steinitz Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a24mgbkbjsc2",
    "d": "2026-12-14T09:44:43.886Z",
@@ -7744,6 +7734,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|English Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1l0gvevo9uv",
+   "d": "2026-12-14T10:41:33.336Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 168,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack, Open Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
