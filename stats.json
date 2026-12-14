@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:56:05.060Z",
- "games": 2021,
- "api": 1885,
- "finished": 1966,
+ "updated": "2026-12-14T13:56:31.380Z",
+ "games": 2022,
+ "api": 1886,
+ "finished": 1967,
  "abandoned": 55,
- "plies": 231851,
- "nodes": 14278,
+ "plies": 232070,
+ "nodes": 14283,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 918,
   "1/2-1/2": 132,
-  "1-0": 916
+  "1-0": 917
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 897,
   "Nf3": 170,
-  "d4": 644,
+  "d4": 645,
   "Nc3": 30,
   "g3": 18,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5990,25 +5990,6 @@
  },
  "recent": [
   {
-   "gid": "a21wixq4g99z",
-   "d": "2026-12-14T13:08:15.057Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1cxfhwtsobt",
    "d": "2026-12-14T13:08:37.272Z",
    "c": {
@@ -8833,6 +8814,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agslwr3ygbb",
+   "d": "2026-12-14T13:56:12.262Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 219,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
