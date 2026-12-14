@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:20:28.335Z",
- "games": 1071,
- "api": 936,
- "finished": 1017,
+ "updated": "2026-12-14T08:20:36.488Z",
+ "games": 1072,
+ "api": 937,
+ "finished": 1018,
  "abandoned": 54,
- "plies": 118656,
- "nodes": 7440,
+ "plies": 118737,
+ "nodes": 7447,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 484,
   "1/2-1/2": 70,
-  "1-0": 463
+  "1-0": 464
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 471,
+  "e4": 472,
   "Nf3": 95,
   "d4": 329,
   "Nc3": 15,
@@ -4033,28 +4033,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C62|Ruy Lopez: Steinitz Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ajkym35laxz",
-   "d": "2026-12-14T07:32:31.448Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 61,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A03|Bird Opening: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1brm9hous8m",
    "d": "2026-12-14T07:32:39.494Z",
@@ -6880,6 +6870,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mmmqc0kqb7",
+   "d": "2026-12-14T08:20:32.670Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C62|Ruy Lopez: Steinitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
