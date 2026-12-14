@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:32:00.277Z",
- "games": 502,
- "api": 367,
- "finished": 448,
+ "updated": "2026-12-14T05:32:25.589Z",
+ "games": 503,
+ "api": 368,
+ "finished": 449,
  "abandoned": 54,
- "plies": 56704,
- "nodes": 2920,
+ "plies": 56800,
+ "nodes": 2928,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 222,
+  "0-1": 223,
   "1/2-1/2": 46,
   "1-0": 180
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 217,
-  "Nf3": 47,
+  "Nf3": 48,
   "d4": 144,
   "Nc3": 3,
   "g3": 4,
@@ -1987,28 +1987,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D05|Queen's Pawn Game: Colle System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a562a56nxkb",
-   "d": "2026-12-13T23:19:56.454Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 193,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ayi1h7od2lt",
    "d": "2026-12-13T23:20:54.241Z",
@@ -4841,6 +4831,25 @@
     "col": "",
     "fm": "c4",
     "op": "A34|English Opening: Symmetrical Variation, Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ap93arbiuft",
+   "d": "2026-12-14T05:32:21.833Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D05|Queen's Pawn Game: Colle System",
     "rt": {},
     "acc": 0,
     "stars": 0,
