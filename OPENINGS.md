@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.26 WIB · 445 pembukaan berbeda dari 1.089 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.26 WIB · 445 pembukaan berbeda dari 1.090 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -38,18 +38,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 29 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
 | 30 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
 | 31 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
-| 32 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 33 | B00 | Nimzowitsch Defense: Mikenas Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 34 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 35 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
-| 36 | A48 | Queen's Pawn Game: Barry Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 37 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
-| 38 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
-| 39 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
-| 40 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 41 | A43 | Benoni Defense: French Benoni | **5** | 0 / 0 | 0 | 0 | 0 |
-| 42 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 43 | C40 | King's Knight Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 32 | C40 | King's Knight Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 33 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 34 | B00 | Nimzowitsch Defense: Mikenas Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 35 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 36 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
+| 37 | A48 | Queen's Pawn Game: Barry Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 38 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
+| 39 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
+| 40 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
+| 41 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 42 | A43 | Benoni Defense: French Benoni | **5** | 0 / 0 | 0 | 0 | 0 |
+| 43 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 44 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
 | 45 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 46 | B00 | Nimzowitsch Defense: Woodchuck Variation | **5** | 0 / 0 | 0 | 0 | 0 |
