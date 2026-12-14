@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:29:30.840Z",
- "games": 2413,
- "api": 2277,
- "finished": 2358,
+ "updated": "2026-12-14T16:29:51.278Z",
+ "games": 2414,
+ "api": 2278,
+ "finished": 2359,
  "abandoned": 55,
- "plies": 280444,
- "nodes": 16994,
+ "plies": 280567,
+ "nodes": 17003,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1097,
   "1/2-1/2": 167,
-  "1-0": 1094
+  "1-0": 1095
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1076,
-  "Nf3": 194,
+  "Nf3": 195,
   "d4": 776,
   "Nc3": 34,
   "g3": 29,
@@ -6526,28 +6526,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A07|King's Indian Attack: Double Fianchetto": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1a8opd38ugp",
-   "d": "2026-12-14T15:25:31.540Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B32|Sicilian Defense: Kalashnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a106dihhep0j",
    "d": "2026-12-14T15:25:44.821Z",
@@ -9373,6 +9363,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Anglo-Slav Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27m1dxqtqx1",
+   "d": "2026-12-14T16:29:45.861Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack: Double Fianchetto",
     "rt": {},
     "acc": 0,
     "stars": 0,
