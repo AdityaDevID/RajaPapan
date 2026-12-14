@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:10:59.438Z",
- "games": 1713,
- "api": 1577,
- "finished": 1658,
+ "updated": "2026-12-14T12:12:09.190Z",
+ "games": 1714,
+ "api": 1578,
+ "finished": 1659,
  "abandoned": 55,
- "plies": 194492,
- "nodes": 12086,
+ "plies": 194582,
+ "nodes": 12087,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 782,
+  "0-1": 783,
   "1/2-1/2": 109,
   "1-0": 767
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 779,
+  "e4": 780,
   "Nf3": 146,
   "d4": 530,
   "Nc3": 24,
@@ -669,7 +669,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 10,
+   "n": 11,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5495,25 +5495,6 @@
  },
  "recent": [
   {
-   "gid": "a1f72jiiku1f",
-   "d": "2026-12-14T11:26:56.344Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A21|English Opening: King's English Variation, Reversed Sicilian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a223h18y6r7c",
    "d": "2026-12-14T11:26:59.471Z",
    "c": {
@@ -8338,6 +8319,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adzk71531k7",
+   "d": "2026-12-14T12:12:05.164Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
