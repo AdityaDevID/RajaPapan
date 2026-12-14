@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:39:34.594Z",
- "games": 750,
- "api": 615,
- "finished": 696,
+ "updated": "2026-12-14T06:40:07.293Z",
+ "games": 751,
+ "api": 616,
+ "finished": 697,
  "abandoned": 54,
- "plies": 81486,
- "nodes": 4977,
+ "plies": 81586,
+ "nodes": 4987,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 335,
+  "0-1": 336,
   "1/2-1/2": 55,
   "1-0": 306
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 327,
+  "e4": 328,
   "Nf3": 69,
   "d4": 222,
   "Nc3": 10,
@@ -750,7 +750,7 @@
    "none": 0
   },
   "B20|Sicilian Defense": {
-   "n": 3,
+   "n": 4,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -3010,25 +3010,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a296ymvpanvk",
-   "d": "2026-12-14T05:56:59.338Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 254,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2b8wvaoks9q",
    "d": "2026-12-14T05:57:22.462Z",
@@ -5854,6 +5835,25 @@
     "col": "",
     "fm": "e4",
     "op": "B13|Caro-Kann Defense: Panov Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1uvbjam10t5",
+   "d": "2026-12-14T06:40:02.156Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
