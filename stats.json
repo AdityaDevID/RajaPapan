@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:20:04.540Z",
- "games": 874,
- "api": 739,
- "finished": 820,
+ "updated": "2026-12-14T07:20:19.882Z",
+ "games": 875,
+ "api": 740,
+ "finished": 821,
  "abandoned": 54,
- "plies": 94939,
- "nodes": 5938,
+ "plies": 95050,
+ "nodes": 5943,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 391,
   "1/2-1/2": 58,
-  "1-0": 371
+  "1-0": 372
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 383,
   "Nf3": 78,
-  "d4": 262,
+  "d4": 263,
   "Nc3": 13,
   "g3": 5,
   "d3": 4,
@@ -3421,28 +3421,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D41|Queen's Gambit Declined: Semi-Tarrasch Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "athdau5f8vi",
-   "d": "2026-12-14T06:33:25.238Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "az88uzpbqem",
    "d": "2026-12-14T06:33:27.436Z",
@@ -6268,6 +6258,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a171pyj6sl83",
+   "d": "2026-12-14T07:20:05.884Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D41|Queen's Gambit Declined: Semi-Tarrasch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
