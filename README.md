@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-747-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4951-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-748-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4960-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-323-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **747** |
-| 🔌 Di antaranya dari API publik | 612 |
-| ✅ Selesai | 693 |
+| 🎮 Total pertandingan | **748** |
+| 🔌 Di antaranya dari API publik | 613 |
+| ✅ Selesai | 694 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.951** |
-| ♟️ Total langkah dimainkan (semua game) | 81.104 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.960** |
+| ♟️ Total langkah dimainkan (semua game) | 81.328 |
 | 📖 Pembukaan berbeda yang muncul | 323 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 325× (43,5%)
+- `e4` — 326× (43,6%)
 - `d4` — 222× (29,7%)
 - `c4` — 77× (10,3%)
 - `Nf3` — 69× (9,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.39 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 224 |
 | 14 Des 2026, 13.39 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense | 96 |
 | 14 Des 2026, 13.38 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation | 73 |
 | 14 Des 2026, 13.38 WIB | ⚫ Hitam menang | 🔌 API | Bird Opening: Dutch Variation | 124 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Accelerated London System | 95 |
 | 14 Des 2026, 13.36 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Dutch Variation | 76 |
 | 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 135 |
-| 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Quiet System | 57 |
 
 ## 🗂️ Cara data disimpan
 

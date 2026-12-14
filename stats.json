@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:39:06.807Z",
- "games": 747,
- "api": 612,
- "finished": 693,
+ "updated": "2026-12-14T06:39:14.372Z",
+ "games": 748,
+ "api": 613,
+ "finished": 694,
  "abandoned": 54,
- "plies": 81104,
- "nodes": 4951,
+ "plies": 81328,
+ "nodes": 4960,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 334,
+  "0-1": 335,
   "1/2-1/2": 55,
   "1-0": 304
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 325,
+  "e4": 326,
   "Nf3": 69,
   "d4": 222,
   "Nc3": 9,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3001,25 +3001,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a26txub8zgdj",
-   "d": "2026-12-14T05:56:30.996Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D11|Slav Defense: Quiet Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aap2gefk3n4",
    "d": "2026-12-14T05:56:48.398Z",
@@ -5845,6 +5826,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hj415bxqsd",
+   "d": "2026-12-14T06:39:11.071Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 224,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
