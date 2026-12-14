@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:41:53.632Z",
- "games": 955,
- "api": 820,
- "finished": 901,
+ "updated": "2026-12-14T07:41:57.276Z",
+ "games": 956,
+ "api": 821,
+ "finished": 902,
  "abandoned": 54,
- "plies": 104631,
- "nodes": 6563,
+ "plies": 104723,
+ "nodes": 6568,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 424,
+  "0-1": 425,
   "1/2-1/2": 59,
   "1-0": 418
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 412,
   "Nf3": 87,
-  "d4": 292,
+  "d4": 293,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3718,28 +3718,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D52|Queen's Gambit Declined: Cambridge Springs Defense, Bogoljubow Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ze3jbpdipr",
-   "d": "2026-12-14T06:55:43.687Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 135,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A40|English Defense: Perrin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1sr6uq0wlz6",
    "d": "2026-12-14T06:59:00.565Z",
@@ -6565,6 +6555,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Charousek Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae3w4cs23ti",
+   "d": "2026-12-14T07:41:48.200Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D52|Queen's Gambit Declined: Cambridge Springs Defense, Bogoljubow Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
