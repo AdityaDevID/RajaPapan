@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:37:11.487Z",
- "games": 425,
- "api": 291,
- "finished": 371,
+ "updated": "2026-12-14T02:44:30.461Z",
+ "games": 426,
+ "api": 292,
+ "finished": 372,
  "abandoned": 54,
- "plies": 47172,
- "nodes": 2489,
+ "plies": 47254,
+ "nodes": 2492,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 186,
+  "0-1": 187,
   "1/2-1/2": 44,
   "1-0": 141
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 184,
   "Nf3": 40,
-  "d4": 120,
+  "d4": 121,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1737,25 +1737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ahqmpg4e07p",
-   "d": "2026-12-13T19:50:15.019Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajrmra2md1w",
    "d": "2026-12-13T19:52:43.547Z",
@@ -4594,6 +4575,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "auxtsfn621o",
+   "d": "2026-12-14T02:44:19.051Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 82,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
