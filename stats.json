@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:04:31.190Z",
- "games": 2661,
- "api": 2525,
- "finished": 2606,
+ "updated": "2026-12-14T18:05:47.891Z",
+ "games": 2662,
+ "api": 2526,
+ "finished": 2607,
  "abandoned": 55,
- "plies": 311165,
- "nodes": 18634,
+ "plies": 311266,
+ "nodes": 18641,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1205,
   "1/2-1/2": 188,
-  "1-0": 1213
+  "1-0": 1214
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1188,
   "Nf3": 215,
-  "d4": 853,
+  "d4": 854,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -1308,7 +1308,7 @@
    "none": 0
   },
   "D38|Queen's Gambit Declined: Ragozin Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "a73ofu1akio",
-   "d": "2026-12-14T17:05:41.806Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a13zszanyzsj",
    "d": "2026-12-14T17:05:42.719Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "d4",
     "op": "A43|Benoni Defense: Old Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ehjg9tprml",
+   "d": "2026-12-14T18:05:41.797Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
