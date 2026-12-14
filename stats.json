@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:33:46.143Z",
- "games": 1392,
- "api": 1256,
- "finished": 1337,
+ "updated": "2026-12-14T10:34:03.830Z",
+ "games": 1393,
+ "api": 1257,
+ "finished": 1338,
  "abandoned": 55,
- "plies": 157332,
- "nodes": 9773,
+ "plies": 157470,
+ "nodes": 9782,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 621,
+  "0-1": 622,
   "1/2-1/2": 95,
   "1-0": 621
  },
@@ -77,7 +77,7 @@
   "g3": 13,
   "d3": 4,
   "f4": 20,
-  "c4": 118,
+  "c4": 119,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -4834,28 +4834,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A12|Réti Opening: Anglo-Slav Variation, Capablanca Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1077etpmg8p",
-   "d": "2026-12-14T09:32:27.959Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18db0f1aorz",
    "d": "2026-12-14T09:32:58.809Z",
@@ -7681,6 +7671,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1w46agwnmm7",
+   "d": "2026-12-14T10:34:00.269Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 138,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A12|Réti Opening: Anglo-Slav Variation, Capablanca Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
