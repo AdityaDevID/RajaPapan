@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:26:38.569Z",
- "games": 1563,
- "api": 1427,
- "finished": 1508,
+ "updated": "2026-12-14T11:26:59.616Z",
+ "games": 1564,
+ "api": 1428,
+ "finished": 1509,
  "abandoned": 55,
- "plies": 176915,
- "nodes": 11008,
+ "plies": 176996,
+ "nodes": 11016,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 713,
   "1/2-1/2": 98,
-  "1-0": 697
+  "1-0": 698
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 14,
   "d3": 4,
   "f4": 21,
-  "c4": 131,
+  "c4": 132,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -3369,7 +3369,7 @@
    "none": 0
   },
   "A21|English Opening: King's English Variation, Reversed Sicilian": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5179,25 +5179,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aex42yqfmgd",
-   "d": "2026-12-14T10:40:33.702Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 146,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "amerr9aa7v8",
    "d": "2026-12-14T10:40:47.432Z",
@@ -8023,6 +8004,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System, with e6",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1f72jiiku1f",
+   "d": "2026-12-14T11:26:56.344Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A21|English Opening: King's English Variation, Reversed Sicilian",
     "rt": {},
     "acc": 0,
     "stars": 0,
