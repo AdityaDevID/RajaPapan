@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:18:13.743Z",
- "games": 1539,
- "api": 1403,
- "finished": 1484,
+ "updated": "2026-12-14T11:18:17.852Z",
+ "games": 1540,
+ "api": 1404,
+ "finished": 1485,
  "abandoned": 55,
- "plies": 174023,
- "nodes": 10854,
+ "plies": 174111,
+ "nodes": 10862,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 699,
+  "0-1": 700,
   "1/2-1/2": 96,
   "1-0": 689
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 704,
   "Nf3": 129,
-  "d4": 469,
+  "d4": 470,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -5158,28 +5158,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A84|Dutch Defense: Rubinstein Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a18erm67y7c3",
-   "d": "2026-12-14T10:33:24.579Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 220,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ai1yrimgxw",
    "d": "2026-12-14T10:33:35.376Z",
@@ -8005,6 +7995,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Kiel Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arelhsxvd4z",
+   "d": "2026-12-14T11:18:14.457Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A84|Dutch Defense: Rubinstein Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
