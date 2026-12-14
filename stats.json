@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:17:48.292Z",
- "games": 2703,
- "api": 2567,
- "finished": 2648,
+ "updated": "2026-12-14T18:18:06.413Z",
+ "games": 2704,
+ "api": 2568,
+ "finished": 2649,
  "abandoned": 55,
- "plies": 316296,
- "nodes": 18918,
+ "plies": 316384,
+ "nodes": 18922,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1216,
+  "0-1": 1217,
   "1/2-1/2": 192,
   "1-0": 1240
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1200,
+  "e4": 1201,
   "Nf3": 221,
   "d4": 871,
   "Nc3": 39,
@@ -2154,7 +2154,7 @@
    "none": 0
   },
   "C47|Four Knights Game: Gunsberg Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6980,25 +6980,6 @@
  },
  "recent": [
   {
-   "gid": "ao04v83r5al",
-   "d": "2026-12-14T17:23:16.459Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2f6rsle949i",
    "d": "2026-12-14T17:23:42.198Z",
    "c": {
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Dunst-Perrenet Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g4f8vazhu7",
+   "d": "2026-12-14T18:18:01.167Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Gunsberg Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
