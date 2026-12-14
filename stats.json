@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:10:41.901Z",
- "games": 1334,
- "api": 1198,
- "finished": 1279,
+ "updated": "2026-12-14T10:11:06.836Z",
+ "games": 1335,
+ "api": 1199,
+ "finished": 1280,
  "abandoned": 55,
- "plies": 149930,
- "nodes": 9367,
+ "plies": 150061,
+ "nodes": 9378,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 598,
   "1/2-1/2": 89,
-  "1-0": 592
+  "1-0": 593
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 602,
-  "Nf3": 111,
+  "Nf3": 112,
   "d4": 409,
   "Nc3": 17,
   "g3": 13,
@@ -4735,28 +4735,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Queen's Gambit Invitation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1q2fn08g6a7",
-   "d": "2026-12-14T09:09:44.108Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Two Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ag3zm5uon7v",
    "d": "2026-12-14T09:10:05.502Z",
@@ -7582,6 +7572,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Queen's Knight",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1tvm95hx6bg",
+   "d": "2026-12-14T10:11:03.253Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 131,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Queen's Gambit Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,
