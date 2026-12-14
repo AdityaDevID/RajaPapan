@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:34:23.914Z",
- "games": 2578,
- "api": 2442,
- "finished": 2523,
+ "updated": "2026-12-14T17:34:53.384Z",
+ "games": 2579,
+ "api": 2443,
+ "finished": 2524,
  "abandoned": 55,
- "plies": 301254,
- "nodes": 18080,
+ "plies": 301401,
+ "nodes": 18086,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1161,
   "1/2-1/2": 186,
-  "1-0": 1176
+  "1-0": 1177
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1151,
+  "e4": 1152,
   "Nf3": 207,
   "d4": 825,
   "Nc3": 37,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6800,25 +6800,6 @@
  },
  "recent": [
   {
-   "gid": "a1py98fwy3lh",
-   "d": "2026-12-14T16:36:22.142Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 156,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1xwf26b59qd",
    "d": "2026-12-14T16:36:24.740Z",
    "c": {
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Tartakower Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ak468pa9wvx",
+   "d": "2026-12-14T17:34:42.595Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

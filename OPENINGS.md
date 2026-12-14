@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.34 WIB · 745 pembukaan berbeda dari 2.578 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.34 WIB · 745 pembukaan berbeda dari 2.579 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -45,11 +45,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 36 | B01 | Scandinavian Defense: Kiel Variation | **14** | 0 / 0 | 0 | 0 | 0 |
 | 37 | A00 | Van't Kruijs Opening | **14** | 0 / 0 | 0 | 0 | 0 |
 | 38 | A05 | King's Indian Attack | **13** | 0 / 0 | 0 | 0 | 0 |
-| 39 | A15 | English Opening: Anglo-Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
-| 40 | E61 | King's Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
-| 41 | C44 | King's Pawn Game: Tayler Opening | **12** | 0 / 0 | 0 | 0 | 0 |
-| 42 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
-| 43 | C25 | Vienna Game: Max Lange Defense | **12** | 0 / 0 | 0 | 0 | 0 |
+| 39 | C25 | Vienna Game: Max Lange Defense | **13** | 0 / 0 | 0 | 0 | 0 |
+| 40 | A15 | English Opening: Anglo-Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
+| 41 | E61 | King's Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
+| 42 | C44 | King's Pawn Game: Tayler Opening | **12** | 0 / 0 | 0 | 0 | 0 |
+| 43 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
 | 44 | A80 | Dutch Defense | **11** | 2 / 0 | 0 | 0 | 2 |
 | 45 | A11 | English Opening: Caro-Kann Defensive System | **11** | 0 / 0 | 0 | 0 | 0 |
 | 46 | A53 | Old Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
