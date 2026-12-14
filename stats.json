@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:59:14.429Z",
- "games": 808,
- "api": 673,
- "finished": 754,
+ "updated": "2026-12-14T06:59:19.904Z",
+ "games": 809,
+ "api": 674,
+ "finished": 755,
  "abandoned": 54,
- "plies": 87917,
- "nodes": 5414,
+ "plies": 88016,
+ "nodes": 5419,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 339
+  "1-0": 340
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 354,
   "Nf3": 74,
-  "d4": 243,
+  "d4": 244,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -1290,7 +1290,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3235,25 +3235,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1h4rua1tky5",
-   "d": "2026-12-14T06:13:34.241Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Laroche Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15rftxez4d9",
    "d": "2026-12-14T06:13:58.349Z",
@@ -6079,6 +6060,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "al1orcrhxhr",
+   "d": "2026-12-14T06:58:56.354Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
