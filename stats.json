@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:36:28.631Z",
- "games": 1783,
- "api": 1647,
- "finished": 1728,
+ "updated": "2026-12-14T12:36:49.865Z",
+ "games": 1784,
+ "api": 1648,
+ "finished": 1729,
  "abandoned": 55,
- "plies": 203146,
- "nodes": 12574,
+ "plies": 203199,
+ "nodes": 12579,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 808,
   "1/2-1/2": 114,
-  "1-0": 806
+  "1-0": 807
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 808,
+  "e4": 809,
   "Nf3": 151,
   "d4": 558,
   "Nc3": 25,
@@ -3801,7 +3801,7 @@
    "none": 0
   },
   "C10|French Defense: Paulsen Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5620,25 +5620,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "az6r1k6b7ks",
-   "d": "2026-12-14T11:47:18.339Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B45|Sicilian Defense: Taimanov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a236nmicdlze",
    "d": "2026-12-14T11:47:39.836Z",
@@ -8464,6 +8445,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Krause Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1zw7mv0fdly",
+   "d": "2026-12-14T12:36:44.817Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
