@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:16:24.092Z",
- "games": 1898,
- "api": 1762,
- "finished": 1843,
+ "updated": "2026-12-14T13:16:30.675Z",
+ "games": 1899,
+ "api": 1763,
+ "finished": 1844,
  "abandoned": 55,
- "plies": 217205,
- "nodes": 13382,
+ "plies": 217420,
+ "nodes": 13392,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 863,
-  "1/2-1/2": 122,
+  "1/2-1/2": 123,
   "1-0": 858
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 855,
+  "e4": 856,
   "Nf3": 160,
   "d4": 598,
   "Nc3": 28,
@@ -5743,28 +5743,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B20|Sicilian Defense: Czerniak Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a23u85644ksx",
-   "d": "2026-12-14T12:23:54.570Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a3v1ehg3wym",
    "d": "2026-12-14T12:23:51.312Z",
@@ -8590,6 +8580,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2bo34dnancz",
+   "d": "2026-12-14T13:16:27.211Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 215,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Czerniak Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
