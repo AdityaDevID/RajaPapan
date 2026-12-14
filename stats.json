@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:05:03.366Z",
- "games": 2354,
- "api": 2218,
- "finished": 2299,
+ "updated": "2026-12-14T16:05:35.461Z",
+ "games": 2355,
+ "api": 2219,
+ "finished": 2300,
  "abandoned": 55,
- "plies": 273273,
- "nodes": 16584,
+ "plies": 273423,
+ "nodes": 16591,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1074,
+  "0-1": 1075,
   "1/2-1/2": 163,
   "1-0": 1062
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 11,
-  "b3": 28,
+  "b3": 29,
   "Na3": 3
  },
  "openings": {
@@ -6015,7 +6015,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Spike Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6466,25 +6466,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aqvmuzupuxt",
-   "d": "2026-12-14T14:59:25.303Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 198,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C23|Bishop's Opening: Boi Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aoeqdbb6ufq",
    "d": "2026-12-14T14:59:28.887Z",
@@ -9310,6 +9291,25 @@
     "col": "",
     "fm": "d4",
     "op": "D10|Slav Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b4mzc6y9ol",
+   "d": "2026-12-14T16:05:30.867Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Spike Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

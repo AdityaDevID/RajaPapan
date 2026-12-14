@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2354-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16584-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2355-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16591-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-708-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.354** |
-| 🔌 Di antaranya dari API publik | 2.218 |
-| ✅ Selesai | 2.299 |
+| 🎮 Total pertandingan | **2.355** |
+| 🔌 Di antaranya dari API publik | 2.219 |
+| ✅ Selesai | 2.300 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.584** |
-| ♟️ Total langkah dimainkan (semua game) | 273.273 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.591** |
+| ♟️ Total langkah dimainkan (semua game) | 273.423 |
 | 📖 Pembukaan berbeda yang muncul | 708 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -84,8 +84,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `Nf3` — 188× (8%)
 - `Nc3` — 34× (1,4%)
 - `f4` — 29× (1,2%)
+- `b3` — 29× (1,2%)
 - `g3` — 28× (1,2%)
-- `b3` — 28× (1,2%)
 - `e3` — 11× (0,5%)
 - `b4` — 8× (0,3%)
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.05 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Spike Variation | 150 |
 | 14 Des 2026, 23.04 WIB | ⚪ Putih menang | 🔌 API | Slav Defense | 169 |
 | 14 Des 2026, 23.04 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 90 |
 | 14 Des 2026, 23.04 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 161 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.03 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Löwenthal Variation | 259 |
 | 14 Des 2026, 23.01 WIB | ⚫ Hitam menang | 🔌 API | London System | 164 |
 | 14 Des 2026, 23.01 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Hedgehog System | 74 |
-| 14 Des 2026, 23.02 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 99 |
 
 ## 🗂️ Cara data disimpan
 
