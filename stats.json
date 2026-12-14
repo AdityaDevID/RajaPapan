@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:33:22.031Z",
- "games": 458,
- "api": 323,
- "finished": 404,
+ "updated": "2026-12-14T04:40:46.860Z",
+ "games": 459,
+ "api": 324,
+ "finished": 405,
  "abandoned": 54,
- "plies": 52095,
- "nodes": 2604,
+ "plies": 52180,
+ "nodes": 2610,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 203,
   "1/2-1/2": 45,
-  "1-0": 156
+  "1-0": 157
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 202,
   "Nf3": 44,
-  "d4": 127,
+  "d4": 128,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -341,7 +341,7 @@
    "none": 0
   },
   "E00|Indian Defense: Devin Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a20lm5pt0vaj",
-   "d": "2026-12-13T21:16:36.445Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E01|Catalan Opening: Open Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a28qixg6nz1l",
    "d": "2026-12-13T21:17:19.584Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Panov Transfer",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aom74xr1sd6",
+   "d": "2026-12-14T04:40:37.610Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E00|Indian Defense: Devin Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
