@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1560-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10987-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1561-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10994-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-565-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.560** |
-| 🔌 Di antaranya dari API publik | 1.424 |
-| ✅ Selesai | 1.505 |
+| 🎮 Total pertandingan | **1.561** |
+| 🔌 Di antaranya dari API publik | 1.425 |
+| ✅ Selesai | 1.506 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.987** |
-| ♟️ Total langkah dimainkan (semua game) | 176.282 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.994** |
+| ♟️ Total langkah dimainkan (semua game) | 176.403 |
 | 📖 Pembukaan berbeda yang muncul | 565 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 714× (45,8%)
-- `d4` — 475× (30,4%)
+- `e4` — 714× (45,7%)
+- `d4` — 476× (30,5%)
 - `Nf3` — 133× (8,5%)
 - `c4` — 131× (8,4%)
 - `Nc3` — 22× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.25 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense | 121 |
 | 14 Des 2026, 18.25 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 84 |
 | 14 Des 2026, 18.24 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Kingside Fianchetto | 59 |
 | 14 Des 2026, 18.24 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Anti-Torre | 122 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.23 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 80 |
 | 14 Des 2026, 18.22 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense | 88 |
 | 14 Des 2026, 18.22 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 116 |
-| 14 Des 2026, 18.21 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 118 |
 
 ## 🗂️ Cara data disimpan
 
