@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:09:42.777Z",
- "games": 1043,
- "api": 908,
- "finished": 989,
+ "updated": "2026-12-14T08:09:52.486Z",
+ "games": 1044,
+ "api": 909,
+ "finished": 990,
  "abandoned": 54,
- "plies": 114921,
- "nodes": 7229,
+ "plies": 115105,
+ "nodes": 7236,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 472,
+  "0-1": 473,
   "1/2-1/2": 66,
   "1-0": 451
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 461,
+  "e4": 462,
   "Nf3": 91,
   "d4": 320,
   "Nc3": 14,
@@ -3801,7 +3801,7 @@
    "none": 0
   },
   "C10|French Defense: Paulsen Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3973,25 +3973,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2788ynui2xz",
-   "d": "2026-12-14T07:25:36.402Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 149,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System, with e6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aq47b5ldupq",
    "d": "2026-12-14T07:26:00.922Z",
@@ -6817,6 +6798,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awys5eabww8",
+   "d": "2026-12-14T08:09:40.380Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
