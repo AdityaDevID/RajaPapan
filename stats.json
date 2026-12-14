@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:58:01.304Z",
- "games": 1014,
- "api": 879,
- "finished": 960,
+ "updated": "2026-12-14T07:58:07.062Z",
+ "games": 1015,
+ "api": 880,
+ "finished": 961,
  "abandoned": 54,
- "plies": 111833,
- "nodes": 7010,
+ "plies": 111889,
+ "nodes": 7016,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 454,
+  "0-1": 455,
   "1/2-1/2": 63,
   "1-0": 443
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 446,
+  "e4": 447,
   "Nf3": 89,
   "d4": 310,
   "Nc3": 14,
@@ -111,7 +111,7 @@
    "none": 0
   },
   "B50|Sicilian Defense": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3902,25 +3902,6 @@
  },
  "recent": [
   {
-   "gid": "a6lkfqwaiuw",
-   "d": "2026-12-14T07:15:58.625Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "B06|Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1o5jwrhdfci",
    "d": "2026-12-14T07:17:10.948Z",
    "c": {
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "d4",
     "op": "D11|Slav Defense: Modern Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8j7zgdp5oi",
+   "d": "2026-12-14T07:57:59.378Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
