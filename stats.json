@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:30:47.026Z",
- "games": 717,
- "api": 582,
- "finished": 663,
+ "updated": "2026-12-14T06:30:57.284Z",
+ "games": 718,
+ "api": 583,
+ "finished": 664,
  "abandoned": 54,
- "plies": 78181,
- "nodes": 4694,
+ "plies": 78274,
+ "nodes": 4702,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 321,
   "1/2-1/2": 55,
-  "1-0": 287
+  "1-0": 288
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 312,
+  "e4": 313,
   "Nf3": 63,
   "d4": 214,
   "Nc3": 9,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2893,25 +2893,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a287hkrlle4p",
-   "d": "2026-12-14T05:48:00.045Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B45|Sicilian Defense: Four Knights Variation, Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ggr8tqa7lv",
    "d": "2026-12-14T05:48:08.475Z",
@@ -5737,6 +5718,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Polish Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aj4rm1bwese",
+   "d": "2026-12-14T06:30:53.832Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 93,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
