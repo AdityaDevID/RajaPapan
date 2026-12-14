@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:23:59.665Z",
- "games": 1556,
- "api": 1420,
- "finished": 1501,
+ "updated": "2026-12-14T11:24:12.621Z",
+ "games": 1557,
+ "api": 1421,
+ "finished": 1502,
  "abandoned": 55,
- "plies": 175937,
- "nodes": 10959,
+ "plies": 176017,
+ "nodes": 10966,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 710,
+  "0-1": 711,
   "1/2-1/2": 97,
   "1-0": 694
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 712,
+  "e4": 713,
   "Nf3": 131,
   "d4": 475,
   "Nc3": 22,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5170,25 +5170,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ae25ow4eahs",
-   "d": "2026-12-14T10:38:24.781Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2d7pb89n8mb",
    "d": "2026-12-14T10:39:22.545Z",
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "al2h0u5rw5y",
+   "d": "2026-12-14T11:24:08.643Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
