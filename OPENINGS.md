@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.54 WIB · 545 pembukaan berbeda dari 1.458 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.54 WIB · 545 pembukaan berbeda dari 1.459 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -70,29 +70,29 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 61 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 62 | B06 | Modern Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 63 | A06 | Nimzo-Larsen Attack: Classical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 64 | B00 | Pirc Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 65 | D07 | Queen's Gambit Declined: Chigorin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 66 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 67 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 68 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 69 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 70 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 71 | E00 | Catalan Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 72 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 73 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 74 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
-| 75 | A15 | English Opening: Anglo-Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 76 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 77 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 78 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 79 | C02 | French Defense: Advance Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 80 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
-| 81 | C10 | French Defense: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 82 | C00 | French Defense: St. George Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 83 | C00 | French Defense: Two Knights Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 84 | C44 | King's Pawn Game: Tayler Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 85 | A01 | Nimzo-Larsen Attack: Modern Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 86 | A53 | Old Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 64 | A53 | Old Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 65 | B00 | Pirc Defense | **5** | 1 / 0 | 0 | 0 | 0 |
+| 66 | D07 | Queen's Gambit Declined: Chigorin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 67 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 68 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
+| 69 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 70 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 71 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 72 | E00 | Catalan Opening | **4** | 0 / 0 | 0 | 0 | 0 |
+| 73 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 74 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 75 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
+| 76 | A15 | English Opening: Anglo-Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 77 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 78 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 79 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 80 | C02 | French Defense: Advance Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 81 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
+| 82 | C10 | French Defense: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 83 | C00 | French Defense: St. George Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 84 | C00 | French Defense: Two Knights Variation | **4** | 1 / 0 | 0 | 0 | 0 |
+| 85 | C44 | King's Pawn Game: Tayler Opening | **4** | 0 / 0 | 0 | 0 | 0 |
+| 86 | A01 | Nimzo-Larsen Attack: Modern Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 87 | D02 | Queen's Pawn Game: London System, with e6 | **4** | 0 / 0 | 0 | 0 | 0 |
 | 88 | D02 | Queen's Pawn Game: Zukertort Variation | **4** | 0 / 1 | 0 | 0 | 1 |
 | 89 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
