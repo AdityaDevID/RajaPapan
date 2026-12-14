@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:23:23.982Z",
- "games": 1922,
- "api": 1786,
- "finished": 1867,
+ "updated": "2026-12-14T13:23:50.052Z",
+ "games": 1923,
+ "api": 1787,
+ "finished": 1868,
  "abandoned": 55,
- "plies": 219997,
- "nodes": 13567,
+ "plies": 220096,
+ "nodes": 13569,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 871,
   "1/2-1/2": 125,
-  "1-0": 871
+  "1-0": 872
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 865,
+  "e4": 866,
   "Nf3": 161,
   "d4": 608,
   "Nc3": 29,
@@ -1119,7 +1119,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5819,25 +5819,6 @@
  },
  "recent": [
   {
-   "gid": "aubrp3qudkf",
-   "d": "2026-12-14T12:31:54.306Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Baltic Defense, Pseudo-Chigorin",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a14p67hxaxjc",
    "d": "2026-12-14T12:32:46.893Z",
    "c": {
@@ -8662,6 +8643,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajc77ts9egd",
+   "d": "2026-12-14T13:23:44.980Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
