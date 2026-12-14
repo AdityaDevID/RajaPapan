@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:54:18.157Z",
- "games": 2475,
- "api": 2339,
- "finished": 2420,
+ "updated": "2026-12-14T16:54:22.395Z",
+ "games": 2476,
+ "api": 2340,
+ "finished": 2421,
  "abandoned": 55,
- "plies": 287741,
- "nodes": 17418,
+ "plies": 287937,
+ "nodes": 17424,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1120,
+  "0-1": 1121,
   "1/2-1/2": 172,
   "1-0": 1128
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1105,
+  "e4": 1106,
   "Nf3": 199,
   "d4": 792,
   "Nc3": 34,
@@ -1380,7 +1380,7 @@
    "none": 0
   },
   "C00|French Defense: Queen's Knight": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6629,25 +6629,6 @@
  },
  "recent": [
   {
-   "gid": "aoodc8n4z8a",
-   "d": "2026-12-14T15:53:55.396Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1rd2l3nzqev",
    "d": "2026-12-14T15:54:04.573Z",
    "c": {
@@ -9472,6 +9453,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ji2n7bnuxr",
+   "d": "2026-12-14T16:54:18.041Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 196,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Queen's Knight",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.54 WIB · 726 pembukaan berbeda dari 2.475 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.54 WIB · 726 pembukaan berbeda dari 2.476 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -83,15 +83,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 74 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
 | 75 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
 | 76 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 77 | A48 | London System | **7** | 0 / 0 | 0 | 0 | 0 |
-| 78 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 79 | A50 | Queen's Indian Accelerated | **7** | 0 / 0 | 0 | 0 | 0 |
-| 80 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
-| 81 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 82 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 83 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 84 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 85 | C00 | French Defense: Queen's Knight | **6** | 0 / 0 | 0 | 0 | 0 |
+| 77 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
+| 78 | A48 | London System | **7** | 0 / 0 | 0 | 0 | 0 |
+| 79 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 80 | A50 | Queen's Indian Accelerated | **7** | 0 / 0 | 0 | 0 | 0 |
+| 81 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
+| 82 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 83 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 84 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 85 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 86 | C00 | French Defense: St. George Defense | **6** | 0 / 0 | 0 | 0 | 0 |
 | 87 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
 | 88 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
