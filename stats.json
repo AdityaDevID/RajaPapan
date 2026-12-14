@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:24:42.080Z",
- "games": 891,
- "api": 756,
- "finished": 837,
+ "updated": "2026-12-14T07:24:49.752Z",
+ "games": 892,
+ "api": 757,
+ "finished": 838,
  "abandoned": 54,
- "plies": 97137,
- "nodes": 6082,
+ "plies": 97286,
+ "nodes": 6093,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 396,
   "1/2-1/2": 59,
-  "1-0": 382
+  "1-0": 383
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 387,
   "Nf3": 79,
-  "d4": 269,
+  "d4": 270,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3466,28 +3466,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A43|Benoni Defense: Old Benoni": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ah7sc3wb4z2",
-   "d": "2026-12-14T06:36:58.308Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 262,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D30|Queen's Gambit Declined",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7pn9vtzf54",
    "d": "2026-12-14T06:37:22.009Z",
@@ -6313,6 +6303,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Queen's Indian Accelerated",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ak9hefjg5lo",
+   "d": "2026-12-14T07:24:46.260Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 149,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A43|Benoni Defense: Old Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
