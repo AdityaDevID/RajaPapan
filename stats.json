@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:37:48.394Z",
- "games": 2436,
- "api": 2300,
- "finished": 2381,
+ "updated": "2026-12-14T16:37:52.654Z",
+ "games": 2437,
+ "api": 2301,
+ "finished": 2382,
  "abandoned": 55,
- "plies": 283312,
- "nodes": 17147,
+ "plies": 283380,
+ "nodes": 17154,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1103,
+  "0-1": 1104,
   "1/2-1/2": 170,
   "1-0": 1108
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1085,
   "Nf3": 196,
-  "d4": 784,
+  "d4": 785,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 31,
+   "n": 32,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6584,25 +6584,6 @@
  },
  "recent": [
   {
-   "gid": "a8ljao1hplb",
-   "d": "2026-12-14T15:34:55.846Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Indian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a16a6i00yw6r",
    "d": "2026-12-14T15:35:50.249Z",
    "c": {
@@ -9427,6 +9408,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11b39xpkcln",
+   "d": "2026-12-14T16:37:48.880Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
