@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:16:07.127Z",
- "games": 865,
- "api": 730,
- "finished": 811,
+ "updated": "2026-12-14T07:17:14.910Z",
+ "games": 866,
+ "api": 731,
+ "finished": 812,
  "abandoned": 54,
- "plies": 93994,
- "nodes": 5864,
+ "plies": 94122,
+ "nodes": 5870,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 385,
+  "0-1": 386,
   "1/2-1/2": 58,
   "1-0": 368
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 379,
+  "e4": 380,
   "Nf3": 78,
   "d4": 260,
   "Nc3": 13,
@@ -2568,7 +2568,7 @@
    "none": 0
   },
   "C02|French Defense: Advance Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3415,25 +3415,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a63cdds3k6z",
-   "d": "2026-12-14T06:30:18.348Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 299,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ayxiz9b5muf",
    "d": "2026-12-14T06:30:43.009Z",
@@ -6259,6 +6240,25 @@
     "col": "",
     "fm": "d4",
     "op": "B06|Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1o5jwrhdfci",
+   "d": "2026-12-14T07:17:10.948Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 128,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C02|French Defense: Advance Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
