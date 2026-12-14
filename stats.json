@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:59:27.435Z",
- "games": 406,
- "api": 272,
- "finished": 352,
+ "updated": "2026-12-14T02:01:14.043Z",
+ "games": 407,
+ "api": 273,
+ "finished": 353,
  "abandoned": 54,
- "plies": 45001,
- "nodes": 2424,
+ "plies": 45105,
+ "nodes": 2425,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 176,
+  "0-1": 177,
   "1/2-1/2": 44,
   "1-0": 132
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 174,
+  "e4": 175,
   "Nf3": 37,
   "d4": 118,
   "Nc3": 3,
@@ -665,7 +665,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1710,25 +1710,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1nmidqx0px",
-   "d": "2026-12-13T18:56:50.369Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 258,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ab4v82mk34v",
    "d": "2026-12-13T18:58:19.566Z",
@@ -4567,6 +4548,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wa9na6t89c",
+   "d": "2026-12-14T02:01:03.764Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
