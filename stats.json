@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:47:34.795Z",
- "games": 772,
- "api": 637,
- "finished": 718,
+ "updated": "2026-12-14T06:48:11.777Z",
+ "games": 773,
+ "api": 638,
+ "finished": 719,
  "abandoned": 54,
- "plies": 84055,
- "nodes": 5144,
+ "plies": 84123,
+ "nodes": 5150,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 342,
+  "0-1": 343,
   "1/2-1/2": 55,
   "1-0": 321
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 337,
+  "e4": 338,
   "Nf3": 69,
   "d4": 232,
   "Nc3": 10,
@@ -3079,28 +3079,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C02|French Defense: Advance Variation, Paulsen Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ap91c8w54of",
-   "d": "2026-12-14T06:03:20.148Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 128,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack, Pseudo-Scandinavian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a22gha7vef03",
    "d": "2026-12-14T06:03:27.444Z",
@@ -5926,6 +5916,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qxyt9d2cb5",
+   "d": "2026-12-14T06:48:06.549Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C02|French Defense: Advance Variation, Paulsen Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
