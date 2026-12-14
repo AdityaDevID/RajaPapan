@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:07:20.850Z",
- "games": 1498,
- "api": 1362,
- "finished": 1443,
+ "updated": "2026-12-14T11:07:29.656Z",
+ "games": 1499,
+ "api": 1363,
+ "finished": 1444,
  "abandoned": 55,
- "plies": 169656,
- "nodes": 10568,
+ "plies": 169884,
+ "nodes": 10577,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 679,
+  "0-1": 680,
   "1/2-1/2": 96,
   "1-0": 668
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 682,
+  "e4": 683,
   "Nf3": 126,
   "d4": 459,
   "Nc3": 21,
@@ -1884,7 +1884,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Declined Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5081,25 +5081,6 @@
  },
  "recent": [
   {
-   "gid": "a2fp14iaaies",
-   "d": "2026-12-14T10:19:15.298Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a157022n03j8",
    "d": "2026-12-14T10:19:26.950Z",
    "c": {
@@ -7924,6 +7905,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2e8ernwo1s3",
+   "d": "2026-12-14T11:07:25.081Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 228,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Declined Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
