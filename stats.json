@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:36:57.515Z",
- "games": 1785,
- "api": 1649,
- "finished": 1730,
+ "updated": "2026-12-14T12:37:34.070Z",
+ "games": 1786,
+ "api": 1650,
+ "finished": 1731,
  "abandoned": 55,
- "plies": 203330,
- "nodes": 12586,
+ "plies": 203455,
+ "nodes": 12596,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 808,
   "1/2-1/2": 114,
-  "1-0": 808
+  "1-0": 809
  },
  "out": {
   "user": 2,
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 8,
-  "b3": 16,
+  "b3": 17,
   "Na3": 3
  },
  "openings": {
@@ -5617,28 +5617,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A01|Nimzo-Larsen Attack: Indian Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a28oi5fw1gxv",
-   "d": "2026-12-14T11:47:47.368Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 199,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1u9amk3ma60",
    "d": "2026-12-14T11:47:52.515Z",
@@ -8464,6 +8454,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack: Omega-Delta Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10sgs7yhmw7",
+   "d": "2026-12-14T12:37:25.047Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Indian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
