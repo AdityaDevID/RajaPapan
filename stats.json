@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:00:37.904Z",
- "games": 612,
- "api": 477,
- "finished": 558,
+ "updated": "2026-12-14T06:00:48.171Z",
+ "games": 613,
+ "api": 478,
+ "finished": 559,
  "abandoned": 54,
- "plies": 67128,
- "nodes": 3837,
+ "plies": 67193,
+ "nodes": 3846,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 275,
   "1/2-1/2": 48,
-  "1-0": 235
+  "1-0": 236
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 265,
+  "e4": 266,
   "Nf3": 53,
   "d4": 183,
   "Nc3": 6,
@@ -2493,28 +2493,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: St. George Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aeapqhx04r5",
-   "d": "2026-12-14T04:51:36.841Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a4ygc8zypul",
    "d": "2026-12-14T04:54:13.624Z",
@@ -5340,6 +5330,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|Rat Defense: Small Center Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae5ho0uoh46",
+   "d": "2026-12-14T06:00:44.272Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
