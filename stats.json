@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:32:07.822Z",
- "games": 457,
- "api": 322,
- "finished": 403,
+ "updated": "2026-12-14T04:33:22.031Z",
+ "games": 458,
+ "api": 323,
+ "finished": 404,
  "abandoned": 54,
- "plies": 52022,
- "nodes": 2600,
+ "plies": 52095,
+ "nodes": 2604,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 203,
   "1/2-1/2": 45,
-  "1-0": 155
+  "1-0": 156
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 201,
+  "e4": 202,
   "Nf3": 44,
   "d4": 127,
   "Nc3": 3,
@@ -989,7 +989,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Panov Transfer": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1zjeftl6odt",
-   "d": "2026-12-13T21:15:11.998Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A41|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20lm5pt0vaj",
    "d": "2026-12-13T21:16:36.445Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a170te73byq4",
+   "d": "2026-12-14T04:33:14.195Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Panov Transfer",
     "rt": {},
     "acc": 0,
     "stars": 0,
