@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:45:32.655Z",
- "games": 970,
- "api": 835,
- "finished": 916,
+ "updated": "2026-12-14T07:45:39.193Z",
+ "games": 971,
+ "api": 836,
+ "finished": 917,
  "abandoned": 54,
- "plies": 106305,
- "nodes": 6681,
+ "plies": 106405,
+ "nodes": 6687,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 433,
+  "0-1": 434,
   "1/2-1/2": 60,
   "1-0": 423
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 419,
+  "e4": 420,
   "Nf3": 87,
   "d4": 298,
   "Nc3": 14,
@@ -2019,7 +2019,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Pterodactyl": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3784,25 +3784,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1s46oypip8",
-   "d": "2026-12-14T07:02:52.215Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ah6x33jipsw",
    "d": "2026-12-14T07:02:57.688Z",
@@ -6628,6 +6609,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15kfejnukcw",
+   "d": "2026-12-14T07:45:35.895Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
     "rt": {},
     "acc": 0,
     "stars": 0,
