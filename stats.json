@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:55:55.031Z",
- "games": 1660,
- "api": 1524,
- "finished": 1605,
+ "updated": "2026-12-14T11:56:40.895Z",
+ "games": 1661,
+ "api": 1525,
+ "finished": 1606,
  "abandoned": 55,
- "plies": 188520,
- "nodes": 11697,
+ "plies": 188588,
+ "nodes": 11703,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 753,
+  "0-1": 754,
   "1/2-1/2": 107,
   "1-0": 745
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 757,
+  "e4": 758,
   "Nf3": 143,
   "d4": 512,
   "Nc3": 22,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5342,25 +5342,6 @@
  },
  "recent": [
   {
-   "gid": "a1hj09cjul0k",
-   "d": "2026-12-14T11:10:49.076Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A53|Old Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a21zbu7gujps",
    "d": "2026-12-14T11:11:38.973Z",
    "c": {
@@ -8185,6 +8166,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mnzue3glkn",
+   "d": "2026-12-14T11:56:37.373Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
