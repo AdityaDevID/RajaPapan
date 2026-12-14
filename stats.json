@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:25:05.594Z",
- "games": 1362,
- "api": 1226,
- "finished": 1307,
+ "updated": "2026-12-14T10:25:17.109Z",
+ "games": 1363,
+ "api": 1227,
+ "finished": 1308,
  "abandoned": 55,
- "plies": 153678,
+ "plies": 153837,
  "nodes": 9575,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 609,
   "1/2-1/2": 93,
-  "1-0": 605
+  "1-0": 606
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 612,
+  "e4": 613,
   "Nf3": 115,
   "d4": 421,
   "Nc3": 17,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 45,
+   "n": 46,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4802,25 +4802,6 @@
  },
  "recent": [
   {
-   "gid": "am2fj801m1v",
-   "d": "2026-12-14T09:21:44.012Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a11nt47jvhpt",
    "d": "2026-12-14T09:22:36.571Z",
    "c": {
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Labahn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aujyugfa0dk",
+   "d": "2026-12-14T10:25:12.571Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 159,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
