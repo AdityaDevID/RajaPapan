@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.38 WIB · 721 pembukaan berbeda dari 2.439 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.39 WIB · 721 pembukaan berbeda dari 2.440 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -46,11 +46,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 37 | B06 | Modern Defense | **12** | 0 / 0 | 0 | 0 | 0 |
 | 38 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
 | 39 | A80 | Dutch Defense | **11** | 2 / 0 | 0 | 0 | 2 |
-| 40 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 41 | C44 | King's Pawn Game: Tayler Opening | **11** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
-| 43 | A00 | Van't Kruijs Opening | **11** | 0 / 0 | 0 | 0 | 0 |
-| 44 | A11 | English Opening: Caro-Kann Defensive System | **10** | 0 / 0 | 0 | 0 | 0 |
+| 40 | A11 | English Opening: Caro-Kann Defensive System | **11** | 0 / 0 | 0 | 0 | 0 |
+| 41 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 42 | C44 | King's Pawn Game: Tayler Opening | **11** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
+| 44 | A00 | Van't Kruijs Opening | **11** | 0 / 0 | 0 | 0 | 0 |
 | 45 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
 | 46 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 47 | A53 | Old Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
