@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:36:16.821Z",
- "games": 2145,
- "api": 2009,
- "finished": 2090,
+ "updated": "2026-12-14T14:36:36.988Z",
+ "games": 2146,
+ "api": 2010,
+ "finished": 2091,
  "abandoned": 55,
- "plies": 246772,
- "nodes": 15124,
+ "plies": 247044,
+ "nodes": 15134,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 976,
+  "0-1": 977,
   "1/2-1/2": 144,
   "1-0": 970
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 957,
   "Nf3": 174,
-  "d4": 688,
+  "d4": 689,
   "Nc3": 33,
   "g3": 23,
   "d3": 4,
@@ -228,7 +228,7 @@
    "none": 1
   },
   "A80|Dutch Defense": {
-   "n": 10,
+   "n": 11,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -6188,25 +6188,6 @@
  },
  "recent": [
   {
-   "gid": "a75oc2x7wq0",
-   "d": "2026-12-14T13:46:34.221Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ajn1wzgdd55",
    "d": "2026-12-14T13:46:47.284Z",
    "c": {
@@ -9031,6 +9012,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7u71fwg6dj",
+   "d": "2026-12-14T14:36:33.032Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 272,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

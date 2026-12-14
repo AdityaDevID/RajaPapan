@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.36 WIB · 677 pembukaan berbeda dari 2.145 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.36 WIB · 677 pembukaan berbeda dari 2.146 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -39,12 +39,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 30 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
 | 31 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
 | 32 | B20 | Sicilian Defense: Keres Variation | **12** | 0 / 0 | 0 | 0 | 0 |
-| 33 | A30 | English Opening: Symmetrical Variation | **11** | 0 / 0 | 0 | 0 | 0 |
-| 34 | C00 | French Defense: St. George Defense, Three Pawn Attack | **11** | 0 / 0 | 0 | 0 | 0 |
-| 35 | A00 | Hungarian Opening | **11** | 1 / 0 | 0 | 0 | 1 |
-| 36 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 37 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
-| 38 | A80 | Dutch Defense | **10** | 2 / 0 | 0 | 0 | 2 |
+| 33 | A80 | Dutch Defense | **11** | 2 / 0 | 0 | 0 | 2 |
+| 34 | A30 | English Opening: Symmetrical Variation | **11** | 0 / 0 | 0 | 0 | 0 |
+| 35 | C00 | French Defense: St. George Defense, Three Pawn Attack | **11** | 0 / 0 | 0 | 0 | 0 |
+| 36 | A00 | Hungarian Opening | **11** | 1 / 0 | 0 | 0 | 1 |
+| 37 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 38 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
 | 39 | A15 | English Opening: Anglo-Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
 | 40 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 41 | B06 | Modern Defense | **10** | 0 / 0 | 0 | 0 | 0 |
