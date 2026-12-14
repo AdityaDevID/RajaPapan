@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:09:25.598Z",
- "games": 2223,
- "api": 2087,
- "finished": 2168,
+ "updated": "2026-12-14T15:10:17.306Z",
+ "games": 2224,
+ "api": 2088,
+ "finished": 2169,
  "abandoned": 55,
- "plies": 257103,
- "nodes": 15705,
+ "plies": 257231,
+ "nodes": 15712,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1009,
+  "0-1": 1010,
   "1/2-1/2": 149,
   "1-0": 1010
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 986,
+  "e4": 987,
   "Nf3": 180,
   "d4": 716,
   "Nc3": 34,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 53,
+   "n": 54,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6305,25 +6305,6 @@
  },
  "recent": [
   {
-   "gid": "a7zjdxj95lg",
-   "d": "2026-12-14T14:12:29.743Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "apc0j4gim8s",
    "d": "2026-12-14T14:12:27.101Z",
    "c": {
@@ -9148,6 +9129,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Declined Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1zfompoxbe3",
+   "d": "2026-12-14T15:10:10.766Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 128,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
