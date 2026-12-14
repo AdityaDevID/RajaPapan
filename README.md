@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2047-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14452-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2048-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14461-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-662-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.047** |
-| 🔌 Di antaranya dari API publik | 1.911 |
-| ✅ Selesai | 1.992 |
+| 🎮 Total pertandingan | **2.048** |
+| 🔌 Di antaranya dari API publik | 1.912 |
+| ✅ Selesai | 1.993 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.452** |
-| ♟️ Total langkah dimainkan (semua game) | 235.107 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.461** |
+| ♟️ Total langkah dimainkan (semua game) | 235.221 |
 | 📖 Pembukaan berbeda yang muncul | 662 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 906× (44,3%)
+- `e4` — 906× (44,2%)
 - `d4` — 656× (32%)
-- `Nf3` — 170× (8,3%)
+- `Nf3` — 171× (8,3%)
 - `c4` — 170× (8,3%)
 - `Nc3` — 31× (1,5%)
 - `f4` — 28× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.04 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Czech-Indian | 114 |
 | 14 Des 2026, 21.03 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening: Reversed Alekhine | 102 |
 | 14 Des 2026, 21.03 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 107 |
 | 14 Des 2026, 21.03 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Normal Variation | 110 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.03 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 166 |
 | 14 Des 2026, 21.02 WIB | ⚫ Hitam menang | 🔌 API | Center Game: Ross Gambit | 100 |
 | 14 Des 2026, 21.01 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Hulsemann Gambit | 62 |
-| 14 Des 2026, 21.01 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian: Kudischewitsch Gambit | 152 |
 
 ## 🗂️ Cara data disimpan
 
