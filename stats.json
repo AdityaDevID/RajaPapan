@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:11:59.245Z",
- "games": 657,
- "api": 522,
- "finished": 603,
+ "updated": "2026-12-14T06:13:24.813Z",
+ "games": 658,
+ "api": 523,
+ "finished": 604,
  "abandoned": 54,
- "plies": 71900,
- "nodes": 4212,
+ "plies": 71955,
+ "nodes": 4221,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 295,
   "1/2-1/2": 52,
-  "1-0": 256
+  "1-0": 257
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 282,
+  "e4": 283,
   "Nf3": 58,
   "d4": 199,
   "Nc3": 7,
@@ -2692,28 +2692,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Woodchuck Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1umxhsl1b49",
-   "d": "2026-12-14T05:33:01.138Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 43,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a21a6vsbmu7h",
    "d": "2026-12-14T05:32:57.416Z",
@@ -5539,6 +5529,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7vqbsudzzu",
+   "d": "2026-12-14T06:13:21.477Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
