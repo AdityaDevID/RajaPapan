@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:34:55.809Z",
- "games": 1108,
- "api": 973,
- "finished": 1054,
+ "updated": "2026-12-14T08:34:59.870Z",
+ "games": 1109,
+ "api": 974,
+ "finished": 1055,
  "abandoned": 54,
- "plies": 122883,
- "nodes": 7727,
+ "plies": 123005,
+ "nodes": 7734,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 504,
+  "0-1": 505,
   "1/2-1/2": 74,
   "1-0": 476
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 485,
+  "e4": 486,
   "Nf3": 98,
   "d4": 343,
   "Nc3": 15,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4144,25 +4144,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aa5t3hknofg",
-   "d": "2026-12-14T07:42:24.549Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Hammer Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2613xq451ar",
    "d": "2026-12-14T07:42:30.839Z",
@@ -6988,6 +6969,25 @@
     "col": "",
     "fm": "e4",
     "op": "C26|Vienna Game: Falkbeer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25qveeendbe",
+   "d": "2026-12-14T08:34:47.185Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
