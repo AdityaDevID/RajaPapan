@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:14:24.725Z",
- "games": 2692,
- "api": 2556,
- "finished": 2637,
+ "updated": "2026-12-14T18:14:50.109Z",
+ "games": 2693,
+ "api": 2557,
+ "finished": 2638,
  "abandoned": 55,
- "plies": 314980,
- "nodes": 18835,
+ "plies": 315054,
+ "nodes": 18842,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1215,
+  "0-1": 1216,
   "1/2-1/2": 191,
   "1-0": 1231
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1196,
   "Nf3": 220,
-  "d4": 866,
+  "d4": 867,
   "Nc3": 38,
   "g3": 32,
   "d3": 4,
@@ -6931,28 +6931,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D43|Semi-Slav Defense: Hastings Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a25q0c2xvs1d",
-   "d": "2026-12-14T17:19:23.413Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aor18xjwas5",
    "d": "2026-12-14T17:19:42.895Z",
@@ -9778,6 +9768,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "D00|Queen's Pawn Game: Chigorin Variation, Alburt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fy5x25sm96",
+   "d": "2026-12-14T18:14:44.365Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D43|Semi-Slav Defense: Hastings Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
