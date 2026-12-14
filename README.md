@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-822-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5530-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-823-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5539-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-356-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **822** |
-| 🔌 Di antaranya dari API publik | 687 |
-| ✅ Selesai | 768 |
+| 🎮 Total pertandingan | **823** |
+| 🔌 Di antaranya dari API publik | 688 |
+| ✅ Selesai | 769 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.530** |
-| ♟️ Total langkah dimainkan (semua game) | 89.266 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.539** |
+| ♟️ Total langkah dimainkan (semua game) | 89.386 |
 | 📖 Pembukaan berbeda yang muncul | 356 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 358× (43,6%)
+- `e4` — 359× (43,6%)
 - `d4` — 249× (30,3%)
 - `c4` — 83× (10,1%)
 - `Nf3` — 75× (9,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.03 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 120 |
 | 14 Des 2026, 14.02 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 122 |
 | 14 Des 2026, 14.02 WIB | ⚫ Hitam menang | 🔌 API | Kangaroo Defense: Keres Defense, Transpositional Variation | 56 |
 | 14 Des 2026, 14.01 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 115 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.01 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Kan Variation, Wing Attack | 86 |
 | 14 Des 2026, 14.00 WIB | ⚫ Hitam menang | 🔌 API | Slav Defense: Modern Line | 58 |
 | 14 Des 2026, 14.00 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Santasiere's Folly | 91 |
-| 14 Des 2026, 13.59 WIB | ⚪ Putih menang | 🔌 API | Philidor Defense: Exchange Variation | 71 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:03:01.631Z",
- "games": 822,
- "api": 687,
- "finished": 768,
+ "updated": "2026-12-14T07:03:10.894Z",
+ "games": 823,
+ "api": 688,
+ "finished": 769,
  "abandoned": 54,
- "plies": 89266,
- "nodes": 5530,
+ "plies": 89386,
+ "nodes": 5539,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 362,
+  "0-1": 363,
   "1/2-1/2": 58,
   "1-0": 348
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 358,
+  "e4": 359,
   "Nf3": 75,
   "d4": 249,
   "Nc3": 11,
@@ -3126,7 +3126,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Myers Attack, with a4": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3298,25 +3298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aove7b5i1hm",
-   "d": "2026-12-14T06:17:45.161Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 111,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense: Mieses Attack, Landau Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agsm3a8z096",
    "d": "2026-12-14T06:18:13.081Z",
@@ -6142,6 +6123,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axp257d7t10",
+   "d": "2026-12-14T07:03:07.577Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Myers Attack, with a4",
     "rt": {},
     "acc": 0,
     "stars": 0,
