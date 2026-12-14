@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:17:32.314Z",
- "games": 1902,
- "api": 1766,
- "finished": 1847,
+ "updated": "2026-12-14T13:18:22.422Z",
+ "games": 1903,
+ "api": 1767,
+ "finished": 1848,
  "abandoned": 55,
- "plies": 217716,
- "nodes": 13414,
+ "plies": 217807,
+ "nodes": 13422,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 864,
   "1/2-1/2": 123,
-  "1-0": 860
+  "1-0": 861
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 857,
+  "e4": 858,
   "Nf3": 161,
   "d4": 599,
   "Nc3": 28,
@@ -5761,28 +5761,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C26|Vienna Game: Mieses Variation, Erben Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ah25a8l5wk",
-   "d": "2026-12-14T12:24:47.967Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 135,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fq991l5idb",
    "d": "2026-12-14T12:25:06.406Z",
@@ -8608,6 +8598,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ddlkpql0oe",
+   "d": "2026-12-14T13:18:12.567Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C26|Vienna Game: Mieses Variation, Erben Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
