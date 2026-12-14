@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:00:48.576Z",
- "games": 1022,
- "api": 887,
- "finished": 968,
+ "updated": "2026-12-14T08:01:28.356Z",
+ "games": 1023,
+ "api": 888,
+ "finished": 969,
  "abandoned": 54,
- "plies": 112803,
- "nodes": 7062,
+ "plies": 112899,
+ "nodes": 7070,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 458,
+  "0-1": 459,
   "1/2-1/2": 64,
   "1-0": 446
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 450,
+  "e4": 451,
   "Nf3": 89,
   "d4": 314,
   "Nc3": 14,
@@ -651,7 +651,7 @@
    "none": 0
   },
   "C00|French Defense: Two Knights Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3902,25 +3902,6 @@
  },
  "recent": [
   {
-   "gid": "a2d3girfx9tu",
-   "d": "2026-12-14T07:19:51.193Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 156,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "av0wnb9ibuz",
    "d": "2026-12-14T07:19:59.597Z",
    "c": {
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|King's Knight Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2qks7xt2ir",
+   "d": "2026-12-14T08:01:24.538Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Two Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
