@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:11:44.077Z",
- "games": 654,
- "api": 519,
- "finished": 600,
+ "updated": "2026-12-14T06:11:49.274Z",
+ "games": 655,
+ "api": 520,
+ "finished": 601,
  "abandoned": 54,
- "plies": 71683,
- "nodes": 4186,
+ "plies": 71775,
+ "nodes": 4194,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 293,
+  "0-1": 294,
   "1/2-1/2": 52,
   "1-0": 255
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 280,
+  "e4": 281,
   "Nf3": 58,
   "d4": 198,
   "Nc3": 7,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2686,25 +2686,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1hi65no2uh1",
-   "d": "2026-12-14T05:32:17.531Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 54,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Herrstrom Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a19doene3cf4",
    "d": "2026-12-14T05:32:44.514Z",
@@ -5530,6 +5511,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1raxmf5rpq0",
+   "d": "2026-12-14T06:11:40.821Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
