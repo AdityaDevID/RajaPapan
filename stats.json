@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:46:27.934Z",
- "games": 1132,
- "api": 997,
- "finished": 1078,
+ "updated": "2026-12-14T08:46:33.764Z",
+ "games": 1133,
+ "api": 998,
+ "finished": 1079,
  "abandoned": 54,
- "plies": 125748,
- "nodes": 7902,
+ "plies": 125868,
+ "nodes": 7908,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 511,
+  "0-1": 512,
   "1/2-1/2": 77,
   "1-0": 490
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 500,
+  "e4": 501,
   "Nf3": 100,
   "d4": 350,
   "Nc3": 15,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4216,25 +4216,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aoceh956cap",
-   "d": "2026-12-14T07:49:56.639Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C10|French Defense: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1vnz2ixr29q",
    "d": "2026-12-14T07:50:28.983Z",
@@ -7060,6 +7041,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aj5opep9d28",
+   "d": "2026-12-14T08:46:13.021Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
