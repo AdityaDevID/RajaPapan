@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:45:40.512Z",
- "games": 1131,
- "api": 996,
- "finished": 1077,
+ "updated": "2026-12-14T08:46:27.934Z",
+ "games": 1132,
+ "api": 997,
+ "finished": 1078,
  "abandoned": 54,
- "plies": 125614,
- "nodes": 7894,
+ "plies": 125748,
+ "nodes": 7902,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 510,
+  "0-1": 511,
   "1/2-1/2": 77,
   "1-0": 490
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 499,
+  "e4": 500,
   "Nf3": 100,
   "d4": 350,
   "Nc3": 15,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4216,25 +4216,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22g912cdovk",
-   "d": "2026-12-14T07:49:32.182Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C30|King's Gambit Declined: Queen's Knight Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aoceh956cap",
    "d": "2026-12-14T07:49:56.639Z",
@@ -7060,6 +7041,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akcfda7vnhl",
+   "d": "2026-12-14T08:46:24.251Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 134,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
