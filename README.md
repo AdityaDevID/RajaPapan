@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2549-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17886-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2550-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17890-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-742-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.549** |
-| 🔌 Di antaranya dari API publik | 2.413 |
-| ✅ Selesai | 2.494 |
+| 🎮 Total pertandingan | **2.550** |
+| 🔌 Di antaranya dari API publik | 2.414 |
+| ✅ Selesai | 2.495 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.886** |
-| ♟️ Total langkah dimainkan (semua game) | 297.472 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.890** |
+| ♟️ Total langkah dimainkan (semua game) | 297.535 |
 | 📖 Pembukaan berbeda yang muncul | 742 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.138× (44,6%)
+- `e4` — 1.139× (44,7%)
 - `d4` — 820× (32,2%)
 - `c4` — 211× (8,3%)
 - `Nf3` — 202× (7,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.21 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: El Columpio Defense | 63 |
 | 15 Des 2026, 00.21 WIB | 🤝 Seri | 🔌 API | English Opening: Anglo-Indian Defense, King's Knight Variation | 184 |
 | 15 Des 2026, 00.20 WIB | ⚪ Putih menang | 🔌 API | Old Indian Defense | 79 |
 | 15 Des 2026, 00.20 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense | 190 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.19 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 107 |
 | 15 Des 2026, 00.19 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 129 |
 | 15 Des 2026, 00.18 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation | 80 |
-| 15 Des 2026, 00.18 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 292 |
 
 ## 🗂️ Cara data disimpan
 
