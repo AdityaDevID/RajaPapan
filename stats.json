@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:44:14.977Z",
- "games": 965,
- "api": 830,
- "finished": 911,
+ "updated": "2026-12-14T07:44:23.848Z",
+ "games": 966,
+ "api": 831,
+ "finished": 912,
  "abandoned": 54,
- "plies": 105737,
- "nodes": 6640,
+ "plies": 105826,
+ "nodes": 6649,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 430,
   "1/2-1/2": 60,
-  "1-0": 421
+  "1-0": 422
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 415,
+  "e4": 416,
   "Nf3": 87,
   "d4": 297,
   "Nc3": 14,
@@ -3763,28 +3763,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C25|Vienna Game: Anderssen Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a153kofa3qxy",
-   "d": "2026-12-14T07:01:09.586Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B43|Sicilian Defense: Kan Variation, Wing Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1tcefyq1pnq",
    "d": "2026-12-14T07:01:30.977Z",
@@ -6610,6 +6600,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yg0o601uos",
+   "d": "2026-12-14T07:44:20.447Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Anderssen Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
