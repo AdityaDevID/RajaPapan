@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.18 WIB · 603 pembukaan berbeda dari 1.736 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.18 WIB · 603 pembukaan berbeda dari 1.737 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -85,35 +85,35 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 76 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 77 | A01 | Nimzo-Larsen Attack: Modern Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 78 | B00 | Pirc Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 79 | D02 | Queen's Pawn Game: London System, with e6 | **5** | 0 / 0 | 0 | 0 | 0 |
-| 80 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 81 | B23 | Sicilian Defense: Closed, Traditional | **5** | 3 / 0 | 0 | 0 | 3 |
-| 82 | B32 | Sicilian Defense: Open | **5** | 0 / 0 | 0 | 0 | 0 |
-| 83 | C26 | Vienna Game: Falkbeer Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 84 | C25 | Vienna Game: Max Lange Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 85 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 86 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 87 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 88 | C23 | Bishop's Opening: Boi Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 89 | E00 | Catalan Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 90 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 91 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 92 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 93 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 94 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 95 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 96 | C00 | French Defense | **4** | 1 / 0 | 0 | 0 | 0 |
-| 97 | C02 | French Defense: Advance Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 98 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
-| 99 | C10 | French Defense: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 100 | C00 | French Defense: St. George Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 101 | C00 | French Defense: Two Knights Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 102 | A46 | Indian Defense: Knights Variation, Alburt-Miles Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 103 | A00 | Kádas Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 104 | C20 | King's Pawn Game: Leonardis Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 105 | B00 | Nimzowitsch Defense: Declined Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 106 | A53 | Old Indian Defense: Czech Variation, with Nc3 | **4** | 0 / 0 | 0 | 0 | 0 |
-| 107 | D38 | Queen's Gambit Declined: Ragozin Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 79 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 80 | D02 | Queen's Pawn Game: London System, with e6 | **5** | 0 / 0 | 0 | 0 | 0 |
+| 81 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
+| 82 | B23 | Sicilian Defense: Closed, Traditional | **5** | 3 / 0 | 0 | 0 | 3 |
+| 83 | B32 | Sicilian Defense: Open | **5** | 0 / 0 | 0 | 0 | 0 |
+| 84 | C26 | Vienna Game: Falkbeer Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 85 | C25 | Vienna Game: Max Lange Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 86 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 87 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 88 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 89 | C23 | Bishop's Opening: Boi Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 90 | E00 | Catalan Opening | **4** | 0 / 0 | 0 | 0 | 0 |
+| 91 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 92 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 93 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 94 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 95 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 96 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 97 | C00 | French Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 98 | C02 | French Defense: Advance Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 99 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
+| 100 | C10 | French Defense: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 101 | C00 | French Defense: St. George Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 102 | C00 | French Defense: Two Knights Variation | **4** | 1 / 0 | 0 | 0 | 0 |
+| 103 | A46 | Indian Defense: Knights Variation, Alburt-Miles Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 104 | A00 | Kádas Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 105 | C20 | King's Pawn Game: Leonardis Variation | **4** | 1 / 0 | 0 | 0 | 0 |
+| 106 | B00 | Nimzowitsch Defense: Declined Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 107 | A53 | Old Indian Defense: Czech Variation, with Nc3 | **4** | 0 / 0 | 0 | 0 | 0 |
 | 108 | D02 | Queen's Pawn Game: Zukertort Variation | **4** | 0 / 1 | 0 | 0 | 1 |
 | 109 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
 | 110 | B27 | Sicilian Defense: Hyperaccelerated Pterodactyl | **4** | 0 / 0 | 0 | 0 | 0 |
