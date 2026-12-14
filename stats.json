@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:38:46.453Z",
- "games": 2296,
- "api": 2160,
- "finished": 2241,
+ "updated": "2026-12-14T15:38:51.564Z",
+ "games": 2297,
+ "api": 2161,
+ "finished": 2242,
  "abandoned": 55,
- "plies": 265940,
+ "plies": 266075,
  "nodes": 16184,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1044,
   "1/2-1/2": 156,
-  "1-0": 1041
+  "1-0": 1042
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1025,
+  "e4": 1026,
   "Nf3": 185,
   "d4": 735,
   "Nc3": 34,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 52,
+   "n": 53,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "a11wb76pr67o",
-   "d": "2026-12-14T14:37:12.206Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aq0baqwtzol",
    "d": "2026-12-14T14:37:13.260Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoha4wal4kc",
+   "d": "2026-12-14T15:38:47.047Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
