@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:05:02.216Z",
- "games": 2050,
- "api": 1914,
- "finished": 1995,
+ "updated": "2026-12-14T14:05:14.447Z",
+ "games": 2051,
+ "api": 1915,
+ "finished": 1996,
  "abandoned": 55,
- "plies": 235428,
- "nodes": 14470,
+ "plies": 235537,
+ "nodes": 14476,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 934,
   "1/2-1/2": 133,
-  "1-0": 928
+  "1-0": 929
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 907,
+  "e4": 908,
   "Nf3": 171,
   "d4": 657,
   "Nc3": 31,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 11,
+   "n": 12,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6053,25 +6053,6 @@
  },
  "recent": [
   {
-   "gid": "a1gcoutofrdv",
-   "d": "2026-12-14T13:17:15.797Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2boj20e0ma3",
    "d": "2026-12-14T13:17:28.193Z",
    "c": {
@@ -8896,6 +8877,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Mexican Defense: Horsefly Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21jku14atpl",
+   "d": "2026-12-14T14:05:09.018Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
