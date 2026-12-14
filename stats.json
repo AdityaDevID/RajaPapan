@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:16:06.453Z",
- "games": 2698,
- "api": 2562,
- "finished": 2643,
+ "updated": "2026-12-14T18:16:30.548Z",
+ "games": 2699,
+ "api": 2563,
+ "finished": 2644,
  "abandoned": 55,
- "plies": 315723,
- "nodes": 18882,
+ "plies": 315792,
+ "nodes": 18888,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1216,
   "1/2-1/2": 192,
-  "1-0": 1235
+  "1-0": 1236
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1197,
-  "Nf3": 220,
+  "Nf3": 221,
   "d4": 871,
   "Nc3": 38,
   "g3": 32,
@@ -6528,7 +6528,7 @@
    "none": 0
   },
   "A07|King's Indian Attack: Double Fianchetto": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6952,25 +6952,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2gmrvuw1xf0",
-   "d": "2026-12-14T17:21:29.688Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2b1k5e3vl0d",
    "d": "2026-12-14T17:21:42.479Z",
@@ -9796,6 +9777,25 @@
     "col": "",
     "fm": "e4",
     "op": "C23|Bishop's Opening: Calabrese Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "artz5zha8rk",
+   "d": "2026-12-14T18:16:27.110Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack: Double Fianchetto",
     "rt": {},
     "acc": 0,
     "stars": 0,
