@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:53:46.794Z",
- "games": 1152,
- "api": 1017,
- "finished": 1098,
+ "updated": "2026-12-14T08:54:49.212Z",
+ "games": 1153,
+ "api": 1018,
+ "finished": 1099,
  "abandoned": 54,
- "plies": 128260,
- "nodes": 8044,
+ "plies": 128323,
+ "nodes": 8053,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 518,
   "1/2-1/2": 79,
-  "1-0": 501
+  "1-0": 502
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 512,
-  "Nf3": 100,
+  "Nf3": 101,
   "d4": 352,
   "Nc3": 15,
   "g3": 10,
@@ -4249,28 +4249,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A07|King's Indian Attack: Omega-Delta Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aad5nljlh2q",
-   "d": "2026-12-14T07:56:06.925Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11bo39nilw3",
    "d": "2026-12-14T07:56:08.110Z",
@@ -7096,6 +7086,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19ujm7i59bt",
+   "d": "2026-12-14T08:54:45.722Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack: Omega-Delta Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
