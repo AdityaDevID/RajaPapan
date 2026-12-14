@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1854-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13103-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1855-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13110-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-623-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.854** |
-| 🔌 Di antaranya dari API publik | 1.718 |
-| ✅ Selesai | 1.799 |
+| 🎮 Total pertandingan | **1.855** |
+| 🔌 Di antaranya dari API publik | 1.719 |
+| ✅ Selesai | 1.800 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.103** |
-| ♟️ Total langkah dimainkan (semua game) | 211.611 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.110** |
+| ♟️ Total langkah dimainkan (semua game) | 211.642 |
 | 📖 Pembukaan berbeda yang muncul | 623 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 834× (45%)
+- `e4` — 835× (45%)
 - `d4` — 582× (31,4%)
 - `Nf3` — 159× (8,6%)
 - `c4` — 152× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.02 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 31 |
 | 14 Des 2026, 20.02 WIB | ⚪ Putih menang | 🔌 API | Polish Opening: Outflank Variation | 153 |
 | 14 Des 2026, 20.02 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Colle System | 69 |
 | 14 Des 2026, 20.01 WIB | ⚪ Putih menang | 🔌 API | Philidor Defense: Exchange Variation | 57 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.00 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 104 |
 | 14 Des 2026, 20.00 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Tartakower Attack | 70 |
 | 14 Des 2026, 19.59 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Modern Defense | 112 |
-| 14 Des 2026, 19.58 WIB | ⚪ Putih menang | 🔌 API | Rapport-Jobava System | 65 |
 
 ## 🗂️ Cara data disimpan
 
