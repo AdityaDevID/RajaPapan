@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 22.03 WIB · 689 pembukaan berbeda dari 2.214 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 22.04 WIB · 689 pembukaan berbeda dari 2.215 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -106,43 +106,43 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 97 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **5** | 0 / 0 | 0 | 0 | 0 |
 | 98 | A46 | Indian Defense: Spielmann-Indian | **5** | 0 / 0 | 0 | 0 | 0 |
 | 99 | C55 | Italian Game: Two Knights Defense | **5** | 3 / 0 | 0 | 0 | 1 |
-| 100 | C41 | Philidor Defense: Exchange Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 101 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 102 | D05 | Queen's Pawn Game: Colle System | **5** | 0 / 0 | 0 | 0 | 0 |
-| 103 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 104 | B20 | Sicilian Defense | **5** | 3 / 0 | 0 | 0 | 2 |
-| 105 | B40 | Sicilian Defense: French Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 106 | B32 | Sicilian Defense: Open | **5** | 0 / 0 | 0 | 0 | 0 |
-| 107 | D10 | Slav Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 108 | C25 | Vienna Game: Anderssen Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 109 | C25 | Vienna Game: Paulsen Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 110 | A04 | Zukertort Opening: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 111 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 112 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 113 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 114 | C23 | Bishop's Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 115 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 116 | A84 | Dutch Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 117 | A10 | English Opening: Anglo-Dutch Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 118 | A15 | English Opening: Anglo-Indian Defense, King's Indian Formation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 119 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 120 | A25 | English Opening: King's English Variation, Reversed Closed Sicilian | **4** | 0 / 0 | 0 | 0 | 0 |
-| 121 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 122 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 123 | A34 | English Opening: Symmetrical Variation, Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 124 | C02 | French Defense: Advance Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 125 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
-| 126 | C00 | French Defense: Two Knights Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 127 | C40 | Gunderam Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 128 | A46 | Indian Defense: Czech-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
-| 129 | A46 | Indian Defense: Knights Variation, Alburt-Miles Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 130 | A46 | Indian Defense: London System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 131 | A45 | Indian Defense: Tartakower Attack | **4** | 0 / 0 | 0 | 0 | 0 |
-| 132 | E60 | Indian Defense: West Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 133 | A00 | Kádas Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 134 | C20 | King's Pawn Game: Leonardis Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 135 | E20 | Nimzo-Indian Defense: Romanishin Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 136 | A01 | Nimzo-Larsen Attack: Dutch Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 100 | A01 | Nimzo-Larsen Attack: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 101 | C41 | Philidor Defense: Exchange Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 102 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 103 | D05 | Queen's Pawn Game: Colle System | **5** | 0 / 0 | 0 | 0 | 0 |
+| 104 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
+| 105 | B20 | Sicilian Defense | **5** | 3 / 0 | 0 | 0 | 2 |
+| 106 | B40 | Sicilian Defense: French Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 107 | B32 | Sicilian Defense: Open | **5** | 0 / 0 | 0 | 0 | 0 |
+| 108 | D10 | Slav Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 109 | C25 | Vienna Game: Anderssen Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 110 | C25 | Vienna Game: Paulsen Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 111 | A04 | Zukertort Opening: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 112 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 113 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 114 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 115 | C23 | Bishop's Opening | **4** | 0 / 0 | 0 | 0 | 0 |
+| 116 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 117 | A84 | Dutch Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 118 | A10 | English Opening: Anglo-Dutch Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 119 | A15 | English Opening: Anglo-Indian Defense, King's Indian Formation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 120 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 121 | A25 | English Opening: King's English Variation, Reversed Closed Sicilian | **4** | 0 / 0 | 0 | 0 | 0 |
+| 122 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 123 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 124 | A34 | English Opening: Symmetrical Variation, Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 125 | C02 | French Defense: Advance Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 126 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
+| 127 | C00 | French Defense: Two Knights Variation | **4** | 1 / 0 | 0 | 0 | 0 |
+| 128 | C40 | Gunderam Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 129 | A46 | Indian Defense: Czech-Indian | **4** | 0 / 0 | 0 | 0 | 0 |
+| 130 | A46 | Indian Defense: Knights Variation, Alburt-Miles Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 131 | A46 | Indian Defense: London System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 132 | A45 | Indian Defense: Tartakower Attack | **4** | 0 / 0 | 0 | 0 | 0 |
+| 133 | E60 | Indian Defense: West Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 134 | A00 | Kádas Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 135 | C20 | King's Pawn Game: Leonardis Variation | **4** | 1 / 0 | 0 | 0 | 0 |
+| 136 | E20 | Nimzo-Indian Defense: Romanishin Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 137 | A01 | Nimzo-Larsen Attack: Symmetrical Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 138 | B00 | Nimzowitsch Defense: Franco-Nimzowitsch Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 139 | A53 | Old Indian Defense: Czech Variation, with Nc3 | **4** | 0 / 0 | 0 | 0 | 0 |
