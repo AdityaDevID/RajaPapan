@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:38:31.840Z",
- "games": 2586,
- "api": 2450,
- "finished": 2531,
+ "updated": "2026-12-14T17:38:42.020Z",
+ "games": 2587,
+ "api": 2451,
+ "finished": 2532,
  "abandoned": 55,
- "plies": 302371,
- "nodes": 18118,
+ "plies": 302526,
+ "nodes": 18127,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1164,
   "1/2-1/2": 186,
-  "1-0": 1181
+  "1-0": 1182
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1154,
+  "e4": 1155,
   "Nf3": 207,
   "d4": 829,
   "Nc3": 37,
@@ -1884,7 +1884,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Declined Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6818,25 +6818,6 @@
  },
  "recent": [
   {
-   "gid": "a11b39xpkcln",
-   "d": "2026-12-14T16:37:48.880Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a205ctabhi4",
    "d": "2026-12-14T16:37:50.201Z",
    "c": {
@@ -9661,6 +9642,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2emiyr0hyv7",
+   "d": "2026-12-14T17:38:34.299Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 155,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Declined Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

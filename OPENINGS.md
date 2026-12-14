@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.38 WIB · 747 pembukaan berbeda dari 2.586 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.38 WIB · 747 pembukaan berbeda dari 2.587 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -67,15 +67,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 58 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 59 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
 | 60 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 61 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
-| 62 | B00 | Nimzowitsch Defense: Woodchuck Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 63 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 64 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 65 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
-| 66 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
-| 67 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 68 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 69 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 61 | B00 | Nimzowitsch Defense: Declined Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 62 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
+| 63 | B00 | Nimzowitsch Defense: Woodchuck Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 64 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 65 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 66 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
+| 67 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
+| 68 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 69 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
 | 70 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
 | 71 | D02 | Queen's Pawn Game: Zukertort Variation | **8** | 0 / 1 | 0 | 0 | 1 |
 | 72 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
