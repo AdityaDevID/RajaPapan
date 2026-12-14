@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:28:45.030Z",
- "games": 709,
- "api": 574,
- "finished": 655,
+ "updated": "2026-12-14T06:29:05.342Z",
+ "games": 710,
+ "api": 575,
+ "finished": 656,
  "abandoned": 54,
- "plies": 77184,
- "nodes": 4637,
+ "plies": 77287,
+ "nodes": 4646,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 316,
   "1/2-1/2": 55,
-  "1-0": 284
+  "1-0": 285
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 309,
   "Nf3": 62,
-  "d4": 211,
+  "d4": 212,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2872,28 +2872,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A46|Indian Defense: Knights Variation, Alburt-Miles Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1fe93r28etg",
-   "d": "2026-12-14T05:45:44.832Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Czech-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2xkvi0sqml",
    "d": "2026-12-14T05:45:49.008Z",
@@ -5719,6 +5709,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1j5l27qceb8",
+   "d": "2026-12-14T06:29:01.924Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
