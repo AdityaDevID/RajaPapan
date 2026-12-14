@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:51:29.214Z",
- "games": 2465,
- "api": 2329,
- "finished": 2410,
+ "updated": "2026-12-14T16:51:53.231Z",
+ "games": 2466,
+ "api": 2330,
+ "finished": 2411,
  "abandoned": 55,
- "plies": 286483,
- "nodes": 17347,
+ "plies": 286600,
+ "nodes": 17354,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1114,
   "1/2-1/2": 172,
-  "1-0": 1124
+  "1-0": 1125
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1100,
+  "e4": 1101,
   "Nf3": 199,
   "d4": 789,
   "Nc3": 34,
@@ -3765,7 +3765,7 @@
    "none": 0
   },
   "C25|Vienna Game: Anderssen Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6620,25 +6620,6 @@
  },
  "recent": [
   {
-   "gid": "a138yqxbg1d3",
-   "d": "2026-12-14T15:47:33.679Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 212,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1k67qbk4aow",
    "d": "2026-12-14T15:48:12.860Z",
    "c": {
@@ -9463,6 +9444,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Gunderam Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3vaxv2dxh4",
+   "d": "2026-12-14T16:51:49.652Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Anderssen Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
