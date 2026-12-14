@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:57:03.721Z",
- "games": 2197,
- "api": 2061,
- "finished": 2142,
+ "updated": "2026-12-14T14:57:16.772Z",
+ "games": 2198,
+ "api": 2062,
+ "finished": 2143,
  "abandoned": 55,
- "plies": 254136,
- "nodes": 15509,
+ "plies": 254288,
+ "nodes": 15519,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 998,
+  "0-1": 999,
   "1/2-1/2": 148,
   "1-0": 996
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 972,
+  "e4": 973,
   "Nf3": 179,
   "d4": 710,
   "Nc3": 34,
@@ -5241,7 +5241,7 @@
    "none": 0
   },
   "B00|Owen Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6259,25 +6259,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aj7a9u6qynp",
-   "d": "2026-12-14T14:04:14.681Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A46|Indian Defense: Czech-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a24o2fkxtw8p",
    "d": "2026-12-14T14:04:15.893Z",
@@ -9103,6 +9084,25 @@
     "col": "",
     "fm": "c4",
     "op": "A70|Benoni Defense: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a266n0jjizph",
+   "d": "2026-12-14T14:57:11.947Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 152,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Owen Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

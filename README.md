@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2197-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15509-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2198-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15519-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-685-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.197** |
-| 🔌 Di antaranya dari API publik | 2.061 |
-| ✅ Selesai | 2.142 |
+| 🎮 Total pertandingan | **2.198** |
+| 🔌 Di antaranya dari API publik | 2.062 |
+| ✅ Selesai | 2.143 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.509** |
-| ♟️ Total langkah dimainkan (semua game) | 254.136 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.519** |
+| ♟️ Total langkah dimainkan (semua game) | 254.288 |
 | 📖 Pembukaan berbeda yang muncul | 685 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 972× (44,2%)
+- `e4` — 973× (44,3%)
 - `d4` — 710× (32,3%)
 - `Nf3` — 179× (8,1%)
 - `c4` — 179× (8,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.57 WIB | ⚫ Hitam menang | 🔌 API | Owen Defense | 152 |
 | 14 Des 2026, 21.56 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: Classical Variation | 64 |
 | 14 Des 2026, 21.56 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense | 235 |
 | 14 Des 2026, 21.56 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: O'Kelly Variation, Wing Gambit | 133 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.54 WIB | ⚫ Hitam menang | 🔌 API | King's Gambit Declined: Falkbeer Countergambit, Milner-Barry Variation | 180 |
 | 14 Des 2026, 21.54 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Anti-Benoni Variation | 227 |
 | 14 Des 2026, 21.54 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation | 94 |
-| 14 Des 2026, 21.53 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 153 |
 
 ## 🗂️ Cara data disimpan
 
