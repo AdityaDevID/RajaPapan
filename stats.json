@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:47:34.386Z",
- "games": 1999,
- "api": 1863,
- "finished": 1944,
+ "updated": "2026-12-14T13:47:44.381Z",
+ "games": 2000,
+ "api": 1864,
+ "finished": 1945,
  "abandoned": 55,
- "plies": 229258,
- "nodes": 14110,
+ "plies": 229454,
+ "nodes": 14120,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 908,
+  "0-1": 909,
   "1/2-1/2": 130,
   "1-0": 906
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 890,
-  "Nf3": 167,
+  "Nf3": 168,
   "d4": 638,
   "Nc3": 29,
   "g3": 17,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5945,25 +5945,6 @@
  },
  "recent": [
   {
-   "gid": "aibmwn7bmn5",
-   "d": "2026-12-14T13:01:00.266Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 134,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: Delayed Alapin Variation, with e6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1cel7zg0mdk",
    "d": "2026-12-14T13:00:58.011Z",
    "c": {
@@ -8788,6 +8769,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25mie3pqv2w",
+   "d": "2026-12-14T13:47:37.696Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 196,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
