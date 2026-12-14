@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:54:13.789Z",
- "games": 1655,
- "api": 1519,
- "finished": 1600,
+ "updated": "2026-12-14T11:54:33.094Z",
+ "games": 1656,
+ "api": 1520,
+ "finished": 1601,
  "abandoned": 55,
- "plies": 187906,
- "nodes": 11658,
+ "plies": 187987,
+ "nodes": 11669,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 752,
   "1/2-1/2": 107,
-  "1-0": 741
+  "1-0": 742
  },
  "out": {
   "user": 2,
@@ -74,7 +74,7 @@
   "Nf3": 142,
   "d4": 511,
   "Nc3": 22,
-  "g3": 14,
+  "g3": 15,
   "d3": 4,
   "f4": 22,
   "c4": 137,
@@ -5329,28 +5329,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Hungarian Opening: Symmetrical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ahppl99a6xu",
-   "d": "2026-12-14T11:09:15.174Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 155,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Tayler Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1x8somdnbq9",
    "d": "2026-12-14T11:09:35.156Z",
@@ -8176,6 +8166,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4fvayy75tg",
+   "d": "2026-12-14T11:54:29.658Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
