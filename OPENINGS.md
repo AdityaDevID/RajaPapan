@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.29 WIB · 673 pembukaan berbeda dari 2.127 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.30 WIB · 673 pembukaan berbeda dari 2.128 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -39,12 +39,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 30 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
 | 31 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
 | 32 | A30 | English Opening: Symmetrical Variation | **11** | 0 / 0 | 0 | 0 | 0 |
-| 33 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 34 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
-| 35 | B20 | Sicilian Defense: Keres Variation | **11** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A80 | Dutch Defense | **10** | 2 / 0 | 0 | 0 | 2 |
-| 37 | A15 | English Opening: Anglo-Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
-| 38 | C00 | French Defense: St. George Defense, Three Pawn Attack | **10** | 0 / 0 | 0 | 0 | 0 |
+| 33 | C00 | French Defense: St. George Defense, Three Pawn Attack | **11** | 0 / 0 | 0 | 0 | 0 |
+| 34 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 35 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
+| 36 | B20 | Sicilian Defense: Keres Variation | **11** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A80 | Dutch Defense | **10** | 2 / 0 | 0 | 0 | 2 |
+| 38 | A15 | English Opening: Anglo-Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
 | 39 | A00 | Hungarian Opening | **10** | 1 / 0 | 0 | 0 | 1 |
 | 40 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 41 | B06 | Modern Defense | **10** | 0 / 0 | 0 | 0 | 0 |
