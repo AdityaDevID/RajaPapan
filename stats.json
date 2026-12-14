@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:09:38.599Z",
- "games": 1507,
- "api": 1371,
- "finished": 1452,
+ "updated": "2026-12-14T11:09:47.268Z",
+ "games": 1508,
+ "api": 1372,
+ "finished": 1453,
  "abandoned": 55,
- "plies": 170868,
- "nodes": 10630,
+ "plies": 170952,
+ "nodes": 10637,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 684,
+  "0-1": 685,
   "1/2-1/2": 96,
   "1-0": 672
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 688,
   "Nf3": 126,
-  "d4": 462,
+  "d4": 463,
   "Nc3": 21,
   "g3": 13,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 23,
+   "n": 24,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5090,25 +5090,6 @@
  },
  "recent": [
   {
-   "gid": "a1vjj7t1bbl3",
-   "d": "2026-12-14T10:23:27.664Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 241,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2dpf5axzbvg",
    "d": "2026-12-14T10:23:35.541Z",
    "c": {
@@ -7933,6 +7914,25 @@
     "col": "",
     "fm": "d4",
     "op": "E60|King's Indian Defense: Fianchetto Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a103wvhzsz06",
+   "d": "2026-12-14T11:09:43.366Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
