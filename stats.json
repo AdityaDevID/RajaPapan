@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:46:13.308Z",
- "games": 1631,
- "api": 1495,
- "finished": 1576,
+ "updated": "2026-12-14T11:46:50.568Z",
+ "games": 1632,
+ "api": 1496,
+ "finished": 1577,
  "abandoned": 55,
- "plies": 185003,
- "nodes": 11511,
+ "plies": 185056,
+ "nodes": 11516,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 746,
   "1/2-1/2": 104,
-  "1-0": 726
+  "1-0": 727
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 739,
   "Nf3": 141,
-  "d4": 504,
+  "d4": 505,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -534,7 +534,7 @@
    "none": 0
   },
   "D21|Queen's Gambit Accepted: Normal Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 1,
    "user": 0,
@@ -5297,25 +5297,6 @@
  },
  "recent": [
   {
-   "gid": "ae2qzsropj5",
-   "d": "2026-12-14T11:02:03.068Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ok5vd8fze3",
    "d": "2026-12-14T11:02:22.374Z",
    "c": {
@@ -8140,6 +8121,25 @@
     "col": "",
     "fm": "e4",
     "op": "B22|Sicilian Defense: Alapin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rwm899z44t",
+   "d": "2026-12-14T11:46:46.992Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D21|Queen's Gambit Accepted: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
