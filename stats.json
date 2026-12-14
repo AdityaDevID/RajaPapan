@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:33:02.111Z",
- "games": 1244,
- "api": 1108,
- "finished": 1189,
+ "updated": "2026-12-14T09:34:16.370Z",
+ "games": 1245,
+ "api": 1109,
+ "finished": 1190,
  "abandoned": 55,
- "plies": 139129,
- "nodes": 8718,
+ "plies": 139190,
+ "nodes": 8726,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 562,
   "1/2-1/2": 84,
-  "1-0": 543
+  "1-0": 544
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 560,
+  "e4": 561,
   "Nf3": 104,
   "d4": 378,
   "Nc3": 16,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4486,25 +4486,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2b4ked0pvww",
-   "d": "2026-12-14T08:28:15.791Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a5jzfoo0w5l",
    "d": "2026-12-14T08:28:24.464Z",
@@ -7337,6 +7318,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22d9goklkr2",
+   "d": "2026-12-14T09:34:12.772Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
