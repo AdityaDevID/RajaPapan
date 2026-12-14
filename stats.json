@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:07:31.009Z",
- "games": 411,
- "api": 277,
- "finished": 357,
+ "updated": "2026-12-14T02:10:39.497Z",
+ "games": 412,
+ "api": 278,
+ "finished": 358,
  "abandoned": 54,
- "plies": 45469,
- "nodes": 2441,
+ "plies": 45646,
+ "nodes": 2443,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 179,
   "1/2-1/2": 44,
-  "1-0": 134
+  "1-0": 135
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 177,
+  "e4": 178,
   "Nf3": 38,
   "d4": 118,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 30,
+   "n": 31,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1719,25 +1719,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a25ls0qg49zt",
-   "d": "2026-12-13T19:05:44.382Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 191,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1poi5rl9kex",
    "d": "2026-12-13T19:06:50.721Z",
@@ -4576,6 +4557,25 @@
     "col": "",
     "fm": "c4",
     "op": "A58|Benko Gambit Accepted: Fully Accepted Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8mozg3nmnv",
+   "d": "2026-12-14T02:10:30.532Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 177,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
