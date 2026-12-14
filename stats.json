@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:49:18.130Z",
- "games": 980,
- "api": 845,
- "finished": 926,
+ "updated": "2026-12-14T07:49:31.993Z",
+ "games": 981,
+ "api": 846,
+ "finished": 927,
  "abandoned": 54,
- "plies": 107504,
- "nodes": 6749,
+ "plies": 107688,
+ "nodes": 6756,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 436,
+  "0-1": 437,
   "1/2-1/2": 61,
   "1-0": 429
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 426,
+  "e4": 427,
   "Nf3": 87,
   "d4": 301,
   "Nc3": 14,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3811,25 +3811,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1rpw373g6xz",
-   "d": "2026-12-14T07:06:08.204Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Grob Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "au6ti7tfsh7",
    "d": "2026-12-14T07:06:31.736Z",
@@ -6655,6 +6636,25 @@
     "col": "",
     "fm": "e4",
     "op": "C10|French Defense: Paulsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qxg5hfdo8t",
+   "d": "2026-12-14T07:49:27.926Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
