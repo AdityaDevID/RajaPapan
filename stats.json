@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:57:52.584Z",
- "games": 1013,
- "api": 878,
- "finished": 959,
+ "updated": "2026-12-14T07:58:01.304Z",
+ "games": 1014,
+ "api": 879,
+ "finished": 960,
  "abandoned": 54,
- "plies": 111764,
- "nodes": 7003,
+ "plies": 111833,
+ "nodes": 7010,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 454,
   "1/2-1/2": 63,
-  "1-0": 442
+  "1-0": 443
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 446,
   "Nf3": 89,
-  "d4": 309,
+  "d4": 310,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -3279,7 +3279,7 @@
    "none": 0
   },
   "D11|Slav Defense: Modern Line": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ace540dvaa1",
-   "d": "2026-12-14T07:15:30.052Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Düsseldorf Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a6lkfqwaiuw",
    "d": "2026-12-14T07:15:58.625Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a131yq04vpp3",
+   "d": "2026-12-14T07:57:57.860Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D11|Slav Defense: Modern Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
