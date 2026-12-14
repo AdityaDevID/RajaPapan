@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:00:23.147Z",
- "games": 1475,
- "api": 1339,
- "finished": 1420,
+ "updated": "2026-12-14T11:00:32.006Z",
+ "games": 1476,
+ "api": 1340,
+ "finished": 1421,
  "abandoned": 55,
- "plies": 167270,
- "nodes": 10402,
+ "plies": 167392,
+ "nodes": 10412,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 670,
+  "0-1": 671,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 668,
+  "e4": 669,
   "Nf3": 126,
   "d4": 453,
   "Nc3": 20,
@@ -1875,7 +1875,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5027,25 +5027,6 @@
  },
  "recent": [
   {
-   "gid": "a1lvvq1bq79k",
-   "d": "2026-12-14T10:05:53.846Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 140,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C12|French Defense: Classical, 4. Bg5",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a8romw7e1uf",
    "d": "2026-12-14T10:06:26.722Z",
    "c": {
@@ -7870,6 +7851,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Ross Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1voryae5uw5",
+   "d": "2026-12-14T11:00:27.367Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
