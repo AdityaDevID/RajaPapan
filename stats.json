@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:10:20.942Z",
- "games": 1188,
- "api": 1052,
- "finished": 1133,
+ "updated": "2026-12-14T09:10:40.161Z",
+ "games": 1189,
+ "api": 1053,
+ "finished": 1134,
  "abandoned": 55,
- "plies": 132787,
- "nodes": 8301,
+ "plies": 132849,
+ "nodes": 8309,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 532,
+  "0-1": 533,
   "1/2-1/2": 82,
   "1-0": 519
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 532,
+  "e4": 533,
   "Nf3": 101,
   "d4": 362,
   "Nc3": 15,
@@ -1380,7 +1380,7 @@
    "none": 0
   },
   "C00|French Defense: Queen's Knight": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4316,25 +4316,6 @@
  },
  "recent": [
   {
-   "gid": "a14im94l9le1",
-   "d": "2026-12-14T08:07:22.821Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1m2px7kpgpg",
    "d": "2026-12-14T08:07:23.303Z",
    "c": {
@@ -7166,6 +7147,25 @@
     "col": "",
     "fm": "c4",
     "op": "A16|English Opening: Anglo-Indian Defense, Queen's Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22hppxu5cnt",
+   "d": "2026-12-14T09:10:36.524Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Queen's Knight",
     "rt": {},
     "acc": 0,
     "stars": 0,
