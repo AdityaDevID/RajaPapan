@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:04:43.803Z",
- "games": 2048,
- "api": 1912,
- "finished": 1993,
+ "updated": "2026-12-14T14:04:50.765Z",
+ "games": 2049,
+ "api": 1913,
+ "finished": 1994,
  "abandoned": 55,
- "plies": 235221,
- "nodes": 14461,
+ "plies": 235351,
+ "nodes": 14468,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 933,
+  "0-1": 934,
   "1/2-1/2": 133,
   "1-0": 927
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 906,
+  "e4": 907,
   "Nf3": 171,
   "d4": 656,
   "Nc3": 31,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6053,25 +6053,6 @@
  },
  "recent": [
   {
-   "gid": "a2bo34dnancz",
-   "d": "2026-12-14T13:16:27.211Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 215,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Czerniak Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "assjl6lfcso",
    "d": "2026-12-14T13:16:49.645Z",
    "c": {
@@ -8896,6 +8877,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A46|Indian Defense: Czech-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24o2fkxtw8p",
+   "d": "2026-12-14T14:04:15.893Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
