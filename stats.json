@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:25:41.858Z",
- "games": 2264,
- "api": 2128,
- "finished": 2209,
+ "updated": "2026-12-14T15:25:52.137Z",
+ "games": 2265,
+ "api": 2129,
+ "finished": 2210,
  "abandoned": 55,
- "plies": 262431,
- "nodes": 15953,
+ "plies": 262512,
+ "nodes": 15960,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1027,
   "1/2-1/2": 153,
-  "1-0": 1029
+  "1-0": 1030
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1007,
+  "e4": 1008,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -6177,7 +6177,7 @@
    "none": 0
   },
   "C00|French Defense: Schlechter Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6358,25 +6358,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a7mqbkfyqz4",
-   "d": "2026-12-14T14:26:21.245Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a19obrrxhlcs",
    "d": "2026-12-14T14:26:23.439Z",
@@ -9202,6 +9183,25 @@
     "col": "",
     "fm": "e4",
     "op": "B32|Sicilian Defense: Kalashnikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a106dihhep0j",
+   "d": "2026-12-14T15:25:44.821Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Schlechter Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
