@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:09:07.257Z",
- "games": 842,
- "api": 707,
- "finished": 788,
+ "updated": "2026-12-14T07:09:21.019Z",
+ "games": 843,
+ "api": 708,
+ "finished": 789,
  "abandoned": 54,
- "plies": 91323,
- "nodes": 5684,
+ "plies": 91437,
+ "nodes": 5690,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 369,
+  "0-1": 370,
   "1/2-1/2": 58,
   "1-0": 361
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 369,
+  "e4": 370,
   "Nf3": 75,
   "d4": 255,
   "Nc3": 12,
@@ -2154,7 +2154,7 @@
    "none": 0
   },
   "C47|Four Knights Game: Gunsberg Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3388,25 +3388,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a4a7hguge8p",
-   "d": "2026-12-14T06:23:42.465Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ci509xlihj",
    "d": "2026-12-14T06:23:52.357Z",
@@ -6232,6 +6213,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1v0pqbajw6w",
+   "d": "2026-12-14T07:09:17.378Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Gunsberg Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
