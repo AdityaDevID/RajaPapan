@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:15:52.899Z",
- "games": 2697,
- "api": 2561,
- "finished": 2642,
+ "updated": "2026-12-14T18:16:06.453Z",
+ "games": 2698,
+ "api": 2562,
+ "finished": 2643,
  "abandoned": 55,
- "plies": 315658,
- "nodes": 18874,
+ "plies": 315723,
+ "nodes": 18882,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1216,
   "1/2-1/2": 192,
-  "1-0": 1234
+  "1-0": 1235
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1196,
+  "e4": 1197,
   "Nf3": 220,
   "d4": 871,
   "Nc3": 38,
@@ -3036,7 +3036,7 @@
    "none": 0
   },
   "C23|Bishop's Opening: Calabrese Countergambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6953,25 +6953,6 @@
  },
  "recent": [
   {
-   "gid": "a1vi3wcqn4nr",
-   "d": "2026-12-14T17:20:39.716Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A53|Old Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2gmrvuw1xf0",
    "d": "2026-12-14T17:21:29.688Z",
    "c": {
@@ -9796,6 +9777,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a245hrqe7wz7",
+   "d": "2026-12-14T18:16:01.289Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening: Calabrese Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
