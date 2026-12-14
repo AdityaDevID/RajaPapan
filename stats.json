@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:49:39.776Z",
- "games": 2620,
- "api": 2484,
- "finished": 2565,
+ "updated": "2026-12-14T17:50:23.132Z",
+ "games": 2621,
+ "api": 2485,
+ "finished": 2566,
  "abandoned": 55,
- "plies": 306302,
- "nodes": 18350,
+ "plies": 306437,
+ "nodes": 18357,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1183,
   "1/2-1/2": 188,
-  "1-0": 1194
+  "1-0": 1195
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1175,
   "Nf3": 208,
-  "d4": 839,
+  "d4": 840,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 41,
+   "n": 42,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -6872,25 +6872,6 @@
  },
  "recent": [
   {
-   "gid": "a2fthk78enk9",
-   "d": "2026-12-14T16:52:48.651Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 296,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Max Lange Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22n4dkbolm7",
    "d": "2026-12-14T16:53:19.417Z",
    "c": {
@@ -9715,6 +9696,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Chigorin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apuxednyn7e",
+   "d": "2026-12-14T17:50:18.343Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
