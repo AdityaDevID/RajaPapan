@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:56:08.071Z",
- "games": 1839,
- "api": 1703,
- "finished": 1784,
+ "updated": "2026-12-14T12:56:12.383Z",
+ "games": 1840,
+ "api": 1704,
+ "finished": 1785,
  "abandoned": 55,
- "plies": 210012,
- "nodes": 12989,
+ "plies": 210090,
+ "nodes": 12998,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 832,
+  "0-1": 833,
   "1/2-1/2": 119,
   "1-0": 833
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 831,
+  "e4": 832,
   "Nf3": 159,
   "d4": 574,
   "Nc3": 25,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a1kdku1zrz2b",
-   "d": "2026-12-14T12:04:10.925Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Giraffe Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1fognt2wy64",
    "d": "2026-12-14T12:04:12.733Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Gunsberg Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avtkp5x9e5k",
+   "d": "2026-12-14T12:56:05.263Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
