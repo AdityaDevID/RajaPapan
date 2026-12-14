@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:44:02.429Z",
- "games": 1128,
- "api": 993,
- "finished": 1074,
+ "updated": "2026-12-14T08:44:30.490Z",
+ "games": 1129,
+ "api": 994,
+ "finished": 1075,
  "abandoned": 54,
- "plies": 125124,
- "nodes": 7873,
+ "plies": 125209,
+ "nodes": 7879,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 509,
   "1/2-1/2": 77,
-  "1-0": 488
+  "1-0": 489
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 497,
+  "e4": 498,
   "Nf3": 100,
   "d4": 349,
   "Nc3": 15,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4216,25 +4216,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22afna0yxqg",
-   "d": "2026-12-14T07:48:47.161Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 127,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B13|Caro-Kann Defense: Exchange Variation, Rubinstein Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "au3qdu92op3",
    "d": "2026-12-14T07:49:13.269Z",
@@ -7060,6 +7041,25 @@
     "col": "",
     "fm": "e4",
     "op": "B27|Pterodactyl Defense: Sicilian, Rhamphorhynchus",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25b9wri7o6n",
+   "d": "2026-12-14T08:44:26.914Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
