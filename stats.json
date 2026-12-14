@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:12:48.867Z",
- "games": 1193,
- "api": 1057,
- "finished": 1138,
+ "updated": "2026-12-14T09:12:54.447Z",
+ "games": 1194,
+ "api": 1058,
+ "finished": 1139,
  "abandoned": 55,
- "plies": 133291,
- "nodes": 8342,
+ "plies": 133359,
+ "nodes": 8352,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 535,
+  "0-1": 536,
   "1/2-1/2": 82,
   "1-0": 521
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 536,
+  "e4": 537,
   "Nf3": 101,
   "d4": 362,
   "Nc3": 16,
@@ -4330,28 +4330,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B22|Sicilian Defense: Alapin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "awys5eabww8",
-   "d": "2026-12-14T08:09:40.380Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C10|French Defense: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a250poinl9e7",
    "d": "2026-12-14T08:10:09.694Z",
@@ -7184,6 +7174,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A06|Zukertort Opening: Reversed Mexican Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahru5nj5b80",
+   "d": "2026-12-14T09:12:45.611Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B22|Sicilian Defense: Alapin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
