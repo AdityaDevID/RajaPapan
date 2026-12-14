@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1836-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12968-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1837-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12974-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-623-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.836** |
-| 🔌 Di antaranya dari API publik | 1.700 |
-| ✅ Selesai | 1.781 |
+| 🎮 Total pertandingan | **1.837** |
+| 🔌 Di antaranya dari API publik | 1.701 |
+| ✅ Selesai | 1.782 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.968** |
-| ♟️ Total langkah dimainkan (semua game) | 209.693 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.974** |
+| ♟️ Total langkah dimainkan (semua game) | 209.793 |
 | 📖 Pembukaan berbeda yang muncul | 623 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 830× (45,2%)
-- `d4` — 572× (31,2%)
+- `d4` — 573× (31,2%)
 - `Nf3` — 159× (8,7%)
 - `c4` — 152× (8,3%)
 - `Nc3` — 25× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.55 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Colle System, Anti-Colle | 100 |
 | 14 Des 2026, 19.55 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Caro-Kann Defensive System | 104 |
 | 14 Des 2026, 19.55 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 150 |
 | 14 Des 2026, 19.55 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 65 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.52 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Spielmann-Indian | 104 |
 | 14 Des 2026, 19.52 WIB | 🤝 Seri | 🔌 API | English Opening: Agincourt Defense | 286 |
 | 14 Des 2026, 19.52 WIB | ⚫ Hitam menang | 🔌 API | Queen's Indian Defense, with e3 | 110 |
-| 14 Des 2026, 19.51 WIB | 🤝 Seri | 🔌 API | Nimzo-Indian Defense: Rubinstein System | 257 |
 
 ## 🗂️ Cara data disimpan
 
