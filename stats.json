@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:30:04.674Z",
- "games": 494,
- "api": 359,
- "finished": 440,
+ "updated": "2026-12-14T05:30:17.062Z",
+ "games": 495,
+ "api": 360,
+ "finished": 441,
  "abandoned": 54,
- "plies": 55918,
- "nodes": 2844,
+ "plies": 56146,
+ "nodes": 2853,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 218,
+  "0-1": 219,
   "1/2-1/2": 46,
   "1-0": 176
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 215,
   "Nf3": 47,
-  "d4": 140,
+  "d4": 141,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1942,28 +1942,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A53|Old Indian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "atiu8fv3vd2",
-   "d": "2026-12-13T22:52:17.200Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1gow3on79xo",
    "d": "2026-12-13T22:55:19.262Z",
@@ -4796,6 +4786,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Janowski Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24dq57zi9gc",
+   "d": "2026-12-14T05:30:08.341Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 228,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A53|Old Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
