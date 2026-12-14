@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:44:11.577Z",
- "games": 1430,
- "api": 1294,
- "finished": 1375,
+ "updated": "2026-12-14T10:44:20.708Z",
+ "games": 1431,
+ "api": 1295,
+ "finished": 1376,
  "abandoned": 55,
- "plies": 162107,
- "nodes": 10070,
+ "plies": 162245,
+ "nodes": 10080,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 640,
+  "0-1": 641,
   "1/2-1/2": 96,
   "1-0": 639
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 645,
+  "e4": 646,
   "Nf3": 120,
   "d4": 440,
   "Nc3": 20,
@@ -4924,28 +4924,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B20|Sicilian Defense: Brick Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ambtfcwgy2r",
-   "d": "2026-12-14T09:49:48.626Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening: Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1lze7n923vs",
    "d": "2026-12-14T09:50:14.162Z",
@@ -7771,6 +7761,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q7jxabqttf",
+   "d": "2026-12-14T10:44:02.490Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 138,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Brick Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
