@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:54:55.179Z",
- "games": 2190,
- "api": 2054,
- "finished": 2135,
+ "updated": "2026-12-14T14:55:01.621Z",
+ "games": 2191,
+ "api": 2055,
+ "finished": 2136,
  "abandoned": 55,
- "plies": 253191,
- "nodes": 15466,
+ "plies": 253371,
+ "nodes": 15473,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 994,
+  "0-1": 995,
   "1/2-1/2": 148,
   "1-0": 993
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 969,
+  "e4": 970,
   "Nf3": 179,
   "d4": 707,
   "Nc3": 34,
@@ -4242,7 +4242,7 @@
    "none": 0
   },
   "C31|King's Gambit Declined: Falkbeer Countergambit, Milner-Barry Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6232,25 +6232,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aclkfvdpwye",
-   "d": "2026-12-14T14:03:25.820Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 166,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a14xnwu9g8hh",
    "d": "2026-12-14T14:03:22.603Z",
@@ -9076,6 +9057,25 @@
     "col": "",
     "fm": "d4",
     "op": "A31|English Opening: Symmetrical Variation, Anti-Benoni Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6uoou7g7s8",
+   "d": "2026-12-14T14:54:56.007Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 180,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Milner-Barry Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
