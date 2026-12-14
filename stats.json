@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:39:58.241Z",
- "games": 1792,
- "api": 1656,
- "finished": 1737,
+ "updated": "2026-12-14T12:40:15.254Z",
+ "games": 1793,
+ "api": 1657,
+ "finished": 1738,
  "abandoned": 55,
- "plies": 204247,
- "nodes": 12647,
+ "plies": 204392,
+ "nodes": 12652,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 812,
-  "1/2-1/2": 114,
+  "1/2-1/2": 115,
   "1-0": 811
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 810,
   "Nf3": 154,
-  "d4": 559,
+  "d4": 560,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -1947,7 +1947,7 @@
    "none": 0
   },
   "A53|Old Indian Defense": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5657,25 +5657,6 @@
  },
  "recent": [
   {
-   "gid": "a1u8sz9jfmjn",
-   "d": "2026-12-14T11:50:54.456Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 179,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Yusupov-Rubinstein System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22f0zuw9az4",
    "d": "2026-12-14T11:50:56.135Z",
    "c": {
@@ -8500,6 +8481,25 @@
     "col": "",
     "fm": "c4",
     "op": "E60|Indian Defense: West Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awzcbv6388o",
+   "d": "2026-12-14T12:40:11.239Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 145,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A53|Old Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
