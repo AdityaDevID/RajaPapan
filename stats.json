@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:13:38.012Z",
- "games": 1058,
- "api": 923,
- "finished": 1004,
+ "updated": "2026-12-14T08:13:43.912Z",
+ "games": 1059,
+ "api": 924,
+ "finished": 1005,
  "abandoned": 54,
- "plies": 116967,
- "nodes": 7340,
+ "plies": 117203,
+ "nodes": 7348,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 481,
-  "1/2-1/2": 67,
+  "1/2-1/2": 68,
   "1-0": 456
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 466,
+  "e4": 467,
   "Nf3": 93,
   "d4": 326,
   "Nc3": 14,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3991,25 +3991,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aspctwriq9g",
-   "d": "2026-12-14T07:29:40.322Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C22|Center Game: Berger Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1mzqhplcy6a",
    "d": "2026-12-14T07:29:45.552Z",
@@ -6835,6 +6816,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Mexican Defense: Horsefly Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2bt2ysmh1mf",
+   "d": "2026-12-14T08:13:40.138Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 236,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
