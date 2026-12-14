@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:25:24.672Z",
- "games": 455,
- "api": 320,
- "finished": 401,
+ "updated": "2026-12-14T04:27:17.450Z",
+ "games": 456,
+ "api": 321,
+ "finished": 402,
  "abandoned": 54,
- "plies": 51657,
- "nodes": 2593,
+ "plies": 51766,
+ "nodes": 2599,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 202,
   "1/2-1/2": 45,
-  "1-0": 154
+  "1-0": 155
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 201,
-  "Nf3": 42,
+  "Nf3": 43,
   "d4": 127,
   "Nc3": 3,
   "g3": 3,
@@ -1322,7 +1322,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a12eejvn978v",
-   "d": "2026-12-13T21:11:00.964Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26dj15g6aza",
    "d": "2026-12-13T21:13:39.259Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Latvian Gambit Accepted: Bilguer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29fy6m3gjux",
+   "d": "2026-12-14T04:27:08.244Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,

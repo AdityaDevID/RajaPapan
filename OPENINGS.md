@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 11.25 WIB · 190 pembukaan berbeda dari 455 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 11.27 WIB · 190 pembukaan berbeda dari 456 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -30,17 +30,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 21 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
 | 22 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 23 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 24 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 25 | A48 | Queen's Pawn Game: Barry Attack | **4** | 0 / 0 | 0 | 0 | 0 |
-| 26 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
-| 27 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 28 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 29 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
-| 30 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 31 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 33 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 34 | A05 | King's Indian Attack | **3** | 0 / 0 | 0 | 0 | 0 |
+| 24 | A05 | King's Indian Attack | **4** | 0 / 0 | 0 | 0 | 0 |
+| 25 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 26 | A48 | Queen's Pawn Game: Barry Attack | **4** | 0 / 0 | 0 | 0 | 0 |
+| 27 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 28 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 29 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 30 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
+| 31 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 32 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 34 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 35 | C40 | Latvian Gambit Accepted: Bilguer Variation | **3** | 1 / 0 | 0 | 0 | 0 |
 | 36 | D30 | Queen's Gambit Declined | **3** | 0 / 0 | 0 | 0 | 0 |
 | 37 | B01 | Scandinavian Defense: Panov Transfer | **3** | 1 / 0 | 0 | 0 | 0 |
