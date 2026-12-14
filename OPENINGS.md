@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.08 WIB · 757 pembukaan berbeda dari 2.675 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.09 WIB · 757 pembukaan berbeda dari 2.676 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -52,11 +52,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 43 | A11 | English Opening: Caro-Kann Defensive System | **12** | 0 / 0 | 0 | 0 | 0 |
 | 44 | C44 | King's Pawn Game: Tayler Opening | **12** | 0 / 0 | 0 | 0 | 0 |
 | 45 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
-| 46 | B23 | Sicilian Defense: Closed | **12** | 1 / 0 | 0 | 0 | 1 |
-| 47 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **11** | 0 / 0 | 0 | 0 | 0 |
-| 48 | B00 | Nimzowitsch Defense: Woodchuck Variation | **11** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A53 | Old Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A48 | Queen's Pawn Game: Barry Attack | **11** | 0 / 0 | 0 | 0 | 0 |
+| 46 | A48 | Queen's Pawn Game: Barry Attack | **12** | 0 / 0 | 0 | 0 | 0 |
+| 47 | B23 | Sicilian Defense: Closed | **12** | 1 / 0 | 0 | 0 | 1 |
+| 48 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **11** | 0 / 0 | 0 | 0 | 0 |
+| 49 | B00 | Nimzowitsch Defense: Woodchuck Variation | **11** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A53 | Old Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
 | 51 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
 | 52 | A03 | Bird Opening: Dutch Variation | **10** | 4 / 0 | 0 | 0 | 3 |
 | 53 | A28 | English Opening: King's English Variation, Four Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
