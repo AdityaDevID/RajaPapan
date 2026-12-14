@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:51:27.659Z",
- "games": 1450,
- "api": 1314,
- "finished": 1395,
+ "updated": "2026-12-14T10:51:41.376Z",
+ "games": 1451,
+ "api": 1315,
+ "finished": 1396,
  "abandoned": 55,
- "plies": 164351,
- "nodes": 10227,
+ "plies": 164486,
+ "nodes": 10235,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 652,
   "1/2-1/2": 96,
-  "1-0": 647
+  "1-0": 648
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 655,
   "Nf3": 123,
-  "d4": 445,
+  "d4": 446,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -1497,7 +1497,7 @@
    "none": 0
   },
   "A50|Indian Defense: Normal Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4982,25 +4982,6 @@
  },
  "recent": [
   {
-   "gid": "akhzur0gh7l",
-   "d": "2026-12-14T09:56:45.204Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a27s5cm59c0l",
    "d": "2026-12-14T09:57:28.404Z",
    "c": {
@@ -7825,6 +7806,25 @@
     "col": "",
     "fm": "e4",
     "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Modern Transfer",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqcpn2hk7he",
+   "d": "2026-12-14T10:51:37.866Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
