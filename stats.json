@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:24:27.863Z",
- "games": 2557,
- "api": 2421,
- "finished": 2502,
+ "updated": "2026-12-14T17:24:32.918Z",
+ "games": 2558,
+ "api": 2422,
+ "finished": 2503,
  "abandoned": 55,
- "plies": 298395,
- "nodes": 17940,
+ "plies": 298495,
+ "nodes": 17948,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1152,
+  "0-1": 1153,
   "1/2-1/2": 185,
   "1-0": 1165
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1141,
+  "e4": 1142,
   "Nf3": 204,
   "d4": 822,
   "Nc3": 35,
@@ -3126,7 +3126,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Myers Attack, with a4": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "a22htn37t2pk",
-   "d": "2026-12-14T16:26:38.817Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1k03mu034kh",
    "d": "2026-12-14T16:27:01.978Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29yhh1nk0ti",
+   "d": "2026-12-14T17:24:28.954Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Myers Attack, with a4",
     "rt": {},
     "acc": 0,
     "stars": 0,
