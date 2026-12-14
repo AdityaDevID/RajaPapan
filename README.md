@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1125-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7853-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1126-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7860-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-457-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.125** |
-| 🔌 Di antaranya dari API publik | 990 |
-| ✅ Selesai | 1.071 |
+| 🎮 Total pertandingan | **1.126** |
+| 🔌 Di antaranya dari API publik | 991 |
+| ✅ Selesai | 1.072 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.853** |
-| ♟️ Total langkah dimainkan (semua game) | 124.822 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.860** |
+| ♟️ Total langkah dimainkan (semua game) | 124.968 |
 | 📖 Pembukaan berbeda yang muncul | 457 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 495× (44%)
+- `e4` — 496× (44%)
 - `d4` — 348× (30,9%)
 - `Nf3` — 100× (8,9%)
 - `c4` — 98× (8,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.42 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 146 |
 | 14 Des 2026, 15.41 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Austrian Defense | 63 |
 | 14 Des 2026, 15.41 WIB | ⚪ Putih menang | 🔌 API | Center Game: Hall Variation | 137 |
 | 14 Des 2026, 15.41 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 35 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.40 WIB | ⚪ Putih menang | 🔌 API | Horwitz Defense | 51 |
 | 14 Des 2026, 15.40 WIB | ⚫ Hitam menang | 🔌 API | Scotch Game: Scotch Gambit, Advance Variation | 52 |
 | 14 Des 2026, 15.39 WIB | 🤝 Seri | 🔌 API | Four Knights Game: Scotch Variation Accepted, Main Line | 188 |
-| 14 Des 2026, 15.38 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Normal Variation | 124 |
 
 ## 🗂️ Cara data disimpan
 

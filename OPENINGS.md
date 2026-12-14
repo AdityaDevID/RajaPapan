@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.42 WIB · 457 pembukaan berbeda dari 1.125 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.42 WIB · 457 pembukaan berbeda dari 1.126 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -35,14 +35,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 26 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 27 | A05 | King's Indian Attack | **7** | 0 / 0 | 0 | 0 | 0 |
 | 28 | B00 | Nimzowitsch Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 29 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 30 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 31 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
-| 32 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 33 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
-| 34 | C40 | King's Knight Opening | **6** | 0 / 0 | 0 | 0 | 0 |
-| 35 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 36 | B00 | Nimzowitsch Defense: Mikenas Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 29 | B00 | Nimzowitsch Defense: Mikenas Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 30 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 31 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 32 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
+| 33 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 34 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
+| 35 | C40 | King's Knight Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 36 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 37 | D30 | Queen's Gambit Declined | **6** | 0 / 0 | 0 | 0 | 0 |
 | 38 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
 | 39 | A48 | Queen's Pawn Game: Barry Attack | **6** | 0 / 0 | 0 | 0 | 0 |
