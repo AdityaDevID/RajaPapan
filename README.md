@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-557-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3394-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-558-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3403-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-245-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **557** |
-| 🔌 Di antaranya dari API publik | 422 |
-| ✅ Selesai | 503 |
+| 🎮 Total pertandingan | **558** |
+| 🔌 Di antaranya dari API publik | 423 |
+| ✅ Selesai | 504 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.394** |
-| ♟️ Total langkah dimainkan (semua game) | 61.988 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.403** |
+| ♟️ Total langkah dimainkan (semua game) | 62.041 |
 | 📖 Pembukaan berbeda yang muncul | 245 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 243× (43,6%)
-- `d4` — 160× (28,7%)
+- `e4` — 243× (43,5%)
+- `d4` — 161× (28,9%)
 - `c4` — 64× (11,5%)
-- `Nf3` — 51× (9,2%)
+- `Nf3` — 51× (9,1%)
 - `f4` — 10× (1,8%)
 - `b4` — 5× (0,9%)
 - `Nc3` — 4× (0,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.45 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 53 |
 | 14 Des 2026, 12.45 WIB | ⚪ Putih menang | 🔌 API | Scotch Game | 63 |
 | 14 Des 2026, 12.45 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation | 217 |
 | 14 Des 2026, 12.45 WIB | ⚪ Putih menang | 🔌 API | Polish Opening, with d5 | 67 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.43 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 102 |
 | 14 Des 2026, 12.43 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 84 |
 | 14 Des 2026, 12.43 WIB | ⚪ Putih menang | 🔌 API | Slav Indian: Kudischewitsch Gambit | 87 |
-| 14 Des 2026, 12.43 WIB | ⚪ Putih menang | 🔌 API | King's Knight Opening | 79 |
 
 ## 🗂️ Cara data disimpan
 

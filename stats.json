@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:45:21.045Z",
- "games": 557,
- "api": 422,
- "finished": 503,
+ "updated": "2026-12-14T05:45:23.927Z",
+ "games": 558,
+ "api": 423,
+ "finished": 504,
  "abandoned": 54,
- "plies": 61988,
- "nodes": 3394,
+ "plies": 62041,
+ "nodes": 3403,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 251,
   "1/2-1/2": 46,
-  "1-0": 206
+  "1-0": 207
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 243,
   "Nf3": 51,
-  "d4": 160,
+  "d4": 161,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -2009,7 +2009,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2298,25 +2298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a21lmo10kqsk",
-   "d": "2026-12-14T02:02:24.049Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1m63ij4k575",
    "d": "2026-12-14T02:03:42.609Z",
@@ -5149,6 +5130,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|Scotch Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25ojr3nyxed",
+   "d": "2026-12-14T05:45:20.647Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
