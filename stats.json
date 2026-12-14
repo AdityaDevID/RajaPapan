@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:59:21.187Z",
- "games": 1309,
- "api": 1173,
- "finished": 1254,
+ "updated": "2026-12-14T09:59:32.006Z",
+ "games": 1310,
+ "api": 1174,
+ "finished": 1255,
  "abandoned": 55,
- "plies": 146606,
+ "plies": 146703,
  "nodes": 9203,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 587,
   "1/2-1/2": 86,
-  "1-0": 581
+  "1-0": 582
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 591,
+  "e4": 592,
   "Nf3": 109,
   "d4": 398,
   "Nc3": 17,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 44,
+   "n": 45,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4703,25 +4703,6 @@
  },
  "recent": [
   {
-   "gid": "alraw0831il",
-   "d": "2026-12-14T08:58:59.157Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 50,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vqf7mg8225",
    "d": "2026-12-14T08:59:18.814Z",
    "c": {
@@ -7553,6 +7534,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense: Czech Variation, with Nc3",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14mc0my1i0g",
+   "d": "2026-12-14T09:59:28.248Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
