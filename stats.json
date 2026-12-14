@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:46:27.203Z",
- "games": 1277,
- "api": 1141,
- "finished": 1222,
+ "updated": "2026-12-14T09:46:32.979Z",
+ "games": 1278,
+ "api": 1142,
+ "finished": 1223,
  "abandoned": 55,
- "plies": 143035,
- "nodes": 8949,
+ "plies": 143213,
+ "nodes": 8955,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 570,
+  "0-1": 571,
   "1/2-1/2": 85,
   "1-0": 567
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 578,
+  "e4": 579,
   "Nf3": 106,
   "d4": 387,
   "Nc3": 16,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4603,25 +4603,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1aq9cfeq9ig",
-   "d": "2026-12-14T08:43:58.632Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 61,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B27|Pterodactyl Defense: Sicilian, Rhamphorhynchus",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25b9wri7o6n",
    "d": "2026-12-14T08:44:26.914Z",
@@ -7454,6 +7435,25 @@
     "col": "",
     "fm": "d4",
     "op": "E53|Nimzo-Indian Defense: Normal Variation, Gligoric System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25pd1dbtuh",
+   "d": "2026-12-14T09:46:29.062Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 178,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
