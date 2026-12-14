@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 22.08 WIB · 690 pembukaan berbeda dari 2.222 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 22.09 WIB · 690 pembukaan berbeda dari 2.223 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -76,18 +76,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 67 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
 | 68 | C44 | King's Knight Opening: Normal Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 69 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 70 | D02 | Queen's Pawn Game: Zukertort Variation | **7** | 0 / 1 | 0 | 0 | 1 |
-| 71 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 72 | A81 | Dutch Defense: Fianchetto Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 73 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 74 | C10 | French Defense: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 75 | C00 | French Defense: Queen's Knight | **6** | 0 / 0 | 0 | 0 | 0 |
-| 76 | C00 | French Defense: St. George Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 77 | A48 | London System | **6** | 0 / 0 | 0 | 0 | 0 |
-| 78 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 79 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 80 | A01 | Nimzo-Larsen Attack: Modern Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 81 | B00 | Nimzowitsch Defense: Declined Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 70 | B00 | Nimzowitsch Defense: Declined Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 71 | D02 | Queen's Pawn Game: Zukertort Variation | **7** | 0 / 1 | 0 | 0 | 1 |
+| 72 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 73 | A81 | Dutch Defense: Fianchetto Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 74 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 75 | C10 | French Defense: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 76 | C00 | French Defense: Queen's Knight | **6** | 0 / 0 | 0 | 0 | 0 |
+| 77 | C00 | French Defense: St. George Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 78 | A48 | London System | **6** | 0 / 0 | 0 | 0 | 0 |
+| 79 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 80 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 81 | A01 | Nimzo-Larsen Attack: Modern Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 82 | C41 | Philidor Defense | **6** | 0 / 0 | 0 | 0 | 0 |
 | 83 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
 | 84 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
