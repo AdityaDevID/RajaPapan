@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:43:21.758Z",
- "games": 761,
- "api": 626,
- "finished": 707,
+ "updated": "2026-12-14T06:43:40.192Z",
+ "games": 762,
+ "api": 627,
+ "finished": 708,
  "abandoned": 54,
- "plies": 82679,
- "nodes": 5065,
+ "plies": 82740,
+ "nodes": 5073,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 339,
   "1/2-1/2": 55,
-  "1-0": 313
+  "1-0": 314
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 333,
+  "e4": 334,
   "Nf3": 69,
   "d4": 226,
   "Nc3": 10,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3055,25 +3055,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1stiip0b8qc",
-   "d": "2026-12-14T06:00:28.572Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|Rat Defense: Small Center Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae5ho0uoh46",
    "d": "2026-12-14T06:00:44.272Z",
@@ -5899,6 +5880,25 @@
     "col": "",
     "fm": "e4",
     "op": "C12|French Defense: Classical, 4. Bg5",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10n4q0rz8ot",
+   "d": "2026-12-14T06:43:36.712Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
