@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:30:20.908Z",
- "games": 1946,
- "api": 1810,
- "finished": 1891,
+ "updated": "2026-12-14T13:30:27.288Z",
+ "games": 1947,
+ "api": 1811,
+ "finished": 1892,
  "abandoned": 55,
- "plies": 222814,
- "nodes": 13731,
+ "plies": 222895,
+ "nodes": 13733,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 884,
   "1/2-1/2": 125,
-  "1-0": 882
+  "1-0": 883
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 876,
   "Nf3": 163,
-  "d4": 617,
+  "d4": 618,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -1290,7 +1290,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5846,25 +5846,6 @@
  },
  "recent": [
   {
-   "gid": "a4zwohrnp7g",
-   "d": "2026-12-14T12:40:58.525Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 277,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D31|Semi-Slav Defense: Accelerated Move Order",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a166mq8z93ct",
    "d": "2026-12-14T12:41:04.212Z",
    "c": {
@@ -8689,6 +8670,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Gunderam Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af0s2j6jwh5",
+   "d": "2026-12-14T13:30:16.097Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
