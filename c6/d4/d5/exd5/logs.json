@@ -1,7 +1,7 @@
 {
- "count": 2,
+ "count": 3,
  "results": {
-  "1-0": 2
+  "1-0": 3
  },
  "games": [
   {
@@ -321,6 +321,72 @@
     "points": 0,
     "acc": 0,
     "opening": "Caro-Kann Defense: Panov Attack",
+    "eco": "B13"
+   }
+  },
+  {
+   "date": "2026-12-14T08:51:18.227Z",
+   "gid": "a1chngshzphr",
+   "src": "api",
+   "end": "mate",
+   "result": "1-0",
+   "moves": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "exd5",
+    "Qa5+",
+    "Bd2",
+    "Qxd5",
+    "Nf3",
+    "Qd8",
+    "Bc4",
+    "Nd7",
+    "Qe2",
+    "Ngf6",
+    "Nc3",
+    "b5",
+    "Bd3",
+    "Bb7",
+    "O-O",
+    "g6",
+    "Ne4",
+    "a5",
+    "Nd6#"
+   ],
+   "ratings": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "stats": {
+    "hints": 0,
+    "undos": 0,
+    "stars": 0,
+    "points": 0,
+    "acc": 0,
+    "opening": "Caro-Kann Defense: Exchange Variation",
     "eco": "B13"
    }
   }
