@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:35:30.802Z",
- "games": 1592,
- "api": 1456,
- "finished": 1537,
+ "updated": "2026-12-14T11:36:08.630Z",
+ "games": 1593,
+ "api": 1457,
+ "finished": 1538,
  "abandoned": 55,
- "plies": 180320,
- "nodes": 11237,
+ "plies": 180409,
+ "nodes": 11241,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 728,
   "1/2-1/2": 100,
-  "1-0": 709
+  "1-0": 710
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 723,
+  "e4": 724,
   "Nf3": 137,
   "d4": 490,
   "Nc3": 22,
@@ -1875,7 +1875,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5243,25 +5243,6 @@
  },
  "recent": [
   {
-   "gid": "a5bjx6yzwea",
-   "d": "2026-12-14T10:49:13.087Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 40,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1nk9m0s784x",
    "d": "2026-12-14T10:49:22.437Z",
    "c": {
@@ -8086,6 +8067,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10cb4p6byti",
+   "d": "2026-12-14T11:36:04.212Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
