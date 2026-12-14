@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:19:30.064Z",
- "games": 1739,
- "api": 1603,
- "finished": 1684,
+ "updated": "2026-12-14T12:19:35.133Z",
+ "games": 1740,
+ "api": 1604,
+ "finished": 1685,
  "abandoned": 55,
- "plies": 197858,
- "nodes": 12245,
+ "plies": 197999,
+ "nodes": 12253,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 794,
   "1/2-1/2": 109,
-  "1-0": 781
+  "1-0": 782
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 790,
-  "Nf3": 146,
+  "Nf3": 147,
   "d4": 540,
   "Nc3": 25,
   "g3": 17,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 21,
+   "n": 22,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5540,25 +5540,6 @@
  },
  "recent": [
   {
-   "gid": "a1vhpqc8845o",
-   "d": "2026-12-14T11:35:10.023Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ya529hynpf",
    "d": "2026-12-14T11:35:22.812Z",
    "c": {
@@ -8383,6 +8364,25 @@
     "col": "",
     "fm": "c4",
     "op": "A18|English Opening: Mikenas-Carls Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adqmfethze3",
+   "d": "2026-12-14T12:19:32.037Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
