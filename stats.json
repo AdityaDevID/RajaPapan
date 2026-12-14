@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:39:41.902Z",
- "games": 1791,
- "api": 1655,
- "finished": 1736,
+ "updated": "2026-12-14T12:39:58.241Z",
+ "games": 1792,
+ "api": 1656,
+ "finished": 1737,
  "abandoned": 55,
- "plies": 204122,
- "nodes": 12639,
+ "plies": 204247,
+ "nodes": 12647,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 812,
   "1/2-1/2": 114,
-  "1-0": 810
+  "1-0": 811
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 23,
-  "c4": 146,
+  "c4": 147,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -2505,7 +2505,7 @@
    "none": 0
   },
   "E60|Indian Defense: West Indian Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5657,25 +5657,6 @@
  },
  "recent": [
   {
-   "gid": "a18hd3alcq61",
-   "d": "2026-12-14T11:50:31.078Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 135,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: MacLeod Attack, Lasa Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1u8sz9jfmjn",
    "d": "2026-12-14T11:50:54.456Z",
    "c": {
@@ -8500,6 +8481,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ft3m7vc9eb",
+   "d": "2026-12-14T12:39:50.202Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "E60|Indian Defense: West Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
