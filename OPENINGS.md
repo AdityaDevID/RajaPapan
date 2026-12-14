@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 12.35 WIB · 222 pembukaan berbeda dari 523 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 12.36 WIB · 223 pembukaan berbeda dari 524 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -223,11 +223,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 214 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
 | 215 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
 | 216 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 217 | C25 | Vienna Game: Paulsen Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 218 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 219 | A06 | Zukertort Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 220 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 221 | A04 | Zukertort Opening: Ross Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 222 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 217 | A00 | Van't Kruijs Opening | **1** | 0 / 0 | 0 | 0 | 0 |
+| 218 | C25 | Vienna Game: Paulsen Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 219 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 220 | A06 | Zukertort Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 221 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 222 | A04 | Zukertort Opening: Ross Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 223 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)
