@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T03:02:21.010Z",
- "games": 433,
- "api": 298,
- "finished": 379,
+ "updated": "2026-12-14T03:04:39.347Z",
+ "games": 434,
+ "api": 299,
+ "finished": 380,
  "abandoned": 54,
- "plies": 48267,
- "nodes": 2519,
+ "plies": 48400,
+ "nodes": 2521,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 191,
   "1/2-1/2": 44,
-  "1-0": 144
+  "1-0": 145
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 189,
+  "e4": 190,
   "Nf3": 40,
   "d4": 122,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 33,
+   "n": 34,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1764,25 +1764,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1iahk90ilbk",
-   "d": "2026-12-13T20:12:42.928Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "alwd649z0za",
    "d": "2026-12-13T20:14:40.841Z",
@@ -4628,6 +4609,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14l4i25ou4h",
+   "d": "2026-12-14T03:04:30.181Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 133,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
