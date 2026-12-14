@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2511-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17637-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2512-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17645-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-733-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.511** |
-| 🔌 Di antaranya dari API publik | 2.375 |
-| ✅ Selesai | 2.456 |
+| 🎮 Total pertandingan | **2.512** |
+| 🔌 Di antaranya dari API publik | 2.376 |
+| ✅ Selesai | 2.457 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.637** |
-| ♟️ Total langkah dimainkan (semua game) | 292.153 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.645** |
+| ♟️ Total langkah dimainkan (semua game) | 292.252 |
 | 📖 Pembukaan berbeda yang muncul | 733 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.122× (44,7%)
+- `e4` — 1.123× (44,7%)
 - `d4` — 806× (32,1%)
 - `c4` — 207× (8,2%)
 - `Nf3` — 200× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.05 WIB | ⚪ Putih menang | 🔌 API | Modern Defense | 99 |
 | 15 Des 2026, 00.05 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 108 |
 | 15 Des 2026, 00.05 WIB | 🤝 Seri | 🔌 API | Queen's Pawn Game: Barry Attack | 272 |
 | 15 Des 2026, 00.04 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Lolli Variation | 45 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.03 WIB | 🤝 Seri | 🔌 API | Ruy Lopez: Schliemann Defense | 289 |
 | 15 Des 2026, 00.03 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 107 |
 | 15 Des 2026, 00.03 WIB | ⚫ Hitam menang | 🔌 API | Philidor Defense | 112 |
-| 15 Des 2026, 00.03 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 116 |
 
 ## 🗂️ Cara data disimpan
 

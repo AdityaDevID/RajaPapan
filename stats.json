@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:05:31.215Z",
- "games": 2511,
- "api": 2375,
- "finished": 2456,
+ "updated": "2026-12-14T17:05:47.487Z",
+ "games": 2512,
+ "api": 2376,
+ "finished": 2457,
  "abandoned": 55,
- "plies": 292153,
- "nodes": 17637,
+ "plies": 292252,
+ "nodes": 17645,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1133,
   "1/2-1/2": 177,
-  "1-0": 1146
+  "1-0": 1147
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1122,
+  "e4": 1123,
   "Nf3": 200,
   "d4": 806,
   "Nc3": 34,
@@ -3027,7 +3027,7 @@
    "none": 0
   },
   "B06|Modern Defense": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6692,25 +6692,6 @@
  },
  "recent": [
   {
-   "gid": "a89tvimdyty",
-   "d": "2026-12-14T16:07:56.072Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 249,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D01|Richter-Veresov Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "amzhji9tex",
    "d": "2026-12-14T16:08:20.366Z",
    "c": {
@@ -9535,6 +9516,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a73ofu1akio",
+   "d": "2026-12-14T17:05:41.806Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
