@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.20 WIB · 521 pembukaan berbeda dari 1.352 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.21 WIB · 521 pembukaan berbeda dari 1.353 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -43,15 +43,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 34 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 35 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 36 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 37 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 38 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
-| 39 | A43 | Benoni Defense: French Benoni | **6** | 0 / 0 | 0 | 0 | 0 |
-| 40 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 41 | A30 | English Opening: Symmetrical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 42 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 43 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 44 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
-| 45 | D02 | Queen's Pawn Game: Symmetrical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 37 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 38 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 39 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
+| 40 | A43 | Benoni Defense: French Benoni | **6** | 0 / 0 | 0 | 0 | 0 |
+| 41 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 42 | A30 | English Opening: Symmetrical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 43 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 44 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 45 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
 | 46 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
 | 47 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
 | 48 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
