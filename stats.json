@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:57:54.690Z",
- "games": 1668,
- "api": 1532,
- "finished": 1613,
+ "updated": "2026-12-14T11:58:06.261Z",
+ "games": 1669,
+ "api": 1533,
+ "finished": 1614,
  "abandoned": 55,
- "plies": 189229,
- "nodes": 11753,
+ "plies": 189313,
+ "nodes": 11760,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 759,
+  "0-1": 760,
   "1/2-1/2": 108,
   "1-0": 746
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 760,
+  "e4": 761,
   "Nf3": 143,
   "d4": 517,
   "Nc3": 22,
@@ -5347,28 +5347,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C31|King's Gambit Declined: Falkbeer Countergambit, Nimzowitsch-Marshall Countergambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a20pwn9i0wof",
-   "d": "2026-12-14T11:13:03.150Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 40,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ar47jq8vxw7",
    "d": "2026-12-14T11:13:08.217Z",
@@ -8194,6 +8184,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qjlsov6yhl",
+   "d": "2026-12-14T11:58:02.585Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Nimzowitsch-Marshall Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
