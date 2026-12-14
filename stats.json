@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:57:37.393Z",
- "games": 2646,
- "api": 2510,
- "finished": 2591,
+ "updated": "2026-12-14T17:57:57.048Z",
+ "games": 2647,
+ "api": 2511,
+ "finished": 2592,
  "abandoned": 55,
- "plies": 309564,
- "nodes": 18523,
+ "plies": 309619,
+ "nodes": 18528,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1199,
   "1/2-1/2": 188,
-  "1-0": 1204
+  "1-0": 1205
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1182,
+  "e4": 1183,
   "Nf3": 213,
   "d4": 848,
   "Nc3": 37,
@@ -111,7 +111,7 @@
    "none": 0
   },
   "B50|Sicilian Defense": {
-   "n": 8,
+   "n": 9,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "a1a296rrneq6",
-   "d": "2026-12-14T17:01:22.277Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Spike Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a214v54663rx",
    "d": "2026-12-14T17:02:04.894Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "d4",
     "op": "D05|Queen's Pawn Game: Colle System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3z66tmfngd",
+   "d": "2026-12-14T17:57:53.568Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

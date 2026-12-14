@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2646-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18523-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2647-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18528-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-755-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.646** |
-| 🔌 Di antaranya dari API publik | 2.510 |
-| ✅ Selesai | 2.591 |
+| 🎮 Total pertandingan | **2.647** |
+| 🔌 Di antaranya dari API publik | 2.511 |
+| ✅ Selesai | 2.592 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.523** |
-| ♟️ Total langkah dimainkan (semua game) | 309.564 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.528** |
+| ♟️ Total langkah dimainkan (semua game) | 309.619 |
 | 📖 Pembukaan berbeda yang muncul | 755 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.182× (44,7%)
+- `e4` — 1.183× (44,7%)
 - `d4` — 848× (32%)
 - `c4` — 218× (8,2%)
 - `Nf3` — 213× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.57 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 55 |
 | 15 Des 2026, 00.56 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Colle System | 178 |
 | 15 Des 2026, 00.56 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Charousek Variation | 101 |
 | 15 Des 2026, 00.56 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Hedgehog System | 124 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.55 WIB | ⚫ Hitam menang | 🔌 API | Slav Defense: Modern Line | 118 |
 | 15 Des 2026, 00.55 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Attack: Double Fianchetto | 126 |
 | 15 Des 2026, 00.55 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Slav Invitation | 75 |
-| 15 Des 2026, 00.55 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation, Three Knights Variation | 108 |
 
 ## 🗂️ Cara data disimpan
 
