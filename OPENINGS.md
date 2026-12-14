@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.02 WIB · 271 pembukaan berbeda dari 619 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.02 WIB · 271 pembukaan berbeda dari 620 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -32,16 +32,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 23 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
 | 24 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 25 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 26 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 27 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 28 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 29 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 30 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 31 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
-| 32 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
-| 33 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 34 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **4** | 1 / 0 | 0 | 0 | 1 |
-| 35 | A06 | Zukertort Opening | **4** | 1 / 0 | 0 | 0 | 1 |
+| 26 | A06 | Zukertort Opening | **5** | 1 / 0 | 0 | 0 | 1 |
+| 27 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 28 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 29 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
+| 30 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 31 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 32 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 33 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
+| 34 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 35 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **4** | 1 / 0 | 0 | 0 | 1 |
 | 36 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 37 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
 | 38 | B10 | Caro-Kann Defense | **3** | 0 / 0 | 0 | 0 | 0 |

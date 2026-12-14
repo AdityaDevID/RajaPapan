@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:02:40.073Z",
- "games": 619,
- "api": 484,
- "finished": 565,
+ "updated": "2026-12-14T06:02:44.299Z",
+ "games": 620,
+ "api": 485,
+ "finished": 566,
  "abandoned": 54,
- "plies": 67992,
- "nodes": 3896,
+ "plies": 68256,
+ "nodes": 3905,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 278,
+  "0-1": 279,
   "1/2-1/2": 49,
   "1-0": 238
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 268,
-  "Nf3": 54,
+  "Nf3": 55,
   "d4": 186,
   "Nc3": 6,
   "g3": 4,
@@ -848,7 +848,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2532,25 +2532,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1l4wap3ogp5",
-   "d": "2026-12-14T05:08:46.534Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 220,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A11|English Opening: Caro-Kann Defensive System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a13hpxa90c9m",
    "d": "2026-12-14T05:09:54.621Z",
@@ -5376,6 +5357,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Knight Opening: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d0gnozxw5v",
+   "d": "2026-12-14T06:02:37.726Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 264,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
