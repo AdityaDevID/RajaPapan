@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:23:11.213Z",
- "games": 1216,
- "api": 1080,
- "finished": 1161,
+ "updated": "2026-12-14T09:23:43.769Z",
+ "games": 1217,
+ "api": 1081,
+ "finished": 1162,
  "abandoned": 55,
- "plies": 135954,
- "nodes": 8508,
+ "plies": 136020,
+ "nodes": 8514,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 549,
+  "0-1": 550,
   "1/2-1/2": 84,
   "1-0": 528
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 550,
+  "e4": 551,
   "Nf3": 102,
   "d4": 369,
   "Nc3": 16,
@@ -4375,28 +4375,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C22|Center Game: Normal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a17gcxtxk495",
-   "d": "2026-12-14T08:18:30.630Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 143,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E61|King's Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1imcl73pmiz",
    "d": "2026-12-14T08:19:22.303Z",
@@ -7229,6 +7219,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Advance Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26ivquieo0w",
+   "d": "2026-12-14T09:23:38.750Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C22|Center Game: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
