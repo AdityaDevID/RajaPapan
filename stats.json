@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:31:22.643Z",
- "games": 1770,
- "api": 1634,
- "finished": 1715,
+ "updated": "2026-12-14T12:31:34.216Z",
+ "games": 1771,
+ "api": 1635,
+ "finished": 1716,
  "abandoned": 55,
- "plies": 201659,
- "nodes": 12473,
+ "plies": 201775,
+ "nodes": 12478,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 801,
+  "0-1": 802,
   "1/2-1/2": 112,
   "1-0": 802
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 805,
-  "Nf3": 148,
+  "Nf3": 149,
   "d4": 551,
   "Nc3": 25,
   "g3": 17,
@@ -1272,7 +1272,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5603,25 +5603,6 @@
  },
  "recent": [
   {
-   "gid": "a8neyo86s1",
-   "d": "2026-12-14T11:42:56.789Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1736j8x7d36",
    "d": "2026-12-14T11:43:48.471Z",
    "c": {
@@ -8446,6 +8427,25 @@
     "col": "",
     "fm": "e4",
     "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avwzaeooqbm",
+   "d": "2026-12-14T12:31:26.759Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
