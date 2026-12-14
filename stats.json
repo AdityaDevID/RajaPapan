@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:41:12.409Z",
- "games": 1258,
- "api": 1122,
- "finished": 1203,
+ "updated": "2026-12-14T09:41:20.748Z",
+ "games": 1259,
+ "api": 1123,
+ "finished": 1204,
  "abandoned": 55,
- "plies": 140941,
- "nodes": 8816,
+ "plies": 141120,
+ "nodes": 8827,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 565,
   "1/2-1/2": 85,
-  "1-0": 553
+  "1-0": 554
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 570,
-  "Nf3": 104,
+  "Nf3": 105,
   "d4": 381,
   "Nc3": 16,
   "g3": 10,
@@ -4519,28 +4519,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Ware Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a25qveeendbe",
-   "d": "2026-12-14T08:34:47.185Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11szmhh2b8d",
    "d": "2026-12-14T08:35:25.692Z",
@@ -7373,6 +7363,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: French Variation, Westerinen Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1bt4bamxeqy",
+   "d": "2026-12-14T09:41:16.588Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 179,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Ware Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
