@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:06:57.506Z",
- "games": 2515,
- "api": 2379,
- "finished": 2460,
+ "updated": "2026-12-14T17:07:28.872Z",
+ "games": 2516,
+ "api": 2380,
+ "finished": 2461,
  "abandoned": 55,
- "plies": 292573,
- "nodes": 17661,
+ "plies": 292663,
+ "nodes": 17668,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1135,
+  "0-1": 1136,
   "1/2-1/2": 178,
   "1-0": 1147
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1124,
+  "e4": 1125,
   "Nf3": 200,
   "d4": 808,
   "Nc3": 34,
@@ -6697,28 +6697,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C56|Italian Game: Scotch Invitation Declined": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "agjnd4jwhfu",
-   "d": "2026-12-14T16:09:48.845Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1cp63wgt3x7",
    "d": "2026-12-14T16:09:50.926Z",
@@ -9544,6 +9534,25 @@
     "col": "",
     "fm": "d4",
     "op": "A83|Dutch Defense: Staunton Gambit, Lasker Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kctmb22hgr",
+   "d": "2026-12-14T17:07:23.646Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C56|Italian Game: Scotch Invitation Declined",
     "rt": {},
     "acc": 0,
     "stars": 0,
