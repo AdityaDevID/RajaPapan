@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:42:55.029Z",
- "games": 2161,
- "api": 2025,
- "finished": 2106,
+ "updated": "2026-12-14T14:43:09.124Z",
+ "games": 2162,
+ "api": 2026,
+ "finished": 2107,
  "abandoned": 55,
- "plies": 248842,
- "nodes": 15248,
+ "plies": 249024,
+ "nodes": 15255,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 982,
+  "0-1": 983,
   "1/2-1/2": 145,
   "1-0": 979
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 960,
   "Nf3": 176,
-  "d4": 695,
+  "d4": 696,
   "Nc3": 34,
   "g3": 23,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 37,
+   "n": 38,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "au15vxkolde",
-   "d": "2026-12-14T13:52:34.259Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Marshall Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a43xxwvk72c",
    "d": "2026-12-14T13:52:35.581Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "at5p9zcorw7",
+   "d": "2026-12-14T14:42:40.363Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 182,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
