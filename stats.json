@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:59:59.282Z",
- "games": 1312,
- "api": 1176,
- "finished": 1257,
+ "updated": "2026-12-14T10:00:18.356Z",
+ "games": 1313,
+ "api": 1177,
+ "finished": 1258,
  "abandoned": 55,
- "plies": 146972,
- "nodes": 9216,
+ "plies": 147159,
+ "nodes": 9224,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 588,
   "1/2-1/2": 86,
-  "1-0": 583
+  "1-0": 584
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 593,
-  "Nf3": 109,
+  "Nf3": 110,
   "d4": 399,
   "Nc3": 17,
   "g3": 13,
@@ -4699,28 +4699,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A11|Réti Opening: Anglo-Slav Variation, with g3": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1yf4c5704kf",
-   "d": "2026-12-14T09:00:26.431Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a6z8lylzwov",
    "d": "2026-12-14T09:00:43.135Z",
@@ -7553,6 +7543,25 @@
     "col": "",
     "fm": "e4",
     "op": "C10|French Defense: Paulsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aowfglf5vam",
+   "d": "2026-12-14T10:00:13.076Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 187,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A11|Réti Opening: Anglo-Slav Variation, with g3",
     "rt": {},
     "acc": 0,
     "stars": 0,
