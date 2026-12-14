@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:08:47.739Z",
- "games": 2517,
- "api": 2381,
- "finished": 2462,
+ "updated": "2026-12-14T17:09:03.114Z",
+ "games": 2518,
+ "api": 2382,
+ "finished": 2463,
  "abandoned": 55,
- "plies": 292892,
- "nodes": 17677,
+ "plies": 293062,
+ "nodes": 17683,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1136,
+  "0-1": 1137,
   "1/2-1/2": 178,
   "1-0": 1148
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1125,
   "Nf3": 200,
-  "d4": 808,
+  "d4": 809,
   "Nc3": 35,
   "g3": 30,
   "d3": 4,
@@ -1992,7 +1992,7 @@
    "none": 0
   },
   "D05|Queen's Pawn Game: Colle System": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6710,25 +6710,6 @@
  },
  "recent": [
   {
-   "gid": "avlm769842h",
-   "d": "2026-12-14T16:09:59.197Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Slav Invitation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2ayok95hlhj",
    "d": "2026-12-14T16:10:27.665Z",
    "c": {
@@ -9553,6 +9534,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aeth8o1ol5h",
+   "d": "2026-12-14T17:08:58.255Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 170,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D05|Queen's Pawn Game: Colle System",
     "rt": {},
     "acc": 0,
     "stars": 0,
