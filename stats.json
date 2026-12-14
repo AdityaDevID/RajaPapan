@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:59:11.703Z",
- "games": 2031,
- "api": 1895,
- "finished": 1976,
+ "updated": "2026-12-14T13:59:27.024Z",
+ "games": 2032,
+ "api": 1896,
+ "finished": 1977,
  "abandoned": 55,
- "plies": 233446,
- "nodes": 14335,
+ "plies": 233533,
+ "nodes": 14340,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 921,
   "1/2-1/2": 133,
-  "1-0": 922
+  "1-0": 923
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 904,
   "Nf3": 170,
-  "d4": 647,
+  "d4": 648,
   "Nc3": 30,
   "g3": 18,
   "d3": 4,
@@ -6004,28 +6004,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D52|Queen's Gambit Declined: Cambridge Springs Defense, Rubinstein Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a7la3lyp8hn",
-   "d": "2026-12-14T13:09:07.127Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C11|French Defense: Classical Variation, Shirov-Anand Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "asfbe8pjxch",
    "d": "2026-12-14T13:11:19.756Z",
@@ -8851,6 +8841,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1e5z8d0m0oh",
+   "d": "2026-12-14T13:59:22.879Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D52|Queen's Gambit Declined: Cambridge Springs Defense, Rubinstein Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
