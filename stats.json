@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:03:23.549Z",
- "games": 623,
- "api": 488,
- "finished": 569,
+ "updated": "2026-12-14T06:03:31.042Z",
+ "games": 624,
+ "api": 489,
+ "finished": 570,
  "abandoned": 54,
- "plies": 68522,
- "nodes": 3922,
+ "plies": 68573,
+ "nodes": 3931,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 280,
   "1/2-1/2": 49,
-  "1-0": 240
+  "1-0": 241
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 269,
+  "e4": 270,
   "Nf3": 55,
   "d4": 188,
   "Nc3": 6,
@@ -2547,28 +2547,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C48|Four Knights Game: Spanish Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1qcnwbhhikb",
-   "d": "2026-12-14T05:25:14.015Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 52,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a17wumraw1yf",
    "d": "2026-12-14T05:25:23.537Z",
@@ -5394,6 +5384,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Accelerated Panov Attack, Pseudo-Scandinavian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22gha7vef03",
+   "d": "2026-12-14T06:03:27.444Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C48|Four Knights Game: Spanish Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
