@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:48:56.887Z",
- "games": 2178,
- "api": 2042,
- "finished": 2123,
+ "updated": "2026-12-14T14:49:10.518Z",
+ "games": 2179,
+ "api": 2043,
+ "finished": 2124,
  "abandoned": 55,
- "plies": 251369,
- "nodes": 15371,
+ "plies": 251526,
+ "nodes": 15380,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 989,
   "1/2-1/2": 147,
-  "1-0": 987
+  "1-0": 988
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 965,
-  "Nf3": 177,
+  "Nf3": 178,
   "d4": 703,
   "Nc3": 34,
   "g3": 24,
@@ -507,7 +507,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Zukertort Variation": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 1,
    "user": 0,
@@ -6224,25 +6224,6 @@
  },
  "recent": [
   {
-   "gid": "a72hsynty6d",
-   "d": "2026-12-14T13:58:58.669Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 209,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B33|Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "apy4pjlh6g3",
    "d": "2026-12-14T13:59:01.358Z",
    "c": {
@@ -9067,6 +9048,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening: Sicilian Invitation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5gla15qhgm",
+   "d": "2026-12-14T14:49:06.006Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 157,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Zukertort Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
