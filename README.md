@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1887-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13308-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1888-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13313-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-627-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.887** |
-| 🔌 Di antaranya dari API publik | 1.751 |
-| ✅ Selesai | 1.832 |
+| 🎮 Total pertandingan | **1.888** |
+| 🔌 Di antaranya dari API publik | 1.752 |
+| ✅ Selesai | 1.833 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.308** |
-| ♟️ Total langkah dimainkan (semua game) | 215.714 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.313** |
+| ♟️ Total langkah dimainkan (semua game) | 215.800 |
 | 📖 Pembukaan berbeda yang muncul | 627 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 851× (45,1%)
-- `d4` — 593× (31,4%)
+- `d4` — 594× (31,5%)
 - `Nf3` — 159× (8,4%)
 - `c4` — 155× (8,2%)
 - `Nc3` — 28× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.13 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Indian Defense: Romanishin Variation | 86 |
 | 14 Des 2026, 20.13 WIB | ⚫ Hitam menang | 🔌 API | Ruy Lopez: Berlin Defense | 102 |
 | 14 Des 2026, 20.12 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian | 146 |
 | 14 Des 2026, 20.12 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Normal Variation | 84 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.11 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense | 101 |
 | 14 Des 2026, 20.10 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense | 78 |
 | 14 Des 2026, 20.10 WIB | ⚫ Hitam menang | 🔌 API | Old Indian Defense: Ukrainian Variation | 116 |
-| 14 Des 2026, 20.09 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 85 |
 
 ## 🗂️ Cara data disimpan
 

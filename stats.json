@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:13:16.832Z",
- "games": 1887,
- "api": 1751,
- "finished": 1832,
+ "updated": "2026-12-14T13:13:33.293Z",
+ "games": 1888,
+ "api": 1752,
+ "finished": 1833,
  "abandoned": 55,
- "plies": 215714,
- "nodes": 13308,
+ "plies": 215800,
+ "nodes": 13313,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 859,
+  "0-1": 860,
   "1/2-1/2": 120,
   "1-0": 853
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 851,
   "Nf3": 159,
-  "d4": 593,
+  "d4": 594,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -1596,7 +1596,7 @@
    "none": 0
   },
   "E20|Nimzo-Indian Defense: Romanishin Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5738,25 +5738,6 @@
  },
  "recent": [
   {
-   "gid": "a1j3ff6pzzwl",
-   "d": "2026-12-14T12:19:20.548Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D30|Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ambkibl9oi5",
    "d": "2026-12-14T12:19:22.030Z",
    "c": {
@@ -8581,6 +8562,25 @@
     "col": "",
     "fm": "e4",
     "op": "C65|Ruy Lopez: Berlin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ygua135tet",
+   "d": "2026-12-14T13:13:29.327Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E20|Nimzo-Indian Defense: Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
