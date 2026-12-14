@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.43 WIB · 647 pembukaan berbeda dari 1.984 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.43 WIB · 647 pembukaan berbeda dari 1.985 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -50,20 +50,20 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 41 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
 | 42 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
 | 43 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
-| 44 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 45 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 46 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 47 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 48 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 49 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 50 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 51 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 52 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
-| 53 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 54 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 55 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 56 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 57 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 44 | A00 | Van't Kruijs Opening | **9** | 0 / 0 | 0 | 0 | 0 |
+| 45 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 46 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 47 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 48 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 50 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 51 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 53 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
+| 54 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 55 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 56 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 57 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
 | 58 | A02 | Bird Opening | **7** | 2 / 0 | 0 | 0 | 2 |
 | 59 | A03 | Bird Opening: Dutch Variation | **7** | 4 / 0 | 0 | 0 | 3 |
 | 60 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |

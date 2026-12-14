@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1984-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13995-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1985-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14004-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-647-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.984** |
-| 🔌 Di antaranya dari API publik | 1.848 |
-| ✅ Selesai | 1.929 |
+| 🎮 Total pertandingan | **1.985** |
+| 🔌 Di antaranya dari API publik | 1.849 |
+| ✅ Selesai | 1.930 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.995** |
-| ♟️ Total langkah dimainkan (semua game) | 227.413 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.004** |
+| ♟️ Total langkah dimainkan (semua game) | 227.497 |
 | 📖 Pembukaan berbeda yang muncul | 647 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,15 +79,15 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 887× (44,7%)
-- `d4` — 632× (31,9%)
+- `d4` — 632× (31,8%)
 - `Nf3` — 166× (8,4%)
 - `c4` — 166× (8,4%)
 - `Nc3` — 29× (1,5%)
 - `f4` — 26× (1,3%)
 - `b3` — 18× (0,9%)
 - `g3` — 17× (0,9%)
+- `e3` — 9× (0,5%)
 - `b4` — 8× (0,4%)
-- `e3` — 8× (0,4%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.43 WIB | ⚫ Hitam menang | 🔌 API | Van't Kruijs Opening | 84 |
 | 14 Des 2026, 20.43 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense | 123 |
 | 14 Des 2026, 20.42 WIB | ⚫ Hitam menang | 🔌 API | Bird Opening: From's Gambit | 114 |
 | 14 Des 2026, 20.42 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Accelerated London System | 113 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.41 WIB | 🤝 Seri | 🔌 API | Indian Defense | 170 |
 | 14 Des 2026, 20.40 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 135 |
 | 14 Des 2026, 20.40 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Advance Variation, Nimzowitsch Attack | 70 |
-| 14 Des 2026, 20.39 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 59 |
 
 ## 🗂️ Cara data disimpan
 
