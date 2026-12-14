@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:09:34.590Z",
- "games": 646,
- "api": 511,
- "finished": 592,
+ "updated": "2026-12-14T06:09:48.519Z",
+ "games": 647,
+ "api": 512,
+ "finished": 593,
  "abandoned": 54,
- "plies": 70979,
- "nodes": 4121,
+ "plies": 71072,
+ "nodes": 4130,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 291,
   "1/2-1/2": 52,
-  "1-0": 249
+  "1-0": 250
  },
  "out": {
   "user": 2,
@@ -76,7 +76,7 @@
   "Nc3": 7,
   "g3": 5,
   "d3": 4,
-  "f4": 10,
+  "f4": 11,
   "c4": 68,
   "Nh3": 1,
   "b4": 6,
@@ -2665,28 +2665,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A02|Bird Opening: Schlechter Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a26dj7oqvk7p",
-   "d": "2026-12-14T05:30:29.273Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 106,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajr2en1mhrj",
    "d": "2026-12-14T05:30:37.271Z",
@@ -5512,6 +5502,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ap0qx6b6gxx",
+   "d": "2026-12-14T06:09:45.078Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 93,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening: Schlechter Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
