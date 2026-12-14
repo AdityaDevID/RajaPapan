@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:42:06.144Z",
- "games": 1264,
- "api": 1128,
- "finished": 1209,
+ "updated": "2026-12-14T09:42:32.858Z",
+ "games": 1265,
+ "api": 1129,
+ "finished": 1210,
  "abandoned": 55,
- "plies": 141652,
- "nodes": 8866,
+ "plies": 141782,
+ "nodes": 8876,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 566,
+  "0-1": 567,
   "1/2-1/2": 85,
   "1-0": 558
  },
@@ -87,7 +87,7 @@
   "a4": 1,
   "f3": 2,
   "a3": 2,
-  "e3": 4,
+  "e3": 5,
   "b3": 11,
   "Na3": 3
  },
@@ -2091,7 +2091,7 @@
    "none": 0
   },
   "A00|Van't Kruijs Opening": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4558,25 +4558,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a14xqhbwa262",
-   "d": "2026-12-14T08:38:09.104Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Slav Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a5lyn5gd26s",
    "d": "2026-12-14T08:38:32.007Z",
@@ -7409,6 +7390,25 @@
     "col": "",
     "fm": "e4",
     "op": "C66|Ruy Lopez: Berlin Defense, Improved Steinitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26d374xgki8",
+   "d": "2026-12-14T09:42:29.625Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
