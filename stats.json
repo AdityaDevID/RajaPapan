@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:29:38.432Z",
- "games": 1098,
- "api": 963,
- "finished": 1044,
+ "updated": "2026-12-14T08:30:42.447Z",
+ "games": 1099,
+ "api": 964,
+ "finished": 1045,
  "abandoned": 54,
- "plies": 121503,
- "nodes": 7651,
+ "plies": 121590,
+ "nodes": 7658,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 501,
   "1/2-1/2": 73,
-  "1-0": 470
+  "1-0": 471
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 481,
+  "e4": 482,
   "Nf3": 98,
   "d4": 338,
   "Nc3": 15,
@@ -2937,7 +2937,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense, Three Pawn Attack": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4117,25 +4117,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1u35zrobpyq",
-   "d": "2026-12-14T07:40:14.608Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "auuz8ruyqv0",
    "d": "2026-12-14T07:40:45.295Z",
@@ -6961,6 +6942,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation, Costa's Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1n33nwm7d1d",
+   "d": "2026-12-14T08:30:38.667Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
