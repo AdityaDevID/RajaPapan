@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:44:15.498Z",
- "games": 1989,
- "api": 1853,
- "finished": 1934,
+ "updated": "2026-12-14T13:44:36.859Z",
+ "games": 1990,
+ "api": 1854,
+ "finished": 1935,
  "abandoned": 55,
- "plies": 227848,
- "nodes": 14035,
+ "plies": 227938,
+ "nodes": 14040,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 904,
+  "0-1": 905,
   "1/2-1/2": 128,
   "1-0": 902
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 887,
   "Nf3": 167,
-  "d4": 634,
+  "d4": 635,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -5923,28 +5923,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D15|Slav Defense: Schlechter Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "avtkp5x9e5k",
-   "d": "2026-12-14T12:56:05.263Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "auv7i4d8uum",
    "d": "2026-12-14T12:56:18.227Z",
@@ -8770,6 +8760,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22a5xpq8dyx",
+   "d": "2026-12-14T13:44:27.385Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D15|Slav Defense: Schlechter Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
