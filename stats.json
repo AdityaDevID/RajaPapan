@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:53:20.852Z",
- "games": 1150,
- "api": 1015,
- "finished": 1096,
+ "updated": "2026-12-14T08:53:26.719Z",
+ "games": 1151,
+ "api": 1016,
+ "finished": 1097,
  "abandoned": 54,
- "plies": 128083,
- "nodes": 8028,
+ "plies": 128168,
+ "nodes": 8036,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 517,
   "1/2-1/2": 79,
-  "1-0": 500
+  "1-0": 501
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 511,
+  "e4": 512,
   "Nf3": 100,
   "d4": 352,
   "Nc3": 15,
@@ -4240,28 +4240,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C31|King's Gambit Declined: Falkbeer Countergambit, Milner-Barry Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ax4alnc0irt",
-   "d": "2026-12-14T07:54:34.632Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1p9swgowh76",
    "d": "2026-12-14T07:55:21.491Z",
@@ -7087,6 +7077,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rypu9sow3g",
+   "d": "2026-12-14T08:53:23.134Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Milner-Barry Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
