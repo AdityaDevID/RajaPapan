@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:24:49.752Z",
- "games": 892,
- "api": 757,
- "finished": 838,
+ "updated": "2026-12-14T07:25:04.490Z",
+ "games": 893,
+ "api": 758,
+ "finished": 839,
  "abandoned": 54,
- "plies": 97286,
- "nodes": 6093,
+ "plies": 97399,
+ "nodes": 6101,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 396,
   "1/2-1/2": 59,
-  "1-0": 383
+  "1-0": 384
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 387,
-  "Nf3": 79,
+  "Nf3": 80,
   "d4": 270,
   "Nc3": 14,
   "g3": 5,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 12,
+   "n": 13,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3478,25 +3478,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a7pn9vtzf54",
-   "d": "2026-12-14T06:37:22.009Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aatpyzpa3n7",
    "d": "2026-12-14T06:38:00.035Z",
@@ -6322,6 +6303,25 @@
     "col": "",
     "fm": "d4",
     "op": "A43|Benoni Defense: Old Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1demhzf47zn",
+   "d": "2026-12-14T07:25:00.313Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
