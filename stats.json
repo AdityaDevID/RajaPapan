@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:38:28.662Z",
- "games": 1407,
- "api": 1271,
- "finished": 1352,
+ "updated": "2026-12-14T10:39:26.486Z",
+ "games": 1408,
+ "api": 1272,
+ "finished": 1353,
  "abandoned": 55,
- "plies": 159211,
- "nodes": 9891,
+ "plies": 159430,
+ "nodes": 9900,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 627,
   "1/2-1/2": 95,
-  "1-0": 630
+  "1-0": 631
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 13,
   "d3": 4,
   "f4": 20,
-  "c4": 119,
+  "c4": 120,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -4870,28 +4870,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A35|English Opening: Symmetrical Variation, Two Knights Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a6qfbcbsepn",
-   "d": "2026-12-14T09:41:07.953Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: French Variation, Westerinen Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1bt4bamxeqy",
    "d": "2026-12-14T09:41:16.588Z",
@@ -7717,6 +7707,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d7pb89n8mb",
+   "d": "2026-12-14T10:39:22.545Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 219,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A35|English Opening: Symmetrical Variation, Two Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
