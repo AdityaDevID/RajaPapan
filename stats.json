@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:28:23.889Z",
- "games": 490,
- "api": 355,
- "finished": 436,
+ "updated": "2026-12-14T05:28:47.737Z",
+ "games": 491,
+ "api": 356,
+ "finished": 437,
  "abandoned": 54,
- "plies": 55442,
- "nodes": 2807,
+ "plies": 55512,
+ "nodes": 2816,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 216,
+  "0-1": 217,
   "1/2-1/2": 46,
   "1-0": 174
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 213,
+  "e4": 214,
   "Nf3": 47,
   "d4": 139,
   "Nc3": 3,
@@ -1818,7 +1818,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1927,25 +1927,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "an183khcuc8",
-   "d": "2026-12-13T22:38:25.324Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 190,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "awyhek4bubb",
    "d": "2026-12-13T22:42:36.841Z",
@@ -4778,6 +4759,25 @@
     "col": "",
     "fm": "a3",
     "op": "A00|Anderssen's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2da4pkjzxp0",
+   "d": "2026-12-14T05:28:43.837Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
