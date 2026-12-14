@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:54:33.441Z",
- "games": 1833,
- "api": 1697,
- "finished": 1778,
+ "updated": "2026-12-14T12:55:36.585Z",
+ "games": 1834,
+ "api": 1698,
+ "finished": 1779,
  "abandoned": 55,
- "plies": 209374,
- "nodes": 12947,
+ "plies": 209439,
+ "nodes": 12954,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 828,
   "1/2-1/2": 119,
-  "1-0": 831
+  "1-0": 832
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 829,
+  "e4": 830,
   "Nf3": 159,
   "d4": 571,
   "Nc3": 25,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 44,
+   "n": 45,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a25sgz3hiuia",
-   "d": "2026-12-14T12:02:14.533Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A43|Benoni Defense: Zilbermints-Benoni Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ybi4774m7w",
    "d": "2026-12-14T12:02:20.388Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "e4",
     "op": "C39|King's Gambit Accepted: King's Knight's Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vcv36zc9lk",
+   "d": "2026-12-14T12:55:31.562Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
