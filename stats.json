@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:27:10.396Z",
- "games": 2409,
- "api": 2273,
- "finished": 2354,
+ "updated": "2026-12-14T16:28:24.674Z",
+ "games": 2410,
+ "api": 2274,
+ "finished": 2355,
  "abandoned": 55,
- "plies": 279526,
- "nodes": 16961,
+ "plies": 279643,
+ "nodes": 16968,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1095,
   "1/2-1/2": 166,
-  "1-0": 1093
+  "1-0": 1094
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1076,
   "Nf3": 194,
-  "d4": 774,
+  "d4": 775,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 28,
+   "n": 29,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6521,25 +6521,6 @@
  },
  "recent": [
   {
-   "gid": "a1fwg52r6ibx",
-   "d": "2026-12-14T15:24:32.213Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Chigorin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1xsqkutsabo",
    "d": "2026-12-14T15:25:03.018Z",
    "c": {
@@ -9364,6 +9345,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense: Lion Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azqfcu6nc6g",
+   "d": "2026-12-14T16:28:16.326Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
