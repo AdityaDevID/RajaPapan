@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:28:12.135Z",
- "games": 708,
- "api": 573,
- "finished": 654,
+ "updated": "2026-12-14T06:28:45.030Z",
+ "games": 709,
+ "api": 574,
+ "finished": 655,
  "abandoned": 54,
- "plies": 77112,
- "nodes": 4628,
+ "plies": 77184,
+ "nodes": 4637,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 315,
+  "0-1": 316,
   "1/2-1/2": 55,
   "1-0": 284
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 309,
   "Nf3": 62,
-  "d4": 210,
+  "d4": 211,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 7,
+   "n": 8,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2875,25 +2875,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a3lrqywp9qk",
-   "d": "2026-12-14T05:45:43.427Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1fe93r28etg",
    "d": "2026-12-14T05:45:44.832Z",
@@ -5719,6 +5700,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2fqtnmd1u1u",
+   "d": "2026-12-14T06:28:41.235Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
