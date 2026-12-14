@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:43:07.844Z",
- "games": 548,
- "api": 413,
- "finished": 494,
+ "updated": "2026-12-14T05:43:26.726Z",
+ "games": 549,
+ "api": 414,
+ "finished": 495,
  "abandoned": 54,
- "plies": 60971,
- "nodes": 3315,
+ "plies": 61058,
+ "nodes": 3323,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 247,
   "1/2-1/2": 46,
-  "1-0": 201
+  "1-0": 202
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 237,
   "Nf3": 51,
-  "d4": 158,
+  "d4": 159,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -2241,28 +2241,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Slav Indian: Kudischewitsch Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ns8p5zmloj",
-   "d": "2026-12-14T01:35:40.998Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "al7dth1grut",
    "d": "2026-12-14T01:37:27.084Z",
@@ -5095,6 +5085,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|King's Knight Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aq8yv3xm2mv",
+   "d": "2026-12-14T05:43:23.126Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Slav Indian: Kudischewitsch Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
