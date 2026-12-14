@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:26:59.230Z",
- "games": 1934,
- "api": 1798,
- "finished": 1879,
+ "updated": "2026-12-14T13:27:15.263Z",
+ "games": 1935,
+ "api": 1799,
+ "finished": 1880,
  "abandoned": 55,
- "plies": 221279,
- "nodes": 13647,
+ "plies": 221461,
+ "nodes": 13654,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 879,
+  "0-1": 880,
   "1/2-1/2": 125,
   "1-0": 875
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 872,
   "Nf3": 162,
-  "d4": 611,
+  "d4": 612,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -1524,7 +1524,7 @@
    "none": 0
   },
   "E61|King's Indian Defense": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5837,25 +5837,6 @@
  },
  "recent": [
   {
-   "gid": "aozt4wq0v9l",
-   "d": "2026-12-14T12:36:52.357Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack: Omega-Delta Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a10sgs7yhmw7",
    "d": "2026-12-14T12:37:25.047Z",
    "c": {
@@ -8680,6 +8661,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1pofhvnnyyg",
+   "d": "2026-12-14T13:26:59.300Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 182,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E61|King's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
