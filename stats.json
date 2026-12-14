@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:37:15.866Z",
- "games": 2147,
- "api": 2011,
- "finished": 2092,
+ "updated": "2026-12-14T14:37:23.341Z",
+ "games": 2148,
+ "api": 2012,
+ "finished": 2093,
  "abandoned": 55,
- "plies": 247144,
- "nodes": 15142,
+ "plies": 247205,
+ "nodes": 15150,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 978,
   "1/2-1/2": 144,
-  "1-0": 970
+  "1-0": 971
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 957,
   "Nf3": 175,
-  "d4": 689,
+  "d4": 690,
   "Nc3": 33,
   "g3": 23,
   "d3": 4,
@@ -6184,28 +6184,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A86|Dutch Defense: Fianchetto Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1mu9qa76pva",
-   "d": "2026-12-14T13:47:14.511Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Breyer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1p4r371rkb4",
    "d": "2026-12-14T13:47:29.988Z",
@@ -9031,6 +9021,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aq0baqwtzol",
+   "d": "2026-12-14T14:37:13.260Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A86|Dutch Defense: Fianchetto Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
