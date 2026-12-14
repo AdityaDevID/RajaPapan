@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:30:57.284Z",
- "games": 718,
- "api": 583,
- "finished": 664,
+ "updated": "2026-12-14T06:31:08.524Z",
+ "games": 719,
+ "api": 584,
+ "finished": 665,
  "abandoned": 54,
- "plies": 78274,
- "nodes": 4702,
+ "plies": 78319,
+ "nodes": 4711,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 321,
   "1/2-1/2": 55,
-  "1-0": 288
+  "1-0": 289
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 313,
+  "e4": 314,
   "Nf3": 63,
   "d4": 214,
   "Nc3": 9,
@@ -2890,28 +2890,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C30|King's Gambit Declined: Petrov's Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2ggr8tqa7lv",
-   "d": "2026-12-14T05:48:08.475Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ogpumw264d",
    "d": "2026-12-14T05:48:17.661Z",
@@ -5737,6 +5727,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1u77tm4xlec",
+   "d": "2026-12-14T06:31:05.168Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 45,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C30|King's Gambit Declined: Petrov's Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
