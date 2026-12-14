@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:39:55.211Z",
- "games": 2443,
- "api": 2307,
- "finished": 2388,
+ "updated": "2026-12-14T16:40:06.223Z",
+ "games": 2444,
+ "api": 2308,
+ "finished": 2389,
  "abandoned": 55,
- "plies": 283867,
- "nodes": 17198,
+ "plies": 284004,
+ "nodes": 17207,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1107,
   "1/2-1/2": 170,
-  "1-0": 1111
+  "1-0": 1112
  },
  "out": {
   "user": 2,
@@ -74,7 +74,7 @@
   "Nf3": 196,
   "d4": 786,
   "Nc3": 34,
-  "g3": 29,
+  "g3": 30,
   "d3": 4,
   "f4": 29,
   "c4": 201,
@@ -6580,28 +6580,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a21nucb2aq6w",
-   "d": "2026-12-14T15:38:04.165Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1651iktajp6",
    "d": "2026-12-14T15:38:37.270Z",
@@ -9427,6 +9417,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1brsisz1v4b",
+   "d": "2026-12-14T16:40:01.472Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
