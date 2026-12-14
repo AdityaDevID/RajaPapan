@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:06:24.558Z",
- "games": 2514,
- "api": 2378,
- "finished": 2459,
+ "updated": "2026-12-14T17:06:57.506Z",
+ "games": 2515,
+ "api": 2379,
+ "finished": 2460,
  "abandoned": 55,
- "plies": 292497,
- "nodes": 17657,
+ "plies": 292573,
+ "nodes": 17661,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1134,
+  "0-1": 1135,
   "1/2-1/2": 178,
   "1-0": 1147
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1124,
   "Nf3": 200,
-  "d4": 807,
+  "d4": 808,
   "Nc3": 34,
   "g3": 30,
   "d3": 4,
@@ -6688,28 +6688,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A83|Dutch Defense: Staunton Gambit, Lasker Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a3u4vl1pu7d",
-   "d": "2026-12-14T16:09:27.712Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D32|Tarrasch Defense: Schara Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agjnd4jwhfu",
    "d": "2026-12-14T16:09:48.845Z",
@@ -9535,6 +9525,25 @@
     "col": "",
     "fm": "e4",
     "op": "C01|French Defense: Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ad631sasfuq",
+   "d": "2026-12-14T17:06:53.653Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A83|Dutch Defense: Staunton Gambit, Lasker Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
