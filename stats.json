@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:08:50.328Z",
- "games": 2674,
- "api": 2538,
- "finished": 2619,
+ "updated": "2026-12-14T18:08:54.715Z",
+ "games": 2675,
+ "api": 2539,
+ "finished": 2620,
  "abandoned": 55,
- "plies": 312926,
- "nodes": 18714,
+ "plies": 313112,
+ "nodes": 18720,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1208,
+  "0-1": 1209,
   "1/2-1/2": 190,
   "1-0": 1221
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1191,
   "Nf3": 219,
-  "d4": 859,
+  "d4": 860,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -1524,7 +1524,7 @@
    "none": 0
   },
   "E61|King's Indian Defense": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6908,25 +6908,6 @@
  },
  "recent": [
   {
-   "gid": "a20y9uxjoyd1",
-   "d": "2026-12-14T17:12:35.946Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A43|Benoni Defense: Old Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a3jkxwjutff",
    "d": "2026-12-14T17:12:48.260Z",
    "c": {
@@ -9751,6 +9732,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q70loysp9t",
+   "d": "2026-12-14T18:08:48.205Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 186,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E61|King's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
