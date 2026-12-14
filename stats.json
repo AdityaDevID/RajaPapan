@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:28:00.812Z",
- "games": 1938,
- "api": 1802,
- "finished": 1883,
+ "updated": "2026-12-14T13:28:16.983Z",
+ "games": 1939,
+ "api": 1803,
+ "finished": 1884,
  "abandoned": 55,
- "plies": 221821,
- "nodes": 13676,
+ "plies": 221993,
+ "nodes": 13683,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 881,
+  "0-1": 882,
   "1/2-1/2": 125,
   "1-0": 877
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 872,
-  "Nf3": 162,
+  "Nf3": 163,
   "d4": 615,
   "Nc3": 29,
   "g3": 17,
@@ -1272,7 +1272,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5846,25 +5846,6 @@
  },
  "recent": [
   {
-   "gid": "ay0ltk7f3um",
-   "d": "2026-12-14T12:38:49.514Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: Drill Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1kgytxqunwj",
    "d": "2026-12-14T12:39:08.184Z",
    "c": {
@@ -8689,6 +8670,25 @@
     "col": "",
     "fm": "d4",
     "op": "E73|King's Indian Defense: Normal Variation, Standard Development",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aypcqbf34su",
+   "d": "2026-12-14T13:28:11.899Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 172,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
