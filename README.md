@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-806-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5396-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-807-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5404-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-348-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 13.58 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 13.59 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **806** |
-| 🔌 Di antaranya dari API publik | 671 |
-| ✅ Selesai | 752 |
+| 🎮 Total pertandingan | **807** |
+| 🔌 Di antaranya dari API publik | 672 |
+| ✅ Selesai | 753 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.396** |
-| ♟️ Total langkah dimainkan (semua game) | 87.751 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.404** |
+| ♟️ Total langkah dimainkan (semua game) | 87.854 |
 | 📖 Pembukaan berbeda yang muncul | 348 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 353× (43,8%)
+- `e4` — 354× (43,9%)
 - `d4` — 243× (30,1%)
 - `c4` — 82× (10,2%)
-- `Nf3` — 73× (9,1%)
+- `Nf3` — 73× (9%)
 - `f4` — 13× (1,6%)
 - `Nc3` — 10× (1,2%)
 - `b4` — 6× (0,7%)
@@ -111,16 +111,17 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
 | 14 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 15 | A05 | Zukertort Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 16 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 17 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 18 | A40 | Queen's Pawn Game: Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 19 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 20 | B10 | Caro-Kann Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 16 | B12 | Caro-Kann Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 17 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 18 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 19 | A40 | Queen's Pawn Game: Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 20 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.59 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 103 |
 | 14 Des 2026, 13.55 WIB | ⚪ Putih menang | 🔌 API | English Defense: Perrin Variation | 135 |
 | 14 Des 2026, 13.58 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 49 |
 | 14 Des 2026, 13.58 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Herford Gambit | 51 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.57 WIB | ⚪ Putih menang | 🔌 API | St. George Defense | 63 |
 | 14 Des 2026, 13.56 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense | 31 |
 | 14 Des 2026, 13.56 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 72 |
-| 14 Des 2026, 13.55 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 116 |
 
 ## 🗂️ Cara data disimpan
 

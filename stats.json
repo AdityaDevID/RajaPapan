@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:58:55.146Z",
- "games": 806,
- "api": 671,
- "finished": 752,
+ "updated": "2026-12-14T06:59:03.669Z",
+ "games": 807,
+ "api": 672,
+ "finished": 753,
  "abandoned": 54,
- "plies": 87751,
- "nodes": 5396,
+ "plies": 87854,
+ "nodes": 5404,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 337
+  "1-0": 338
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 353,
+  "e4": 354,
   "Nf3": 73,
   "d4": 243,
   "Nc3": 10,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3226,25 +3226,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "abl3v1w3ot",
-   "d": "2026-12-14T06:11:40.577Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Tayler Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7vqbsudzzu",
    "d": "2026-12-14T06:13:21.477Z",
@@ -6070,6 +6051,25 @@
     "col": "",
     "fm": "c4",
     "op": "A40|English Defense: Perrin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sr6uq0wlz6",
+   "d": "2026-12-14T06:59:00.565Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
