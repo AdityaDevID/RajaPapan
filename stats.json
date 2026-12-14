@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:45:12.797Z",
- "games": 1627,
- "api": 1491,
- "finished": 1572,
+ "updated": "2026-12-14T11:45:18.008Z",
+ "games": 1628,
+ "api": 1492,
+ "finished": 1573,
  "abandoned": 55,
- "plies": 184564,
- "nodes": 11481,
+ "plies": 184713,
+ "nodes": 11490,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 745,
   "1/2-1/2": 104,
-  "1-0": 723
+  "1-0": 724
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 736,
+  "e4": 737,
   "Nf3": 141,
   "d4": 504,
   "Nc3": 22,
@@ -5284,28 +5284,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B66|Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation, Early Deviations": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a26sbfzm4h1",
-   "d": "2026-12-14T11:00:50.373Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Hector Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15bkxruev5c",
    "d": "2026-12-14T11:00:55.866Z",
@@ -8131,6 +8121,25 @@
     "col": "",
     "fm": "d4",
     "op": "E14|Queen's Indian Defense: Spassky System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10xcr04e68p",
+   "d": "2026-12-14T11:45:03.727Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 149,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B66|Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation, Early Deviations",
     "rt": {},
     "acc": 0,
     "stars": 0,
