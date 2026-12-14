@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:43:53.101Z",
- "games": 1269,
- "api": 1133,
- "finished": 1214,
+ "updated": "2026-12-14T09:44:00.779Z",
+ "games": 1270,
+ "api": 1134,
+ "finished": 1215,
  "abandoned": 55,
- "plies": 142166,
- "nodes": 8904,
+ "plies": 142349,
+ "nodes": 8911,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 569,
   "1/2-1/2": 85,
-  "1-0": 560
+  "1-0": 561
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 573,
+  "e4": 574,
   "Nf3": 106,
   "d4": 385,
   "Nc3": 16,
@@ -4564,28 +4564,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C50|Italian Game: Hungarian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a9aa7joqh0m",
-   "d": "2026-12-14T08:40:34.290Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Clam Variation, King's Gambit Reversed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2eg0ss0089y",
    "d": "2026-12-14T08:40:44.673Z",
@@ -7418,6 +7408,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anvrqvfz6wx",
+   "d": "2026-12-14T09:43:57.419Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 183,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C50|Italian Game: Hungarian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
