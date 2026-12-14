@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.56 WIB · 463 pembukaan berbeda dari 1.154 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.57 WIB · 463 pembukaan berbeda dari 1.155 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -37,14 +37,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 28 | A05 | King's Indian Attack | **7** | 0 / 0 | 0 | 0 | 0 |
 | 29 | C40 | King's Knight Opening | **7** | 0 / 0 | 0 | 0 | 0 |
 | 30 | B00 | Nimzowitsch Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 31 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 32 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 33 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
-| 34 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 35 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
-| 36 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 37 | B00 | Nimzowitsch Defense: Woodchuck Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 38 | D30 | Queen's Gambit Declined | **6** | 0 / 0 | 0 | 0 | 0 |
+| 31 | D30 | Queen's Gambit Declined | **7** | 0 / 0 | 0 | 0 | 0 |
+| 32 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 33 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 34 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
+| 35 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 36 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
+| 37 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 38 | B00 | Nimzowitsch Defense: Woodchuck Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 39 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
 | 40 | A48 | Queen's Pawn Game: Barry Attack | **6** | 0 / 0 | 0 | 0 | 0 |
 | 41 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |

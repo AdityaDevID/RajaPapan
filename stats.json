@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:56:28.416Z",
- "games": 1154,
- "api": 1019,
- "finished": 1100,
+ "updated": "2026-12-14T08:57:21.853Z",
+ "games": 1155,
+ "api": 1020,
+ "finished": 1101,
  "abandoned": 54,
- "plies": 128481,
- "nodes": 8059,
+ "plies": 128593,
+ "nodes": 8067,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 519,
+  "0-1": 520,
   "1/2-1/2": 79,
   "1-0": 502
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 513,
   "Nf3": 101,
-  "d4": 352,
+  "d4": 353,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -1344,7 +1344,7 @@
    "none": 0
   },
   "D30|Queen's Gambit Declined": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4262,25 +4262,6 @@
  },
  "recent": [
   {
-   "gid": "a1dfrlysfl6",
-   "d": "2026-12-14T07:56:29.896Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1276qdm02ce",
    "d": "2026-12-14T07:56:35.035Z",
    "c": {
@@ -7105,6 +7086,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|King's Knight Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a137wbtrpmkz",
+   "d": "2026-12-14T08:57:18.073Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D30|Queen's Gambit Declined",
     "rt": {},
     "acc": 0,
     "stars": 0,
