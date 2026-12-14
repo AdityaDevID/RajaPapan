@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.27 WIB · 565 pembukaan berbeda dari 1.565 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.27 WIB · 565 pembukaan berbeda dari 1.566 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -69,17 +69,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 60 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
 | 61 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
 | 62 | B23 | Sicilian Defense: Closed | **6** | 1 / 0 | 0 | 0 | 1 |
-| 63 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
-| 64 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 65 | A15 | English Opening: Anglo-Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 66 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 67 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
-| 68 | C44 | King's Pawn Game: Tayler Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 69 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 70 | B00 | Pirc Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 71 | D02 | Queen's Pawn Game: London System, with e6 | **5** | 0 / 0 | 0 | 0 | 0 |
-| 72 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 73 | B20 | Sicilian Defense: Myers Attack, with a4 | **5** | 0 / 0 | 0 | 0 | 0 |
+| 63 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
+| 64 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 65 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 66 | A15 | English Opening: Anglo-Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 67 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 68 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
+| 69 | C44 | King's Pawn Game: Tayler Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 70 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 71 | B00 | Pirc Defense | **5** | 1 / 0 | 0 | 0 | 0 |
+| 72 | D02 | Queen's Pawn Game: London System, with e6 | **5** | 0 / 0 | 0 | 0 | 0 |
+| 73 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
 | 74 | C25 | Vienna Game: Max Lange Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 75 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 76 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |

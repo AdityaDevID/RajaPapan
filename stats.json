@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:27:02.985Z",
- "games": 1565,
- "api": 1429,
- "finished": 1510,
+ "updated": "2026-12-14T11:27:16.412Z",
+ "games": 1566,
+ "api": 1430,
+ "finished": 1511,
  "abandoned": 55,
- "plies": 177107,
- "nodes": 11027,
+ "plies": 177165,
+ "nodes": 11031,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 713,
+  "0-1": 714,
   "1/2-1/2": 98,
   "1-0": 699
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 715,
+  "e4": 716,
   "Nf3": 133,
   "d4": 477,
   "Nc3": 22,
@@ -3126,7 +3126,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Myers Attack, with a4": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5179,25 +5179,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1a3zf5ndkq2",
-   "d": "2026-12-14T10:40:54.374Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1sai8cluqob",
    "d": "2026-12-14T10:40:37.419Z",
@@ -8023,6 +8004,25 @@
     "col": "",
     "fm": "h4",
     "op": "A00|Kádas Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avipwte63x2",
+   "d": "2026-12-14T11:27:12.533Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Myers Attack, with a4",
     "rt": {},
     "acc": 0,
     "stars": 0,
