@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:14:50.017Z",
- "games": 1893,
- "api": 1757,
- "finished": 1838,
+ "updated": "2026-12-14T13:15:04.188Z",
+ "games": 1894,
+ "api": 1758,
+ "finished": 1839,
  "abandoned": 55,
- "plies": 216532,
- "nodes": 13344,
+ "plies": 216603,
+ "nodes": 13351,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 863,
   "1/2-1/2": 122,
-  "1-0": 853
+  "1-0": 854
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 854,
   "Nf3": 159,
-  "d4": 595,
+  "d4": 596,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -4629,7 +4629,7 @@
    "none": 0
   },
   "B06|Modern Defense: Standard Line": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5737,25 +5737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a20y0c19adci",
-   "d": "2026-12-14T12:20:26.475Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "afgqcbyiajy",
    "d": "2026-12-14T12:20:31.083Z",
@@ -8581,6 +8562,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: French Variation, Open",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "acfdqodu7lf",
+   "d": "2026-12-14T13:14:58.934Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B06|Modern Defense: Standard Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
