@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1848-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13060-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1849-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13064-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-623-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.848** |
-| 🔌 Di antaranya dari API publik | 1.712 |
-| ✅ Selesai | 1.793 |
+| 🎮 Total pertandingan | **1.849** |
+| 🔌 Di antaranya dari API publik | 1.713 |
+| ✅ Selesai | 1.794 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.060** |
-| ♟️ Total langkah dimainkan (semua game) | 210.908 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.064** |
+| ♟️ Total langkah dimainkan (semua game) | 211.067 |
 | 📖 Pembukaan berbeda yang muncul | 623 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 832× (45%)
-- `d4` — 580× (31,4%)
+- `d4` — 581× (31,4%)
 - `Nf3` — 159× (8,6%)
 - `c4` — 152× (8,2%)
 - `Nc3` — 26× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.00 WIB | ⚪ Putih menang | 🔌 API | Catalan Opening: Open Defense | 159 |
 | 14 Des 2026, 20.00 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 104 |
 | 14 Des 2026, 20.00 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Tartakower Attack | 70 |
 | 14 Des 2026, 19.59 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Modern Defense | 112 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.56 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense | 98 |
 | 14 Des 2026, 19.56 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System, with e6 | 146 |
 | 14 Des 2026, 19.56 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 78 |
-| 14 Des 2026, 19.56 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Gunsberg Variation | 100 |
 
 ## 🗂️ Cara data disimpan
 

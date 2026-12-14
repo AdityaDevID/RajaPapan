@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.00 WIB · 623 pembukaan berbeda dari 1.848 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.00 WIB · 623 pembukaan berbeda dari 1.849 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -85,24 +85,24 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 76 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 77 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 78 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 79 | C10 | French Defense: Paulsen Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 80 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
-| 81 | A48 | London System | **5** | 0 / 0 | 0 | 0 | 0 |
-| 82 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 83 | A01 | Nimzo-Larsen Attack: Modern Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 84 | B00 | Nimzowitsch Defense: Declined Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 85 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 86 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 87 | B23 | Sicilian Defense: Closed, Traditional | **5** | 3 / 0 | 0 | 0 | 3 |
-| 88 | B32 | Sicilian Defense: Open | **5** | 0 / 0 | 0 | 0 | 0 |
-| 89 | C25 | Vienna Game: Anderssen Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 90 | C26 | Vienna Game: Falkbeer Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 91 | A04 | Zukertort Opening: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 92 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 93 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 94 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 95 | C23 | Bishop's Opening: Boi Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 96 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 79 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 80 | C10 | French Defense: Paulsen Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 81 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
+| 82 | A48 | London System | **5** | 0 / 0 | 0 | 0 | 0 |
+| 83 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 84 | A01 | Nimzo-Larsen Attack: Modern Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 85 | B00 | Nimzowitsch Defense: Declined Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 86 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 87 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
+| 88 | B23 | Sicilian Defense: Closed, Traditional | **5** | 3 / 0 | 0 | 0 | 3 |
+| 89 | B32 | Sicilian Defense: Open | **5** | 0 / 0 | 0 | 0 | 0 |
+| 90 | C25 | Vienna Game: Anderssen Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 91 | C26 | Vienna Game: Falkbeer Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 92 | A04 | Zukertort Opening: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 93 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 94 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 95 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 96 | C23 | Bishop's Opening: Boi Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 97 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
 | 98 | A81 | Dutch Defense: Fianchetto Attack | **4** | 0 / 0 | 0 | 0 | 0 |
 | 99 | A40 | English Defense | **4** | 0 / 0 | 0 | 0 | 0 |
