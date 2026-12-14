@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:51:05.334Z",
- "games": 1644,
- "api": 1508,
- "finished": 1589,
+ "updated": "2026-12-14T11:51:41.494Z",
+ "games": 1645,
+ "api": 1509,
+ "finished": 1590,
  "abandoned": 55,
- "plies": 186425,
- "nodes": 11584,
+ "plies": 186546,
+ "nodes": 11591,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 749,
   "1/2-1/2": 105,
-  "1-0": 735
+  "1-0": 736
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 748,
+  "e4": 749,
   "Nf3": 141,
   "d4": 508,
   "Nc3": 22,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 35,
+   "n": 36,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5315,25 +5315,6 @@
  },
  "recent": [
   {
-   "gid": "a1vje7ma0fv9",
-   "d": "2026-12-14T11:02:38.962Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 146,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C42|Petrov's Defense: Damiano Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a29k6ohkppth",
    "d": "2026-12-14T11:06:49.674Z",
    "c": {
@@ -8158,6 +8139,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9c9xp86n3f",
+   "d": "2026-12-14T11:51:34.134Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
