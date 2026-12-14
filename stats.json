@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:49:08.776Z",
- "games": 2457,
- "api": 2321,
- "finished": 2402,
+ "updated": "2026-12-14T16:49:25.399Z",
+ "games": 2458,
+ "api": 2322,
+ "finished": 2403,
  "abandoned": 55,
- "plies": 285661,
+ "plies": 285764,
  "nodes": 17297,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1112,
   "1/2-1/2": 172,
-  "1-0": 1118
+  "1-0": 1119
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1095,
+  "e4": 1096,
   "Nf3": 197,
   "d4": 788,
   "Nc3": 34,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 53,
+   "n": 54,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6611,25 +6611,6 @@
  },
  "recent": [
   {
-   "gid": "ayb0bo0mrkc",
-   "d": "2026-12-14T15:43:46.110Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 163,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Mengarini's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1632feeiq0",
    "d": "2026-12-14T15:44:25.373Z",
    "c": {
@@ -9454,6 +9435,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense: Standard Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afpvi22bht4",
+   "d": "2026-12-14T16:48:59.953Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
