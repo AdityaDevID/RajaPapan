@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:45:41.567Z",
- "games": 1274,
- "api": 1138,
- "finished": 1219,
+ "updated": "2026-12-14T09:46:14.464Z",
+ "games": 1275,
+ "api": 1139,
+ "finished": 1220,
  "abandoned": 55,
- "plies": 142729,
+ "plies": 142883,
  "nodes": 8939,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 569,
+  "0-1": 570,
   "1/2-1/2": 85,
   "1-0": 565
  },
@@ -77,7 +77,7 @@
   "g3": 10,
   "d3": 4,
   "f4": 19,
-  "c4": 113,
+  "c4": 114,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -1227,7 +1227,7 @@
    "none": 0
   },
   "A28|English Opening: King's English Variation, Four Knights Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4595,25 +4595,6 @@
  },
  "recent": [
   {
-   "gid": "a23l7c3a18pm",
-   "d": "2026-12-14T08:41:59.206Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Austrian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ax4eo6juw0w",
    "d": "2026-12-14T08:42:09.747Z",
    "c": {
@@ -7445,6 +7426,25 @@
     "col": "",
     "fm": "e4",
     "op": "C12|French Defense: McCutcheon Variation, Advance Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ass5iffypfg",
+   "d": "2026-12-14T09:46:07.561Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 154,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
