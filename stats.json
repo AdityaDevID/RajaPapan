@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:08:01.648Z",
- "games": 2670,
- "api": 2534,
- "finished": 2615,
+ "updated": "2026-12-14T18:08:11.709Z",
+ "games": 2671,
+ "api": 2535,
+ "finished": 2616,
  "abandoned": 55,
- "plies": 312291,
- "nodes": 18691,
+ "plies": 312368,
+ "nodes": 18696,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1208,
   "1/2-1/2": 189,
-  "1-0": 1218
+  "1-0": 1219
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1190,
   "Nf3": 219,
-  "d4": 856,
+  "d4": 857,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -6895,28 +6895,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E43|Nimzo-Indian Defense: St. Petersburg Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ayb8xtep4tw",
-   "d": "2026-12-14T17:10:06.844Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 147,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1q6qt1yb93b",
    "d": "2026-12-14T17:10:01.337Z",
@@ -9742,6 +9732,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5bg0634kqh",
+   "d": "2026-12-14T18:08:02.034Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E43|Nimzo-Indian Defense: St. Petersburg Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
