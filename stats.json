@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:15:12.922Z",
- "games": 2080,
- "api": 1944,
- "finished": 2025,
+ "updated": "2026-12-14T14:15:35.703Z",
+ "games": 2081,
+ "api": 1945,
+ "finished": 2026,
  "abandoned": 55,
- "plies": 239179,
- "nodes": 14671,
+ "plies": 239321,
+ "nodes": 14677,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 949,
+  "0-1": 950,
   "1/2-1/2": 135,
   "1-0": 941
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 921,
+  "e4": 922,
   "Nf3": 172,
   "d4": 667,
   "Nc3": 32,
@@ -6076,28 +6076,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C44|King's Pawn Game: Tayler Opening, Inverted Hanham": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a29lumtl7l43",
-   "d": "2026-12-14T13:26:31.939Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D10|Slav Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1yyse9gtywi",
    "d": "2026-12-14T13:26:38.831Z",
@@ -8923,6 +8913,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agui871luhl",
+   "d": "2026-12-14T14:15:30.207Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 142,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening, Inverted Hanham",
     "rt": {},
     "acc": 0,
     "stars": 0,
