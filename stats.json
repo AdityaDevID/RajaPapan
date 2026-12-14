@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:56:12.383Z",
- "games": 1840,
- "api": 1704,
- "finished": 1785,
+ "updated": "2026-12-14T12:56:27.312Z",
+ "games": 1841,
+ "api": 1705,
+ "finished": 1786,
  "abandoned": 55,
- "plies": 210090,
- "nodes": 12998,
+ "plies": 210236,
+ "nodes": 13005,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 833,
+  "0-1": 834,
   "1/2-1/2": 119,
   "1-0": 833
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 832,
   "Nf3": 159,
-  "d4": 574,
+  "d4": 575,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -2082,7 +2082,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System, with e6": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a1fognt2wy64",
-   "d": "2026-12-14T12:04:12.733Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense: Krejcik Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1xo54nwqh3h",
    "d": "2026-12-14T12:04:21.270Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "auv7i4d8uum",
+   "d": "2026-12-14T12:56:18.227Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 146,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System, with e6",
     "rt": {},
     "acc": 0,
     "stars": 0,
