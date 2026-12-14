@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:04:35.235Z",
- "games": 1693,
- "api": 1557,
- "finished": 1638,
+ "updated": "2026-12-14T12:04:55.931Z",
+ "games": 1694,
+ "api": 1558,
+ "finished": 1639,
  "abandoned": 55,
- "plies": 191987,
- "nodes": 11935,
+ "plies": 192075,
+ "nodes": 11941,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 770,
+  "0-1": 771,
   "1/2-1/2": 108,
   "1-0": 760
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 771,
   "Nf3": 145,
-  "d4": 524,
+  "d4": 525,
   "Nc3": 24,
   "g3": 15,
   "d3": 4,
@@ -5428,28 +5428,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E62|King's Indian Defense: Fianchetto Variation, Delayed Fianchetto": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ijzl1kudk5",
-   "d": "2026-12-14T11:20:10.964Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a8fyyby5t16",
    "d": "2026-12-14T11:20:30.628Z",
@@ -8275,6 +8265,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g3tvk8r8xh",
+   "d": "2026-12-14T12:04:51.947Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E62|King's Indian Defense: Fianchetto Variation, Delayed Fianchetto",
     "rt": {},
     "acc": 0,
     "stars": 0,
