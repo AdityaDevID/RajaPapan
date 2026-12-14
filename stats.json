@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:06:36.833Z",
- "games": 2055,
- "api": 1919,
- "finished": 2000,
+ "updated": "2026-12-14T14:07:00.162Z",
+ "games": 2056,
+ "api": 1920,
+ "finished": 2001,
  "abandoned": 55,
- "plies": 235911,
- "nodes": 14504,
+ "plies": 236020,
+ "nodes": 14507,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 936,
   "1/2-1/2": 133,
-  "1-0": 931
+  "1-0": 932
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 911,
+  "e4": 912,
   "Nf3": 171,
   "d4": 657,
   "Nc3": 32,
@@ -3261,7 +3261,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Exchange Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6052,25 +6052,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2ab7gtz12dg",
-   "d": "2026-12-14T13:19:18.648Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20zd6d1ztvi",
    "d": "2026-12-14T13:19:50.034Z",
@@ -8896,6 +8877,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: French Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2elzifjp1kz",
+   "d": "2026-12-14T14:06:55.575Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
