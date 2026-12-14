@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:52:12.832Z",
- "games": 1646,
- "api": 1510,
- "finished": 1591,
+ "updated": "2026-12-14T11:52:18.339Z",
+ "games": 1647,
+ "api": 1511,
+ "finished": 1592,
  "abandoned": 55,
- "plies": 186623,
- "nodes": 11598,
+ "plies": 186760,
+ "nodes": 11606,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 749,
   "1/2-1/2": 105,
-  "1-0": 737
+  "1-0": 738
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 749,
   "Nf3": 141,
-  "d4": 509,
+  "d4": 510,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -3648,7 +3648,7 @@
    "none": 0
   },
   "A47|Pseudo Queen's Indian Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5314,25 +5314,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "athfuxhg8lj",
-   "d": "2026-12-14T11:07:10.092Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ao2nv5fv6x1",
    "d": "2026-12-14T11:07:16.885Z",
@@ -8158,6 +8139,25 @@
     "col": "",
     "fm": "d4",
     "op": "D53|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6je8jua873",
+   "d": "2026-12-14T11:52:15.054Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A47|Pseudo Queen's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
