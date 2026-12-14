@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:08:36.643Z",
- "games": 643,
- "api": 508,
- "finished": 589,
+ "updated": "2026-12-14T06:09:00.516Z",
+ "games": 644,
+ "api": 509,
+ "finished": 590,
  "abandoned": 54,
- "plies": 70723,
- "nodes": 4092,
+ "plies": 70778,
+ "nodes": 4101,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 290,
   "1/2-1/2": 52,
-  "1-0": 247
+  "1-0": 248
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 277,
   "Nf3": 57,
-  "d4": 194,
+  "d4": 195,
   "Nc3": 7,
   "g3": 5,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2650,25 +2650,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ag3879whi94",
-   "d": "2026-12-14T05:29:54.400Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D31|Queen's Gambit Declined: Janowski Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a24dq57zi9gc",
    "d": "2026-12-14T05:30:08.341Z",
@@ -5494,6 +5475,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10aifimu44i",
+   "d": "2026-12-14T06:08:57.016Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
