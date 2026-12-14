@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:05:12.507Z",
- "games": 1031,
- "api": 896,
- "finished": 977,
+ "updated": "2026-12-14T08:05:16.581Z",
+ "games": 1032,
+ "api": 897,
+ "finished": 978,
  "abandoned": 54,
- "plies": 113769,
- "nodes": 7136,
+ "plies": 113889,
+ "nodes": 7145,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 464,
+  "0-1": 465,
   "1/2-1/2": 65,
   "1-0": 448
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 456,
   "Nf3": 90,
-  "d4": 316,
+  "d4": 317,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -3925,28 +3925,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A84|Dutch Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1fg2446cvwq",
-   "d": "2026-12-14T07:21:55.981Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A81|Dutch Defense: Fianchetto Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "az8vzoe7ng2",
    "d": "2026-12-14T07:21:54.332Z",
@@ -6772,6 +6762,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g0b9cddiyv",
+   "d": "2026-12-14T08:05:11.904Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A84|Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
