@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:10:51.066Z",
- "games": 850,
- "api": 715,
- "finished": 796,
+ "updated": "2026-12-14T07:11:26.584Z",
+ "games": 851,
+ "api": 716,
+ "finished": 797,
  "abandoned": 54,
- "plies": 92233,
- "nodes": 5741,
+ "plies": 92501,
+ "nodes": 5747,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 373,
+  "0-1": 374,
   "1/2-1/2": 58,
   "1-0": 365
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 374,
-  "Nf3": 75,
+  "Nf3": 76,
   "d4": 255,
   "Nc3": 12,
   "g3": 5,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 26,
+   "n": 27,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3406,25 +3406,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "avuq0hfna7a",
-   "d": "2026-12-14T06:26:04.987Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15g08o8mtvv",
    "d": "2026-12-14T06:26:13.325Z",
@@ -6250,6 +6231,25 @@
     "col": "",
     "fm": "Na3",
     "op": "A00|Sodium Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yldsv50qe3",
+   "d": "2026-12-14T07:11:12.666Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 268,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
