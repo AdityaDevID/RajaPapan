@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:37:34.070Z",
- "games": 1786,
- "api": 1650,
- "finished": 1731,
+ "updated": "2026-12-14T12:37:45.568Z",
+ "games": 1787,
+ "api": 1651,
+ "finished": 1732,
  "abandoned": 55,
- "plies": 203455,
- "nodes": 12596,
+ "plies": 203639,
+ "nodes": 12606,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 808,
+  "0-1": 809,
   "1/2-1/2": 114,
   "1-0": 809
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 809,
-  "Nf3": 152,
+  "Nf3": 153,
   "d4": 558,
   "Nc3": 25,
   "g3": 17,
@@ -5626,28 +5626,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Defense: Kingside Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1u9amk3ma60",
-   "d": "2026-12-14T11:47:52.515Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a5mnsidgbhd",
    "d": "2026-12-14T11:48:05.293Z",
@@ -8473,6 +8463,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Indian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xq4f2t0ghh",
+   "d": "2026-12-14T12:37:42.145Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Defense: Kingside Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
