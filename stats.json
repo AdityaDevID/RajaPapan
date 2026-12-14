@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:36:24.579Z",
- "games": 1401,
- "api": 1265,
- "finished": 1346,
+ "updated": "2026-12-14T10:36:29.352Z",
+ "games": 1402,
+ "api": 1266,
+ "finished": 1347,
  "abandoned": 55,
- "plies": 158440,
- "nodes": 9842,
+ "plies": 158539,
+ "nodes": 9852,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 624,
   "1/2-1/2": 95,
-  "1-0": 627
+  "1-0": 628
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 629,
+  "e4": 630,
   "Nf3": 120,
   "d4": 433,
   "Nc3": 18,
@@ -4861,28 +4861,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Borg Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a237a78f2rix",
-   "d": "2026-12-14T09:37:52.236Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 233,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C61|Ruy Lopez: Bird Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "awdaehdjgn8",
    "d": "2026-12-14T09:37:54.404Z",
@@ -7708,6 +7698,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19d6do7l0pk",
+   "d": "2026-12-14T10:36:25.315Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Borg Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
