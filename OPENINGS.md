@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.12 WIB · 665 pembukaan berbeda dari 2.074 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.12 WIB · 665 pembukaan berbeda dari 2.075 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -25,8 +25,8 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 16 | A13 | English Opening: Agincourt Defense | **19** | 1 / 0 | 0 | 0 | 1 |
 | 17 | B10 | Caro-Kann Defense | **18** | 0 / 0 | 0 | 0 | 0 |
 | 18 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **18** | 0 / 0 | 0 | 0 | 0 |
-| 19 | B00 | Nimzowitsch Defense: Mikenas Variation | **17** | 0 / 0 | 0 | 0 | 0 |
-| 20 | B00 | Nimzowitsch Defense | **16** | 0 / 0 | 0 | 0 | 0 |
+| 19 | B00 | Nimzowitsch Defense | **17** | 0 / 0 | 0 | 0 | 0 |
+| 20 | B00 | Nimzowitsch Defense: Mikenas Variation | **17** | 0 / 0 | 0 | 0 | 0 |
 | 21 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **16** | 0 / 0 | 0 | 0 | 0 |
 | 22 | A05 | Zukertort Opening | **16** | 0 / 0 | 0 | 0 | 0 |
 | 23 | A43 | Benoni Defense: French Benoni | **15** | 0 / 0 | 0 | 0 | 0 |
