@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:31:34.216Z",
- "games": 1771,
- "api": 1635,
- "finished": 1716,
+ "updated": "2026-12-14T12:31:56.127Z",
+ "games": 1772,
+ "api": 1636,
+ "finished": 1717,
  "abandoned": 55,
- "plies": 201775,
- "nodes": 12478,
+ "plies": 201915,
+ "nodes": 12485,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 802,
+  "0-1": 803,
   "1/2-1/2": 112,
   "1-0": 802
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 805,
   "Nf3": 149,
-  "d4": 551,
+  "d4": 552,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5603,25 +5603,6 @@
  },
  "recent": [
   {
-   "gid": "a1736j8x7d36",
-   "d": "2026-12-14T11:43:48.471Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D31|Queen's Gambit Declined: Charousek Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1biytnnfdex",
    "d": "2026-12-14T11:44:22.196Z",
    "c": {
@@ -8446,6 +8427,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1csyb8hiwx2",
+   "d": "2026-12-14T12:31:51.045Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 140,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
