@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:08:57.993Z",
- "games": 1184,
- "api": 1048,
- "finished": 1129,
+ "updated": "2026-12-14T09:09:47.682Z",
+ "games": 1185,
+ "api": 1049,
+ "finished": 1130,
  "abandoned": 55,
- "plies": 132073,
- "nodes": 8272,
+ "plies": 132143,
+ "nodes": 8278,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 531,
+  "0-1": 532,
   "1/2-1/2": 81,
   "1-0": 517
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 531,
+  "e4": 532,
   "Nf3": 101,
   "d4": 360,
   "Nc3": 15,
@@ -651,7 +651,7 @@
    "none": 0
   },
   "C00|French Defense: Two Knights Variation": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4298,25 +4298,6 @@
  },
  "recent": [
   {
-   "gid": "a3oja1dpjm7",
-   "d": "2026-12-14T08:05:30.799Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1iocjrh4y64",
    "d": "2026-12-14T08:06:04.676Z",
    "c": {
@@ -7148,6 +7129,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q2fn08g6a7",
+   "d": "2026-12-14T09:09:44.108Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Two Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
