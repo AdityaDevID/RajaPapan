@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:39:20.230Z",
- "games": 1604,
- "api": 1468,
- "finished": 1549,
+ "updated": "2026-12-14T11:39:26.152Z",
+ "games": 1605,
+ "api": 1469,
+ "finished": 1550,
  "abandoned": 55,
- "plies": 181755,
- "nodes": 11316,
+ "plies": 182006,
+ "nodes": 11324,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 734,
-  "1/2-1/2": 101,
+  "1/2-1/2": 102,
   "1-0": 714
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 729,
   "Nf3": 138,
-  "d4": 493,
+  "d4": 494,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -3459,7 +3459,7 @@
    "none": 0
   },
   "A50|Queen's Indian Accelerated": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5260,25 +5260,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1bl7itda6sh",
-   "d": "2026-12-14T10:53:30.539Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ih8oowwagn",
    "d": "2026-12-14T10:53:39.841Z",
@@ -8104,6 +8085,25 @@
     "col": "",
     "fm": "d4",
     "op": "D63|Queen's Gambit Declined: Orthodox Defense, Main Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26o1ut1ydfm",
+   "d": "2026-12-14T11:39:05.257Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 251,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Queen's Indian Accelerated",
     "rt": {},
     "acc": 0,
     "stars": 0,
