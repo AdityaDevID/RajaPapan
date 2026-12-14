@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 07.01 WIB · 175 pembukaan berbeda dari 366 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 07.04 WIB · 175 pembukaan berbeda dari 367 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -19,16 +19,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 10 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 11 | A28 | English Opening: King's English Variation, Four Knights Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 12 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 13 | C45 | Scotch Game: Romanishin Variation | **5** | 1 / 0 | 0 | 0 | 1 |
-| 14 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **5** | 1 / 0 | 0 | 0 | 0 |
-| 15 | A05 | Zukertort Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 16 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 17 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 18 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 19 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 20 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 21 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 22 | B01 | Scandinavian Defense: Kiel Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 13 | B01 | Scandinavian Defense: Kiel Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 14 | C45 | Scotch Game: Romanishin Variation | **5** | 1 / 0 | 0 | 0 | 1 |
+| 15 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **5** | 1 / 0 | 0 | 0 | 0 |
+| 16 | A05 | Zukertort Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 17 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 18 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
+| 19 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 20 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 21 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 22 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 23 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 24 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
 | 25 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
