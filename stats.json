@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:03:42.605Z",
- "games": 468,
- "api": 333,
- "finished": 414,
+ "updated": "2026-12-14T05:05:06.292Z",
+ "games": 469,
+ "api": 334,
+ "finished": 415,
  "abandoned": 54,
- "plies": 53433,
+ "plies": 53514,
  "nodes": 2631,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 207,
   "1/2-1/2": 45,
-  "1-0": 162
+  "1-0": 163
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 205,
+  "e4": 206,
   "Nf3": 44,
   "d4": 133,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 39,
+   "n": 40,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1809,32 +1809,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "j13ihv1jmxmd7ebg",
-   "d": "2026-12-13T21:40:33.675Z",
-   "c": {
-    "api": 0,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "e4",
-    "op": "C42|Petrov's Defense: Cozio Attack",
-    "rt": {
-     "book": 5,
-     "best": 14,
-     "excellent": 6,
-     "good": 4,
-     "inacc": 2,
-     "mistake": 1
-    },
-    "acc": 92,
-    "stars": 5,
-    "pts": 300
-   }
-  },
   {
    "gid": "a19sqgfk1uke",
    "d": "2026-12-13T21:42:17.903Z",
@@ -4673,6 +4647,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Czech-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28hj5u7s0z4",
+   "d": "2026-12-14T05:04:59.566Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
