@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:07:19.103Z",
- "games": 835,
- "api": 700,
- "finished": 781,
+ "updated": "2026-12-14T07:07:28.441Z",
+ "games": 836,
+ "api": 701,
+ "finished": 782,
  "abandoned": 54,
- "plies": 90635,
- "nodes": 5635,
+ "plies": 90700,
+ "nodes": 5645,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 366,
   "1/2-1/2": 58,
-  "1-0": 357
+  "1-0": 358
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 365,
   "Nf3": 75,
-  "d4": 253,
+  "d4": 254,
   "Nc3": 12,
   "g3": 5,
   "d3": 4,
@@ -3358,28 +3358,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A81|Dutch Defense: Fianchetto Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2ejocgnqn8k",
-   "d": "2026-12-14T06:22:00.558Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqbk2yfdl3l",
    "d": "2026-12-14T06:22:01.043Z",
@@ -6205,6 +6195,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aytk9dbpe02",
+   "d": "2026-12-14T07:07:25.083Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A81|Dutch Defense: Fianchetto Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
