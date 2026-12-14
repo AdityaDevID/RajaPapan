@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:40:34.473Z",
- "games": 541,
- "api": 406,
- "finished": 487,
+ "updated": "2026-12-14T05:40:50.806Z",
+ "games": 542,
+ "api": 407,
+ "finished": 488,
  "abandoned": 54,
- "plies": 60492,
- "nodes": 3251,
+ "plies": 60532,
+ "nodes": 3261,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 243,
+  "0-1": 244,
   "1/2-1/2": 46,
   "1-0": 198
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 233,
+  "e4": 234,
   "Nf3": 50,
   "d4": 156,
   "Nc3": 4,
@@ -2205,28 +2205,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C20|King's Pawn Game: Mengarini's Opening": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2cj3zyt1e03",
-   "d": "2026-12-14T01:14:55.786Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aw0io5h8gky",
    "d": "2026-12-14T01:16:45.453Z",
@@ -5059,6 +5049,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Knight Variation, Franco-Hiva Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ameug48tstz",
+   "d": "2026-12-14T05:40:47.334Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
