@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:48:27.341Z",
- "games": 2176,
- "api": 2040,
- "finished": 2121,
+ "updated": "2026-12-14T14:48:47.324Z",
+ "games": 2177,
+ "api": 2041,
+ "finished": 2122,
  "abandoned": 55,
- "plies": 251104,
- "nodes": 15351,
+ "plies": 251219,
+ "nodes": 15361,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 988,
   "1/2-1/2": 147,
-  "1-0": 986
+  "1-0": 987
  },
  "out": {
   "user": 2,
@@ -76,7 +76,7 @@
   "Nc3": 34,
   "g3": 23,
   "d3": 4,
-  "f4": 28,
+  "f4": 29,
   "c4": 177,
   "Nh3": 1,
   "b4": 8,
@@ -525,7 +525,7 @@
    "none": 1
   },
   "A02|Bird Opening": {
-   "n": 8,
+   "n": 9,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "a1dobamouqb3",
-   "d": "2026-12-14T13:57:44.824Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 197,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aouus6y8xq9",
    "d": "2026-12-14T13:58:41.185Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "alkjs2nrtrv",
+   "d": "2026-12-14T14:48:42.483Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

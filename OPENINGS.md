@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.48 WIB · 680 pembukaan berbeda dari 2.176 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.48 WIB · 680 pembukaan berbeda dari 2.177 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -51,13 +51,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 42 | B06 | Modern Defense | **10** | 0 / 0 | 0 | 0 | 0 |
 | 43 | A48 | Queen's Pawn Game: Barry Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 44 | A00 | Van't Kruijs Opening | **10** | 0 / 0 | 0 | 0 | 0 |
-| 45 | C44 | King's Pawn Game: Tayler Opening | **9** | 0 / 0 | 0 | 0 | 0 |
-| 46 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 47 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
-| 48 | A53 | Old Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 49 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 50 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
-| 51 | A02 | Bird Opening | **8** | 2 / 0 | 0 | 0 | 2 |
+| 45 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
+| 46 | C44 | King's Pawn Game: Tayler Opening | **9** | 0 / 0 | 0 | 0 | 0 |
+| 47 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 48 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A53 | Old Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 50 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 51 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
 | 52 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
 | 53 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
 | 54 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |

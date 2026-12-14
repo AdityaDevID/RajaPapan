@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2176-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15351-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2177-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15361-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-680-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.176** |
-| 🔌 Di antaranya dari API publik | 2.040 |
-| ✅ Selesai | 2.121 |
+| 🎮 Total pertandingan | **2.177** |
+| 🔌 Di antaranya dari API publik | 2.041 |
+| ✅ Selesai | 2.122 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.351** |
-| ♟️ Total langkah dimainkan (semua game) | 251.104 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.361** |
+| ♟️ Total langkah dimainkan (semua game) | 251.219 |
 | 📖 Pembukaan berbeda yang muncul | 680 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -83,7 +83,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `Nf3` — 177× (8,1%)
 - `c4` — 177× (8,1%)
 - `Nc3` — 34× (1,6%)
-- `f4` — 28× (1,3%)
+- `f4` — 29× (1,3%)
 - `b3` — 24× (1,1%)
 - `g3` — 23× (1,1%)
 - `e3` — 10× (0,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.48 WIB | ⚪ Putih menang | 🔌 API | Bird Opening | 115 |
 | 14 Des 2026, 21.48 WIB | 🤝 Seri | 🔌 API | French Defense: Normal Variation | 249 |
 | 14 Des 2026, 21.48 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 87 |
 | 14 Des 2026, 21.47 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | 114 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.47 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense | 155 |
 | 14 Des 2026, 21.46 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 197 |
 | 14 Des 2026, 21.46 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Keres Variation | 230 |
-| 14 Des 2026, 21.45 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 161 |
 
 ## 🗂️ Cara data disimpan
 
