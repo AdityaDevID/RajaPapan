@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:22:42.440Z",
- "games": 1215,
- "api": 1079,
- "finished": 1160,
+ "updated": "2026-12-14T09:23:11.213Z",
+ "games": 1216,
+ "api": 1080,
+ "finished": 1161,
  "abandoned": 55,
- "plies": 135866,
- "nodes": 8500,
+ "plies": 135954,
+ "nodes": 8508,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 548,
+  "0-1": 549,
   "1/2-1/2": 84,
   "1-0": 528
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 549,
+  "e4": 550,
   "Nf3": 102,
   "d4": 369,
   "Nc3": 16,
@@ -4366,28 +4366,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Scandinavian Variation, Advance Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a11fwncywfbo",
-   "d": "2026-12-14T08:17:07.838Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Graz Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a17gcxtxk495",
    "d": "2026-12-14T08:18:30.630Z",
@@ -7220,6 +7210,25 @@
     "col": "",
     "fm": "e4",
     "op": "C70|Ruy Lopez: Morphy Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "az66da5x96x",
+   "d": "2026-12-14T09:23:07.828Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Advance Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
