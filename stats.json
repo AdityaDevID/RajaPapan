@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:58:32.937Z",
- "games": 1159,
- "api": 1024,
- "finished": 1105,
+ "updated": "2026-12-14T08:59:02.183Z",
+ "games": 1160,
+ "api": 1025,
+ "finished": 1106,
  "abandoned": 54,
- "plies": 129101,
- "nodes": 8094,
+ "plies": 129151,
+ "nodes": 8102,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 520,
+  "0-1": 521,
   "1/2-1/2": 79,
   "1-0": 506
  },
@@ -87,7 +87,7 @@
   "a4": 1,
   "f3": 2,
   "a3": 2,
-  "e3": 3,
+  "e3": 4,
   "b3": 10,
   "Na3": 3
  },
@@ -2091,7 +2091,7 @@
    "none": 0
   },
   "A00|Van't Kruijs Opening": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4261,25 +4261,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a297olancz0j",
-   "d": "2026-12-14T07:57:22.339Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Döry Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agcebccleru",
    "d": "2026-12-14T07:57:33.019Z",
@@ -7105,6 +7086,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "alraw0831il",
+   "d": "2026-12-14T08:58:59.157Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 50,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
