@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:50:58.810Z",
- "games": 1643,
- "api": 1507,
- "finished": 1588,
+ "updated": "2026-12-14T11:51:05.334Z",
+ "games": 1644,
+ "api": 1508,
+ "finished": 1589,
  "abandoned": 55,
- "plies": 186364,
+ "plies": 186425,
  "nodes": 11584,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 749,
   "1/2-1/2": 105,
-  "1-0": 734
+  "1-0": 735
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 747,
+  "e4": 748,
   "Nf3": 141,
   "d4": 508,
   "Nc3": 22,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 47,
+   "n": 48,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5315,25 +5315,6 @@
  },
  "recent": [
   {
-   "gid": "a57gpxk8xvg",
-   "d": "2026-12-14T11:05:53.417Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vje7ma0fv9",
    "d": "2026-12-14T11:02:38.962Z",
    "c": {
@@ -8158,6 +8139,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Yusupov-Rubinstein System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22f0zuw9az4",
+   "d": "2026-12-14T11:50:56.135Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
