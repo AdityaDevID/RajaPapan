@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:30:35.473Z",
- "games": 497,
- "api": 362,
- "finished": 443,
+ "updated": "2026-12-14T05:30:40.633Z",
+ "games": 498,
+ "api": 363,
+ "finished": 444,
  "abandoned": 54,
- "plies": 56367,
- "nodes": 2872,
+ "plies": 56454,
+ "nodes": 2881,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 220,
   "1/2-1/2": 46,
-  "1-0": 177
+  "1-0": 178
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 216,
+  "e4": 217,
   "Nf3": 47,
   "d4": 142,
   "Nc3": 3,
@@ -1960,28 +1960,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Mikenas Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1xlsboksuvg",
-   "d": "2026-12-13T22:59:52.640Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "asobenuzul8",
    "d": "2026-12-13T23:03:48.219Z",
@@ -4814,6 +4804,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajr2en1mhrj",
+   "d": "2026-12-14T05:30:37.271Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
