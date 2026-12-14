@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:11:45.116Z",
- "games": 1050,
- "api": 915,
- "finished": 996,
+ "updated": "2026-12-14T08:12:00.461Z",
+ "games": 1051,
+ "api": 916,
+ "finished": 997,
  "abandoned": 54,
- "plies": 115824,
- "nodes": 7278,
+ "plies": 115888,
+ "nodes": 7287,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 478,
+  "0-1": 479,
   "1/2-1/2": 66,
   "1-0": 452
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 464,
   "Nf3": 92,
-  "d4": 322,
+  "d4": 323,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -3970,28 +3970,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A84|Dutch Defense: Bellon Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2gpqlfjnv9",
-   "d": "2026-12-14T07:27:33.396Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 190,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1muflgshpd3",
    "d": "2026-12-14T07:27:43.222Z",
@@ -6817,6 +6807,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aj0ccp0v7ex",
+   "d": "2026-12-14T08:11:57.018Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A84|Dutch Defense: Bellon Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
