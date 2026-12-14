@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.56 WIB · 755 pembukaan berbeda dari 2.643 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.56 WIB · 755 pembukaan berbeda dari 2.644 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -51,13 +51,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 42 | E61 | King's Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
 | 43 | C44 | King's Pawn Game: Tayler Opening | **12** | 0 / 0 | 0 | 0 | 0 |
 | 44 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
-| 45 | A11 | English Opening: Caro-Kann Defensive System | **11** | 0 / 0 | 0 | 0 | 0 |
-| 46 | A53 | Old Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 47 | A48 | Queen's Pawn Game: Barry Attack | **11** | 0 / 0 | 0 | 0 | 0 |
-| 48 | B23 | Sicilian Defense: Closed | **11** | 1 / 0 | 0 | 0 | 1 |
-| 49 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
-| 50 | A03 | Bird Opening: Dutch Variation | **10** | 4 / 0 | 0 | 0 | 3 |
-| 51 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **10** | 0 / 0 | 0 | 0 | 0 |
+| 45 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **11** | 0 / 0 | 0 | 0 | 0 |
+| 46 | A11 | English Opening: Caro-Kann Defensive System | **11** | 0 / 0 | 0 | 0 | 0 |
+| 47 | A53 | Old Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A48 | Queen's Pawn Game: Barry Attack | **11** | 0 / 0 | 0 | 0 | 0 |
+| 49 | B23 | Sicilian Defense: Closed | **11** | 1 / 0 | 0 | 0 | 1 |
+| 50 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
+| 51 | A03 | Bird Opening: Dutch Variation | **10** | 4 / 0 | 0 | 0 | 3 |
 | 52 | A28 | English Opening: King's English Variation, Four Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
 | 53 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
 | 54 | B00 | Nimzowitsch Defense: Woodchuck Variation | **10** | 0 / 0 | 0 | 0 | 0 |
