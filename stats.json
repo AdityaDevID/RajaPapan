@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:54:33.472Z",
- "games": 2330,
- "api": 2194,
- "finished": 2275,
+ "updated": "2026-12-14T15:55:23.697Z",
+ "games": 2331,
+ "api": 2195,
+ "finished": 2276,
  "abandoned": 55,
- "plies": 270264,
- "nodes": 16424,
+ "plies": 270374,
+ "nodes": 16434,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1063,
+  "0-1": 1064,
   "1/2-1/2": 159,
   "1-0": 1053
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 10,
-  "b3": 27,
+  "b3": 28,
   "Na3": 3
  },
  "openings": {
@@ -5619,7 +5619,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Indian Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6439,25 +6439,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2198h06dy8b",
-   "d": "2026-12-14T14:51:00.247Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wxk7vhphky",
    "d": "2026-12-14T14:51:28.951Z",
@@ -9283,6 +9264,25 @@
     "col": "",
     "fm": "d4",
     "op": "D01|Richter-Veresov Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c9h1r7o6p6",
+   "d": "2026-12-14T15:55:19.736Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Indian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
