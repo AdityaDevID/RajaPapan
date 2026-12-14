@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:10:36.124Z",
- "games": 1712,
- "api": 1576,
- "finished": 1657,
+ "updated": "2026-12-14T12:10:59.438Z",
+ "games": 1713,
+ "api": 1577,
+ "finished": 1658,
  "abandoned": 55,
- "plies": 194405,
- "nodes": 12081,
+ "plies": 194492,
+ "nodes": 12086,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 782,
   "1/2-1/2": 109,
-  "1-0": 766
+  "1-0": 767
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 778,
+  "e4": 779,
   "Nf3": 146,
   "d4": 530,
   "Nc3": 24,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5495,25 +5495,6 @@
  },
  "recent": [
   {
-   "gid": "a18mqlx91xh",
-   "d": "2026-12-14T11:26:34.062Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 289,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System, with e6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1f72jiiku1f",
    "d": "2026-12-14T11:26:56.344Z",
    "c": {
@@ -8338,6 +8319,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqg5zjoe23j",
+   "d": "2026-12-14T12:10:55.894Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,

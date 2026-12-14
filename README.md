@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1712-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12081-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1713-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12086-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-600-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.712** |
-| 🔌 Di antaranya dari API publik | 1.576 |
-| ✅ Selesai | 1.657 |
+| 🎮 Total pertandingan | **1.713** |
+| 🔌 Di antaranya dari API publik | 1.577 |
+| ✅ Selesai | 1.658 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.081** |
-| ♟️ Total langkah dimainkan (semua game) | 194.405 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.086** |
+| ♟️ Total langkah dimainkan (semua game) | 194.492 |
 | 📖 Pembukaan berbeda yang muncul | 600 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 778× (45,4%)
-- `d4` — 530× (31%)
+- `e4` — 779× (45,5%)
+- `d4` — 530× (30,9%)
 - `Nf3` — 146× (8,5%)
 - `c4` — 141× (8,2%)
 - `Nc3` — 24× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.10 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 87 |
 | 14 Des 2026, 19.10 WIB | ⚪ Putih menang | 🔌 API | Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense | 153 |
 | 14 Des 2026, 19.10 WIB | ⚫ Hitam menang | 🔌 API | Australian Defense | 74 |
 | 14 Des 2026, 19.10 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Caro-Kann Defensive System | 184 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.09 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Accepted: Normal Variation | 105 |
 | 14 Des 2026, 19.08 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation, Normal Variation | 130 |
 | 14 Des 2026, 19.08 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Modern Variation | 128 |
-| 14 Des 2026, 19.08 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack | 76 |
 
 ## 🗂️ Cara data disimpan
 
