@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.37 WIB · 451 pembukaan berbeda dari 1.114 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.38 WIB · 451 pembukaan berbeda dari 1.115 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -28,16 +28,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 19 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
 | 20 | B10 | Caro-Kann Defense | **8** | 0 / 0 | 0 | 0 | 0 |
 | 21 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 22 | A13 | English Opening: Agincourt Defense | **7** | 1 / 0 | 0 | 0 | 1 |
-| 23 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 24 | A40 | Horwitz Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 25 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 26 | A05 | King's Indian Attack | **7** | 0 / 0 | 0 | 0 | 0 |
-| 27 | B00 | Nimzowitsch Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 28 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 29 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 30 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
-| 31 | A50 | Slav Indian | **7** | 0 / 0 | 0 | 0 | 0 |
+| 22 | A50 | Slav Indian | **8** | 0 / 0 | 0 | 0 | 0 |
+| 23 | A13 | English Opening: Agincourt Defense | **7** | 1 / 0 | 0 | 0 | 1 |
+| 24 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 25 | A40 | Horwitz Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 26 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 27 | A05 | King's Indian Attack | **7** | 0 / 0 | 0 | 0 | 0 |
+| 28 | B00 | Nimzowitsch Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 29 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 30 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 31 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
 | 32 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
 | 33 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
 | 34 | C40 | King's Knight Opening | **6** | 0 / 0 | 0 | 0 | 0 |
