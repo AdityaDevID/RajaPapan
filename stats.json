@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:42:49.707Z",
- "games": 1127,
- "api": 992,
- "finished": 1073,
+ "updated": "2026-12-14T08:44:02.429Z",
+ "games": 1128,
+ "api": 993,
+ "finished": 1074,
  "abandoned": 54,
- "plies": 125063,
- "nodes": 7868,
+ "plies": 125124,
+ "nodes": 7873,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 509,
   "1/2-1/2": 77,
-  "1-0": 487
+  "1-0": 488
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 496,
+  "e4": 497,
   "Nf3": 100,
   "d4": 349,
   "Nc3": 15,
@@ -4204,28 +4204,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B27|Pterodactyl Defense: Sicilian, Rhamphorhynchus": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1gp1r2rjina",
-   "d": "2026-12-14T07:48:17.640Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C23|Bishop's Opening: Boi Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a22afna0yxqg",
    "d": "2026-12-14T07:48:47.161Z",
@@ -7051,6 +7041,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1aq9cfeq9ig",
+   "d": "2026-12-14T08:43:58.632Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Pterodactyl Defense: Sicilian, Rhamphorhynchus",
     "rt": {},
     "acc": 0,
     "stars": 0,
