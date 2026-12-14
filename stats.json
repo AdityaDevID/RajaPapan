@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:14:23.698Z",
- "games": 1891,
- "api": 1755,
- "finished": 1836,
+ "updated": "2026-12-14T13:14:33.253Z",
+ "games": 1892,
+ "api": 1756,
+ "finished": 1837,
  "abandoned": 55,
- "plies": 216139,
- "nodes": 13332,
+ "plies": 216313,
+ "nodes": 13339,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 862,
+  "0-1": 863,
   "1/2-1/2": 121,
   "1-0": 853
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 853,
   "Nf3": 159,
-  "d4": 594,
+  "d4": 595,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -1434,7 +1434,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5738,25 +5738,6 @@
  },
  "recent": [
   {
-   "gid": "a1hhxvrib68s",
-   "d": "2026-12-14T12:19:37.233Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a4nk8jgj17z",
    "d": "2026-12-14T12:19:56.477Z",
    "c": {
@@ -8581,6 +8562,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Morphy Gambit, Andreaschek Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a95jriyuxe7",
+   "d": "2026-12-14T13:14:20.996Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 174,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
