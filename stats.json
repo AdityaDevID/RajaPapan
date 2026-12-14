@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:32:43.749Z",
- "games": 723,
- "api": 588,
- "finished": 669,
+ "updated": "2026-12-14T06:32:46.329Z",
+ "games": 724,
+ "api": 589,
+ "finished": 670,
  "abandoned": 54,
- "plies": 78733,
- "nodes": 4743,
+ "plies": 78874,
+ "nodes": 4752,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 323,
   "1/2-1/2": 55,
-  "1-0": 291
+  "1-0": 292
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 12,
-  "c4": 75,
+  "c4": 76,
   "Nh3": 1,
   "b4": 6,
   "c3": 1,
@@ -579,7 +579,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 12,
+   "n": 13,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2920,25 +2920,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aiemekfb6iv",
-   "d": "2026-12-14T05:49:26.029Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Anglo-Scandinavian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ausfsajgtaz",
    "d": "2026-12-14T05:49:44.530Z",
@@ -5764,6 +5745,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Nimzo-Larsen Attack: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1pnjcsdfdy4",
+   "d": "2026-12-14T06:32:40.814Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
