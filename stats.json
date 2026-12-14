@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:58:14.636Z",
- "games": 1016,
- "api": 881,
- "finished": 962,
+ "updated": "2026-12-14T07:58:17.940Z",
+ "games": 1017,
+ "api": 882,
+ "finished": 963,
  "abandoned": 54,
- "plies": 111950,
- "nodes": 7024,
+ "plies": 112185,
+ "nodes": 7031,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 455,
-  "1/2-1/2": 63,
+  "1/2-1/2": 64,
   "1-0": 444
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 447,
+  "e4": 448,
   "Nf3": 89,
   "d4": 311,
   "Nc3": 14,
@@ -1875,7 +1875,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ufwvsasqfy",
-   "d": "2026-12-14T07:18:00.209Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 101,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f3",
-    "op": "A00|Barnes Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1jodpbbswan",
    "d": "2026-12-14T07:18:03.440Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1g6hrvf7pkn",
+   "d": "2026-12-14T07:58:11.082Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 235,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
