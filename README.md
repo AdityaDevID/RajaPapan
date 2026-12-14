@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1667-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11745-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1668-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11753-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-584-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.667** |
-| 🔌 Di antaranya dari API publik | 1.531 |
-| ✅ Selesai | 1.612 |
+| 🎮 Total pertandingan | **1.668** |
+| 🔌 Di antaranya dari API publik | 1.532 |
+| ✅ Selesai | 1.613 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.745** |
-| ♟️ Total langkah dimainkan (semua game) | 189.176 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.753** |
+| ♟️ Total langkah dimainkan (semua game) | 189.229 |
 | 📖 Pembukaan berbeda yang muncul | 584 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 760× (45,6%)
-- `d4` — 516× (31%)
+- `d4` — 517× (31%)
 - `Nf3` — 143× (8,6%)
 - `c4` — 137× (8,2%)
 - `Nc3` — 22× (1,3%)
@@ -108,7 +108,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 10 | A40 | Queen's Pawn Game: Modern Defense | **21** | 0 / 0 | 0 | 0 | 0 |
 | 11 | A06 | Zukertort Opening | **20** | 1 / 0 | 0 | 0 | 1 |
 | 12 | E10 | Indian Defense: Anti-Nimzo-Indian | **19** | 0 / 0 | 0 | 0 | 0 |
-| 13 | A40 | Queen's Pawn Game | **18** | 0 / 0 | 0 | 0 | 0 |
+| 13 | A40 | Queen's Pawn Game | **19** | 0 / 0 | 0 | 0 | 0 |
 | 14 | A45 | Indian Defense: Accelerated London System | **17** | 0 / 0 | 0 | 0 | 0 |
 | 15 | A40 | Horwitz Defense | **16** | 0 / 0 | 0 | 0 | 0 |
 | 16 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.57 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 53 |
 | 14 Des 2026, 18.57 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 76 |
 | 14 Des 2026, 18.57 WIB | ⚫ Hitam menang | 🔌 API | London System | 104 |
 | 14 Des 2026, 18.57 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 66 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.56 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Keres Variation | 68 |
 | 14 Des 2026, 18.55 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Woodchuck Variation | 67 |
 | 14 Des 2026, 18.55 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Sicilian Invitation | 222 |
-| 14 Des 2026, 18.55 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 159 |
 
 ## 🗂️ Cara data disimpan
 

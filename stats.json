@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:57:39.383Z",
- "games": 1667,
- "api": 1531,
- "finished": 1612,
+ "updated": "2026-12-14T11:57:54.690Z",
+ "games": 1668,
+ "api": 1532,
+ "finished": 1613,
  "abandoned": 55,
- "plies": 189176,
- "nodes": 11745,
+ "plies": 189229,
+ "nodes": 11753,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 759,
   "1/2-1/2": 108,
-  "1-0": 745
+  "1-0": 746
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 760,
   "Nf3": 143,
-  "d4": 516,
+  "d4": 517,
   "Nc3": 22,
   "g3": 15,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5351,25 +5351,6 @@
  },
  "recent": [
   {
-   "gid": "a1ey31gzzi3o",
-   "d": "2026-12-14T11:11:56.457Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C57|Italian Game: Two Knights Defense, Ulvestad Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a20pwn9i0wof",
    "d": "2026-12-14T11:13:03.150Z",
    "c": {
@@ -8194,6 +8175,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "as799x40pev",
+   "d": "2026-12-14T11:57:51.294Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
