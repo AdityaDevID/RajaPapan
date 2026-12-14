@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:24:16.429Z",
- "games": 1220,
- "api": 1084,
- "finished": 1165,
+ "updated": "2026-12-14T09:24:21.629Z",
+ "games": 1221,
+ "api": 1085,
+ "finished": 1166,
  "abandoned": 55,
- "plies": 136419,
- "nodes": 8529,
+ "plies": 136519,
+ "nodes": 8538,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 552,
+  "0-1": 553,
   "1/2-1/2": 84,
   "1-0": 529
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 552,
-  "Nf3": 102,
+  "Nf3": 103,
   "d4": 371,
   "Nc3": 16,
   "g3": 10,
@@ -4402,28 +4402,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A09|Réti Opening: Advance Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ayk21kei278",
-   "d": "2026-12-14T08:20:24.772Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 149,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1mmmqc0kqb7",
    "d": "2026-12-14T08:20:32.670Z",
@@ -7256,6 +7246,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15ewj939gjt",
+   "d": "2026-12-14T09:24:07.651Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A09|Réti Opening: Advance Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
