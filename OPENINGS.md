@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.45 WIB · 724 pembukaan berbeda dari 2.450 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.45 WIB · 724 pembukaan berbeda dari 2.451 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -57,18 +57,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 48 | A48 | Queen's Pawn Game: Barry Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 49 | B23 | Sicilian Defense: Closed | **10** | 1 / 0 | 0 | 0 | 1 |
 | 50 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
-| 51 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 52 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
-| 53 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 54 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
-| 55 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 56 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 57 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
-| 58 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
-| 59 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 60 | C25 | Vienna Game: Max Lange Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 61 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
-| 62 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **9** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 53 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
+| 54 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 55 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
+| 56 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 57 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 58 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
+| 59 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
+| 60 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 61 | C25 | Vienna Game: Max Lange Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 62 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
 | 63 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 64 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 65 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
