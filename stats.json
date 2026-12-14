@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:28:21.721Z",
- "games": 2271,
- "api": 2135,
- "finished": 2216,
+ "updated": "2026-12-14T15:28:29.740Z",
+ "games": 2272,
+ "api": 2136,
+ "finished": 2217,
  "abandoned": 55,
- "plies": 262924,
- "nodes": 16002,
+ "plies": 263022,
+ "nodes": 16011,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1031,
+  "0-1": 1032,
   "1/2-1/2": 153,
   "1-0": 1032
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1011,
+  "e4": 1012,
   "Nf3": 183,
   "d4": 730,
   "Nc3": 34,
@@ -3198,7 +3198,7 @@
    "none": 0
   },
   "B00|St. George Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "a2dp05fh46qm",
-   "d": "2026-12-14T14:28:34.739Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Yusupov-Rubinstein System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ay7hn0iwsa3",
    "d": "2026-12-14T14:29:05.344Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1k19bseg2v5",
+   "d": "2026-12-14T15:28:21.480Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 98,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
