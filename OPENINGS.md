@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.28 WIB · 483 pembukaan berbeda dari 1.232 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.29 WIB · 483 pembukaan berbeda dari 1.233 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -19,9 +19,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 10 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 11 | C00 | French Defense: Normal Variation | **13** | 0 / 0 | 0 | 0 | 0 |
 | 12 | A45 | Indian Defense | **13** | 2 / 0 | 0 | 0 | 1 |
-| 13 | A40 | Queen's Pawn Game | **13** | 0 / 0 | 0 | 0 | 0 |
-| 14 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
-| 15 | A45 | Indian Defense: Accelerated London System | **12** | 0 / 0 | 0 | 0 | 0 |
+| 13 | A45 | Indian Defense: Accelerated London System | **13** | 0 / 0 | 0 | 0 | 0 |
+| 14 | A40 | Queen's Pawn Game | **13** | 0 / 0 | 0 | 0 | 0 |
+| 15 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
 | 16 | A40 | Queen's Pawn Game: Modern Defense | **11** | 0 / 0 | 0 | 0 | 0 |
 | 17 | B01 | Scandinavian Defense: Kiel Variation | **11** | 0 / 0 | 0 | 0 | 0 |
 | 18 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |

@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1232-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8622-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1233-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8631-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-483-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 16.28 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 16.29 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.232** |
-| 🔌 Di antaranya dari API publik | 1.096 |
-| ✅ Selesai | 1.177 |
+| 🎮 Total pertandingan | **1.233** |
+| 🔌 Di antaranya dari API publik | 1.097 |
+| ✅ Selesai | 1.178 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.622** |
-| ♟️ Total langkah dimainkan (semua game) | 137.826 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.631** |
+| ♟️ Total langkah dimainkan (semua game) | 137.886 |
 | 📖 Pembukaan berbeda yang muncul | 483 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 555× (45%)
-- `d4` — 375× (30,4%)
+- `d4` — 376× (30,5%)
 - `c4` — 110× (8,9%)
 - `Nf3` — 104× (8,4%)
 - `f4` — 19× (1,5%)
@@ -108,9 +108,9 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 10 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 11 | C00 | French Defense: Normal Variation | **13** | 0 / 0 | 0 | 0 | 0 |
 | 12 | A45 | Indian Defense | **13** | 2 / 0 | 0 | 0 | 1 |
-| 13 | A40 | Queen's Pawn Game | **13** | 0 / 0 | 0 | 0 | 0 |
-| 14 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
-| 15 | A45 | Indian Defense: Accelerated London System | **12** | 0 / 0 | 0 | 0 | 0 |
+| 13 | A45 | Indian Defense: Accelerated London System | **13** | 0 / 0 | 0 | 0 | 0 |
+| 14 | A40 | Queen's Pawn Game | **13** | 0 / 0 | 0 | 0 | 0 |
+| 15 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
 | 16 | A40 | Queen's Pawn Game: Modern Defense | **11** | 0 / 0 | 0 | 0 | 0 |
 | 17 | B01 | Scandinavian Defense: Kiel Variation | **11** | 0 / 0 | 0 | 0 | 0 |
 | 18 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.29 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 60 |
 | 14 Des 2026, 16.28 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 73 |
 | 14 Des 2026, 16.28 WIB | ⚫ Hitam menang | 🔌 API | Alekhine Defense: Scandinavian Variation | 76 |
 | 14 Des 2026, 16.27 WIB | ⚪ Putih menang | 🔌 API | Modern Defense | 123 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.26 WIB | ⚫ Hitam menang | 🔌 API | Yusupov-Rubinstein System | 268 |
 | 14 Des 2026, 16.25 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Three Knights Variation | 55 |
 | 14 Des 2026, 16.25 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | 49 |
-| 14 Des 2026, 16.25 WIB | ⚪ Putih menang | 🔌 API | Queen's Indian Defense, with e3 | 93 |
 
 ## 🗂️ Cara data disimpan
 
