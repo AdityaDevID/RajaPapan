@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:39:50.788Z",
- "games": 2590,
- "api": 2454,
- "finished": 2535,
+ "updated": "2026-12-14T17:39:54.506Z",
+ "games": 2591,
+ "api": 2455,
+ "finished": 2536,
  "abandoned": 55,
- "plies": 303009,
- "nodes": 18145,
+ "plies": 303181,
+ "nodes": 18153,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1166,
+  "0-1": 1167,
   "1/2-1/2": 186,
   "1-0": 1183
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1158,
+  "e4": 1159,
   "Nf3": 207,
   "d4": 829,
   "Nc3": 37,
@@ -2433,7 +2433,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6827,25 +6827,6 @@
  },
  "recent": [
   {
-   "gid": "a1qpdx3b365q",
-   "d": "2026-12-14T16:38:53.697Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ticbx54i5p",
    "d": "2026-12-14T16:39:37.352Z",
    "c": {
@@ -9670,6 +9651,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Richter Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aluixdt4qch",
+   "d": "2026-12-14T17:38:39.210Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 172,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
