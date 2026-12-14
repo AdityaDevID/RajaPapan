@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.01 WIB · 464 pembukaan berbeda dari 1.166 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.02 WIB · 464 pembukaan berbeda dari 1.167 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -11,8 +11,8 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 2 | D02 | Queen's Pawn Game: London System | **29** | 0 / 0 | 0 | 0 | 0 |
 | 3 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
 | 4 | B12 | Caro-Kann Defense | **18** | 0 / 0 | 0 | 0 | 0 |
-| 5 | D00 | Queen's Pawn Game | **17** | 2 / 0 | 0 | 0 | 1 |
-| 6 | A20 | English Opening: King's English Variation | **16** | 2 / 0 | 0 | 0 | 1 |
+| 5 | A20 | English Opening: King's English Variation | **17** | 2 / 0 | 0 | 0 | 1 |
+| 6 | D00 | Queen's Pawn Game | **17** | 2 / 0 | 0 | 0 | 1 |
 | 7 | E10 | Indian Defense: Anti-Nimzo-Indian | **16** | 0 / 0 | 0 | 0 | 0 |
 | 8 | A06 | Zukertort Opening | **16** | 1 / 0 | 0 | 0 | 1 |
 | 9 | C20 | King's Pawn Game | **15** | 0 / 0 | 0 | 0 | 0 |
