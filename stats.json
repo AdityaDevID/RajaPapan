@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:47:24.039Z",
- "games": 771,
- "api": 636,
- "finished": 717,
+ "updated": "2026-12-14T06:47:34.795Z",
+ "games": 772,
+ "api": 637,
+ "finished": 718,
  "abandoned": 54,
- "plies": 83968,
- "nodes": 5138,
+ "plies": 84055,
+ "nodes": 5144,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 342,
   "1/2-1/2": 55,
-  "1-0": 320
+  "1-0": 321
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 336,
+  "e4": 337,
   "Nf3": 69,
   "d4": 232,
   "Nc3": 10,
@@ -3070,28 +3070,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C47|Four Knights Game": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a3064oyac3o",
-   "d": "2026-12-14T06:02:56.514Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 53,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ap91c8w54of",
    "d": "2026-12-14T06:03:20.148Z",
@@ -5917,6 +5907,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aky7rfc6ez4",
+   "d": "2026-12-14T06:47:31.419Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
