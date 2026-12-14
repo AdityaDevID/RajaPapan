@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:31:35.061Z",
- "games": 2280,
- "api": 2144,
- "finished": 2225,
+ "updated": "2026-12-14T15:32:44.061Z",
+ "games": 2281,
+ "api": 2145,
+ "finished": 2226,
  "abandoned": 55,
- "plies": 264060,
- "nodes": 16070,
+ "plies": 264124,
+ "nodes": 16075,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1036,
+  "0-1": 1037,
   "1/2-1/2": 155,
   "1-0": 1034
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1017,
+  "e4": 1018,
   "Nf3": 183,
   "d4": 732,
   "Nc3": 34,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 15,
+   "n": 16,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "a18jvkv3sty9",
-   "d": "2026-12-14T14:32:44.111Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a10q0vmmh66y",
    "d": "2026-12-14T14:32:59.663Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "d4",
     "op": "A86|Dutch Defense: Fianchetto Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "at7ysa38zfy",
+   "d": "2026-12-14T15:32:39.665Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

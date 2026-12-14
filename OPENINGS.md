@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 22.31 WIB · 697 pembukaan berbeda dari 2.280 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 22.32 WIB · 697 pembukaan berbeda dari 2.281 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -31,9 +31,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 22 | B00 | Nimzowitsch Defense | **17** | 0 / 0 | 0 | 0 | 0 |
 | 23 | A50 | Slav Indian | **17** | 0 / 0 | 0 | 0 | 0 |
 | 24 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **16** | 3 / 0 | 0 | 0 | 2 |
-| 25 | A05 | Zukertort Opening | **16** | 0 / 0 | 0 | 0 | 0 |
-| 26 | B20 | Sicilian Defense: Keres Variation | **15** | 0 / 0 | 0 | 0 | 0 |
-| 27 | B21 | Sicilian Defense: Smith-Morra Gambit | **15** | 1 / 0 | 0 | 0 | 1 |
+| 25 | B21 | Sicilian Defense: Smith-Morra Gambit | **16** | 1 / 0 | 0 | 0 | 1 |
+| 26 | A05 | Zukertort Opening | **16** | 0 / 0 | 0 | 0 | 0 |
+| 27 | B20 | Sicilian Defense: Keres Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 28 | A30 | English Opening: Symmetrical Variation | **14** | 0 / 0 | 0 | 0 | 0 |
 | 29 | D02 | Queen's Pawn Game: Symmetrical Variation | **14** | 0 / 0 | 0 | 0 | 0 |
 | 30 | C40 | King's Knight Opening | **13** | 0 / 0 | 0 | 0 | 0 |
