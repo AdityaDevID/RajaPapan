@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:42:35.710Z",
- "games": 1616,
- "api": 1480,
- "finished": 1561,
+ "updated": "2026-12-14T11:42:39.607Z",
+ "games": 1617,
+ "api": 1481,
+ "finished": 1562,
  "abandoned": 55,
- "plies": 183264,
- "nodes": 11390,
+ "plies": 183330,
+ "nodes": 11398,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 738,
+  "0-1": 739,
   "1/2-1/2": 103,
   "1-0": 720
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 734,
+  "e4": 735,
   "Nf3": 139,
   "d4": 498,
   "Nc3": 22,
@@ -192,7 +192,7 @@
    "none": 1
   },
   "B23|Sicilian Defense: Closed, Traditional": {
-   "n": 4,
+   "n": 5,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -5270,25 +5270,6 @@
  },
  "recent": [
   {
-   "gid": "a15ofcl8l5og",
-   "d": "2026-12-14T10:57:48.373Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "azo2dlcc5td",
    "d": "2026-12-14T10:58:40.907Z",
    "c": {
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avdv82vh4m4",
+   "d": "2026-12-14T11:42:32.875Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Traditional",
     "rt": {},
     "acc": 0,
     "stars": 0,
