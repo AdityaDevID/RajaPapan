@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:02:32.036Z",
- "games": 408,
- "api": 274,
- "finished": 354,
+ "updated": "2026-12-14T02:03:53.010Z",
+ "games": 409,
+ "api": 275,
+ "finished": 355,
  "abandoned": 54,
- "plies": 45188,
- "nodes": 2427,
+ "plies": 45262,
+ "nodes": 2434,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 177,
+  "0-1": 178,
   "1/2-1/2": 44,
   "1-0": 133
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 176,
-  "Nf3": 37,
+  "Nf3": 38,
   "d4": 118,
   "Nc3": 3,
   "g3": 3,
@@ -152,7 +152,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Anti-Torre": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1710,25 +1710,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aj3s1nwzecu",
-   "d": "2026-12-13T18:59:32.579Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Myers Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1vbe0q6d7jp",
    "d": "2026-12-13T19:01:26.492Z",
@@ -4567,6 +4548,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1m63ij4k575",
+   "d": "2026-12-14T02:03:42.609Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Anti-Torre",
     "rt": {},
     "acc": 0,
     "stars": 0,
