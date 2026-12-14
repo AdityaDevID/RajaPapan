@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:43:09.719Z",
- "games": 1424,
- "api": 1288,
- "finished": 1369,
+ "updated": "2026-12-14T10:43:20.455Z",
+ "games": 1425,
+ "api": 1289,
+ "finished": 1370,
  "abandoned": 55,
- "plies": 161367,
- "nodes": 10020,
+ "plies": 161476,
+ "nodes": 10030,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 638,
   "1/2-1/2": 96,
-  "1-0": 635
+  "1-0": 636
  },
  "out": {
   "user": 2,
@@ -76,7 +76,7 @@
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
-  "f4": 20,
+  "f4": 21,
   "c4": 121,
   "Nh3": 1,
   "b4": 7,
@@ -525,7 +525,7 @@
    "none": 1
   },
   "A02|Bird Opening": {
-   "n": 5,
+   "n": 6,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -4910,25 +4910,6 @@
  },
  "recent": [
   {
-   "gid": "ass5iffypfg",
-   "d": "2026-12-14T09:46:07.561Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 154,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ajjv0oo6lzd",
    "d": "2026-12-14T09:46:18.004Z",
    "c": {
@@ -7753,6 +7734,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ox88mi4o5",
+   "d": "2026-12-14T10:43:16.892Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
