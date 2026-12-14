@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:42:03.909Z",
- "games": 1801,
- "api": 1665,
- "finished": 1746,
+ "updated": "2026-12-14T12:42:08.965Z",
+ "games": 1802,
+ "api": 1666,
+ "finished": 1747,
  "abandoned": 55,
- "plies": 205334,
- "nodes": 12707,
+ "plies": 205421,
+ "nodes": 12717,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 816,
   "1/2-1/2": 116,
-  "1-0": 814
+  "1-0": 815
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 814,
-  "Nf3": 154,
+  "Nf3": 155,
   "d4": 564,
   "Nc3": 25,
   "g3": 17,
@@ -5169,7 +5169,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Kingside Fianchetto": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5665,25 +5665,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1rs1e6byjla",
-   "d": "2026-12-14T11:53:10.912Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Anti-Torre",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a28yr8es2n4i",
    "d": "2026-12-14T11:53:21.429Z",
@@ -8509,6 +8490,25 @@
     "col": "",
     "fm": "d4",
     "op": "D05|Queen's Pawn Game: Colle System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14a46dq9153",
+   "d": "2026-12-14T12:42:05.248Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Kingside Fianchetto",
     "rt": {},
     "acc": 0,
     "stars": 0,
