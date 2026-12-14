@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:02:12.656Z",
- "games": 819,
- "api": 684,
- "finished": 765,
+ "updated": "2026-12-14T07:02:18.151Z",
+ "games": 820,
+ "api": 685,
+ "finished": 766,
  "abandoned": 54,
- "plies": 88973,
- "nodes": 5508,
+ "plies": 89088,
+ "nodes": 5515,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 360,
   "1/2-1/2": 58,
-  "1-0": 347
+  "1-0": 348
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 357,
+  "e4": 358,
   "Nf3": 75,
   "d4": 247,
   "Nc3": 11,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3298,25 +3298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "agt8cvdr6d9",
-   "d": "2026-12-14T06:16:29.596Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 160,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1o3yvidj17y",
    "d": "2026-12-14T06:16:46.074Z",
@@ -6142,6 +6123,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cjke8pdugs",
+   "d": "2026-12-14T07:01:49.443Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
