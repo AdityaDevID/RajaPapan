@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1536-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10836-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1537-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10846-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-563-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.536** |
-| 🔌 Di antaranya dari API publik | 1.400 |
-| ✅ Selesai | 1.481 |
+| 🎮 Total pertandingan | **1.537** |
+| 🔌 Di antaranya dari API publik | 1.401 |
+| ✅ Selesai | 1.482 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.836** |
-| ♟️ Total langkah dimainkan (semua game) | 173.708 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.846** |
+| ♟️ Total langkah dimainkan (semua game) | 173.821 |
 | 📖 Pembukaan berbeda yang muncul | 563 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 702× (45,7%)
-- `d4` — 468× (30,5%)
+- `d4` — 469× (30,5%)
 - `c4` — 130× (8,5%)
 - `Nf3` — 129× (8,4%)
 - `Nc3` — 22× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.17 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense | 113 |
 | 14 Des 2026, 18.17 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Morphy Gambit | 130 |
 | 14 Des 2026, 18.17 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Liebig Gambit | 136 |
 | 14 Des 2026, 18.17 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation | 194 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.15 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 86 |
 | 14 Des 2026, 18.15 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Ragozin Defense | 76 |
 | 14 Des 2026, 18.15 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation | 117 |
-| 14 Des 2026, 18.15 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 108 |
 
 ## 🗂️ Cara data disimpan
 
