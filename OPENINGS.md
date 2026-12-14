@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.55 WIB · 583 pembukaan berbeda dari 1.659 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.55 WIB · 583 pembukaan berbeda dari 1.660 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -42,18 +42,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 33 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
 | 34 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 35 | A30 | English Opening: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 36 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
-| 37 | D02 | Queen's Pawn Game: Anti-Torre | **8** | 1 / 0 | 0 | 1 | 0 |
-| 38 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 39 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 40 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 41 | C00 | French Defense: St. George Defense, Three Pawn Attack | **7** | 0 / 0 | 0 | 0 | 0 |
-| 42 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 43 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 44 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 45 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 46 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 47 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 36 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 37 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
+| 38 | D02 | Queen's Pawn Game: Anti-Torre | **8** | 1 / 0 | 0 | 1 | 0 |
+| 39 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
+| 40 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 41 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 42 | C00 | French Defense: St. George Defense, Three Pawn Attack | **7** | 0 / 0 | 0 | 0 | 0 |
+| 43 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 44 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 45 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 46 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 47 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
 | 48 | A53 | Old Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 49 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 50 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |

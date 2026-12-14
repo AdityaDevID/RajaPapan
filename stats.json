@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:55:43.111Z",
- "games": 1659,
- "api": 1523,
- "finished": 1604,
+ "updated": "2026-12-14T11:55:55.031Z",
+ "games": 1660,
+ "api": 1524,
+ "finished": 1605,
  "abandoned": 55,
- "plies": 188453,
- "nodes": 11694,
+ "plies": 188520,
+ "nodes": 11697,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 753,
   "1/2-1/2": 107,
-  "1-0": 744
+  "1-0": 745
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 756,
+  "e4": 757,
   "Nf3": 143,
   "d4": 512,
   "Nc3": 22,
@@ -2694,7 +2694,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Woodchuck Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5341,25 +5341,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a25rkph9ku6p",
-   "d": "2026-12-14T11:10:05.854Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hj09cjul0k",
    "d": "2026-12-14T11:10:49.076Z",
@@ -8185,6 +8166,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Sicilian Invitation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cvpnmzwzrk",
+   "d": "2026-12-14T11:55:50.378Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
