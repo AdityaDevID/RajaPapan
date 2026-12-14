@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:51:41.376Z",
- "games": 1451,
- "api": 1315,
- "finished": 1396,
+ "updated": "2026-12-14T10:52:40.066Z",
+ "games": 1452,
+ "api": 1316,
+ "finished": 1397,
  "abandoned": 55,
- "plies": 164486,
- "nodes": 10235,
+ "plies": 164610,
+ "nodes": 10242,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 652,
+  "0-1": 653,
   "1/2-1/2": 96,
   "1-0": 648
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 655,
   "Nf3": 123,
-  "d4": 446,
+  "d4": 447,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -4978,28 +4978,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Blackmar-Diemer Gambit: Netherlands Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a27s5cm59c0l",
-   "d": "2026-12-14T09:57:28.404Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1i7dym33eqj",
    "d": "2026-12-14T09:57:29.497Z",
@@ -7825,6 +7815,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2appjwubzum",
+   "d": "2026-12-14T10:52:36.465Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Blackmar-Diemer Gambit: Netherlands Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
