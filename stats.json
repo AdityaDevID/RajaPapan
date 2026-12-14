@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:49:39.694Z",
- "games": 382,
- "api": 248,
- "finished": 328,
+ "updated": "2026-12-14T00:51:35.655Z",
+ "games": 383,
+ "api": 249,
+ "finished": 329,
  "abandoned": 54,
- "plies": 41723,
- "nodes": 2335,
+ "plies": 41841,
+ "nodes": 2344,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 166,
+  "0-1": 167,
   "1/2-1/2": 41,
   "1-0": 121
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 162,
+  "e4": 163,
   "Nf3": 33,
   "d4": 112,
   "Nc3": 3,
@@ -1671,28 +1671,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C40|King's Pawn Game: Damiano Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1hkah47s2wj",
-   "d": "2026-12-13T17:39:02.144Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 257,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11gqnh6wlh4",
    "d": "2026-12-13T17:40:16.175Z",
@@ -4531,6 +4521,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aa1fxybha8k",
+   "d": "2026-12-14T00:51:26.726Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Pawn Game: Damiano Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
