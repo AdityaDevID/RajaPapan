@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:22:36.654Z",
- "games": 689,
- "api": 554,
- "finished": 635,
+ "updated": "2026-12-14T06:22:56.777Z",
+ "games": 690,
+ "api": 555,
+ "finished": 636,
  "abandoned": 54,
- "plies": 75086,
- "nodes": 4472,
+ "plies": 75230,
+ "nodes": 4481,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 304,
+  "0-1": 305,
   "1/2-1/2": 54,
   "1-0": 277
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 298,
+  "e4": 299,
   "Nf3": 59,
   "d4": 208,
   "Nc3": 9,
@@ -1875,7 +1875,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2830,25 +2830,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "abjjsu8zbqa",
-   "d": "2026-12-14T05:40:25.680Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 57,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "alf6ofadeot",
    "d": "2026-12-14T05:40:06.307Z",
@@ -5669,6 +5650,25 @@
     "f": 1,
     "p": 31,
     "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aivr0xj214d",
+   "d": "2026-12-14T06:22:52.740Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
