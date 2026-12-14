@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:33:58.985Z",
- "games": 728,
- "api": 593,
- "finished": 674,
+ "updated": "2026-12-14T06:34:02.287Z",
+ "games": 729,
+ "api": 594,
+ "finished": 675,
  "abandoned": 54,
- "plies": 79290,
- "nodes": 4788,
+ "plies": 79343,
+ "nodes": 4796,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 325,
   "1/2-1/2": 55,
-  "1-0": 294
+  "1-0": 295
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 317,
+  "e4": 318,
   "Nf3": 65,
   "d4": 217,
   "Nc3": 9,
@@ -2926,28 +2926,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ad9z5n99adp",
-   "d": "2026-12-14T05:50:57.974Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C33|King's Gambit Accepted: Bishop's Gambit, Bledow Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15t5vdww6p1",
    "d": "2026-12-14T05:51:19.668Z",
@@ -5773,6 +5763,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22qnjkksqmn",
+   "d": "2026-12-14T06:33:56.453Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
