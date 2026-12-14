@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1692-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11927-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1693-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11935-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-593-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.692** |
-| 🔌 Di antaranya dari API publik | 1.556 |
-| ✅ Selesai | 1.637 |
+| 🎮 Total pertandingan | **1.693** |
+| 🔌 Di antaranya dari API publik | 1.557 |
+| ✅ Selesai | 1.638 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.927** |
-| ♟️ Total langkah dimainkan (semua game) | 191.778 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.935** |
+| ♟️ Total langkah dimainkan (semua game) | 191.987 |
 | 📖 Pembukaan berbeda yang muncul | 593 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 771× (45,6%)
-- `d4` — 523× (30,9%)
+- `e4` — 771× (45,5%)
+- `d4` — 524× (31%)
 - `Nf3` — 145× (8,6%)
 - `c4` — 138× (8,2%)
 - `Nc3` — 24× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.04 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan | 209 |
 | 14 Des 2026, 19.04 WIB | ⚪ Putih menang | 🔌 API | Old Indian Defense: Czech Variation, with Nc3 | 81 |
 | 14 Des 2026, 19.04 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Krejcik Gambit | 77 |
 | 14 Des 2026, 19.04 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Giraffe Attack | 104 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.03 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Spike Variation | 149 |
 | 14 Des 2026, 19.02 WIB | ⚫ Hitam menang | 🔌 API | Ruy Lopez: Schliemann Defense, Dyckhoff Variation | 70 |
 | 14 Des 2026, 19.02 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: Zilbermints-Benoni Gambit | 71 |
-| 14 Des 2026, 19.02 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Delayed Alapin Variation, with e6 | 62 |
 
 ## 🗂️ Cara data disimpan
 
