@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:56:39.034Z",
- "games": 1006,
- "api": 871,
- "finished": 952,
+ "updated": "2026-12-14T07:56:49.938Z",
+ "games": 1007,
+ "api": 872,
+ "finished": 953,
  "abandoned": 54,
- "plies": 110885,
- "nodes": 6949,
+ "plies": 110995,
+ "nodes": 6957,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 448,
+  "0-1": 449,
   "1/2-1/2": 63,
   "1-0": 441
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 443,
   "Nf3": 88,
-  "d4": 306,
+  "d4": 307,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -3871,28 +3871,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D10|Slav Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "abtrbzrggd3",
-   "d": "2026-12-14T07:13:13.946Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ghzw7gat3b",
    "d": "2026-12-14T07:13:51.209Z",
@@ -6718,6 +6708,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1zysmqdcjdx",
+   "d": "2026-12-14T07:56:36.478Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D10|Slav Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
