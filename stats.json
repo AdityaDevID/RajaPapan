@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:07:18.619Z",
- "games": 1868,
- "api": 1732,
- "finished": 1813,
+ "updated": "2026-12-14T13:07:25.131Z",
+ "games": 1869,
+ "api": 1733,
+ "finished": 1814,
  "abandoned": 55,
- "plies": 213400,
- "nodes": 13193,
+ "plies": 213582,
+ "nodes": 13195,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 846,
+  "0-1": 847,
   "1/2-1/2": 120,
   "1-0": 847
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 840,
+  "e4": 841,
   "Nf3": 159,
   "d4": 588,
   "Nc3": 27,
@@ -237,7 +237,7 @@
    "none": 0
   },
   "C55|Italian Game: Two Knights Defense": {
-   "n": 3,
+   "n": 4,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -5711,25 +5711,6 @@
  },
  "recent": [
   {
-   "gid": "ab94azrmycj",
-   "d": "2026-12-14T12:13:43.258Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a182a0jr7f3q",
    "d": "2026-12-14T12:13:45.368Z",
    "c": {
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "d4",
     "op": "D80|Grünfeld Defense: Lutikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vxvwo925up",
+   "d": "2026-12-14T13:07:18.878Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 182,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C55|Italian Game: Two Knights Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

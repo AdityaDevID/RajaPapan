@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.07 WIB · 624 pembukaan berbeda dari 1.868 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.07 WIB · 624 pembukaan berbeda dari 1.869 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -116,38 +116,38 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 107 | C00 | French Defense: St. George Defense | **4** | 0 / 0 | 0 | 0 | 0 |
 | 108 | C00 | French Defense: Two Knights Variation | **4** | 1 / 0 | 0 | 0 | 0 |
 | 109 | A46 | Indian Defense: Knights Variation, Alburt-Miles Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 110 | A00 | Kádas Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 111 | C20 | King's Pawn Game: Leonardis Variation | **4** | 1 / 0 | 0 | 0 | 0 |
-| 112 | A53 | Old Indian Defense: Czech Variation, with Nc3 | **4** | 0 / 0 | 0 | 0 | 0 |
-| 113 | C41 | Philidor Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 114 | C41 | Philidor Defense: Exchange Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 115 | A50 | Queen's Indian Accelerated | **4** | 0 / 0 | 0 | 0 | 0 |
-| 116 | D05 | Queen's Pawn Game: Colle System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 117 | D02 | Queen's Pawn Game: Zukertort Variation | **4** | 0 / 1 | 0 | 0 | 1 |
-| 118 | C00 | Rat Defense: Small Center Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 119 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
-| 120 | B27 | Sicilian Defense: Hyperaccelerated Pterodactyl | **4** | 0 / 0 | 0 | 0 | 0 |
-| 121 | B50 | Sicilian Defense: Modern Variations | **4** | 1 / 0 | 0 | 0 | 1 |
-| 122 | D11 | Slav Defense: Modern Line | **4** | 0 / 0 | 0 | 0 | 0 |
-| 123 | C25 | Vienna Game: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 124 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 125 | B10 | Caro-Kann Defense: Accelerated Panov Attack | **3** | 0 / 0 | 0 | 0 | 0 |
-| 126 | C21 | Center Game Accepted | **3** | 0 / 0 | 0 | 0 | 0 |
-| 127 | A84 | Dutch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 128 | A48 | East Indian Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 129 | A10 | English Opening: Anglo-Dutch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 130 | A10 | English Opening: Great Snake Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 131 | A34 | English Opening: Symmetrical Variation, Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 132 | C47 | Four Knights Game: Gunsberg Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 133 | C47 | Four Knights Game: Scotch Variation, Belgrade Gambit | **3** | 1 / 0 | 0 | 0 | 0 |
-| 134 | C12 | French Defense: Classical, 4. Bg5 | **3** | 0 / 0 | 0 | 0 | 0 |
-| 135 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 136 | C40 | Gunderam Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 137 | A46 | Indian Defense: London System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 138 | A46 | Indian Defense: Spielmann-Indian | **3** | 0 / 0 | 0 | 0 | 0 |
-| 139 | A45 | Indian Defense: Tartakower Attack | **3** | 0 / 0 | 0 | 0 | 0 |
-| 140 | E60 | Indian Defense: West Indian Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 141 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 110 | C55 | Italian Game: Two Knights Defense | **4** | 3 / 0 | 0 | 0 | 1 |
+| 111 | A00 | Kádas Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 112 | C20 | King's Pawn Game: Leonardis Variation | **4** | 1 / 0 | 0 | 0 | 0 |
+| 113 | A53 | Old Indian Defense: Czech Variation, with Nc3 | **4** | 0 / 0 | 0 | 0 | 0 |
+| 114 | C41 | Philidor Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 115 | C41 | Philidor Defense: Exchange Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 116 | A50 | Queen's Indian Accelerated | **4** | 0 / 0 | 0 | 0 | 0 |
+| 117 | D05 | Queen's Pawn Game: Colle System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 118 | D02 | Queen's Pawn Game: Zukertort Variation | **4** | 0 / 1 | 0 | 0 | 1 |
+| 119 | C00 | Rat Defense: Small Center Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 120 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
+| 121 | B27 | Sicilian Defense: Hyperaccelerated Pterodactyl | **4** | 0 / 0 | 0 | 0 | 0 |
+| 122 | B50 | Sicilian Defense: Modern Variations | **4** | 1 / 0 | 0 | 0 | 1 |
+| 123 | D11 | Slav Defense: Modern Line | **4** | 0 / 0 | 0 | 0 | 0 |
+| 124 | C25 | Vienna Game: Paulsen Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 125 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 126 | B10 | Caro-Kann Defense: Accelerated Panov Attack | **3** | 0 / 0 | 0 | 0 | 0 |
+| 127 | C21 | Center Game Accepted | **3** | 0 / 0 | 0 | 0 | 0 |
+| 128 | A84 | Dutch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 129 | A48 | East Indian Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 130 | A10 | English Opening: Anglo-Dutch Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 131 | A10 | English Opening: Great Snake Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 132 | A34 | English Opening: Symmetrical Variation, Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 133 | C47 | Four Knights Game: Gunsberg Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 134 | C47 | Four Knights Game: Scotch Variation, Belgrade Gambit | **3** | 1 / 0 | 0 | 0 | 0 |
+| 135 | C12 | French Defense: Classical, 4. Bg5 | **3** | 0 / 0 | 0 | 0 | 0 |
+| 136 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
+| 137 | C40 | Gunderam Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 138 | A46 | Indian Defense: London System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 139 | A46 | Indian Defense: Spielmann-Indian | **3** | 0 / 0 | 0 | 0 | 0 |
+| 140 | A45 | Indian Defense: Tartakower Attack | **3** | 0 / 0 | 0 | 0 | 0 |
+| 141 | E60 | Indian Defense: West Indian Defense | **3** | 0 / 0 | 0 | 0 | 0 |
 | 142 | A07 | King's Indian Attack | **3** | 0 / 0 | 0 | 0 | 0 |
 | 143 | C20 | King's Pawn Opening | **3** | 2 / 0 | 0 | 0 | 2 |
 | 144 | A00 | Lasker Simul Special | **3** | 1 / 0 | 0 | 0 | 1 |
