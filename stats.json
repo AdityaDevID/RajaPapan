@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:58:46.870Z",
- "games": 606,
- "api": 471,
- "finished": 552,
+ "updated": "2026-12-14T05:59:06.790Z",
+ "games": 607,
+ "api": 472,
+ "finished": 553,
  "abandoned": 54,
- "plies": 66611,
- "nodes": 3792,
+ "plies": 66699,
+ "nodes": 3802,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 272,
+  "0-1": 273,
   "1/2-1/2": 48,
   "1-0": 232
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 263,
   "Nf3": 53,
-  "d4": 180,
+  "d4": 181,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -2475,28 +2475,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A80|Dutch Defense: Krejcik Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aitk8u7mppp",
-   "d": "2026-12-14T04:31:58.685Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 256,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a170te73byq4",
    "d": "2026-12-14T04:33:14.195Z",
@@ -5322,6 +5312,25 @@
     "col": "",
     "fm": "d4",
     "op": "D06|Queen's Gambit Declined: Marshall Defense, Tan Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "at8hfhknm0p",
+   "d": "2026-12-14T05:59:03.195Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Krejcik Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
