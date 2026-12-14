@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:41:12.405Z",
- "games": 1418,
- "api": 1282,
- "finished": 1363,
+ "updated": "2026-12-14T10:41:22.290Z",
+ "games": 1419,
+ "api": 1283,
+ "finished": 1364,
  "abandoned": 55,
- "plies": 160746,
- "nodes": 9970,
+ "plies": 160816,
+ "nodes": 9978,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 633,
+  "0-1": 634,
   "1/2-1/2": 96,
   "1-0": 634
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 638,
+  "e4": 639,
   "Nf3": 120,
   "d4": 438,
   "Nc3": 20,
@@ -2487,7 +2487,7 @@
    "none": 0
   },
   "C00|Rat Defense: Small Center Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4900,25 +4900,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1a4z58dk9y1",
-   "d": "2026-12-14T09:43:49.540Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "anvrqvfz6wx",
    "d": "2026-12-14T09:43:57.419Z",
@@ -7744,6 +7725,25 @@
     "col": "",
     "fm": "d4",
     "op": "D01|Rapport-Jobava System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1eobgefdv60",
+   "d": "2026-12-14T10:41:18.759Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|Rat Defense: Small Center Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

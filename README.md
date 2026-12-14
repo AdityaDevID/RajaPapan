@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1418-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9970-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1419-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9978-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-534-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.418** |
-| 🔌 Di antaranya dari API publik | 1.282 |
-| ✅ Selesai | 1.363 |
+| 🎮 Total pertandingan | **1.419** |
+| 🔌 Di antaranya dari API publik | 1.283 |
+| ✅ Selesai | 1.364 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.970** |
-| ♟️ Total langkah dimainkan (semua game) | 160.746 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.978** |
+| ♟️ Total langkah dimainkan (semua game) | 160.816 |
 | 📖 Pembukaan berbeda yang muncul | 534 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 638× (45%)
+- `e4` — 639× (45%)
 - `d4` — 438× (30,9%)
 - `Nf3` — 120× (8,5%)
 - `c4` — 120× (8,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.41 WIB | ⚫ Hitam menang | 🔌 API | Rat Defense: Small Center Defense | 70 |
 | 14 Des 2026, 17.41 WIB | ⚪ Putih menang | 🔌 API | Rapport-Jobava System | 103 |
 | 14 Des 2026, 17.40 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Löwenthal Variation | 122 |
 | 14 Des 2026, 17.40 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 99 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.40 WIB | 🤝 Seri | 🔌 API | Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation | 221 |
 | 14 Des 2026, 17.39 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Indian Defense: Romanishin Variation | 142 |
 | 14 Des 2026, 17.39 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 134 |
-| 14 Des 2026, 17.39 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense | 125 |
 
 ## 🗂️ Cara data disimpan
 
