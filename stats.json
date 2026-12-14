@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:09:01.720Z",
- "games": 840,
- "api": 705,
- "finished": 786,
+ "updated": "2026-12-14T07:09:05.055Z",
+ "games": 841,
+ "api": 706,
+ "finished": 787,
  "abandoned": 54,
- "plies": 91004,
- "nodes": 5677,
+ "plies": 91062,
+ "nodes": 5684,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 368,
+  "0-1": 369,
   "1/2-1/2": 58,
   "1-0": 360
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 367,
+  "e4": 368,
   "Nf3": 75,
   "d4": 255,
   "Nc3": 12,
@@ -3376,28 +3376,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B28|Sicilian Defense: O'Kelly Variation, Normal System, Taimanov Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ntjiit7tga",
-   "d": "2026-12-14T06:22:53.398Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "am3cdimj8k2",
    "d": "2026-12-14T06:23:32.643Z",
@@ -6223,6 +6213,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6ij44g3mrf",
+   "d": "2026-12-14T07:08:58.394Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Normal System, Taimanov Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
