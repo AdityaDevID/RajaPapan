@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:59:04.019Z",
- "games": 2339,
- "api": 2203,
- "finished": 2284,
+ "updated": "2026-12-14T15:59:10.136Z",
+ "games": 2340,
+ "api": 2204,
+ "finished": 2285,
  "abandoned": 55,
- "plies": 271385,
- "nodes": 16493,
+ "plies": 271499,
+ "nodes": 16498,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1066,
+  "0-1": 1067,
   "1/2-1/2": 161,
   "1-0": 1057
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1048,
+  "e4": 1049,
   "Nf3": 187,
   "d4": 747,
   "Nc3": 34,
@@ -6445,28 +6445,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C48|Four Knights Game: Spanish Variation, Rubinstein Variation, Henneberger Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aodhtv3ozh1",
-   "d": "2026-12-14T14:54:50.981Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 227,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A31|English Opening: Symmetrical Variation, Anti-Benoni Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a6uoou7g7s8",
    "d": "2026-12-14T14:54:56.007Z",
@@ -9292,6 +9282,25 @@
     "col": "",
     "fm": "d4",
     "op": "A84|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajon3bwss1y",
+   "d": "2026-12-14T15:59:06.174Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C48|Four Knights Game: Spanish Variation, Rubinstein Variation, Henneberger Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
