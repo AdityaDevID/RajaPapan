@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:00:48.619Z",
- "games": 1679,
- "api": 1543,
- "finished": 1624,
+ "updated": "2026-12-14T12:00:53.455Z",
+ "games": 1680,
+ "api": 1544,
+ "finished": 1625,
  "abandoned": 55,
- "plies": 190609,
- "nodes": 11823,
+ "plies": 190677,
+ "nodes": 11833,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 764,
+  "0-1": 765,
   "1/2-1/2": 108,
   "1-0": 752
  },
@@ -76,7 +76,7 @@
   "Nc3": 24,
   "g3": 15,
   "d3": 4,
-  "f4": 22,
+  "f4": 23,
   "c4": 138,
   "Nh3": 1,
   "b4": 7,
@@ -5365,28 +5365,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A03|Bird Opening: Sturm Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ndt4t9u2hs",
-   "d": "2026-12-14T11:15:44.415Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "atbvxe1pipo",
    "d": "2026-12-14T11:16:16.072Z",
@@ -8212,6 +8202,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1s2g9ktdir",
+   "d": "2026-12-14T12:00:40.358Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A03|Bird Opening: Sturm Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
