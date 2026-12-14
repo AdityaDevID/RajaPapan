@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:22:56.777Z",
- "games": 690,
- "api": 555,
- "finished": 636,
+ "updated": "2026-12-14T06:22:59.952Z",
+ "games": 691,
+ "api": 556,
+ "finished": 637,
  "abandoned": 54,
- "plies": 75230,
- "nodes": 4481,
+ "plies": 75342,
+ "nodes": 4490,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 305,
+  "0-1": 306,
   "1/2-1/2": 54,
   "1-0": 277
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 299,
+  "e4": 300,
   "Nf3": 59,
   "d4": 208,
   "Nc3": 9,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2830,25 +2830,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "alf6ofadeot",
-   "d": "2026-12-14T05:40:06.307Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 221,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Knight Variation, Franco-Hiva Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ameug48tstz",
    "d": "2026-12-14T05:40:47.334Z",
@@ -5674,6 +5655,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ntjiit7tga",
+   "d": "2026-12-14T06:22:53.398Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
