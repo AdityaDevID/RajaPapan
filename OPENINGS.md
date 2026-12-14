@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.42 WIB · 328 pembukaan berbeda dari 758 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.42 WIB · 328 pembukaan berbeda dari 759 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -26,12 +26,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 17 | A40 | Queen's Pawn Game: Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 18 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 19 | A05 | Zukertort Opening | **7** | 0 / 0 | 0 | 0 | 0 |
-| 20 | A45 | Indian Defense: Accelerated London System | **6** | 0 / 0 | 0 | 0 | 0 |
-| 21 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 22 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 23 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 24 | A03 | Bird Opening: Dutch Variation | **5** | 4 / 0 | 0 | 0 | 3 |
-| 25 | B10 | Caro-Kann Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 20 | B10 | Caro-Kann Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 21 | A45 | Indian Defense: Accelerated London System | **6** | 0 / 0 | 0 | 0 | 0 |
+| 22 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 23 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 24 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 25 | A03 | Bird Opening: Dutch Variation | **5** | 4 / 0 | 0 | 0 | 3 |
 | 26 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 27 | B00 | Nimzowitsch Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 28 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
