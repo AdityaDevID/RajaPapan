@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:11:54.754Z",
- "games": 656,
- "api": 521,
- "finished": 602,
+ "updated": "2026-12-14T06:11:59.245Z",
+ "games": 657,
+ "api": 522,
+ "finished": 603,
  "abandoned": 54,
- "plies": 71829,
- "nodes": 4202,
+ "plies": 71900,
+ "nodes": 4212,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 295,
   "1/2-1/2": 52,
-  "1-0": 255
+  "1-0": 256
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 281,
+  "e4": 282,
   "Nf3": 58,
   "d4": 199,
   "Nc3": 7,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2695,25 +2695,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1z0jdl968f4",
-   "d": "2026-12-14T05:32:53.266Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 128,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1umxhsl1b49",
    "d": "2026-12-14T05:33:01.138Z",
@@ -5539,6 +5520,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Zilbermints Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "abl3v1w3ot",
+   "d": "2026-12-14T06:11:40.577Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

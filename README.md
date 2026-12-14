@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-656-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4202-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-657-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4212-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-289-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **656** |
-| 🔌 Di antaranya dari API publik | 521 |
-| ✅ Selesai | 602 |
+| 🎮 Total pertandingan | **657** |
+| 🔌 Di antaranya dari API publik | 522 |
+| ✅ Selesai | 603 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.202** |
-| ♟️ Total langkah dimainkan (semua game) | 71.829 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.212** |
+| ♟️ Total langkah dimainkan (semua game) | 71.900 |
 | 📖 Pembukaan berbeda yang muncul | 289 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 281× (42,8%)
+- `e4` — 282× (42,9%)
 - `d4` — 199× (30,3%)
 - `c4` — 69× (10,5%)
 - `Nf3` — 58× (8,8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.11 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game: Tayler Opening | 71 |
 | 14 Des 2026, 13.11 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Zilbermints Countergambit | 54 |
 | 14 Des 2026, 13.11 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Tayler Opening | 92 |
 | 14 Des 2026, 13.11 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense | 96 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.10 WIB | ⚪ Putih menang | 🔌 API | Grob Opening | 83 |
 | 14 Des 2026, 13.10 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 72 |
 | 14 Des 2026, 13.09 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Indian Defense | 141 |
-| 14 Des 2026, 13.09 WIB | ⚪ Putih menang | 🔌 API | Bird Opening: Schlechter Gambit | 93 |
 
 ## 🗂️ Cara data disimpan
 
