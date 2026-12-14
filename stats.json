@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:10:52.692Z",
- "games": 1511,
- "api": 1375,
- "finished": 1456,
+ "updated": "2026-12-14T11:11:47.209Z",
+ "games": 1512,
+ "api": 1376,
+ "finished": 1457,
  "abandoned": 55,
- "plies": 171154,
- "nodes": 10654,
+ "plies": 171207,
+ "nodes": 10659,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 686,
   "1/2-1/2": 96,
-  "1-0": 674
+  "1-0": 675
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 690,
   "Nf3": 126,
-  "d4": 464,
+  "d4": 465,
   "Nc3": 21,
   "g3": 13,
   "d3": 4,
@@ -5086,28 +5086,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Blackmar-Diemer Gambit: Zeller Defense, Soller Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a129wkm0n66x",
-   "d": "2026-12-14T10:25:01.327Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Labahn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aujyugfa0dk",
    "d": "2026-12-14T10:25:12.571Z",
@@ -7933,6 +7923,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21zbu7gujps",
+   "d": "2026-12-14T11:11:38.973Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Blackmar-Diemer Gambit: Zeller Defense, Soller Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
