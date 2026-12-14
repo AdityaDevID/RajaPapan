@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:10:11.644Z",
- "games": 1186,
- "api": 1050,
- "finished": 1131,
+ "updated": "2026-12-14T09:10:16.323Z",
+ "games": 1187,
+ "api": 1051,
+ "finished": 1132,
  "abandoned": 55,
- "plies": 132427,
- "nodes": 8283,
+ "plies": 132564,
+ "nodes": 8291,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 532,
   "1/2-1/2": 82,
-  "1-0": 517
+  "1-0": 518
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 532,
   "Nf3": 101,
-  "d4": 361,
+  "d4": 362,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -1434,7 +1434,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4307,25 +4307,6 @@
  },
  "recent": [
   {
-   "gid": "a25axgoz5x0x",
-   "d": "2026-12-14T08:06:15.630Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a137lxtqpq3p",
    "d": "2026-12-14T08:07:08.981Z",
    "c": {
@@ -7157,6 +7138,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hebovpcgq5",
+   "d": "2026-12-14T09:09:55.330Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
