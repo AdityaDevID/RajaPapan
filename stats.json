@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:31:16.355Z",
- "games": 1100,
- "api": 965,
- "finished": 1046,
+ "updated": "2026-12-14T08:31:46.490Z",
+ "games": 1101,
+ "api": 966,
+ "finished": 1047,
  "abandoned": 54,
- "plies": 121751,
- "nodes": 7666,
+ "plies": 121971,
+ "nodes": 7673,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 501,
-  "1/2-1/2": 73,
+  "1/2-1/2": 74,
   "1-0": 472
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 483,
   "Nf3": 98,
-  "d4": 338,
+  "d4": 339,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -1344,7 +1344,7 @@
    "none": 0
   },
   "D30|Queen's Gambit Declined": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4117,25 +4117,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1q7nvy7qn0x",
-   "d": "2026-12-14T07:41:12.615Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 208,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2bd5qu9936r",
    "d": "2026-12-14T07:41:39.593Z",
@@ -6961,6 +6942,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Elephant Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anln5z2hiue",
+   "d": "2026-12-14T08:31:39.633Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 220,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D30|Queen's Gambit Declined",
     "rt": {},
     "acc": 0,
     "stars": 0,
