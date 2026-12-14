@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:01:03.426Z",
- "games": 2037,
- "api": 1901,
- "finished": 1982,
+ "updated": "2026-12-14T14:01:21.763Z",
+ "games": 2038,
+ "api": 1902,
+ "finished": 1983,
  "abandoned": 55,
- "plies": 233998,
- "nodes": 14383,
+ "plies": 234150,
+ "nodes": 14391,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 925,
+  "0-1": 926,
   "1/2-1/2": 133,
   "1-0": 924
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 904,
   "Nf3": 170,
-  "d4": 650,
+  "d4": 651,
   "Nc3": 30,
   "g3": 19,
   "d3": 4,
@@ -2244,7 +2244,7 @@
    "none": 0
   },
   "A40|Slav Indian: Kudischewitsch Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6026,25 +6026,6 @@
  },
  "recent": [
   {
-   "gid": "a1ygua135tet",
-   "d": "2026-12-14T13:13:29.327Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E20|Nimzo-Indian Defense: Romanishin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "asz60mnhu0j",
    "d": "2026-12-14T13:13:38.682Z",
    "c": {
@@ -8869,6 +8850,25 @@
     "col": "",
     "fm": "d4",
     "op": "D11|Slav Defense: Modern Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a284r45dwxi8",
+   "d": "2026-12-14T14:01:15.682Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 152,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Slav Indian: Kudischewitsch Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

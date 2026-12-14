@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2037-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14383-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2038-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14391-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-659-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.037** |
-| 🔌 Di antaranya dari API publik | 1.901 |
-| ✅ Selesai | 1.982 |
+| 🎮 Total pertandingan | **2.038** |
+| 🔌 Di antaranya dari API publik | 1.902 |
+| ✅ Selesai | 1.983 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.383** |
-| ♟️ Total langkah dimainkan (semua game) | 233.998 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.391** |
+| ♟️ Total langkah dimainkan (semua game) | 234.150 |
 | 📖 Pembukaan berbeda yang muncul | 659 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 904× (44,4%)
-- `d4` — 650× (31,9%)
+- `d4` — 651× (31,9%)
 - `Nf3` — 170× (8,3%)
 - `c4` — 170× (8,3%)
 - `Nc3` — 30× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.01 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian: Kudischewitsch Gambit | 152 |
 | 14 Des 2026, 21.00 WIB | ⚫ Hitam menang | 🔌 API | Slav Defense: Modern Line | 136 |
 | 14 Des 2026, 21.00 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Colle System | 59 |
 | 14 Des 2026, 21.00 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, King's Indian Formation | 110 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.59 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense | 209 |
 | 14 Des 2026, 20.59 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Fianchetto Attack | 203 |
 | 14 Des 2026, 20.58 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation | 209 |
-| 14 Des 2026, 20.58 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 107 |
 
 ## 🗂️ Cara data disimpan
 
