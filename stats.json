@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:54:51.230Z",
- "games": 2019,
- "api": 1883,
- "finished": 1964,
+ "updated": "2026-12-14T13:55:38.130Z",
+ "games": 2020,
+ "api": 1884,
+ "finished": 1965,
  "abandoned": 55,
- "plies": 231691,
- "nodes": 14269,
+ "plies": 231760,
+ "nodes": 14274,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 918,
   "1/2-1/2": 132,
-  "1-0": 914
+  "1-0": 915
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 896,
+  "e4": 897,
   "Nf3": 170,
   "d4": 643,
   "Nc3": 30,
@@ -2631,7 +2631,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Apocalypse Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5990,25 +5990,6 @@
  },
  "recent": [
   {
-   "gid": "a1ls7cvumsho",
-   "d": "2026-12-14T13:07:32.514Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "E14|Queen's Indian Defense, with e3",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "awlhngtwpiq",
    "d": "2026-12-14T13:08:18.241Z",
    "c": {
@@ -8833,6 +8814,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Max Lange Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awqt5lvs0nl",
+   "d": "2026-12-14T13:55:33.909Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Apocalypse Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
