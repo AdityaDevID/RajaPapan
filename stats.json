@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:17:40.489Z",
- "games": 1735,
- "api": 1599,
- "finished": 1680,
+ "updated": "2026-12-14T12:18:11.327Z",
+ "games": 1736,
+ "api": 1600,
+ "finished": 1681,
  "abandoned": 55,
- "plies": 197221,
- "nodes": 12218,
+ "plies": 197332,
+ "nodes": 12227,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 793,
   "1/2-1/2": 109,
-  "1-0": 778
+  "1-0": 779
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 789,
+  "e4": 790,
   "Nf3": 146,
   "d4": 538,
   "Nc3": 25,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5522,25 +5522,6 @@
  },
  "recent": [
   {
-   "gid": "a2e6o0z07f9g",
-   "d": "2026-12-14T11:33:53.154Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Center Game Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aqkwcc96exu",
    "d": "2026-12-14T11:33:38.490Z",
    "c": {
@@ -8365,6 +8346,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Knight Opening: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aa6gntmbsiv",
+   "d": "2026-12-14T12:17:34.055Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
