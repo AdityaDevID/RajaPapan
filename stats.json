@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:31:33.212Z",
- "games": 1386,
- "api": 1250,
- "finished": 1331,
+ "updated": "2026-12-14T10:31:47.882Z",
+ "games": 1387,
+ "api": 1251,
+ "finished": 1332,
  "abandoned": 55,
- "plies": 156299,
- "nodes": 9736,
+ "plies": 156490,
+ "nodes": 9743,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 618,
   "1/2-1/2": 95,
-  "1-0": 618
+  "1-0": 619
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 623,
   "Nf3": 117,
-  "d4": 429,
+  "d4": 430,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4828,25 +4828,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "af96gv3p79f",
-   "d": "2026-12-14T09:30:31.149Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: MacLeod Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2d68daivsqm",
    "d": "2026-12-14T09:30:37.591Z",
@@ -7672,6 +7653,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1407gyiq7r4",
+   "d": "2026-12-14T10:31:42.381Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
