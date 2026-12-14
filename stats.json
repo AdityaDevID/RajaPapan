@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:00:13.342Z",
- "games": 1021,
- "api": 886,
- "finished": 967,
+ "updated": "2026-12-14T08:00:48.576Z",
+ "games": 1022,
+ "api": 887,
+ "finished": 968,
  "abandoned": 54,
- "plies": 112734,
- "nodes": 7054,
+ "plies": 112803,
+ "nodes": 7062,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 458,
   "1/2-1/2": 64,
-  "1-0": 445
+  "1-0": 446
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 449,
+  "e4": 450,
   "Nf3": 89,
   "d4": 314,
   "Nc3": 14,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a14bulnjy6i5",
-   "d": "2026-12-14T07:18:40.833Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2d3girfx9tu",
    "d": "2026-12-14T07:19:51.193Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "atzduul64i3",
+   "d": "2026-12-14T08:00:41.277Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
