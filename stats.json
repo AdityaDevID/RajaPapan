@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:08:35.457Z",
- "games": 838,
- "api": 703,
- "finished": 784,
+ "updated": "2026-12-14T07:08:39.550Z",
+ "games": 839,
+ "api": 704,
+ "finished": 785,
  "abandoned": 54,
- "plies": 90846,
- "nodes": 5661,
+ "plies": 90915,
+ "nodes": 5669,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 368,
   "1/2-1/2": 58,
-  "1-0": 358
+  "1-0": 359
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 366,
   "Nf3": 75,
-  "d4": 254,
+  "d4": 255,
   "Nc3": 12,
   "g3": 5,
   "d3": 4,
@@ -894,7 +894,7 @@
    "none": 1
   },
   "A41|Old Indian Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 1,
    "user": 0,
@@ -3379,25 +3379,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ahefa7mrx9",
-   "d": "2026-12-14T06:22:32.950Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 31,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aivr0xj214d",
    "d": "2026-12-14T06:22:52.740Z",
@@ -6223,6 +6204,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Paulsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "av6alli0iqz",
+   "d": "2026-12-14T07:08:33.672Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A41|Old Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
