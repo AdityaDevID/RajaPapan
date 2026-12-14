@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:59:06.460Z",
- "games": 2030,
- "api": 1894,
- "finished": 1975,
+ "updated": "2026-12-14T13:59:11.703Z",
+ "games": 2031,
+ "api": 1895,
+ "finished": 1976,
  "abandoned": 55,
- "plies": 233237,
- "nodes": 14329,
+ "plies": 233446,
+ "nodes": 14335,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 921,
-  "1/2-1/2": 132,
+  "1/2-1/2": 133,
   "1-0": 922
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 903,
+  "e4": 904,
   "Nf3": 170,
   "d4": 647,
   "Nc3": 30,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 51,
+   "n": 52,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6008,25 +6008,6 @@
  },
  "recent": [
   {
-   "gid": "askborrluwi",
-   "d": "2026-12-14T13:11:06.681Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 101,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a7la3lyp8hn",
    "d": "2026-12-14T13:09:07.127Z",
    "c": {
@@ -8851,6 +8832,25 @@
     "col": "",
     "fm": "d4",
     "op": "A81|Dutch Defense: Fianchetto Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "atjxhke021k",
+   "d": "2026-12-14T13:59:08.084Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 209,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
