@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:38:44.959Z",
- "games": 944,
- "api": 809,
- "finished": 890,
+ "updated": "2026-12-14T07:39:23.583Z",
+ "games": 945,
+ "api": 810,
+ "finished": 891,
  "abandoned": 54,
- "plies": 103326,
- "nodes": 6477,
+ "plies": 103413,
+ "nodes": 6485,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 418,
   "1/2-1/2": 59,
-  "1-0": 413
+  "1-0": 414
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 407,
+  "e4": 408,
   "Nf3": 86,
   "d4": 289,
   "Nc3": 14,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3685,25 +3685,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aid9x0gbf68",
-   "d": "2026-12-14T06:55:49.621Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E00|Catalan Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aohznz7kyqc",
    "d": "2026-12-14T06:55:47.204Z",
@@ -6529,6 +6510,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1g62abvhck4",
+   "d": "2026-12-14T07:39:20.124Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
