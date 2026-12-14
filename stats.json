@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:15:26.885Z",
- "games": 1196,
- "api": 1060,
- "finished": 1141,
+ "updated": "2026-12-14T09:15:29.967Z",
+ "games": 1197,
+ "api": 1061,
+ "finished": 1142,
  "abandoned": 55,
- "plies": 133610,
- "nodes": 8365,
+ "plies": 133700,
+ "nodes": 8374,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 537,
+  "0-1": 538,
   "1/2-1/2": 82,
   "1-0": 522
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 537,
   "Nf3": 102,
-  "d4": 363,
+  "d4": 364,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4342,25 +4342,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a129tfuz5zry",
-   "d": "2026-12-14T08:10:28.886Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "alm24nc0tmk",
    "d": "2026-12-14T08:10:53.270Z",
@@ -7193,6 +7174,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a77mzj4zrf9",
+   "d": "2026-12-14T09:15:26.370Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
