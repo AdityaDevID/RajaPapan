@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1873-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13221-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1874-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13228-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-624-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.873** |
-| 🔌 Di antaranya dari API publik | 1.737 |
-| ✅ Selesai | 1.818 |
+| 🎮 Total pertandingan | **1.874** |
+| 🔌 Di antaranya dari API publik | 1.738 |
+| ✅ Selesai | 1.819 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.221** |
-| ♟️ Total langkah dimainkan (semua game) | 214.027 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.228** |
+| ♟️ Total langkah dimainkan (semua game) | 214.124 |
 | 📖 Pembukaan berbeda yang muncul | 624 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -82,7 +82,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `d4` — 589× (31,4%)
 - `Nf3` — 159× (8,5%)
 - `c4` — 154× (8,2%)
-- `Nc3` — 27× (1,4%)
+- `Nc3` — 28× (1,5%)
 - `f4` — 24× (1,3%)
 - `g3` — 17× (0,9%)
 - `b3` — 17× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.08 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening | 97 |
 | 14 Des 2026, 20.08 WIB | ⚫ Hitam menang | 🔌 API | Yusupov-Rubinstein System | 102 |
 | 14 Des 2026, 20.08 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: French Benoni | 136 |
 | 14 Des 2026, 20.08 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 88 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.07 WIB | ⚫ Hitam menang | 🔌 API | Rat Defense: Small Center Defense | 112 |
 | 14 Des 2026, 20.06 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 109 |
 | 14 Des 2026, 20.06 WIB | ⚪ Putih menang | 🔌 API | Center Game: Normal Variation | 203 |
-| 14 Des 2026, 20.06 WIB | ⚪ Putih menang | 🔌 API | Queen's Indian Accelerated | 173 |
 
 ## 🗂️ Cara data disimpan
 
