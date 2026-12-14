@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-888-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6058-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-889-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6066-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-373-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 14.23 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 14.24 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **888** |
-| 🔌 Di antaranya dari API publik | 753 |
-| ✅ Selesai | 834 |
+| 🎮 Total pertandingan | **889** |
+| 🔌 Di antaranya dari API publik | 754 |
+| ✅ Selesai | 835 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.058** |
-| ♟️ Total langkah dimainkan (semua game) | 96.903 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.066** |
+| ♟️ Total langkah dimainkan (semua game) | 96.977 |
 | 📖 Pembukaan berbeda yang muncul | 373 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,16 +78,16 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 386× (43,5%)
-- `d4` — 268× (30,2%)
-- `c4` — 90× (10,1%)
+- `e4` — 386× (43,4%)
+- `d4` — 268× (30,1%)
+- `c4` — 91× (10,2%)
 - `Nf3` — 79× (8,9%)
 - `f4` — 15× (1,7%)
 - `Nc3` — 14× (1,6%)
 - `b4` — 7× (0,8%)
 - `g3` — 5× (0,6%)
-- `d3` — 4× (0,5%)
-- `g4` — 4× (0,5%)
+- `d3` — 4× (0,4%)
+- `g4` — 4× (0,4%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
@@ -99,8 +99,8 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 1 | B01 | Scandinavian Defense: Marshall Variation | **42** | 0 / 0 | 0 | 0 | 0 |
 | 2 | D02 | Queen's Pawn Game: London System | **27** | 0 / 0 | 0 | 0 | 0 |
 | 3 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
-| 4 | E10 | Indian Defense: Anti-Nimzo-Indian | **16** | 0 / 0 | 0 | 0 | 0 |
-| 5 | A20 | English Opening: King's English Variation | **15** | 2 / 0 | 0 | 0 | 1 |
+| 4 | A20 | English Opening: King's English Variation | **16** | 2 / 0 | 0 | 0 | 1 |
+| 5 | E10 | Indian Defense: Anti-Nimzo-Indian | **16** | 0 / 0 | 0 | 0 | 0 |
 | 6 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 7 | D00 | Queen's Pawn Game | **14** | 2 / 0 | 0 | 0 | 1 |
 | 8 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.24 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation | 74 |
 | 14 Des 2026, 14.23 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 107 |
 | 14 Des 2026, 14.23 WIB | ⚪ Putih menang | 🔌 API | Bishop's Opening | 103 |
 | 14 Des 2026, 14.22 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit | 104 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.21 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Fianchetto Attack | 123 |
 | 14 Des 2026, 14.21 WIB | ⚫ Hitam menang | 🔌 API | Sodium Attack | 84 |
 | 14 Des 2026, 14.20 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 81 |
-| 14 Des 2026, 14.20 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 75 |
 
 ## 🗂️ Cara data disimpan
 
