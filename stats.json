@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:04:14.861Z",
- "games": 1690,
- "api": 1554,
- "finished": 1635,
+ "updated": "2026-12-14T12:04:21.743Z",
+ "games": 1691,
+ "api": 1555,
+ "finished": 1636,
  "abandoned": 55,
- "plies": 191620,
- "nodes": 11912,
+ "plies": 191697,
+ "nodes": 11921,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 770,
   "1/2-1/2": 108,
-  "1-0": 757
+  "1-0": 758
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 771,
   "Nf3": 145,
-  "d4": 521,
+  "d4": 522,
   "Nc3": 24,
   "g3": 15,
   "d3": 4,
@@ -2478,7 +2478,7 @@
    "none": 0
   },
   "A80|Dutch Defense: Krejcik Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5432,25 +5432,6 @@
  },
  "recent": [
   {
-   "gid": "arq99tonp92",
-   "d": "2026-12-14T11:18:21.934Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1g8i974llq8",
    "d": "2026-12-14T11:18:41.449Z",
    "c": {
@@ -8275,6 +8256,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Giraffe Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fognt2wy64",
+   "d": "2026-12-14T12:04:12.733Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Krejcik Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

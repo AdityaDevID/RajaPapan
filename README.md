@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1690-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11912-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1691-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11921-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-593-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.690** |
-| 🔌 Di antaranya dari API publik | 1.554 |
-| ✅ Selesai | 1.635 |
+| 🎮 Total pertandingan | **1.691** |
+| 🔌 Di antaranya dari API publik | 1.555 |
+| ✅ Selesai | 1.636 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.912** |
-| ♟️ Total langkah dimainkan (semua game) | 191.620 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.921** |
+| ♟️ Total langkah dimainkan (semua game) | 191.697 |
 | 📖 Pembukaan berbeda yang muncul | 593 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 771× (45,6%)
-- `d4` — 521× (30,8%)
+- `d4` — 522× (30,9%)
 - `Nf3` — 145× (8,6%)
 - `c4` — 138× (8,2%)
 - `Nc3` — 24× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.04 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Krejcik Gambit | 77 |
 | 14 Des 2026, 19.04 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Giraffe Attack | 104 |
 | 14 Des 2026, 19.04 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 145 |
 | 14 Des 2026, 19.03 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Scotch Gambit, Göring Gambit Declined | 87 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.02 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: Zilbermints-Benoni Gambit | 71 |
 | 14 Des 2026, 19.02 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Delayed Alapin Variation, with e6 | 62 |
 | 14 Des 2026, 19.01 WIB | ⚫ Hitam menang | 🔌 API | Van't Kruijs Opening | 60 |
-| 14 Des 2026, 19.00 WIB | ⚪ Putih menang | 🔌 API | Horwitz Defense | 121 |
 
 ## 🗂️ Cara data disimpan
 
