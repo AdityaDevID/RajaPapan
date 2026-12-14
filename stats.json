@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:08:45.426Z",
- "games": 1874,
- "api": 1738,
- "finished": 1819,
+ "updated": "2026-12-14T13:09:14.661Z",
+ "games": 1875,
+ "api": 1739,
+ "finished": 1820,
  "abandoned": 55,
- "plies": 214124,
- "nodes": 13228,
+ "plies": 214249,
+ "nodes": 13235,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 850,
   "1/2-1/2": 120,
-  "1-0": 849
+  "1-0": 850
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 843,
+  "e4": 844,
   "Nf3": 159,
   "d4": 589,
   "Nc3": 28,
@@ -192,7 +192,7 @@
    "none": 1
   },
   "B23|Sicilian Defense: Closed, Traditional": {
-   "n": 5,
+   "n": 6,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -5711,25 +5711,6 @@
  },
  "recent": [
   {
-   "gid": "a4axv17bblk",
-   "d": "2026-12-14T12:14:43.891Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 196,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a14prxb1oosz",
    "d": "2026-12-14T12:15:18.059Z",
    "c": {
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anfnq6vv24i",
+   "d": "2026-12-14T13:08:22.220Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Traditional",
     "rt": {},
     "acc": 0,
     "stars": 0,
