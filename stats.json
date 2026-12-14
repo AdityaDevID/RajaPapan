@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:36:29.352Z",
- "games": 1402,
- "api": 1266,
- "finished": 1347,
+ "updated": "2026-12-14T10:37:06.497Z",
+ "games": 1403,
+ "api": 1267,
+ "finished": 1348,
  "abandoned": 55,
- "plies": 158539,
- "nodes": 9852,
+ "plies": 158791,
+ "nodes": 9862,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 624,
+  "0-1": 625,
   "1/2-1/2": 95,
   "1-0": 628
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 630,
+  "e4": 631,
   "Nf3": 120,
   "d4": 433,
   "Nc3": 18,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4874,25 +4874,6 @@
  },
  "recent": [
   {
-   "gid": "awdaehdjgn8",
-   "d": "2026-12-14T09:37:54.404Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B31|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Fianchetto Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a20b07iqs182",
    "d": "2026-12-14T09:38:24.387Z",
    "c": {
@@ -7717,6 +7698,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Borg Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d1g34kzpwp",
+   "d": "2026-12-14T10:36:55.240Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 252,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
