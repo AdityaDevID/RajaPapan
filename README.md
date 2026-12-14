@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2120-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14935-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2121-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14941-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-671-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.120** |
-| 🔌 Di antaranya dari API publik | 1.984 |
-| ✅ Selesai | 2.065 |
+| 🎮 Total pertandingan | **2.121** |
+| 🔌 Di antaranya dari API publik | 1.985 |
+| ✅ Selesai | 2.066 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.935** |
-| ♟️ Total langkah dimainkan (semua game) | 243.908 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.941** |
+| ♟️ Total langkah dimainkan (semua game) | 244.010 |
 | 📖 Pembukaan berbeda yang muncul | 671 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 942× (44,4%)
+- `e4` — 943× (44,5%)
 - `d4` — 681× (32,1%)
 - `Nf3` — 174× (8,2%)
 - `c4` — 174× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.27 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 102 |
 | 14 Des 2026, 21.27 WIB | ⚪ Putih menang | 🔌 API | French Defense: Tarrasch Variation | 79 |
 | 14 Des 2026, 21.26 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 104 |
 | 14 Des 2026, 21.26 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 105 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.26 WIB | 🤝 Seri | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 180 |
 | 14 Des 2026, 21.25 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 54 |
 | 14 Des 2026, 21.24 WIB | ⚫ Hitam menang | 🔌 API | Bishop's Opening | 72 |
-| 14 Des 2026, 21.24 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 59 |
 
 ## 🗂️ Cara data disimpan
 
