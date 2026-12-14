@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1363-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9575-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1364-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9583-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-523-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.363** |
-| 🔌 Di antaranya dari API publik | 1.227 |
-| ✅ Selesai | 1.308 |
+| 🎮 Total pertandingan | **1.364** |
+| 🔌 Di antaranya dari API publik | 1.228 |
+| ✅ Selesai | 1.309 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.575** |
-| ♟️ Total langkah dimainkan (semua game) | 153.837 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.583** |
+| ♟️ Total langkah dimainkan (semua game) | 153.941 |
 | 📖 Pembukaan berbeda yang muncul | 523 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 613× (45%)
+- `e4` — 614× (45%)
 - `d4` — 421× (30,9%)
 - `Nf3` — 115× (8,4%)
 - `c4` — 115× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.25 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 104 |
 | 14 Des 2026, 17.25 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 159 |
 | 14 Des 2026, 17.25 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Labahn Attack | 62 |
 | 14 Des 2026, 17.24 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack: Classical Variation | 161 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.23 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 275 |
 | 14 Des 2026, 17.23 WIB | ⚫ Hitam menang | 🔌 API | Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit | 130 |
 | 14 Des 2026, 17.22 WIB | ⚫ Hitam menang | 🔌 API | Borg Defense: Borg Gambit | 150 |
-| 14 Des 2026, 17.21 WIB | ⚪ Putih menang | 🔌 API | King's Knight Opening: Normal Variation | 71 |
 
 ## 🗂️ Cara data disimpan
 

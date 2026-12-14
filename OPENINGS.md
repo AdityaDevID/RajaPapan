@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.25 WIB · 523 pembukaan berbeda dari 1.363 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.25 WIB · 523 pembukaan berbeda dari 1.364 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -52,25 +52,25 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 43 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 44 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
 | 45 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
-| 46 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
-| 47 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
-| 48 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 50 | A02 | Bird Opening | **5** | 2 / 0 | 0 | 0 | 2 |
-| 51 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 52 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
-| 53 | C00 | French Defense: St. George Defense, Three Pawn Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 54 | A50 | Indian Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 55 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 56 | E61 | King's Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 57 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 58 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 59 | A06 | Nimzo-Larsen Attack: Classical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 60 | D07 | Queen's Gambit Declined: Chigorin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 61 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 62 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 63 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 64 | B23 | Sicilian Defense: Closed | **5** | 1 / 0 | 0 | 0 | 1 |
+| 46 | B23 | Sicilian Defense: Closed | **6** | 1 / 0 | 0 | 0 | 1 |
+| 47 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
+| 48 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
+| 49 | A00 | Van't Kruijs Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 51 | A02 | Bird Opening | **5** | 2 / 0 | 0 | 0 | 2 |
+| 52 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 53 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
+| 54 | C00 | French Defense: St. George Defense, Three Pawn Attack | **5** | 0 / 0 | 0 | 0 | 0 |
+| 55 | A50 | Indian Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 56 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 57 | E61 | King's Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 58 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 59 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 60 | A06 | Nimzo-Larsen Attack: Classical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 61 | D07 | Queen's Gambit Declined: Chigorin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 62 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
+| 63 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 64 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
 | 65 | A00 | Van Geet Opening | **5** | 1 / 0 | 0 | 0 | 1 |
 | 66 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 67 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |

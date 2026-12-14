@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:25:17.109Z",
- "games": 1363,
- "api": 1227,
- "finished": 1308,
+ "updated": "2026-12-14T10:25:27.003Z",
+ "games": 1364,
+ "api": 1228,
+ "finished": 1309,
  "abandoned": 55,
- "plies": 153837,
- "nodes": 9575,
+ "plies": 153941,
+ "nodes": 9583,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 609,
+  "0-1": 610,
   "1/2-1/2": 93,
   "1-0": 606
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 613,
+  "e4": 614,
   "Nf3": 115,
   "d4": 421,
   "Nc3": 17,
@@ -138,7 +138,7 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4802,25 +4802,6 @@
  },
  "recent": [
   {
-   "gid": "a11nt47jvhpt",
-   "d": "2026-12-14T09:22:36.571Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Declined Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ay3hywndcuf",
    "d": "2026-12-14T09:22:37.784Z",
    "c": {
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1umhg71vm76",
+   "d": "2026-12-14T10:25:23.202Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,
