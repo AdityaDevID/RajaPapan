@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:44:36.183Z",
- "games": 2606,
- "api": 2470,
- "finished": 2551,
+ "updated": "2026-12-14T17:44:41.704Z",
+ "games": 2607,
+ "api": 2471,
+ "finished": 2552,
  "abandoned": 55,
- "plies": 305056,
- "nodes": 18249,
+ "plies": 305134,
+ "nodes": 18257,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1175,
+  "0-1": 1176,
   "1/2-1/2": 188,
   "1-0": 1188
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1168,
   "Nf3": 207,
-  "d4": 834,
+  "d4": 835,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -2595,7 +2595,7 @@
    "none": 0
   },
   "A80|Dutch Defense: Hopton Attack": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "a10icecnhb90",
-   "d": "2026-12-14T16:49:04.494Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense: Standard Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "afpvi22bht4",
    "d": "2026-12-14T16:48:59.953Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "d4",
     "op": "E60|Indian Defense: West Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aus7f1qrf9k",
+   "d": "2026-12-14T17:44:37.824Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Hopton Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
