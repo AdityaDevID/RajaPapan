@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:08:29.637Z",
- "games": 1872,
- "api": 1736,
- "finished": 1817,
+ "updated": "2026-12-14T13:08:41.877Z",
+ "games": 1873,
+ "api": 1737,
+ "finished": 1818,
  "abandoned": 55,
- "plies": 213925,
- "nodes": 13213,
+ "plies": 214027,
+ "nodes": 13221,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 849,
+  "0-1": 850,
   "1/2-1/2": 120,
   "1-0": 848
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 843,
   "Nf3": 159,
-  "d4": 588,
+  "d4": 589,
   "Nc3": 27,
   "g3": 17,
   "d3": 4,
@@ -4422,7 +4422,7 @@
    "none": 0
   },
   "A46|Yusupov-Rubinstein System": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5710,25 +5710,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "anq44lt51ax",
-   "d": "2026-12-14T12:14:33.869Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1vpxq7kaxaz",
    "d": "2026-12-14T12:14:46.718Z",
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cxfhwtsobt",
+   "d": "2026-12-14T13:08:37.272Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Yusupov-Rubinstein System",
     "rt": {},
     "acc": 0,
     "stars": 0,
