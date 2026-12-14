@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:55:32.520Z",
- "games": 1297,
- "api": 1161,
- "finished": 1242,
+ "updated": "2026-12-14T09:55:48.643Z",
+ "games": 1298,
+ "api": 1162,
+ "finished": 1243,
  "abandoned": 55,
- "plies": 145519,
- "nodes": 9105,
+ "plies": 145563,
+ "nodes": 9115,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 580,
+  "0-1": 581,
   "1/2-1/2": 86,
   "1-0": 576
  },
@@ -73,7 +73,7 @@
   "e4": 588,
   "Nf3": 108,
   "d4": 392,
-  "Nc3": 16,
+  "Nc3": 17,
   "g3": 13,
   "d3": 4,
   "f4": 19,
@@ -4663,28 +4663,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Battambang Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a6sz9ewbr3t",
-   "d": "2026-12-14T08:52:45.762Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C30|King's Gambit Declined: Miles Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a257yddqoa3d",
    "d": "2026-12-14T08:52:55.957Z",
@@ -7517,6 +7507,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vwmqp82qm4",
+   "d": "2026-12-14T09:55:21.376Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 44,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Battambang Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
