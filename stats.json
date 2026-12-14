@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:32:30.583Z",
- "games": 920,
- "api": 785,
- "finished": 866,
+ "updated": "2026-12-14T07:32:35.959Z",
+ "games": 921,
+ "api": 786,
+ "finished": 867,
  "abandoned": 54,
- "plies": 100934,
- "nodes": 6300,
+ "plies": 100971,
+ "nodes": 6305,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 410,
   "1/2-1/2": 59,
-  "1-0": 397
+  "1-0": 398
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 397,
+  "e4": 398,
   "Nf3": 82,
   "d4": 281,
   "Nc3": 14,
@@ -3583,28 +3583,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B43|Sicilian Defense: Kan Variation, Knight Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2nlthdkixv",
-   "d": "2026-12-14T06:47:20.390Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aky7rfc6ez4",
    "d": "2026-12-14T06:47:31.419Z",
@@ -6430,6 +6420,25 @@
     "col": "",
     "fm": "f4",
     "op": "A02|Bird Opening: Horsefly Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoww9f0vfhg",
+   "d": "2026-12-14T07:32:32.280Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 37,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B43|Sicilian Defense: Kan Variation, Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
