@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:13:51.860Z",
- "games": 453,
- "api": 318,
- "finished": 399,
+ "updated": "2026-12-14T04:17:51.860Z",
+ "games": 454,
+ "api": 319,
+ "finished": 400,
  "abandoned": 54,
- "plies": 51333,
- "nodes": 2590,
+ "plies": 51553,
+ "nodes": 2593,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 200,
+  "0-1": 201,
   "1/2-1/2": 45,
   "1-0": 154
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 200,
   "Nf3": 42,
-  "d4": 126,
+  "d4": 127,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "afv5os37dbw",
-   "d": "2026-12-13T21:04:31.669Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 238,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agc71zzjj59",
    "d": "2026-12-13T21:06:09.502Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aj2d31t05jx",
+   "d": "2026-12-14T04:17:41.507Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 220,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
