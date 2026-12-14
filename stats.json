@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:52:24.125Z",
- "games": 1829,
- "api": 1693,
- "finished": 1774,
+ "updated": "2026-12-14T12:52:46.151Z",
+ "games": 1830,
+ "api": 1694,
+ "finished": 1775,
  "abandoned": 55,
- "plies": 209036,
- "nodes": 12917,
+ "plies": 209140,
+ "nodes": 12924,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 826,
+  "0-1": 827,
   "1/2-1/2": 119,
   "1-0": 829
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 828,
   "Nf3": 159,
-  "d4": 568,
+  "d4": 569,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -5493,7 +5493,7 @@
    "none": 0
   },
   "A46|Indian Defense: Spielmann-Indian": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5692,25 +5692,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1s2g9ktdir",
-   "d": "2026-12-14T12:00:40.358Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A03|Bird Opening: Sturm Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ace3hpgw26g",
    "d": "2026-12-14T12:00:56.018Z",
@@ -8536,6 +8517,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a252yw0ljqrj",
+   "d": "2026-12-14T12:52:42.480Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Spielmann-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
