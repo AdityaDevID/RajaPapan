@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:13:58.105Z",
- "games": 2691,
- "api": 2555,
- "finished": 2636,
+ "updated": "2026-12-14T18:14:24.725Z",
+ "games": 2692,
+ "api": 2556,
+ "finished": 2637,
  "abandoned": 55,
- "plies": 314892,
- "nodes": 18828,
+ "plies": 314980,
+ "nodes": 18835,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1214,
+  "0-1": 1215,
   "1/2-1/2": 191,
   "1-0": 1231
  },
@@ -73,7 +73,7 @@
   "e4": 1196,
   "Nf3": 220,
   "d4": 866,
-  "Nc3": 37,
+  "Nc3": 38,
   "g3": 32,
   "d3": 4,
   "f4": 32,
@@ -3234,7 +3234,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Chigorin Variation, Alburt Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6935,25 +6935,6 @@
  },
  "recent": [
   {
-   "gid": "a2ehvp41dfnn",
-   "d": "2026-12-14T17:19:22.750Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a25q0c2xvs1d",
    "d": "2026-12-14T17:19:23.413Z",
    "c": {
@@ -9778,6 +9759,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17xu0vu6zuc",
+   "d": "2026-12-14T18:14:21.105Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "D00|Queen's Pawn Game: Chigorin Variation, Alburt Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
