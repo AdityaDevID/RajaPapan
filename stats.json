@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:36:10.308Z",
- "games": 1964,
- "api": 1828,
- "finished": 1909,
+ "updated": "2026-12-14T13:36:16.148Z",
+ "games": 1965,
+ "api": 1829,
+ "finished": 1910,
  "abandoned": 55,
- "plies": 225299,
- "nodes": 13845,
+ "plies": 225425,
+ "nodes": 13852,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 891,
+  "0-1": 892,
   "1/2-1/2": 127,
   "1-0": 891
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 881,
   "Nf3": 166,
-  "d4": 623,
+  "d4": 624,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -4719,7 +4719,7 @@
    "none": 0
   },
   "D08|Queen's Gambit Declined: Albin Countergambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5872,25 +5872,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a104faczxv0l",
-   "d": "2026-12-14T12:48:14.333Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A11|English Opening: Caro-Kann Defensive System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1af2r1ozqdz",
    "d": "2026-12-14T12:48:14.651Z",
@@ -8716,6 +8697,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29ekva8wazi",
+   "d": "2026-12-14T13:36:12.137Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 126,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D08|Queen's Gambit Declined: Albin Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
