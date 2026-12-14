@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-642-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4084-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-643-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4092-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-284-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **642** |
-| 🔌 Di antaranya dari API publik | 507 |
-| ✅ Selesai | 588 |
+| 🎮 Total pertandingan | **643** |
+| 🔌 Di antaranya dari API publik | 508 |
+| ✅ Selesai | 589 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.084** |
-| ♟️ Total langkah dimainkan (semua game) | 70.619 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.092** |
+| ♟️ Total langkah dimainkan (semua game) | 70.723 |
 | 📖 Pembukaan berbeda yang muncul | 284 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 277× (43,1%)
-- `d4` — 193× (30,1%)
+- `d4` — 194× (30,2%)
 - `c4` — 68× (10,6%)
 - `Nf3` — 57× (8,9%)
 - `f4` — 10× (1,6%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.08 WIB | ⚫ Hitam menang | 🔌 API | Horwitz Defense | 104 |
 | 14 Des 2026, 13.07 WIB | ⚫ Hitam menang | 🔌 API | Englund Gambit: Mosquito Gambit | 178 |
 | 14 Des 2026, 13.07 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Apocalypse Attack | 68 |
 | 14 Des 2026, 13.08 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 95 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.06 WIB | 🤝 Seri | 🔌 API | Petrov's Defense: Stafford Gambit Accepted | 258 |
 | 14 Des 2026, 13.06 WIB | ⚫ Hitam menang | 🔌 API | Grob Opening: Grob Gambit | 102 |
 | 14 Des 2026, 13.06 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Hopton Attack | 42 |
-| 14 Des 2026, 13.06 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 76 |
 
 ## 🗂️ Cara data disimpan
 
