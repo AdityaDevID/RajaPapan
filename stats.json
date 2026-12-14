@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:34:13.597Z",
- "games": 730,
- "api": 595,
- "finished": 676,
+ "updated": "2026-12-14T06:34:23.043Z",
+ "games": 731,
+ "api": 596,
+ "finished": 677,
  "abandoned": 54,
- "plies": 79438,
- "nodes": 4803,
+ "plies": 79504,
+ "nodes": 4811,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 325,
+  "0-1": 326,
   "1/2-1/2": 55,
   "1-0": 296
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 319,
+  "e4": 320,
   "Nf3": 65,
   "d4": 217,
   "Nc3": 9,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2947,25 +2947,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1wlo7hmrqrp",
-   "d": "2026-12-14T05:51:36.372Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1uzuaape4sj",
    "d": "2026-12-14T05:52:16.268Z",
@@ -5791,6 +5772,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wijn98quc8",
+   "d": "2026-12-14T06:34:19.655Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
