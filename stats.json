@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:58:18.433Z",
- "games": 803,
- "api": 668,
- "finished": 749,
+ "updated": "2026-12-14T06:58:34.243Z",
+ "games": 804,
+ "api": 669,
+ "finished": 750,
  "abandoned": 54,
- "plies": 87516,
- "nodes": 5374,
+ "plies": 87567,
+ "nodes": 5381,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 334
+  "1-0": 335
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 352,
+  "e4": 353,
   "Nf3": 72,
   "d4": 243,
   "Nc3": 10,
@@ -3205,28 +3205,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Kennedy Variation, Herford Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "avzyf3yopqy",
-   "d": "2026-12-14T06:11:40.479Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1raxmf5rpq0",
    "d": "2026-12-14T06:11:40.821Z",
@@ -6052,6 +6042,25 @@
     "col": "",
     "fm": "d4",
     "op": "E61|King's Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11xw56a9h9v",
+   "d": "2026-12-14T06:58:30.462Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Herford Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
