@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:22:36.197Z",
- "games": 2255,
- "api": 2119,
- "finished": 2200,
+ "updated": "2026-12-14T15:22:58.662Z",
+ "games": 2256,
+ "api": 2120,
+ "finished": 2201,
  "abandoned": 55,
- "plies": 261244,
- "nodes": 15896,
+ "plies": 261375,
+ "nodes": 15905,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1023,
   "1/2-1/2": 152,
-  "1-0": 1025
+  "1-0": 1026
  },
  "out": {
   "user": 2,
@@ -74,7 +74,7 @@
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
-  "g3": 25,
+  "g3": 26,
   "d3": 4,
   "f4": 29,
   "c4": 185,
@@ -4602,7 +4602,7 @@
    "none": 0
   },
   "A00|Hungarian Opening: Dutch Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6340,25 +6340,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1f4sb0mxl9w",
-   "d": "2026-12-14T14:23:44.646Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|King's Knight Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1fv7dg1gca7",
    "d": "2026-12-14T14:23:46.043Z",
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1er19y0rx64",
+   "d": "2026-12-14T15:22:46.938Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 131,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening: Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
