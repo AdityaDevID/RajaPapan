@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:07:35.622Z",
- "games": 1500,
- "api": 1364,
- "finished": 1445,
+ "updated": "2026-12-14T11:07:51.725Z",
+ "games": 1501,
+ "api": 1365,
+ "finished": 1446,
  "abandoned": 55,
- "plies": 170076,
- "nodes": 10583,
+ "plies": 170167,
+ "nodes": 10591,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 681,
   "1/2-1/2": 96,
-  "1-0": 668
+  "1-0": 669
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 683,
+  "e4": 684,
   "Nf3": 126,
   "d4": 460,
   "Nc3": 21,
@@ -1317,7 +1317,7 @@
    "none": 0
   },
   "B28|Sicilian Defense: O'Kelly Variation, Yerevan System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5081,25 +5081,6 @@
  },
  "recent": [
   {
-   "gid": "arrlvytk6ng",
-   "d": "2026-12-14T10:20:06.945Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1p9m1mcbqft",
    "d": "2026-12-14T10:20:39.864Z",
    "c": {
@@ -7924,6 +7905,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ashvk3uxhip",
+   "d": "2026-12-14T11:07:48.126Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Yerevan System",
     "rt": {},
     "acc": 0,
     "stars": 0,
