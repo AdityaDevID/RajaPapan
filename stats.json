@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:53:33.277Z",
- "games": 2632,
- "api": 2496,
- "finished": 2577,
+ "updated": "2026-12-14T17:53:58.687Z",
+ "games": 2633,
+ "api": 2497,
+ "finished": 2578,
  "abandoned": 55,
- "plies": 307834,
- "nodes": 18439,
+ "plies": 307919,
+ "nodes": 18445,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1189,
   "1/2-1/2": 188,
-  "1-0": 1200
+  "1-0": 1201
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1178,
+  "e4": 1179,
   "Nf3": 209,
   "d4": 845,
   "Nc3": 37,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 36,
+   "n": 37,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6881,25 +6881,6 @@
  },
  "recent": [
   {
-   "gid": "a2fbovm8wr1t",
-   "d": "2026-12-14T16:56:30.454Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1suifl6pdof",
    "d": "2026-12-14T16:56:39.137Z",
    "c": {
@@ -9724,6 +9705,25 @@
     "col": "",
     "fm": "d4",
     "op": "D03|Queen's Pawn Game: Torre Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kkvv77pat7",
+   "d": "2026-12-14T17:53:54.750Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
