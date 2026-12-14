@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:28:34.842Z",
- "games": 2273,
- "api": 2137,
- "finished": 2218,
+ "updated": "2026-12-14T15:28:42.805Z",
+ "games": 2274,
+ "api": 2138,
+ "finished": 2219,
  "abandoned": 55,
- "plies": 263160,
- "nodes": 16020,
+ "plies": 263401,
+ "nodes": 16028,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1033,
-  "1/2-1/2": 153,
+  "1/2-1/2": 154,
   "1-0": 1032
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1012,
+  "e4": 1013,
   "Nf3": 183,
   "d4": 730,
   "Nc3": 34,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "a1ej93j8etu5",
-   "d": "2026-12-14T14:29:07.178Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C10|French Defense: Rubinstein Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2gma8e3yrvr",
    "d": "2026-12-14T14:29:08.365Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1n2t4ffecej",
+   "d": "2026-12-14T15:25:05.478Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 241,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

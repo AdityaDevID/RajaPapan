@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2273-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16020-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2274-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16028-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-697-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.273** |
-| 🔌 Di antaranya dari API publik | 2.137 |
-| ✅ Selesai | 2.218 |
+| 🎮 Total pertandingan | **2.274** |
+| 🔌 Di antaranya dari API publik | 2.138 |
+| ✅ Selesai | 2.219 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.020** |
-| ♟️ Total langkah dimainkan (semua game) | 263.160 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.028** |
+| ♟️ Total langkah dimainkan (semua game) | 263.401 |
 | 📖 Pembukaan berbeda yang muncul | 697 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.012× (44,5%)
+- `e4` — 1.013× (44,5%)
 - `d4` — 730× (32,1%)
 - `c4` — 187× (8,2%)
-- `Nf3` — 183× (8,1%)
+- `Nf3` — 183× (8%)
 - `Nc3` — 34× (1,5%)
 - `f4` — 29× (1,3%)
 - `g3` — 27× (1,2%)
@@ -114,13 +114,14 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 16 | B10 | Caro-Kann Defense | **20** | 0 / 0 | 0 | 0 | 0 |
 | 17 | A13 | English Opening: Agincourt Defense | **20** | 1 / 0 | 0 | 0 | 1 |
 | 18 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **19** | 0 / 0 | 0 | 0 | 0 |
-| 19 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **18** | 0 / 0 | 0 | 0 | 0 |
-| 20 | A43 | Benoni Defense: French Benoni | **17** | 0 / 0 | 0 | 0 | 0 |
+| 19 | B00 | Nimzowitsch Defense: Mikenas Variation | **18** | 0 / 0 | 0 | 0 | 0 |
+| 20 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **18** | 0 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.25 WIB | 🤝 Seri | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 241 |
 | 14 Des 2026, 22.28 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 138 |
 | 14 Des 2026, 22.28 WIB | ⚫ Hitam menang | 🔌 API | St. George Defense | 98 |
 | 14 Des 2026, 22.28 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 49 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.26 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation | 76 |
 | 14 Des 2026, 22.25 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Lolli Variation | 79 |
 | 14 Des 2026, 22.25 WIB | ⚪ Putih menang | 🔌 API | French Defense: Schlechter Variation | 81 |
-| 14 Des 2026, 22.25 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Kalashnikov Variation | 121 |
 
 ## 🗂️ Cara data disimpan
 
