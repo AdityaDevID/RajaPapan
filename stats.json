@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:48:50.704Z",
- "games": 979,
- "api": 844,
- "finished": 925,
+ "updated": "2026-12-14T07:49:18.130Z",
+ "games": 980,
+ "api": 845,
+ "finished": 926,
  "abandoned": 54,
- "plies": 107328,
- "nodes": 6742,
+ "plies": 107504,
+ "nodes": 6749,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 435,
+  "0-1": 436,
   "1/2-1/2": 61,
   "1-0": 429
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 425,
+  "e4": 426,
   "Nf3": 87,
   "d4": 301,
   "Nc3": 14,
@@ -3799,28 +3799,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C10|French Defense: Paulsen Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a26hm45v64ql",
-   "d": "2026-12-14T07:05:25.318Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1rpw373g6xz",
    "d": "2026-12-14T07:06:08.204Z",
@@ -6646,6 +6636,25 @@
     "col": "",
     "fm": "e4",
     "op": "B13|Caro-Kann Defense: Exchange Variation, Rubinstein Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "au3qdu92op3",
+   "d": "2026-12-14T07:49:13.269Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 176,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
