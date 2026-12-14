@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:23:05.017Z",
- "games": 2257,
- "api": 2121,
- "finished": 2202,
+ "updated": "2026-12-14T15:23:24.497Z",
+ "games": 2258,
+ "api": 2122,
+ "finished": 2203,
  "abandoned": 55,
- "plies": 261536,
- "nodes": 15911,
+ "plies": 261620,
+ "nodes": 15918,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1023,
+  "0-1": 1024,
   "1/2-1/2": 152,
   "1-0": 1027
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1001,
+  "e4": 1002,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -120,7 +120,7 @@
    "none": 0
   },
   "C44|King's Knight Opening: Normal Variation": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6341,25 +6341,6 @@
  },
  "recent": [
   {
-   "gid": "a132u4j47zod",
-   "d": "2026-12-14T14:23:54.241Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2e37xd76bfn",
    "d": "2026-12-14T14:24:24.461Z",
    "c": {
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "e4",
     "op": "B24|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9yetk812ul",
+   "d": "2026-12-14T15:23:16.864Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Knight Opening: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
