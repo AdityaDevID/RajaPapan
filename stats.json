@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:47:04.427Z",
- "games": 2615,
- "api": 2479,
- "finished": 2560,
+ "updated": "2026-12-14T17:47:10.995Z",
+ "games": 2616,
+ "api": 2480,
+ "finished": 2561,
  "abandoned": 55,
- "plies": 305819,
- "nodes": 18320,
+ "plies": 305894,
+ "nodes": 18326,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1181,
   "1/2-1/2": 188,
-  "1-0": 1191
+  "1-0": 1192
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1172,
+  "e4": 1173,
   "Nf3": 208,
   "d4": 837,
   "Nc3": 37,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "a3vaxv2dxh4",
-   "d": "2026-12-14T16:51:49.652Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Anderssen Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1u6n1v2pba5",
    "d": "2026-12-14T16:51:48.709Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13fy2znpw3j",
+   "d": "2026-12-14T17:47:03.672Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
