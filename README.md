@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-849-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5732-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-850-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5741-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-368-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **849** |
-| 🔌 Di antaranya dari API publik | 714 |
-| ✅ Selesai | 795 |
+| 🎮 Total pertandingan | **850** |
+| 🔌 Di antaranya dari API publik | 715 |
+| ✅ Selesai | 796 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.732** |
-| ♟️ Total langkah dimainkan (semua game) | 92.033 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.741** |
+| ♟️ Total langkah dimainkan (semua game) | 92.233 |
 | 📖 Pembukaan berbeda yang muncul | 368 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 374× (44,1%)
+- `e4` — 374× (44%)
 - `d4` — 255× (30%)
 - `c4` — 87× (10,2%)
 - `Nf3` — 75× (8,8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.10 WIB | ⚫ Hitam menang | 🔌 API | Sodium Attack | 200 |
 | 14 Des 2026, 14.10 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Hedgehog Defense | 133 |
 | 14 Des 2026, 14.10 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Tarrasch Variation, Closed Variation | 120 |
 | 14 Des 2026, 14.09 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 27 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.09 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Gunsberg Variation | 114 |
 | 14 Des 2026, 14.09 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 261 |
 | 14 Des 2026, 14.08 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: O'Kelly Variation, Normal System, Taimanov Line | 58 |
-| 14 Des 2026, 14.08 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 89 |
 
 ## 🗂️ Cara data disimpan
 

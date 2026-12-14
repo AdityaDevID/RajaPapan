@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:10:45.247Z",
- "games": 849,
- "api": 714,
- "finished": 795,
+ "updated": "2026-12-14T07:10:51.066Z",
+ "games": 850,
+ "api": 715,
+ "finished": 796,
  "abandoned": 54,
- "plies": 92033,
- "nodes": 5732,
+ "plies": 92233,
+ "nodes": 5741,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 372,
+  "0-1": 373,
   "1/2-1/2": 58,
   "1-0": 365
  },
@@ -89,7 +89,7 @@
   "a3": 1,
   "e3": 1,
   "b3": 2,
-  "Na3": 1
+  "Na3": 2
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -2577,7 +2577,7 @@
    "none": 0
   },
   "A00|Sodium Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3406,25 +3406,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "af5rs8037u6",
-   "d": "2026-12-14T06:25:37.348Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening: Quiet System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avuq0hfna7a",
    "d": "2026-12-14T06:26:04.987Z",
@@ -6250,6 +6231,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation, Hedgehog Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1a83w5fqf9a",
+   "d": "2026-12-14T07:10:47.249Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 200,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Na3",
+    "op": "A00|Sodium Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
