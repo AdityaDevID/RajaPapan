@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:42:23.753Z",
- "games": 1615,
- "api": 1479,
- "finished": 1560,
+ "updated": "2026-12-14T11:42:35.710Z",
+ "games": 1616,
+ "api": 1480,
+ "finished": 1561,
  "abandoned": 55,
- "plies": 183173,
- "nodes": 11383,
+ "plies": 183264,
+ "nodes": 11390,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 738,
   "1/2-1/2": 103,
-  "1-0": 719
+  "1-0": 720
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 733,
+  "e4": 734,
   "Nf3": 139,
   "d4": 498,
   "Nc3": 22,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 34,
+   "n": 35,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5270,25 +5270,6 @@
  },
  "recent": [
   {
-   "gid": "arw3i4ogmp6",
-   "d": "2026-12-14T10:57:27.208Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B43|Sicilian Defense: Kan Variation, Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a15ofcl8l5og",
    "d": "2026-12-14T10:57:48.373Z",
    "c": {
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "d4",
     "op": "A84|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azo7pzx8xex",
+   "d": "2026-12-14T11:42:31.737Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
