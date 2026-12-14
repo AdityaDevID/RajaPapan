@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:24:29.068Z",
- "games": 1361,
- "api": 1225,
- "finished": 1306,
+ "updated": "2026-12-14T10:25:05.594Z",
+ "games": 1362,
+ "api": 1226,
+ "finished": 1307,
  "abandoned": 55,
- "plies": 153616,
- "nodes": 9566,
+ "plies": 153678,
+ "nodes": 9575,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 608,
+  "0-1": 609,
   "1/2-1/2": 93,
   "1-0": 605
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 611,
+  "e4": 612,
   "Nf3": 115,
   "d4": 421,
   "Nc3": 17,
@@ -3837,7 +3837,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Labahn Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4801,25 +4801,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aqjiaqqgcx5",
-   "d": "2026-12-14T09:21:25.565Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 185,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C33|King's Gambit Accepted: Bishop's Gambit, Maurian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "am2fj801m1v",
    "d": "2026-12-14T09:21:44.012Z",
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Nimzo-Larsen Attack: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a129wkm0n66x",
+   "d": "2026-12-14T10:25:01.327Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Labahn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
