@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:22:42.581Z",
- "games": 1747,
- "api": 1611,
- "finished": 1692,
+ "updated": "2026-12-14T12:23:24.165Z",
+ "games": 1748,
+ "api": 1612,
+ "finished": 1693,
  "abandoned": 55,
- "plies": 198700,
- "nodes": 12302,
+ "plies": 198783,
+ "nodes": 12312,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 796,
   "1/2-1/2": 109,
-  "1-0": 787
+  "1-0": 788
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 794,
   "Nf3": 147,
-  "d4": 543,
+  "d4": 544,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -5536,28 +5536,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A80|Dutch Defense: Alapin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1u41wi6h6mh",
-   "d": "2026-12-14T11:37:33.283Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 57,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Owen Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "am9i8uj49zq",
    "d": "2026-12-14T11:38:02.185Z",
@@ -8383,6 +8373,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11zro0b2yhu",
+   "d": "2026-12-14T12:23:20.481Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Alapin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
