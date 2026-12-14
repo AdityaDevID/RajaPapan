@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.43 WIB · 751 pembukaan berbeda dari 2.599 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.43 WIB · 751 pembukaan berbeda dari 2.600 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -39,13 +39,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 30 | A30 | English Opening: Symmetrical Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 31 | C40 | King's Knight Opening | **15** | 0 / 0 | 0 | 0 | 0 |
 | 32 | B06 | Modern Defense | **15** | 0 / 0 | 0 | 0 | 0 |
-| 33 | C40 | Elephant Gambit | **14** | 0 / 0 | 0 | 0 | 0 |
-| 34 | A15 | English Opening: Anglo-Indian Defense | **14** | 0 / 0 | 0 | 0 | 0 |
-| 35 | C00 | French Defense: St. George Defense, Three Pawn Attack | **14** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A00 | Hungarian Opening | **14** | 1 / 0 | 0 | 0 | 1 |
-| 37 | B01 | Scandinavian Defense: Kiel Variation | **14** | 0 / 0 | 0 | 0 | 0 |
-| 38 | A00 | Van't Kruijs Opening | **14** | 0 / 0 | 0 | 0 | 0 |
-| 39 | C25 | Vienna Game: Max Lange Defense | **14** | 0 / 0 | 0 | 0 | 0 |
+| 33 | C25 | Vienna Game: Max Lange Defense | **15** | 0 / 0 | 0 | 0 | 0 |
+| 34 | C40 | Elephant Gambit | **14** | 0 / 0 | 0 | 0 | 0 |
+| 35 | A15 | English Opening: Anglo-Indian Defense | **14** | 0 / 0 | 0 | 0 | 0 |
+| 36 | C00 | French Defense: St. George Defense, Three Pawn Attack | **14** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A00 | Hungarian Opening | **14** | 1 / 0 | 0 | 0 | 1 |
+| 38 | B01 | Scandinavian Defense: Kiel Variation | **14** | 0 / 0 | 0 | 0 | 0 |
+| 39 | A00 | Van't Kruijs Opening | **14** | 0 / 0 | 0 | 0 | 0 |
 | 40 | A05 | King's Indian Attack | **13** | 0 / 0 | 0 | 0 | 0 |
 | 41 | E61 | King's Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
 | 42 | C44 | King's Pawn Game: Tayler Opening | **12** | 0 / 0 | 0 | 0 | 0 |
