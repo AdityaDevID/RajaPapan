@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:09:46.349Z",
- "games": 1878,
- "api": 1742,
- "finished": 1823,
+ "updated": "2026-12-14T13:10:27.207Z",
+ "games": 1879,
+ "api": 1743,
+ "finished": 1824,
  "abandoned": 55,
- "plies": 214591,
- "nodes": 13254,
+ "plies": 214707,
+ "nodes": 13258,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 851,
+  "0-1": 852,
   "1/2-1/2": 120,
   "1-0": 852
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 846,
   "Nf3": 159,
-  "d4": 590,
+  "d4": 591,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -5007,7 +5007,7 @@
    "none": 0
   },
   "A54|Old Indian Defense: Ukrainian Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5710,25 +5710,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ai90si9i4yk",
-   "d": "2026-12-14T12:16:02.092Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a4uqtnk0cwq",
    "d": "2026-12-14T12:16:30.365Z",
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahhij0glvz0",
+   "d": "2026-12-14T13:10:22.675Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A54|Old Indian Defense: Ukrainian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
