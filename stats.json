@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:12:56.981Z",
- "games": 1886,
- "api": 1750,
- "finished": 1831,
+ "updated": "2026-12-14T13:13:16.832Z",
+ "games": 1887,
+ "api": 1751,
+ "finished": 1832,
  "abandoned": 55,
- "plies": 215612,
- "nodes": 13302,
+ "plies": 215714,
+ "nodes": 13308,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 858,
+  "0-1": 859,
   "1/2-1/2": 120,
   "1-0": 853
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 850,
+  "e4": 851,
   "Nf3": 159,
   "d4": 593,
   "Nc3": 28,
@@ -5725,28 +5725,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C65|Ruy Lopez: Berlin Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2z4zt54krs",
-   "d": "2026-12-14T12:18:15.366Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 241,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1j3ff6pzzwl",
    "d": "2026-12-14T12:19:20.548Z",
@@ -8572,6 +8562,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a227np2u398f",
+   "d": "2026-12-14T13:13:10.299Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C65|Ruy Lopez: Berlin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
