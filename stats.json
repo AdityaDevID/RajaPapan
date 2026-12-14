@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:37:58.780Z",
- "games": 1406,
- "api": 1270,
- "finished": 1351,
+ "updated": "2026-12-14T10:38:28.662Z",
+ "games": 1407,
+ "api": 1271,
+ "finished": 1352,
  "abandoned": 55,
- "plies": 159131,
- "nodes": 9883,
+ "plies": 159211,
+ "nodes": 9891,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 626,
+  "0-1": 627,
   "1/2-1/2": 95,
   "1-0": 630
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 632,
+  "e4": 633,
   "Nf3": 120,
   "d4": 435,
   "Nc3": 18,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 23,
+   "n": 24,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4874,25 +4874,6 @@
  },
  "recent": [
   {
-   "gid": "a1coosqa4alv",
-   "d": "2026-12-14T09:40:41.003Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a6qfbcbsepn",
    "d": "2026-12-14T09:41:07.953Z",
    "c": {
@@ -7717,6 +7698,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae25ow4eahs",
+   "d": "2026-12-14T10:38:24.781Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
