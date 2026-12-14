@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:10:01.279Z",
- "games": 471,
- "api": 336,
- "finished": 417,
+ "updated": "2026-12-14T05:17:22.575Z",
+ "games": 472,
+ "api": 337,
+ "finished": 418,
  "abandoned": 54,
- "plies": 53797,
+ "plies": 53876,
  "nodes": 2651,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 208,
   "1/2-1/2": 45,
-  "1-0": 164
+  "1-0": 165
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 206,
+  "e4": 207,
   "Nf3": 44,
   "d4": 133,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 40,
+   "n": 41,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1818,25 +1818,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ajdq391rhwe",
-   "d": "2026-12-13T21:46:36.151Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 231,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1dn5umkromc",
    "d": "2026-12-13T21:49:49.292Z",
@@ -4669,6 +4650,25 @@
     "col": "",
     "fm": "b4",
     "op": "A00|Polish Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cnrpus78gv",
+   "d": "2026-12-14T05:17:13.454Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
