@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:21:58.049Z",
- "games": 881,
- "api": 746,
- "finished": 827,
+ "updated": "2026-12-14T07:22:01.581Z",
+ "games": 882,
+ "api": 747,
+ "finished": 828,
  "abandoned": 54,
- "plies": 95741,
- "nodes": 5997,
+ "plies": 95864,
+ "nodes": 6005,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 392,
   "1/2-1/2": 59,
-  "1-0": 376
+  "1-0": 377
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 384,
   "Nf3": 78,
-  "d4": 266,
+  "d4": 267,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3360,7 +3360,7 @@
    "none": 0
   },
   "A81|Dutch Defense: Fianchetto Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3433,25 +3433,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a20p1tilod33",
-   "d": "2026-12-14T06:34:25.392Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "au78hu65pbr",
    "d": "2026-12-14T06:34:48.668Z",
@@ -6277,6 +6258,25 @@
     "col": "",
     "fm": "Na3",
     "op": "A00|Sodium Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fg2446cvwq",
+   "d": "2026-12-14T07:21:55.981Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A81|Dutch Defense: Fianchetto Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
