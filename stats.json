@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:48:47.324Z",
- "games": 2177,
- "api": 2041,
- "finished": 2122,
+ "updated": "2026-12-14T14:48:56.887Z",
+ "games": 2178,
+ "api": 2042,
+ "finished": 2123,
  "abandoned": 55,
- "plies": 251219,
- "nodes": 15361,
+ "plies": 251369,
+ "nodes": 15371,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 988,
+  "0-1": 989,
   "1/2-1/2": 147,
   "1-0": 987
  },
@@ -74,7 +74,7 @@
   "Nf3": 177,
   "d4": 703,
   "Nc3": 34,
-  "g3": 23,
+  "g3": 24,
   "d3": 4,
   "f4": 29,
   "c4": 177,
@@ -6211,28 +6211,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Hungarian Opening: Sicilian Invitation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aouus6y8xq9",
-   "d": "2026-12-14T13:58:41.185Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a72hsynty6d",
    "d": "2026-12-14T13:58:58.669Z",
@@ -9058,6 +9048,25 @@
     "col": "",
     "fm": "f4",
     "op": "A02|Bird Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akroumi6of0",
+   "d": "2026-12-14T14:48:53.007Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening: Sicilian Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,
