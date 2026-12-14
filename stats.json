@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:37:40.846Z",
- "games": 2293,
- "api": 2157,
- "finished": 2238,
+ "updated": "2026-12-14T15:38:09.046Z",
+ "games": 2294,
+ "api": 2158,
+ "finished": 2239,
  "abandoned": 55,
- "plies": 265585,
- "nodes": 16161,
+ "plies": 265697,
+ "nodes": 16168,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1042,
+  "0-1": 1043,
   "1/2-1/2": 156,
   "1-0": 1040
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1023,
+  "e4": 1024,
   "Nf3": 185,
   "d4": 734,
   "Nc3": 34,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 30,
+   "n": 31,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "a1664s6k84nf",
-   "d": "2026-12-14T14:35:33.549Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aq4vctl8e1l",
    "d": "2026-12-14T14:36:12.595Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "e4",
     "op": "C42|Petrov's Defense: Damiano Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21nucb2aq6w",
+   "d": "2026-12-14T15:38:04.165Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
