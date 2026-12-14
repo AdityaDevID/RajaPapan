@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:53:23.705Z",
- "games": 2631,
- "api": 2495,
- "finished": 2576,
+ "updated": "2026-12-14T17:53:33.277Z",
+ "games": 2632,
+ "api": 2496,
+ "finished": 2577,
  "abandoned": 55,
- "plies": 307650,
- "nodes": 18433,
+ "plies": 307834,
+ "nodes": 18439,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1188,
+  "0-1": 1189,
   "1/2-1/2": 188,
   "1-0": 1200
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1178,
   "Nf3": 209,
-  "d4": 844,
+  "d4": 845,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -1767,7 +1767,7 @@
    "none": 0
   },
   "D03|Queen's Pawn Game: Torre Attack": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6881,25 +6881,6 @@
  },
  "recent": [
   {
-   "gid": "agkhtehlxv9",
-   "d": "2026-12-14T16:55:53.491Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2fbovm8wr1t",
    "d": "2026-12-14T16:56:30.454Z",
    "c": {
@@ -9724,6 +9705,25 @@
     "col": "",
     "fm": "g3",
     "op": "A07|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7msznbqui1",
+   "d": "2026-12-14T17:52:55.088Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D03|Queen's Pawn Game: Torre Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
