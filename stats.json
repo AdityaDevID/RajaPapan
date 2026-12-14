@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:05:00.467Z",
- "games": 1029,
- "api": 894,
- "finished": 975,
+ "updated": "2026-12-14T08:05:08.680Z",
+ "games": 1030,
+ "api": 895,
+ "finished": 976,
  "abandoned": 54,
- "plies": 113527,
- "nodes": 7119,
+ "plies": 113601,
+ "nodes": 7128,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 463,
+  "0-1": 464,
   "1/2-1/2": 64,
   "1-0": 448
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 455,
+  "e4": 456,
   "Nf3": 89,
   "d4": 316,
   "Nc3": 14,
@@ -3387,7 +3387,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Accelerated Panov Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3919,25 +3919,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a26cx6bd4n6y",
-   "d": "2026-12-14T07:20:45.139Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1mct8wj0b6",
    "d": "2026-12-14T07:21:54.702Z",
@@ -6763,6 +6744,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aa9ra0ok4a0",
+   "d": "2026-12-14T08:05:04.856Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
