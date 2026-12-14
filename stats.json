@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:43:09.124Z",
- "games": 2162,
- "api": 2026,
- "finished": 2107,
+ "updated": "2026-12-14T14:43:38.264Z",
+ "games": 2163,
+ "api": 2027,
+ "finished": 2108,
  "abandoned": 55,
- "plies": 249024,
- "nodes": 15255,
+ "plies": 249120,
+ "nodes": 15263,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 983,
+  "0-1": 984,
   "1/2-1/2": 145,
   "1-0": 979
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 960,
   "Nf3": 176,
-  "d4": 696,
+  "d4": 697,
   "Nc3": 34,
   "g3": 23,
   "d3": 4,
@@ -5493,7 +5493,7 @@
    "none": 0
   },
   "A46|Indian Defense: Spielmann-Indian": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6214,25 +6214,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a43xxwvk72c",
-   "d": "2026-12-14T13:52:35.581Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 261,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B22|Sicilian Defense: Alapin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1sonk56yrnn",
    "d": "2026-12-14T13:52:39.578Z",
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c30g2rxg7e",
+   "d": "2026-12-14T14:43:32.987Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Spielmann-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
