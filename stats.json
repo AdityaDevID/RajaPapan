@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:59:51.029Z",
- "games": 1474,
- "api": 1338,
- "finished": 1419,
+ "updated": "2026-12-14T11:00:23.147Z",
+ "games": 1475,
+ "api": 1339,
+ "finished": 1420,
  "abandoned": 55,
- "plies": 167178,
- "nodes": 10395,
+ "plies": 167270,
+ "nodes": 10402,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 669,
+  "0-1": 670,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 668,
-  "Nf3": 125,
+  "Nf3": 126,
   "d4": 453,
   "Nc3": 20,
   "g3": 13,
@@ -1686,7 +1686,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Ross Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5027,25 +5027,6 @@
  },
  "recent": [
   {
-   "gid": "a1qb7fdbeikq",
-   "d": "2026-12-14T10:05:52.845Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|Scotch Game: Napoleon Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1lvvq1bq79k",
    "d": "2026-12-14T10:05:53.846Z",
    "c": {
@@ -7870,6 +7851,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense: Lion Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a288qn02uhiz",
+   "d": "2026-12-14T11:00:18.083Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Ross Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
