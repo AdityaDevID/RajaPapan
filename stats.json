@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:28:26.890Z",
- "games": 373,
- "api": 239,
- "finished": 319,
+ "updated": "2026-12-14T00:30:17.443Z",
+ "games": 374,
+ "api": 240,
+ "finished": 320,
  "abandoned": 54,
- "plies": 40524,
- "nodes": 2300,
+ "plies": 40629,
+ "nodes": 2302,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 163,
   "1/2-1/2": 40,
-  "1-0": 116
+  "1-0": 117
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 158,
+  "e4": 159,
   "Nf3": 32,
   "d4": 110,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 22,
+   "n": 23,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1674,25 +1674,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aau490bziz5",
-   "d": "2026-12-13T17:09:32.398Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 175,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D24|Queen's Gambit Accepted: Showalter Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fbwr7bm6co",
    "d": "2026-12-13T17:12:09.329Z",
@@ -4531,6 +4512,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense: Advance Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cqydm87f7w",
+   "d": "2026-12-14T00:30:08.309Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
