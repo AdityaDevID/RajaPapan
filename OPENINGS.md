@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 10.30 WIB · 188 pembukaan berbeda dari 443 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 10.34 WIB · 188 pembukaan berbeda dari 444 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -32,16 +32,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 23 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 24 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 25 | A48 | Queen's Pawn Game: Barry Attack | **4** | 0 / 0 | 0 | 0 | 0 |
-| 26 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 27 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 28 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
-| 29 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 30 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 31 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 32 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 33 | A05 | King's Indian Attack | **3** | 0 / 0 | 0 | 0 | 0 |
-| 34 | D30 | Queen's Gambit Declined | **3** | 0 / 0 | 0 | 0 | 0 |
-| 35 | B01 | Scandinavian Defense | **3** | 1 / 0 | 0 | 0 | 0 |
+| 26 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 27 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 28 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 29 | A02 | Bird Opening | **3** | 2 / 0 | 0 | 0 | 2 |
+| 30 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 31 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 32 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 33 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 34 | A05 | King's Indian Attack | **3** | 0 / 0 | 0 | 0 | 0 |
+| 35 | D30 | Queen's Gambit Declined | **3** | 0 / 0 | 0 | 0 | 0 |
 | 36 | B01 | Scandinavian Defense: Panov Transfer | **3** | 1 / 0 | 0 | 0 | 0 |
 | 37 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
 | 38 | B23 | Sicilian Defense: Closed, Traditional | **3** | 3 / 0 | 0 | 0 | 3 |
