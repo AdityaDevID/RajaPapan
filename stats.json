@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:27:39.593Z",
- "games": 901,
- "api": 766,
- "finished": 847,
+ "updated": "2026-12-14T07:27:46.608Z",
+ "games": 902,
+ "api": 767,
+ "finished": 848,
  "abandoned": 54,
- "plies": 98345,
- "nodes": 6167,
+ "plies": 98423,
+ "nodes": 6175,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 400,
+  "0-1": 401,
   "1/2-1/2": 59,
   "1-0": 388
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 390,
   "Nf3": 80,
-  "d4": 273,
+  "d4": 274,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 9,
+   "n": 10,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3524,25 +3524,6 @@
  },
  "recent": [
   {
-   "gid": "av2hms06b17",
-   "d": "2026-12-14T06:40:22.678Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense, King's Indian Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "alf1td1ivb",
    "d": "2026-12-14T06:40:34.976Z",
    "c": {
@@ -6367,6 +6348,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1muflgshpd3",
+   "d": "2026-12-14T07:27:43.222Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
