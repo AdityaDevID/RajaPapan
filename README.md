@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2089-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14730-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2090-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14736-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-668-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.089** |
-| 🔌 Di antaranya dari API publik | 1.953 |
-| ✅ Selesai | 2.034 |
+| 🎮 Total pertandingan | **2.090** |
+| 🔌 Di antaranya dari API publik | 1.954 |
+| ✅ Selesai | 2.035 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.730** |
-| ♟️ Total langkah dimainkan (semua game) | 240.433 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.736** |
+| ♟️ Total langkah dimainkan (semua game) | 240.677 |
 | 📖 Pembukaan berbeda yang muncul | 668 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 926× (44,3%)
-- `d4` — 668× (32%)
+- `d4` — 669× (32%)
 - `Nf3` — 174× (8,3%)
 - `c4` — 174× (8,3%)
 - `Nc3` — 32× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.18 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation | 244 |
 | 14 Des 2026, 21.18 WIB | 🤝 Seri | 🔌 API | Queen's Pawn Game: Barry Attack | 224 |
 | 14 Des 2026, 21.17 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation | 87 |
 | 14 Des 2026, 21.17 WIB | ⚪ Putih menang | 🔌 API | Center Game: Kieseritzky Variation | 79 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.16 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game: Tayler Opening | 165 |
 | 14 Des 2026, 21.16 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Frankenstein-Dracula Variation | 50 |
 | 14 Des 2026, 21.15 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Tayler Opening, Inverted Hanham | 142 |
-| 14 Des 2026, 21.15 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation | 100 |
 
 ## 🗂️ Cara data disimpan
 
