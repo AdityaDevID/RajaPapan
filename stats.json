@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:13:42.466Z",
- "games": 1889,
- "api": 1753,
- "finished": 1834,
+ "updated": "2026-12-14T13:14:13.067Z",
+ "games": 1890,
+ "api": 1754,
+ "finished": 1835,
  "abandoned": 55,
- "plies": 215931,
- "nodes": 13321,
+ "plies": 216067,
+ "nodes": 13327,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 860,
+  "0-1": 861,
   "1/2-1/2": 121,
   "1-0": 853
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 851,
+  "e4": 852,
   "Nf3": 159,
   "d4": 594,
   "Nc3": 28,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5738,25 +5738,6 @@
  },
  "recent": [
   {
-   "gid": "adqmfethze3",
-   "d": "2026-12-14T12:19:32.037Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 141,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1cyawwj5w3",
    "d": "2026-12-14T12:19:22.280Z",
    "c": {
@@ -8581,6 +8562,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aty2y2vrli",
+   "d": "2026-12-14T13:14:09.085Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.13 WIB · 627 pembukaan berbeda dari 1.889 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.14 WIB · 627 pembukaan berbeda dari 1.890 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -64,17 +64,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 55 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
 | 56 | A03 | Bird Opening: Dutch Variation | **7** | 4 / 0 | 0 | 0 | 3 |
 | 57 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 58 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 59 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 60 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
-| 61 | A15 | English Opening: Anglo-Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 62 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 63 | C00 | French Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 64 | C10 | French Defense: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 65 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 66 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 67 | C44 | King's Knight Opening: Normal Variation | **6** | 1 / 0 | 0 | 0 | 1 |
-| 68 | C44 | King's Pawn Game: Tayler Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 58 | C44 | King's Pawn Game: Tayler Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 59 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 60 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 61 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
+| 62 | A15 | English Opening: Anglo-Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 63 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 64 | C00 | French Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 65 | C10 | French Defense: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 66 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 67 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 68 | C44 | King's Knight Opening: Normal Variation | **6** | 1 / 0 | 0 | 0 | 1 |
 | 69 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 70 | B00 | Nimzowitsch Defense: Declined Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 71 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
