@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:41:02.965Z",
- "games": 1797,
- "api": 1661,
- "finished": 1742,
+ "updated": "2026-12-14T12:41:10.671Z",
+ "games": 1798,
+ "api": 1662,
+ "finished": 1743,
  "abandoned": 55,
- "plies": 204911,
- "nodes": 12682,
+ "plies": 205029,
+ "nodes": 12689,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 813,
+  "0-1": 814,
   "1/2-1/2": 116,
   "1-0": 813
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 811,
+  "e4": 812,
   "Nf3": 154,
   "d4": 563,
   "Nc3": 25,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 41,
+   "n": 42,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5666,25 +5666,6 @@
  },
  "recent": [
   {
-   "gid": "a1xbraarezaf",
-   "d": "2026-12-14T11:52:13.029Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a26ub1hzq9tw",
    "d": "2026-12-14T11:52:39.928Z",
    "c": {
@@ -8509,6 +8490,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Semi-Slav Defense: Accelerated Move Order",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a166mq8z93ct",
+   "d": "2026-12-14T12:41:04.212Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
