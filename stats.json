@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:02:55.896Z",
- "games": 821,
- "api": 686,
- "finished": 767,
+ "updated": "2026-12-14T07:03:01.631Z",
+ "games": 822,
+ "api": 687,
+ "finished": 768,
  "abandoned": 54,
- "plies": 89144,
- "nodes": 5521,
+ "plies": 89266,
+ "nodes": 5530,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 361,
+  "0-1": 362,
   "1/2-1/2": 58,
   "1-0": 348
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 358,
   "Nf3": 75,
-  "d4": 248,
+  "d4": 249,
   "Nc3": 11,
   "g3": 5,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3298,25 +3298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ae900k4tpmc",
-   "d": "2026-12-14T06:16:38.966Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aove7b5i1hm",
    "d": "2026-12-14T06:17:45.161Z",
@@ -6142,6 +6123,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ah6x33jipsw",
+   "d": "2026-12-14T07:02:57.688Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
