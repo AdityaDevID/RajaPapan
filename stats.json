@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:01:30.767Z",
- "games": 2210,
- "api": 2074,
- "finished": 2155,
+ "updated": "2026-12-14T15:02:03.330Z",
+ "games": 2211,
+ "api": 2075,
+ "finished": 2156,
  "abandoned": 55,
- "plies": 255711,
- "nodes": 15609,
+ "plies": 255803,
+ "nodes": 15617,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1004,
+  "0-1": 1005,
   "1/2-1/2": 149,
   "1-0": 1002
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 979,
+  "e4": 980,
   "Nf3": 179,
   "d4": 713,
   "Nc3": 34,
@@ -6274,28 +6274,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B28|Sicilian Defense: O'Kelly Variation, Aronin System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1q6suame111",
-   "d": "2026-12-14T14:08:00.655Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense: Two Knights Variation, Suttles Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1sys0l7vuw",
    "d": "2026-12-14T14:08:24.700Z",
@@ -9121,6 +9111,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25sfkmxugyz",
+   "d": "2026-12-14T15:01:56.781Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Aronin System",
     "rt": {},
     "acc": 0,
     "stars": 0,
