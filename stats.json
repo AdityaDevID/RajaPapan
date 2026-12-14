@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:28:22.472Z",
- "games": 905,
- "api": 770,
- "finished": 851,
+ "updated": "2026-12-14T07:29:14.718Z",
+ "games": 906,
+ "api": 771,
+ "finished": 852,
  "abandoned": 54,
- "plies": 98747,
- "nodes": 6196,
+ "plies": 98981,
+ "nodes": 6199,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 402,
+  "0-1": 403,
   "1/2-1/2": 59,
   "1-0": 390
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 391,
   "Nf3": 81,
-  "d4": 275,
+  "d4": 276,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -2244,7 +2244,7 @@
    "none": 0
   },
   "A40|Slav Indian: Kudischewitsch Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3532,25 +3532,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aftbjlgmcms",
-   "d": "2026-12-14T06:41:52.796Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 55,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D16|Slav Defense: Alapin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a267ldtz3c2d",
    "d": "2026-12-14T06:42:24.428Z",
@@ -6376,6 +6357,25 @@
     "col": "",
     "fm": "d4",
     "op": "A54|Old Indian Defense: Tartakower-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2f90qv68oq6",
+   "d": "2026-12-14T07:29:11.216Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 234,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Slav Indian: Kudischewitsch Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
