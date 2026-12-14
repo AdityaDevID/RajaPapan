@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:05:19.476Z",
- "games": 629,
- "api": 494,
- "finished": 575,
+ "updated": "2026-12-14T06:05:25.265Z",
+ "games": 630,
+ "api": 495,
+ "finished": 576,
  "abandoned": 54,
- "plies": 69004,
- "nodes": 3973,
+ "plies": 69074,
+ "nodes": 3983,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 282,
+  "0-1": 283,
   "1/2-1/2": 49,
   "1-0": 244
  },
@@ -74,7 +74,7 @@
   "Nf3": 55,
   "d4": 189,
   "Nc3": 6,
-  "g3": 4,
+  "g3": 5,
   "d3": 4,
   "f4": 10,
   "c4": 68,
@@ -822,7 +822,7 @@
    "none": 0
   },
   "A00|Hungarian Opening": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2587,25 +2587,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1wugj5qvzwa",
-   "d": "2026-12-14T05:26:16.151Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Herrstrom Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acffj0li8r2",
    "d": "2026-12-14T05:25:55.334Z",
@@ -5431,6 +5412,25 @@
     "col": "",
     "fm": "Na3",
     "op": "A00|Sodium Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1l8uuw8avto",
+   "d": "2026-12-14T06:04:54.663Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
