@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:25:30.806Z",
- "games": 1755,
- "api": 1619,
- "finished": 1700,
+ "updated": "2026-12-14T12:25:39.827Z",
+ "games": 1756,
+ "api": 1620,
+ "finished": 1701,
  "abandoned": 55,
- "plies": 199782,
+ "plies": 200020,
  "nodes": 12369,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 797,
+  "0-1": 798,
   "1/2-1/2": 110,
   "1-0": 793
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 797,
   "Nf3": 147,
-  "d4": 547,
+  "d4": 548,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -1461,7 +1461,7 @@
    "none": 0
   },
   "A48|Queen's Pawn Game: Barry Attack": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5558,25 +5558,6 @@
  },
  "recent": [
   {
-   "gid": "a12tir1vkyou",
-   "d": "2026-12-14T11:39:10.432Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 57,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ayddvspwe20",
    "d": "2026-12-14T11:39:56.000Z",
    "c": {
@@ -8401,6 +8382,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Polish Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aw606esq02j",
+   "d": "2026-12-14T12:25:31.224Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 238,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|Queen's Pawn Game: Barry Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
