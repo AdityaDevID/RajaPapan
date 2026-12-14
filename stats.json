@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:27:17.670Z",
- "games": 484,
- "api": 349,
- "finished": 430,
+ "updated": "2026-12-14T05:27:42.369Z",
+ "games": 485,
+ "api": 350,
+ "finished": 431,
  "abandoned": 54,
- "plies": 55033,
- "nodes": 2754,
+ "plies": 55117,
+ "nodes": 2760,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 215,
+  "0-1": 216,
   "1/2-1/2": 46,
   "1-0": 169
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 210,
   "Nf3": 47,
-  "d4": 137,
+  "d4": 138,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 22,
+   "n": 23,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1881,25 +1881,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1pzmynxj7w1",
-   "d": "2026-12-13T22:18:16.027Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqjpoxe0ohz",
    "d": "2026-12-13T22:22:16.029Z",
@@ -4732,6 +4713,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b5k2yqg61n",
+   "d": "2026-12-14T05:27:37.569Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
