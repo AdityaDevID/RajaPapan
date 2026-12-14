@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:04:30.340Z",
- "games": 1488,
- "api": 1352,
- "finished": 1433,
+ "updated": "2026-12-14T11:04:37.378Z",
+ "games": 1489,
+ "api": 1353,
+ "finished": 1434,
  "abandoned": 55,
- "plies": 168516,
- "nodes": 10505,
+ "plies": 168635,
+ "nodes": 10512,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 673,
   "1/2-1/2": 96,
-  "1-0": 664
+  "1-0": 665
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 676,
+  "e4": 677,
   "Nf3": 126,
   "d4": 457,
   "Nc3": 20,
@@ -2397,7 +2397,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5062,25 +5062,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2b1bf6cn9zg",
-   "d": "2026-12-14T10:13:41.448Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avy1z7qddtb",
    "d": "2026-12-14T10:14:16.963Z",
@@ -7906,6 +7887,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajqjvlo5pif",
+   "d": "2026-12-14T11:04:25.517Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,

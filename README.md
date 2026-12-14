@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1488-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10505-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1489-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10512-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-552-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.488** |
-| 🔌 Di antaranya dari API publik | 1.352 |
-| ✅ Selesai | 1.433 |
+| 🎮 Total pertandingan | **1.489** |
+| 🔌 Di antaranya dari API publik | 1.353 |
+| ✅ Selesai | 1.434 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.505** |
-| ♟️ Total langkah dimainkan (semua game) | 168.516 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.512** |
+| ♟️ Total langkah dimainkan (semua game) | 168.635 |
 | 📖 Pembukaan berbeda yang muncul | 552 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 676× (45,4%)
+- `e4` — 677× (45,5%)
 - `d4` — 457× (30,7%)
 - `Nf3` — 126× (8,5%)
 - `c4` — 125× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.04 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack | 119 |
 | 14 Des 2026, 18.04 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 155 |
 | 14 Des 2026, 18.03 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense | 91 |
 | 14 Des 2026, 18.03 WIB | ⚪ Putih menang | 🔌 API | Modern Defense: Lizard Defense, Pirc-Diemer Gambit | 65 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.02 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 102 |
 | 14 Des 2026, 18.01 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 83 |
 | 14 Des 2026, 18.01 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 135 |
-| 14 Des 2026, 18.00 WIB | ⚪ Putih menang | 🔌 API | Blackmar-Diemer Gambit: Lemberger Countergambit, Soller Attack | 85 |
 
 ## 🗂️ Cara data disimpan
 
