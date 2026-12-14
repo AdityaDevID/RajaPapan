@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:25:04.490Z",
- "games": 893,
- "api": 758,
- "finished": 839,
+ "updated": "2026-12-14T07:25:39.908Z",
+ "games": 894,
+ "api": 759,
+ "finished": 840,
  "abandoned": 54,
- "plies": 97399,
- "nodes": 6101,
+ "plies": 97548,
+ "nodes": 6107,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 396,
   "1/2-1/2": 59,
-  "1-0": 384
+  "1-0": 385
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 387,
   "Nf3": 80,
-  "d4": 270,
+  "d4": 271,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -2082,7 +2082,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System, with e6": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3478,25 +3478,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aatpyzpa3n7",
-   "d": "2026-12-14T06:38:00.035Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1r7l3469umu",
    "d": "2026-12-14T06:38:09.561Z",
@@ -6322,6 +6303,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2788ynui2xz",
+   "d": "2026-12-14T07:25:36.402Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 149,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System, with e6",
     "rt": {},
     "acc": 0,
     "stars": 0,
