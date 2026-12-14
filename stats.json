@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:04:55.813Z",
- "games": 1028,
- "api": 893,
- "finished": 974,
+ "updated": "2026-12-14T08:05:00.467Z",
+ "games": 1029,
+ "api": 894,
+ "finished": 975,
  "abandoned": 54,
- "plies": 113399,
- "nodes": 7111,
+ "plies": 113527,
+ "nodes": 7119,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 462,
+  "0-1": 463,
   "1/2-1/2": 64,
   "1-0": 448
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 455,
   "Nf3": 89,
-  "d4": 315,
+  "d4": 316,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 15,
+   "n": 16,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3920,25 +3920,6 @@
  },
  "recent": [
   {
-   "gid": "a2d6x5vkewhr",
-   "d": "2026-12-14T07:20:50.647Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a26cx6bd4n6y",
    "d": "2026-12-14T07:20:45.139Z",
    "c": {
@@ -6763,6 +6744,25 @@
     "col": "",
     "fm": "e4",
     "op": "C23|Bishop's Opening: Calabrese Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "av03b4ffkrw",
+   "d": "2026-12-14T08:04:55.245Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 128,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
