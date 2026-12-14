@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:04:08.147Z",
- "games": 387,
- "api": 253,
- "finished": 333,
+ "updated": "2026-12-14T01:06:05.502Z",
+ "games": 388,
+ "api": 254,
+ "finished": 334,
  "abandoned": 54,
- "plies": 42501,
- "nodes": 2366,
+ "plies": 42616,
+ "nodes": 2368,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 169,
   "1/2-1/2": 42,
-  "1-0": 122
+  "1-0": 123
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 164,
+  "e4": 165,
   "Nf3": 35,
   "d4": 113,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 26,
+   "n": 27,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1683,25 +1683,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1o5oezeofp3",
-   "d": "2026-12-13T18:05:38.932Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 246,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11u4f5lkt0g",
    "d": "2026-12-13T18:06:54.342Z",
@@ -4540,6 +4521,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "B06|Modern Defense: Two Knights Variation, Suttles Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "auasx9kr3a4",
+   "d": "2026-12-14T01:05:54.188Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
