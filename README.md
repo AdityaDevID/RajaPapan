@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2635-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2636-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18460-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-755-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.635** |
-| 🔌 Di antaranya dari API publik | 2.499 |
-| ✅ Selesai | 2.580 |
+| 🎮 Total pertandingan | **2.636** |
+| 🔌 Di antaranya dari API publik | 2.500 |
+| ✅ Selesai | 2.581 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.460** |
-| ♟️ Total langkah dimainkan (semua game) | 308.146 |
+| ♟️ Total langkah dimainkan (semua game) | 308.238 |
 | 📖 Pembukaan berbeda yang muncul | 755 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.179× (44,7%)
+- `e4` — 1.180× (44,8%)
 - `d4` — 845× (32,1%)
 - `c4` — 215× (8,2%)
 - `Nf3` — 211× (8%)
@@ -115,12 +115,13 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 17 | A13 | English Opening: Agincourt Defense | **22** | 1 / 0 | 0 | 0 | 1 |
 | 18 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **21** | 0 / 0 | 0 | 0 | 0 |
 | 19 | A43 | Benoni Defense: French Benoni | **20** | 0 / 0 | 0 | 0 | 0 |
-| 20 | B00 | Nimzowitsch Defense: Mikenas Variation | **19** | 0 / 0 | 0 | 0 | 0 |
+| 20 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **19** | 3 / 0 | 0 | 0 | 2 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.54 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 92 |
 | 15 Des 2026, 00.54 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Accepted: Janowski-Larsen Variation | 142 |
 | 15 Des 2026, 00.53 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Queenside Fianchetto Variation | 85 |
 | 15 Des 2026, 00.53 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 85 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.51 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 66 |
 | 15 Des 2026, 00.51 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 64 |
 | 15 Des 2026, 00.51 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 127 |
-| 15 Des 2026, 00.51 WIB | ⚪ Putih menang | 🔌 API | Slav Defense: Exchange Variation | 53 |
 
 ## 🗂️ Cara data disimpan
 

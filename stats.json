@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:54:34.843Z",
- "games": 2635,
- "api": 2499,
- "finished": 2580,
+ "updated": "2026-12-14T17:54:48.925Z",
+ "games": 2636,
+ "api": 2500,
+ "finished": 2581,
  "abandoned": 55,
- "plies": 308146,
+ "plies": 308238,
  "nodes": 18460,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1190,
+  "0-1": 1191,
   "1/2-1/2": 188,
   "1-0": 1202
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1179,
+  "e4": 1180,
   "Nf3": 211,
   "d4": 845,
   "Nc3": 37,
@@ -327,7 +327,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 18,
+   "n": 19,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "aa2lbikrue3",
-   "d": "2026-12-14T16:57:32.197Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ncciqcz5gh",
    "d": "2026-12-14T16:58:11.382Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D25|Queen's Gambit Accepted: Janowski-Larsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1chgduqh27a",
+   "d": "2026-12-14T17:54:44.728Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
     "rt": {},
     "acc": 0,
     "stars": 0,
