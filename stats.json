@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:11:06.836Z",
- "games": 1335,
- "api": 1199,
- "finished": 1280,
+ "updated": "2026-12-14T10:11:17.007Z",
+ "games": 1336,
+ "api": 1200,
+ "finished": 1281,
  "abandoned": 55,
- "plies": 150061,
- "nodes": 9378,
+ "plies": 150157,
+ "nodes": 9386,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 598,
+  "0-1": 599,
   "1/2-1/2": 89,
   "1-0": 593
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 602,
+  "e4": 603,
   "Nf3": 112,
   "d4": 409,
   "Nc3": 17,
@@ -4744,28 +4744,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C24|Bishop's Opening: Ponziani Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ag3zm5uon7v",
-   "d": "2026-12-14T09:10:05.502Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 284,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hebovpcgq5",
    "d": "2026-12-14T09:09:55.330Z",
@@ -7591,6 +7581,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Queen's Gambit Invitation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aryf18qbmp1",
+   "d": "2026-12-14T10:11:12.828Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C24|Bishop's Opening: Ponziani Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
