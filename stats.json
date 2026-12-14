@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:32:32.894Z",
- "games": 375,
- "api": 241,
- "finished": 321,
+ "updated": "2026-12-14T00:34:16.269Z",
+ "games": 376,
+ "api": 242,
+ "finished": 322,
  "abandoned": 54,
- "plies": 40779,
- "nodes": 2305,
+ "plies": 40874,
+ "nodes": 2315,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 164,
   "1/2-1/2": 40,
-  "1-0": 117
+  "1-0": 118
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 44,
+  "c4": 45,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -575,7 +575,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 8,
+   "n": 9,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -1674,25 +1674,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a224xfrj4cle",
-   "d": "2026-12-13T17:13:43.598Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a10w4wt8fdm3",
    "d": "2026-12-13T17:16:09.940Z",
@@ -4531,6 +4512,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1daurf0nftn",
+   "d": "2026-12-14T00:34:07.956Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
