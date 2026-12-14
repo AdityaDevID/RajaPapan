@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.23 WIB · 714 pembukaan berbeda dari 2.400 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.23 WIB · 714 pembukaan berbeda dari 2.401 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -86,27 +86,27 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 77 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 78 | A50 | Queen's Indian Accelerated | **7** | 0 / 0 | 0 | 0 | 0 |
 | 79 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 80 | A06 | Zukertort Opening: Tennison Gambit | **7** | 1 / 1 | 0 | 0 | 1 |
-| 81 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 82 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 83 | C00 | French Defense: Queen's Knight | **6** | 0 / 0 | 0 | 0 | 0 |
-| 84 | C00 | French Defense: St. George Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 85 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 86 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 87 | A01 | Nimzo-Larsen Attack: Modern Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 88 | C41 | Philidor Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 89 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 90 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
-| 91 | D06 | Queen's Gambit Declined: Marshall Defense | **6** | 0 / 1 | 0 | 0 | 0 |
-| 92 | D38 | Queen's Gambit Declined: Ragozin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 93 | D02 | Queen's Pawn Game: London System, with e6 | **6** | 0 / 0 | 0 | 0 | 0 |
-| 94 | C00 | Rat Defense: Small Center Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 95 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 96 | B20 | Sicilian Defense | **6** | 3 / 0 | 0 | 0 | 2 |
-| 97 | B40 | Sicilian Defense: French Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 98 | B32 | Sicilian Defense: Open | **6** | 0 / 0 | 0 | 0 | 0 |
-| 99 | D11 | Slav Defense: Modern Line | **6** | 0 / 0 | 0 | 0 | 0 |
-| 100 | C25 | Vienna Game: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 80 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 81 | A06 | Zukertort Opening: Tennison Gambit | **7** | 1 / 1 | 0 | 0 | 1 |
+| 82 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 83 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 84 | C00 | French Defense: Queen's Knight | **6** | 0 / 0 | 0 | 0 | 0 |
+| 85 | C00 | French Defense: St. George Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 86 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 87 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 88 | A01 | Nimzo-Larsen Attack: Modern Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 89 | C41 | Philidor Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 90 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 91 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
+| 92 | D06 | Queen's Gambit Declined: Marshall Defense | **6** | 0 / 1 | 0 | 0 | 0 |
+| 93 | D38 | Queen's Gambit Declined: Ragozin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 94 | D02 | Queen's Pawn Game: London System, with e6 | **6** | 0 / 0 | 0 | 0 | 0 |
+| 95 | C00 | Rat Defense: Small Center Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 96 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 97 | B20 | Sicilian Defense | **6** | 3 / 0 | 0 | 0 | 2 |
+| 98 | B40 | Sicilian Defense: French Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 99 | B32 | Sicilian Defense: Open | **6** | 0 / 0 | 0 | 0 | 0 |
+| 100 | D11 | Slav Defense: Modern Line | **6** | 0 / 0 | 0 | 0 | 0 |
 | 101 | C23 | Bishop's Opening: Boi Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 102 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
 | 103 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
