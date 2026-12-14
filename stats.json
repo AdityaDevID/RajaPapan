@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:49:24.784Z",
- "games": 1820,
- "api": 1684,
- "finished": 1765,
+ "updated": "2026-12-14T12:49:48.179Z",
+ "games": 1821,
+ "api": 1685,
+ "finished": 1766,
  "abandoned": 55,
- "plies": 207664,
- "nodes": 12851,
+ "plies": 207742,
+ "nodes": 12859,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 823,
+  "0-1": 824,
   "1/2-1/2": 116,
   "1-0": 826
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 827,
-  "Nf3": 156,
+  "Nf3": 157,
   "d4": 565,
   "Nc3": 25,
   "g3": 17,
@@ -2658,7 +2658,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Dutch Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5684,25 +5684,6 @@
  },
  "recent": [
   {
-   "gid": "an0dy4aw6y4",
-   "d": "2026-12-14T11:58:14.007Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 146,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D21|Queen's Gambit Accepted: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a24ik2xtuaul",
    "d": "2026-12-14T11:58:13.734Z",
    "c": {
@@ -8527,6 +8508,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c80r8ir1u1",
+   "d": "2026-12-14T12:49:44.715Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Dutch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
