@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:26:50.450Z",
- "games": 1933,
- "api": 1797,
- "finished": 1878,
+ "updated": "2026-12-14T13:26:59.230Z",
+ "games": 1934,
+ "api": 1798,
+ "finished": 1879,
  "abandoned": 55,
- "plies": 221117,
- "nodes": 13639,
+ "plies": 221279,
+ "nodes": 13647,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 878,
+  "0-1": 879,
   "1/2-1/2": 125,
   "1-0": 875
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 872,
   "Nf3": 162,
-  "d4": 610,
+  "d4": 611,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -228,7 +228,7 @@
    "none": 1
   },
   "A80|Dutch Defense": {
-   "n": 9,
+   "n": 10,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5837,25 +5837,6 @@
  },
  "recent": [
   {
-   "gid": "a1zw7mv0fdly",
-   "d": "2026-12-14T12:36:44.817Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 53,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C10|French Defense: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aozt4wq0v9l",
    "d": "2026-12-14T12:36:52.357Z",
    "c": {
@@ -8680,6 +8661,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arkm9ci6gqo",
+   "d": "2026-12-14T13:26:40.192Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 162,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
