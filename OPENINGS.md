@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.26 WIB · 483 pembukaan berbeda dari 1.228 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.26 WIB · 483 pembukaan berbeda dari 1.229 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -33,11 +33,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 24 | B10 | Caro-Kann Defense | **8** | 0 / 0 | 0 | 0 | 0 |
 | 25 | A05 | King's Indian Attack | **8** | 0 / 0 | 0 | 0 | 0 |
 | 26 | C40 | King's Knight Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 27 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **8** | 0 / 0 | 0 | 0 | 0 |
-| 28 | A50 | Slav Indian | **8** | 0 / 0 | 0 | 0 | 0 |
-| 29 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 30 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 31 | B00 | Nimzowitsch Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 27 | B00 | Nimzowitsch Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 28 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **8** | 0 / 0 | 0 | 0 | 0 |
+| 29 | A50 | Slav Indian | **8** | 0 / 0 | 0 | 0 | 0 |
+| 30 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 31 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 32 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 33 | D30 | Queen's Gambit Declined | **7** | 0 / 0 | 0 | 0 | 0 |
 | 34 | A48 | Queen's Pawn Game: Barry Attack | **7** | 0 / 0 | 0 | 0 | 0 |
