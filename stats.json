@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:02:46.488Z",
- "games": 2347,
- "api": 2211,
- "finished": 2292,
+ "updated": "2026-12-14T16:03:08.034Z",
+ "games": 2348,
+ "api": 2212,
+ "finished": 2293,
  "abandoned": 55,
- "plies": 272326,
- "nodes": 16547,
+ "plies": 272585,
+ "nodes": 16549,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1072,
-  "1/2-1/2": 162,
+  "1/2-1/2": 163,
   "1-0": 1058
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1052,
+  "e4": 1053,
   "Nf3": 187,
   "d4": 750,
   "Nc3": 34,
@@ -4890,7 +4890,7 @@
    "none": 0
   },
   "B32|Sicilian Defense: Löwenthal Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6466,25 +6466,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a266n0jjizph",
-   "d": "2026-12-14T14:57:11.947Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Owen Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajuk5ln6ol9",
    "d": "2026-12-14T14:56:55.976Z",
@@ -9310,6 +9291,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19i337is3k4",
+   "d": "2026-12-14T16:03:00.794Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 259,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B32|Sicilian Defense: Löwenthal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
