@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:14:33.253Z",
- "games": 1892,
- "api": 1756,
- "finished": 1837,
+ "updated": "2026-12-14T13:14:50.017Z",
+ "games": 1893,
+ "api": 1757,
+ "finished": 1838,
  "abandoned": 55,
- "plies": 216313,
- "nodes": 13339,
+ "plies": 216532,
+ "nodes": 13344,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 863,
-  "1/2-1/2": 121,
+  "1/2-1/2": 122,
   "1-0": 853
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 853,
+  "e4": 854,
   "Nf3": 159,
   "d4": 595,
   "Nc3": 28,
@@ -3657,7 +3657,7 @@
    "none": 0
   },
   "B40|Sicilian Defense: French Variation, Open": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5737,25 +5737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a4nk8jgj17z",
-   "d": "2026-12-14T12:19:56.477Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Morphy Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20y0c19adci",
    "d": "2026-12-14T12:20:26.475Z",
@@ -8581,6 +8562,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aiveqp39qpc",
+   "d": "2026-12-14T13:14:41.882Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 219,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: French Variation, Open",
     "rt": {},
     "acc": 0,
     "stars": 0,
