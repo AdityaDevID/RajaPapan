@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:40:06.365Z",
- "games": 1118,
- "api": 983,
- "finished": 1064,
+ "updated": "2026-12-14T08:40:16.166Z",
+ "games": 1119,
+ "api": 984,
+ "finished": 1065,
  "abandoned": 54,
- "plies": 124103,
- "nodes": 7800,
+ "plies": 124154,
+ "nodes": 7807,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 508,
   "1/2-1/2": 76,
-  "1-0": 480
+  "1-0": 481
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 490,
   "Nf3": 100,
-  "d4": 346,
+  "d4": 347,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4171,25 +4171,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "asq02to7xef",
-   "d": "2026-12-14T07:45:25.438Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 158,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a10tgyuu48tu",
    "d": "2026-12-14T07:45:27.996Z",
@@ -7015,6 +6996,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|Scotch Game: Scotch Gambit, Advance Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aakaz52eyen",
+   "d": "2026-12-14T08:40:12.633Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
