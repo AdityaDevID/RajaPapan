@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.31 WIB · 314 pembukaan berbeda dari 721 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.32 WIB · 314 pembukaan berbeda dari 722 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -43,26 +43,26 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 34 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
 | 35 | A40 | Horwitz Defense | **4** | 0 / 0 | 0 | 0 | 0 |
 | 36 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 37 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 38 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
-| 39 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
-| 40 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 41 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 42 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 43 | A43 | Benoni Defense: French Benoni | **3** | 0 / 0 | 0 | 0 | 0 |
-| 44 | B12 | Caro-Kann Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 45 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 46 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 47 | A80 | Dutch Defense | **3** | 2 / 0 | 0 | 0 | 2 |
-| 48 | A13 | English Opening: Agincourt Defense | **3** | 1 / 0 | 0 | 0 | 1 |
-| 49 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 51 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 52 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
-| 53 | C00 | French Defense: Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 54 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
-| 55 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 56 | A45 | Indian Defense: Accelerated London System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A45 | Indian Defense: Accelerated London System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 38 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 39 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 40 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
+| 41 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 42 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 43 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 44 | A43 | Benoni Defense: French Benoni | **3** | 0 / 0 | 0 | 0 | 0 |
+| 45 | B12 | Caro-Kann Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 46 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 47 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A80 | Dutch Defense | **3** | 2 / 0 | 0 | 0 | 2 |
+| 49 | A13 | English Opening: Agincourt Defense | **3** | 1 / 0 | 0 | 0 | 1 |
+| 50 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 53 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 54 | C00 | French Defense: Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 55 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
+| 56 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
 | 57 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 58 | A00 | Kádas Opening | **3** | 2 / 0 | 0 | 0 | 2 |
 | 59 | C20 | King's Pawn Game: Leonardis Variation | **3** | 1 / 0 | 0 | 0 | 0 |

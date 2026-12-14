@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:31:35.428Z",
- "games": 721,
- "api": 586,
- "finished": 667,
+ "updated": "2026-12-14T06:32:13.275Z",
+ "games": 722,
+ "api": 587,
+ "finished": 668,
  "abandoned": 54,
- "plies": 78500,
- "nodes": 4725,
+ "plies": 78642,
+ "nodes": 4734,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 322,
+  "0-1": 323,
   "1/2-1/2": 55,
   "1-0": 290
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 316,
   "Nf3": 63,
-  "d4": 214,
+  "d4": 215,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2920,25 +2920,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1e5c6yzem45",
-   "d": "2026-12-14T05:49:12.817Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D04|Queen's Pawn Game: Colle System, Anti-Colle",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a3rr13i6cps",
    "d": "2026-12-14T05:49:11.446Z",
@@ -5764,6 +5745,25 @@
     "col": "",
     "fm": "e4",
     "op": "C70|Ruy Lopez: Morphy Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g45b4j07fu",
+   "d": "2026-12-14T06:32:00.150Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 142,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
