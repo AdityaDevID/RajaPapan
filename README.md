@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2011-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14211-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2012-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14217-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-655-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.011** |
-| 🔌 Di antaranya dari API publik | 1.875 |
-| ✅ Selesai | 1.956 |
+| 🎮 Total pertandingan | **2.012** |
+| 🔌 Di antaranya dari API publik | 1.876 |
+| ✅ Selesai | 1.957 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.211** |
-| ♟️ Total langkah dimainkan (semua game) | 230.772 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.217** |
+| ♟️ Total langkah dimainkan (semua game) | 230.867 |
 | 📖 Pembukaan berbeda yang muncul | 655 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 892× (44,4%)
-- `d4` — 641× (31,9%)
-- `c4` — 170× (8,5%)
-- `Nf3` — 168× (8,4%)
+- `e4` — 892× (44,3%)
+- `d4` — 642× (31,9%)
+- `c4` — 170× (8,4%)
+- `Nf3` — 168× (8,3%)
 - `Nc3` — 30× (1,5%)
 - `f4` — 27× (1,3%)
 - `b3` — 20× (1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.52 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Marshall Defense | 95 |
 | 14 Des 2026, 20.52 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Scheveningen Variation, Tal Variation | 59 |
 | 14 Des 2026, 20.52 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Queen's Indian Formation | 116 |
 | 14 Des 2026, 20.50 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Accelerated Dragon, Maróczy Bind | 116 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.50 WIB | ⚫ Hitam menang | 🔌 API | Van't Kruijs Opening | 126 |
 | 14 Des 2026, 20.50 WIB | 🤝 Seri | 🔌 API | Hungarian Opening: Indian Defense | 212 |
 | 14 Des 2026, 20.48 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined | 218 |
-| 14 Des 2026, 20.48 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 75 |
 
 ## 🗂️ Cara data disimpan
 
