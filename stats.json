@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:47:17.908Z",
- "games": 2171,
- "api": 2035,
- "finished": 2116,
+ "updated": "2026-12-14T14:47:36.476Z",
+ "games": 2172,
+ "api": 2036,
+ "finished": 2117,
  "abandoned": 55,
- "plies": 250294,
- "nodes": 15320,
+ "plies": 250364,
+ "nodes": 15324,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 985,
+  "0-1": 986,
   "1/2-1/2": 146,
   "1-0": 985
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 962,
+  "e4": 963,
   "Nf3": 176,
   "d4": 703,
   "Nc3": 34,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "agslwr3ygbb",
-   "d": "2026-12-14T13:56:12.262Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 219,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a537s802dak",
    "d": "2026-12-14T13:56:29.804Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "d4",
     "op": "D08|Queen's Gambit Declined: Albin Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aghqpcjmf94",
+   "d": "2026-12-14T14:47:30.891Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
