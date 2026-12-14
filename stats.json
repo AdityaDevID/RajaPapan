@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:35:47.296Z",
- "games": 735,
- "api": 600,
- "finished": 681,
+ "updated": "2026-12-14T06:36:30.148Z",
+ "games": 736,
+ "api": 601,
+ "finished": 682,
  "abandoned": 54,
- "plies": 79851,
- "nodes": 4845,
+ "plies": 79920,
+ "nodes": 4852,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 329,
   "1/2-1/2": 55,
-  "1-0": 297
+  "1-0": 298
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 322,
   "Nf3": 66,
-  "d4": 218,
+  "d4": 219,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2971,28 +2971,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A60|Benoni Defense: Modern Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "al4vymzyxea",
-   "d": "2026-12-14T05:53:03.427Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2dd148rr7is",
    "d": "2026-12-14T05:53:05.362Z",
@@ -5818,6 +5808,25 @@
     "col": "",
     "fm": "e4",
     "op": "C24|Bishop's Opening: Berlin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "au501bapnir",
+   "d": "2026-12-14T06:36:26.396Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A60|Benoni Defense: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
