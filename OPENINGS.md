@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.43 WIB · 575 pembukaan berbeda dari 1.620 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.43 WIB · 575 pembukaan berbeda dari 1.621 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -46,22 +46,22 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 37 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
 | 38 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
 | 39 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 40 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 41 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 43 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 44 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 45 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 46 | D02 | Queen's Pawn Game: Anti-Torre | **7** | 1 / 0 | 0 | 1 | 0 |
-| 47 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 48 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
-| 49 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
-| 50 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 51 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
-| 52 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 53 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
-| 54 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 55 | C00 | French Defense: St. George Defense, Three Pawn Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 40 | C00 | French Defense: St. George Defense, Three Pawn Attack | **7** | 0 / 0 | 0 | 0 | 0 |
+| 41 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 42 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B06 | Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 44 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 45 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 46 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 47 | D02 | Queen's Pawn Game: Anti-Torre | **7** | 1 / 0 | 0 | 1 | 0 |
+| 48 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 49 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
+| 50 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
+| 51 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 52 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
+| 53 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 54 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
+| 55 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 56 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 57 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 58 | C20 | King's Pawn Game: Mengarini's Opening | **6** | 0 / 0 | 0 | 0 | 0 |
