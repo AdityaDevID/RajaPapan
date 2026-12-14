@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-526-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3130-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-527-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3139-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-224-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **526** |
-| 🔌 Di antaranya dari API publik | 391 |
-| ✅ Selesai | 472 |
+| 🎮 Total pertandingan | **527** |
+| 🔌 Di antaranya dari API publik | 392 |
+| ✅ Selesai | 473 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.130** |
-| ♟️ Total langkah dimainkan (semua game) | 58.942 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.139** |
+| ♟️ Total langkah dimainkan (semua game) | 59.061 |
 | 📖 Pembukaan berbeda yang muncul | 224 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 224× (42,6%)
-- `d4` — 154× (29,3%)
+- `e4` — 225× (42,7%)
+- `d4` — 154× (29,2%)
 - `c4` — 62× (11,8%)
 - `Nf3` — 49× (9,3%)
 - `f4` — 10× (1,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.36 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 119 |
 | 14 Des 2026, 12.36 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Queen's Knight Variation | 82 |
 | 14 Des 2026, 12.36 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense | 73 |
 | 14 Des 2026, 12.36 WIB | ⚫ Hitam menang | 🔌 API | Van't Kruijs Opening | 80 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 70 |
 | 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Anti-Grünfeld, Basman-Williams Attack | 68 |
 | 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Scotch Variation, Belgrade Gambit | 234 |
-| 14 Des 2026, 12.34 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Kramnik-Shirov Counterattack | 71 |
 
 ## 🗂️ Cara data disimpan
 
