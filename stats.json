@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:25:10.453Z",
- "games": 1561,
- "api": 1425,
- "finished": 1506,
+ "updated": "2026-12-14T11:25:16.264Z",
+ "games": 1562,
+ "api": 1426,
+ "finished": 1507,
  "abandoned": 55,
- "plies": 176403,
- "nodes": 10994,
+ "plies": 176626,
+ "nodes": 11003,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 713,
-  "1/2-1/2": 97,
+  "1/2-1/2": 98,
   "1-0": 696
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 714,
+  "e4": 715,
   "Nf3": 133,
   "d4": 476,
   "Nc3": 22,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5180,25 +5180,6 @@
  },
  "recent": [
   {
-   "gid": "ags3zpf319",
-   "d": "2026-12-14T10:40:01.896Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 221,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "avzxo04csiy",
    "d": "2026-12-14T10:40:08.841Z",
    "c": {
@@ -8023,6 +8004,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a39yhpg63rj",
+   "d": "2026-12-14T11:25:04.885Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 223,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
