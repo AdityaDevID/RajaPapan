@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:15:38.570Z",
- "games": 2696,
- "api": 2560,
- "finished": 2641,
+ "updated": "2026-12-14T18:15:52.899Z",
+ "games": 2697,
+ "api": 2561,
+ "finished": 2642,
  "abandoned": 55,
- "plies": 315437,
- "nodes": 18865,
+ "plies": 315658,
+ "nodes": 18874,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1216,
   "1/2-1/2": 192,
-  "1-0": 1233
+  "1-0": 1234
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1196,
   "Nf3": 220,
-  "d4": 870,
+  "d4": 871,
   "Nc3": 38,
   "g3": 32,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 42,
+   "n": 43,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6953,25 +6953,6 @@
  },
  "recent": [
   {
-   "gid": "agitvurw8uu",
-   "d": "2026-12-14T17:20:39.922Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 190,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E61|King's Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vi3wcqn4nr",
    "d": "2026-12-14T17:20:39.716Z",
    "c": {
@@ -9796,6 +9777,25 @@
     "col": "",
     "fm": "d4",
     "op": "E11|Bogo-Indian Defense: Wade-Smyslov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ao8ps0rhigx",
+   "d": "2026-12-14T18:15:48.472Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 221,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
