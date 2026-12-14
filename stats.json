@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:54:38.130Z",
- "games": 1001,
- "api": 866,
- "finished": 947,
+ "updated": "2026-12-14T07:55:25.259Z",
+ "games": 1002,
+ "api": 867,
+ "finished": 948,
  "abandoned": 54,
- "plies": 110152,
- "nodes": 6910,
+ "plies": 110451,
+ "nodes": 6918,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 446,
-  "1/2-1/2": 62,
+  "1/2-1/2": 63,
   "1-0": 439
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 439,
+  "e4": 440,
   "Nf3": 87,
   "d4": 306,
   "Nc3": 14,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3874,25 +3874,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ai1knmg9ms9",
-   "d": "2026-12-14T07:11:23.770Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 94,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "alqsx01y0ff",
    "d": "2026-12-14T07:11:33.436Z",
@@ -6718,6 +6699,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1p9swgowh76",
+   "d": "2026-12-14T07:55:21.491Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 299,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
