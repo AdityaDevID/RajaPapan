@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:21:48.256Z",
- "games": 2395,
- "api": 2259,
- "finished": 2340,
+ "updated": "2026-12-14T16:21:59.196Z",
+ "games": 2396,
+ "api": 2260,
+ "finished": 2341,
  "abandoned": 55,
- "plies": 278018,
- "nodes": 16868,
+ "plies": 278124,
+ "nodes": 16875,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1085,
+  "0-1": 1086,
   "1/2-1/2": 166,
   "1-0": 1089
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1072,
+  "e4": 1073,
   "Nf3": 192,
   "d4": 767,
   "Nc3": 34,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6512,25 +6512,6 @@
  },
  "recent": [
   {
-   "gid": "aypkwrg4b46",
-   "d": "2026-12-14T15:17:56.312Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 127,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D32|Tarrasch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vepw9cp4ru",
    "d": "2026-12-14T15:18:29.409Z",
    "c": {
@@ -9355,6 +9336,25 @@
     "col": "",
     "fm": "c4",
     "op": "A27|English Opening: King's English Variation, Three Knights System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajiytsoxoo4",
+   "d": "2026-12-14T16:21:55.052Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
