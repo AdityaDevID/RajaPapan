@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:13:38.845Z",
- "games": 2372,
- "api": 2236,
- "finished": 2317,
+ "updated": "2026-12-14T16:13:47.165Z",
+ "games": 2373,
+ "api": 2237,
+ "finished": 2318,
  "abandoned": 55,
- "plies": 275454,
- "nodes": 16710,
+ "plies": 275537,
+ "nodes": 16717,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1079,
   "1/2-1/2": 164,
-  "1-0": 1074
+  "1-0": 1075
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1061,
+  "e4": 1062,
   "Nf3": 189,
   "d4": 762,
   "Nc3": 34,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 32,
+   "n": 33,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6494,25 +6494,6 @@
  },
  "recent": [
   {
-   "gid": "a1vo50jkh4x3",
-   "d": "2026-12-14T15:09:17.948Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 181,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Declined Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1zfompoxbe3",
    "d": "2026-12-14T15:10:10.766Z",
    "c": {
@@ -9337,6 +9318,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Queen's Indian Accelerated",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1dp1ie5do8h",
+   "d": "2026-12-14T16:13:43.051Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
