@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2682-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18769-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2683-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18777-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-758-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.682** |
-| 🔌 Di antaranya dari API publik | 2.546 |
-| ✅ Selesai | 2.627 |
+| 🎮 Total pertandingan | **2.683** |
+| 🔌 Di antaranya dari API publik | 2.547 |
+| ✅ Selesai | 2.628 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.769** |
-| ♟️ Total langkah dimainkan (semua game) | 313.930 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.777** |
+| ♟️ Total langkah dimainkan (semua game) | 313.987 |
 | 📖 Pembukaan berbeda yang muncul | 758 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.195× (44,6%)
+- `e4` — 1.195× (44,5%)
 - `d4` — 862× (32,1%)
+- `c4` — 220× (8,2%)
 - `Nf3` — 219× (8,2%)
-- `c4` — 219× (8,2%)
 - `Nc3` — 37× (1,4%)
 - `g3` — 32× (1,2%)
 - `f4` — 32× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 01.10 WIB | ⚪ Putih menang | 🔌 API | Slav Defense: Modern Line | 57 |
 | 15 Des 2026, 01.10 WIB | ⚪ Putih menang | 🔌 API | French Defense | 133 |
 | 15 Des 2026, 01.10 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 223 |
 | 15 Des 2026, 01.09 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Chigorin Variation, Irish Gambit | 164 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 01.08 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Barry Attack | 92 |
 | 15 Des 2026, 01.08 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense | 186 |
 | 15 Des 2026, 01.08 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Normal Variation | 95 |
-| 15 Des 2026, 01.08 WIB | 🤝 Seri | 🔌 API | Slav Indian: Kudischewitsch Gambit | 210 |
 
 ## 🗂️ Cara data disimpan
 

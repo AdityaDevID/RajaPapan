@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.10 WIB · 758 pembukaan berbeda dari 2.682 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.10 WIB · 758 pembukaan berbeda dari 2.683 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -78,12 +78,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 69 | B23 | Sicilian Defense: Closed, Traditional | **9** | 3 / 0 | 0 | 0 | 3 |
 | 70 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
 | 71 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 72 | C00 | French Defense: St. George Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 73 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 74 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
-| 75 | D05 | Queen's Pawn Game: Colle System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 76 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 77 | D11 | Slav Defense: Modern Line | **8** | 0 / 0 | 0 | 0 | 0 |
+| 72 | D11 | Slav Defense: Modern Line | **9** | 0 / 0 | 0 | 0 | 0 |
+| 73 | C00 | French Defense: St. George Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 74 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 75 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
+| 76 | D05 | Queen's Pawn Game: Colle System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 77 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 78 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
 | 79 | A06 | Zukertort Opening: Tennison Gambit | **8** | 1 / 1 | 0 | 0 | 1 |
 | 80 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
