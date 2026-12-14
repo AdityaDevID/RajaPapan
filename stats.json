@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:05:21.602Z",
- "games": 1323,
- "api": 1187,
- "finished": 1268,
+ "updated": "2026-12-14T10:05:55.081Z",
+ "games": 1324,
+ "api": 1188,
+ "finished": 1269,
  "abandoned": 55,
- "plies": 148444,
- "nodes": 9300,
+ "plies": 148624,
+ "nodes": 9307,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 592,
+  "0-1": 593,
   "1/2-1/2": 87,
   "1-0": 589
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 597,
   "Nf3": 110,
-  "d4": 404,
+  "d4": 405,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -1956,7 +1956,7 @@
    "none": 0
   },
   "A50|Slav Indian": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4711,25 +4711,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1c9ro10enxt",
-   "d": "2026-12-14T09:04:45.458Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aon68ttixgg",
    "d": "2026-12-14T09:06:06.274Z",
@@ -7562,6 +7543,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21xajtv6c4c",
+   "d": "2026-12-14T10:05:50.955Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 180,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Slav Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,

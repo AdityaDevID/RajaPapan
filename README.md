@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1323-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9300-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1324-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9307-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-513-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.323** |
-| 🔌 Di antaranya dari API publik | 1.187 |
-| ✅ Selesai | 1.268 |
+| 🎮 Total pertandingan | **1.324** |
+| 🔌 Di antaranya dari API publik | 1.188 |
+| ✅ Selesai | 1.269 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.300** |
-| ♟️ Total langkah dimainkan (semua game) | 148.444 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.307** |
+| ♟️ Total langkah dimainkan (semua game) | 148.624 |
 | 📖 Pembukaan berbeda yang muncul | 513 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 597× (45,1%)
-- `d4` — 404× (30,5%)
+- `d4` — 405× (30,6%)
 - `c4` — 114× (8,6%)
 - `Nf3` — 110× (8,3%)
 - `f4` — 20× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.05 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian | 180 |
 | 14 Des 2026, 17.05 WIB | 🤝 Seri | 🔌 API | King's Pawn Game | 246 |
 | 14 Des 2026, 17.04 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game | 65 |
 | 14 Des 2026, 17.04 WIB | ⚪ Putih menang | 🔌 API | Slav Defense | 133 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.02 WIB | ⚫ Hitam menang | 🔌 API | London System | 74 |
 | 14 Des 2026, 17.01 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 85 |
 | 14 Des 2026, 17.00 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 119 |
-| 14 Des 2026, 17.00 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 180 |
 
 ## 🗂️ Cara data disimpan
 
