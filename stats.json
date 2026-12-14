@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:40:58.134Z",
- "games": 1416,
- "api": 1280,
- "finished": 1361,
+ "updated": "2026-12-14T10:41:04.123Z",
+ "games": 1417,
+ "api": 1281,
+ "finished": 1362,
  "abandoned": 55,
- "plies": 160521,
- "nodes": 9957,
+ "plies": 160643,
+ "nodes": 9962,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 632,
+  "0-1": 633,
   "1/2-1/2": 96,
   "1-0": 633
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 637,
+  "e4": 638,
   "Nf3": 120,
   "d4": 437,
   "Nc3": 20,
@@ -4888,28 +4888,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B32|Sicilian Defense: Löwenthal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a9sd3m4ftxr",
-   "d": "2026-12-14T09:42:51.527Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aly0c4ymha7",
    "d": "2026-12-14T09:43:31.077Z",
@@ -7735,6 +7725,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sai8cluqob",
+   "d": "2026-12-14T10:40:37.419Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B32|Sicilian Defense: Löwenthal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
