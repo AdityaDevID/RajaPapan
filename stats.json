@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:59:10.081Z",
- "games": 608,
- "api": 473,
- "finished": 554,
+ "updated": "2026-12-14T05:59:17.290Z",
+ "games": 609,
+ "api": 474,
+ "finished": 555,
  "abandoned": 54,
- "plies": 66798,
- "nodes": 3806,
+ "plies": 66906,
+ "nodes": 3813,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 273,
+  "0-1": 274,
   "1/2-1/2": 48,
   "1-0": 233
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 263,
   "Nf3": 53,
-  "d4": 182,
+  "d4": 183,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -587,7 +587,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 8,
+   "n": 9,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2487,25 +2487,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aom74xr1sd6",
-   "d": "2026-12-14T04:40:37.610Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E00|Indian Defense: Devin Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2b24bmh5rr1",
    "d": "2026-12-14T04:44:34.253Z",
@@ -5331,6 +5312,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cdg2r79vq0",
+   "d": "2026-12-14T05:59:13.498Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
