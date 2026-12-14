@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:21:39.963Z",
- "games": 1914,
- "api": 1778,
- "finished": 1859,
+ "updated": "2026-12-14T13:21:58.747Z",
+ "games": 1915,
+ "api": 1779,
+ "finished": 1860,
  "abandoned": 55,
- "plies": 218948,
- "nodes": 13502,
+ "plies": 219038,
+ "nodes": 13510,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 868,
+  "0-1": 869,
   "1/2-1/2": 124,
   "1-0": 867
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 863,
   "Nf3": 161,
-  "d4": 604,
+  "d4": 605,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 26,
+   "n": 27,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5801,25 +5801,6 @@
  },
  "recent": [
   {
-   "gid": "aklnghq2jl4",
-   "d": "2026-12-14T12:29:23.497Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1d2tcxbe0tu",
    "d": "2026-12-14T12:29:25.536Z",
    "c": {
@@ -8644,6 +8625,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "al9kdwtp1p3",
+   "d": "2026-12-14T13:21:53.797Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
