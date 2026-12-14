@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1129-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7879-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1130-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7888-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-458-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.129** |
-| 🔌 Di antaranya dari API publik | 994 |
-| ✅ Selesai | 1.075 |
+| 🎮 Total pertandingan | **1.130** |
+| 🔌 Di antaranya dari API publik | 995 |
+| ✅ Selesai | 1.076 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.879** |
-| ♟️ Total langkah dimainkan (semua game) | 125.209 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.888** |
+| ♟️ Total langkah dimainkan (semua game) | 125.450 |
 | 📖 Pembukaan berbeda yang muncul | 458 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 498× (44,1%)
+- `e4` — 499× (44,2%)
 - `d4` — 349× (30,9%)
-- `Nf3` — 100× (8,9%)
+- `Nf3` — 100× (8,8%)
 - `c4` — 98× (8,7%)
 - `f4` — 19× (1,7%)
 - `Nc3` — 15× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.44 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Hillbilly Attack | 241 |
 | 14 Des 2026, 15.44 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 85 |
 | 14 Des 2026, 15.43 WIB | ⚪ Putih menang | 🔌 API | Pterodactyl Defense: Sicilian, Rhamphorhynchus | 61 |
 | 14 Des 2026, 15.42 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 95 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.41 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 35 |
 | 14 Des 2026, 15.41 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Gurgenidze System | 163 |
 | 14 Des 2026, 15.40 WIB | 🤝 Seri | 🔌 API | Nimzowitsch Defense: Wheeler Gambit | 205 |
-| 14 Des 2026, 15.40 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game: Clam Variation, King's Gambit Reversed | 65 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:44:30.490Z",
- "games": 1129,
- "api": 994,
- "finished": 1075,
+ "updated": "2026-12-14T08:44:50.668Z",
+ "games": 1130,
+ "api": 995,
+ "finished": 1076,
  "abandoned": 54,
- "plies": 125209,
- "nodes": 7879,
+ "plies": 125450,
+ "nodes": 7888,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 509,
   "1/2-1/2": 77,
-  "1-0": 489
+  "1-0": 490
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 498,
+  "e4": 499,
   "Nf3": 100,
   "d4": 349,
   "Nc3": 15,
@@ -4098,7 +4098,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Hillbilly Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4216,25 +4216,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "au3qdu92op3",
-   "d": "2026-12-14T07:49:13.269Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 176,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C10|French Defense: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1qxg5hfdo8t",
    "d": "2026-12-14T07:49:27.926Z",
@@ -7060,6 +7041,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1m9lrocd3og",
+   "d": "2026-12-14T08:44:47.033Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 241,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Hillbilly Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
