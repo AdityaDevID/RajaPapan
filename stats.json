@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:52:40.533Z",
- "games": 583,
- "api": 448,
- "finished": 529,
+ "updated": "2026-12-14T05:52:55.041Z",
+ "games": 584,
+ "api": 449,
+ "finished": 530,
  "abandoned": 54,
- "plies": 64075,
- "nodes": 3591,
+ "plies": 64152,
+ "nodes": 3598,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 262,
   "1/2-1/2": 46,
-  "1-0": 221
+  "1-0": 222
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 253,
+  "e4": 254,
   "Nf3": 51,
   "d4": 172,
   "Nc3": 5,
@@ -839,7 +839,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Dragon": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2388,25 +2388,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a14l4i25ou4h",
-   "d": "2026-12-14T03:04:30.181Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 133,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2g9i9i8uncn",
    "d": "2026-12-14T03:06:31.905Z",
@@ -5232,6 +5213,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2f53qik8gya",
+   "d": "2026-12-14T05:52:49.720Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
     "rt": {},
     "acc": 0,
     "stars": 0,
