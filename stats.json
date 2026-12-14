@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:00:38.079Z",
- "games": 1677,
- "api": 1541,
- "finished": 1622,
+ "updated": "2026-12-14T12:00:42.456Z",
+ "games": 1678,
+ "api": 1542,
+ "finished": 1623,
  "abandoned": 55,
- "plies": 190418,
- "nodes": 11810,
+ "plies": 190533,
+ "nodes": 11817,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 763,
   "1/2-1/2": 108,
-  "1-0": 751
+  "1-0": 752
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 15,
   "d3": 4,
   "f4": 22,
-  "c4": 137,
+  "c4": 138,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -5356,28 +5356,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A22|English Opening: King's English Variation, Two Knights Variation, Reversed Dragon": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "awittlmbktl",
-   "d": "2026-12-14T11:15:30.183Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ygfzpk6msy",
    "d": "2026-12-14T11:15:36.952Z",
@@ -8203,6 +8193,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Laroche Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12qbk8mla7o",
+   "d": "2026-12-14T12:00:37.598Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A22|English Opening: King's English Variation, Two Knights Variation, Reversed Dragon",
     "rt": {},
     "acc": 0,
     "stars": 0,
