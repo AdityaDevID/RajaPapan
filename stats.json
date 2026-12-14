@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:06:05.502Z",
- "games": 388,
- "api": 254,
- "finished": 334,
+ "updated": "2026-12-14T01:07:22.548Z",
+ "games": 389,
+ "api": 255,
+ "finished": 335,
  "abandoned": 54,
- "plies": 42616,
- "nodes": 2368,
+ "plies": 42696,
+ "nodes": 2369,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 169,
+  "0-1": 170,
   "1/2-1/2": 42,
   "1-0": 123
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 46,
+  "c4": 47,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1223,7 +1223,7 @@
    "none": 0
   },
   "A28|English Opening: King's English Variation, Four Knights Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1683,25 +1683,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a11u4f5lkt0g",
-   "d": "2026-12-13T18:06:54.342Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "azu4hlrwxlq",
    "d": "2026-12-13T18:07:54.470Z",
@@ -4540,6 +4521,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2evxuc6a2op",
+   "d": "2026-12-14T01:07:13.707Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
