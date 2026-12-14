@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:54:37.046Z",
- "games": 431,
- "api": 296,
- "finished": 377,
+ "updated": "2026-12-14T02:56:40.745Z",
+ "games": 432,
+ "api": 297,
+ "finished": 378,
  "abandoned": 54,
- "plies": 47862,
- "nodes": 2515,
+ "plies": 47971,
+ "nodes": 2517,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 190,
   "1/2-1/2": 44,
-  "1-0": 143
+  "1-0": 144
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 187,
+  "e4": 188,
   "Nf3": 40,
   "d4": 122,
   "Nc3": 3,
@@ -1115,7 +1115,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1755,25 +1755,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a18it5hiyl9m",
-   "d": "2026-12-13T20:09:59.612Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "B50|Sicilian Defense: Modern Variations",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25tok1ukwyy",
    "d": "2026-12-13T20:11:06.536Z",
@@ -4619,6 +4600,25 @@
     "col": "",
     "fm": "e4",
     "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gujcf4j9b7",
+   "d": "2026-12-14T02:56:29.874Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
