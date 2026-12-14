@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:14:50.109Z",
- "games": 2693,
- "api": 2557,
- "finished": 2638,
+ "updated": "2026-12-14T18:15:12.945Z",
+ "games": 2694,
+ "api": 2558,
+ "finished": 2639,
  "abandoned": 55,
- "plies": 315054,
- "nodes": 18842,
+ "plies": 315105,
+ "nodes": 18851,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1216,
   "1/2-1/2": 191,
-  "1-0": 1231
+  "1-0": 1232
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1196,
   "Nf3": 220,
-  "d4": 867,
+  "d4": 868,
   "Nc3": 38,
   "g3": 32,
   "d3": 4,
@@ -3927,7 +3927,7 @@
    "none": 0
   },
   "A84|Dutch Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6944,25 +6944,6 @@
  },
  "recent": [
   {
-   "gid": "aor18xjwas5",
-   "d": "2026-12-14T17:19:42.895Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 197,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "avxkmedf24r",
    "d": "2026-12-14T17:19:51.217Z",
    "c": {
@@ -9787,6 +9768,25 @@
     "col": "",
     "fm": "d4",
     "op": "D43|Semi-Slav Defense: Hastings Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8twnvcwq0v",
+   "d": "2026-12-14T18:15:07.303Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A84|Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

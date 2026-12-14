@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.14 WIB · 761 pembukaan berbeda dari 2.693 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.15 WIB · 761 pembukaan berbeda dari 2.694 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -86,17 +86,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 77 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 78 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
 | 79 | A06 | Zukertort Opening: Tennison Gambit | **8** | 1 / 1 | 0 | 0 | 1 |
-| 80 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
-| 81 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 82 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
-| 83 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 84 | C41 | Philidor Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 85 | D38 | Queen's Gambit Declined: Ragozin Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 86 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
-| 87 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 88 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 89 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 90 | A84 | Dutch Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 80 | A84 | Dutch Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 81 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
+| 82 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 83 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
+| 84 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 85 | C41 | Philidor Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 86 | D38 | Queen's Gambit Declined: Ragozin Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 87 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
+| 88 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 89 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 90 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 91 | A40 | English Defense | **6** | 0 / 0 | 0 | 0 | 0 |
 | 92 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 93 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
