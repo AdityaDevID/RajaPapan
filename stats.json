@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:27:20.730Z",
- "games": 397,
- "api": 263,
- "finished": 343,
+ "updated": "2026-12-14T01:28:48.006Z",
+ "games": 398,
+ "api": 264,
+ "finished": 344,
  "abandoned": 54,
- "plies": 43806,
- "nodes": 2393,
+ "plies": 43885,
+ "nodes": 2395,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 172,
   "1/2-1/2": 44,
-  "1-0": 127
+  "1-0": 128
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 168,
+  "e4": 169,
   "Nf3": 36,
   "d4": 116,
   "Nc3": 3,
@@ -1115,7 +1115,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1701,25 +1701,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "anpxko291fm",
-   "d": "2026-12-13T18:26:52.125Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Queen's Knight",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ayni88s6k5i",
    "d": "2026-12-13T18:27:57.280Z",
@@ -4558,6 +4539,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aky2u6yjofj",
+   "d": "2026-12-14T01:28:40.145Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
