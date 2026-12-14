@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:03:08.034Z",
- "games": 2348,
- "api": 2212,
- "finished": 2293,
+ "updated": "2026-12-14T16:03:20.229Z",
+ "games": 2349,
+ "api": 2213,
+ "finished": 2294,
  "abandoned": 55,
- "plies": 272585,
- "nodes": 16549,
+ "plies": 272669,
+ "nodes": 16556,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1072,
+  "0-1": 1073,
   "1/2-1/2": 163,
   "1-0": 1058
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1053,
   "Nf3": 187,
-  "d4": 750,
+  "d4": 751,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -3135,7 +3135,7 @@
    "none": 0
   },
   "D01|Rapport-Jobava System": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6467,25 +6467,6 @@
  },
  "recent": [
   {
-   "gid": "ajuk5ln6ol9",
-   "d": "2026-12-14T14:56:55.976Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Hanham Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12nk57rm2lu",
    "d": "2026-12-14T14:58:05.479Z",
    "c": {
@@ -9310,6 +9291,25 @@
     "col": "",
     "fm": "e4",
     "op": "B32|Sicilian Defense: Löwenthal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "asls23n4vok",
+   "d": "2026-12-14T16:03:13.963Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D01|Rapport-Jobava System",
     "rt": {},
     "acc": 0,
     "stars": 0,
