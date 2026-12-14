@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:21:10.678Z",
- "games": 2097,
- "api": 1961,
- "finished": 2042,
+ "updated": "2026-12-14T14:21:15.648Z",
+ "games": 2098,
+ "api": 1962,
+ "finished": 2043,
  "abandoned": 55,
- "plies": 241439,
- "nodes": 14779,
+ "plies": 241515,
+ "nodes": 14785,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 956,
+  "0-1": 957,
   "1/2-1/2": 138,
   "1-0": 948
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 930,
+  "e4": 931,
   "Nf3": 174,
   "d4": 672,
   "Nc3": 32,
@@ -3117,7 +3117,7 @@
    "none": 0
   },
   "C40|Elephant Gambit": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6116,25 +6116,6 @@
  },
  "recent": [
   {
-   "gid": "a1xzd9oe77cj",
-   "d": "2026-12-14T13:31:05.182Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 48,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "axbn11u300e",
    "d": "2026-12-14T13:31:34.846Z",
    "c": {
@@ -8959,6 +8940,25 @@
     "col": "",
     "fm": "d4",
     "op": "D30|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10bnaoblbja",
+   "d": "2026-12-14T14:20:50.972Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Elephant Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
