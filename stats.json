@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:41:31.727Z",
- "games": 2158,
- "api": 2022,
- "finished": 2103,
+ "updated": "2026-12-14T14:42:00.402Z",
+ "games": 2159,
+ "api": 2023,
+ "finished": 2104,
  "abandoned": 55,
- "plies": 248535,
- "nodes": 15226,
+ "plies": 248656,
+ "nodes": 15234,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 982,
   "1/2-1/2": 145,
-  "1-0": 976
+  "1-0": 977
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 959,
+  "e4": 960,
   "Nf3": 176,
   "d4": 693,
   "Nc3": 34,
@@ -6202,28 +6202,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: St. Patrick's Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "acgcqu478uw",
-   "d": "2026-12-14T13:50:39.651Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "B36|Sicilian Defense: Accelerated Dragon, Maróczy Bind",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ilsq4fi2wv",
    "d": "2026-12-14T13:52:03.113Z",
@@ -9049,6 +9039,25 @@
     "col": "",
     "fm": "c4",
     "op": "A40|English Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amr7lmymmzr",
+   "d": "2026-12-14T14:41:56.359Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: St. Patrick's Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
