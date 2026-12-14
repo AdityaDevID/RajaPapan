@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:13:24.813Z",
- "games": 658,
- "api": 523,
- "finished": 604,
+ "updated": "2026-12-14T06:13:37.557Z",
+ "games": 659,
+ "api": 524,
+ "finished": 605,
  "abandoned": 54,
- "plies": 71955,
- "nodes": 4221,
+ "plies": 72116,
+ "nodes": 4232,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 295,
   "1/2-1/2": 52,
-  "1-0": 257
+  "1-0": 258
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 283,
   "Nf3": 58,
   "d4": 199,
-  "Nc3": 7,
+  "Nc3": 8,
   "g3": 5,
   "d3": 4,
   "f4": 11,
@@ -2701,28 +2701,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Laroche Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a21a6vsbmu7h",
-   "d": "2026-12-14T05:32:57.416Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 183,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aypsfiz1gue",
    "d": "2026-12-14T05:32:59.332Z",
@@ -5548,6 +5538,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1h4rua1tky5",
+   "d": "2026-12-14T06:13:34.241Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 161,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Laroche Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
