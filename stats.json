@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:01:40.894Z",
- "games": 1851,
- "api": 1715,
- "finished": 1796,
+ "updated": "2026-12-14T13:01:47.092Z",
+ "games": 1852,
+ "api": 1716,
+ "finished": 1797,
  "abandoned": 55,
- "plies": 211332,
- "nodes": 13080,
+ "plies": 211389,
+ "nodes": 13085,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 840,
   "1/2-1/2": 119,
-  "1-0": 837
+  "1-0": 838
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 833,
+  "e4": 834,
   "Nf3": 159,
   "d4": 581,
   "Nc3": 26,
@@ -3261,7 +3261,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Exchange Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5701,25 +5701,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ah01ca68hbd",
-   "d": "2026-12-14T12:08:03.105Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20ug35bbk2g",
    "d": "2026-12-14T12:08:02.218Z",
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "c3",
     "op": "A00|Saragossa Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahoh1mbp0fc",
+   "d": "2026-12-14T13:01:42.559Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
