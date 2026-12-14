@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:39:54.506Z",
- "games": 2591,
- "api": 2455,
- "finished": 2536,
+ "updated": "2026-12-14T17:40:08.397Z",
+ "games": 2592,
+ "api": 2456,
+ "finished": 2537,
  "abandoned": 55,
- "plies": 303181,
- "nodes": 18153,
+ "plies": 303253,
+ "nodes": 18154,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1167,
+  "0-1": 1168,
   "1/2-1/2": 186,
   "1-0": 1183
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1159,
   "Nf3": 207,
-  "d4": 829,
+  "d4": 830,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 42,
+   "n": 43,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6827,25 +6827,6 @@
  },
  "recent": [
   {
-   "gid": "a1ticbx54i5p",
-   "d": "2026-12-14T16:39:37.352Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit: Paulsen Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a913wmlugxr",
    "d": "2026-12-14T16:39:51.368Z",
    "c": {
@@ -9670,6 +9651,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g7qm35ka3y",
+   "d": "2026-12-14T17:39:56.007Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
