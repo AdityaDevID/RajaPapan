@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:59:06.790Z",
- "games": 607,
- "api": 472,
- "finished": 553,
+ "updated": "2026-12-14T05:59:10.081Z",
+ "games": 608,
+ "api": 473,
+ "finished": 554,
  "abandoned": 54,
- "plies": 66699,
- "nodes": 3802,
+ "plies": 66798,
+ "nodes": 3806,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 273,
   "1/2-1/2": 48,
-  "1-0": 232
+  "1-0": 233
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 263,
   "Nf3": 53,
-  "d4": 181,
+  "d4": 182,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -1289,7 +1289,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2487,25 +2487,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a170te73byq4",
-   "d": "2026-12-14T04:33:14.195Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Panov Transfer",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aom74xr1sd6",
    "d": "2026-12-14T04:40:37.610Z",
@@ -5331,6 +5312,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense: Krejcik Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2aeemg5ad03",
+   "d": "2026-12-14T05:59:01.073Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
