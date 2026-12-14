@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:19:47.377Z",
- "games": 680,
- "api": 545,
- "finished": 626,
+ "updated": "2026-12-14T06:19:52.842Z",
+ "games": 681,
+ "api": 546,
+ "finished": 627,
  "abandoned": 54,
- "plies": 74373,
- "nodes": 4400,
+ "plies": 74456,
+ "nodes": 4407,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 302,
   "1/2-1/2": 54,
-  "1-0": 270
+  "1-0": 271
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 294,
+  "e4": 295,
   "Nf3": 59,
   "d4": 204,
   "Nc3": 9,
@@ -2809,28 +2809,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B34|Sicilian Defense: Accelerated Dragon, Modern Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1b8t3vcoh6d",
-   "d": "2026-12-14T05:38:28.456Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C24|Bishop's Opening: Vienna Hybrid",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2g7y71sr7bs",
    "d": "2026-12-14T05:38:54.647Z",
@@ -5656,6 +5646,25 @@
     "col": "",
     "fm": "e4",
     "op": "C68|Ruy Lopez: Exchange Variation, Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aer8r3vdte0",
+   "d": "2026-12-14T06:19:46.283Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B34|Sicilian Defense: Accelerated Dragon, Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
