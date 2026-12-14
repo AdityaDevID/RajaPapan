@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:17:20.177Z",
- "games": 2086,
- "api": 1950,
- "finished": 2031,
+ "updated": "2026-12-14T14:17:34.941Z",
+ "games": 2087,
+ "api": 1951,
+ "finished": 2032,
  "abandoned": 55,
- "plies": 240043,
- "nodes": 14714,
+ "plies": 240122,
+ "nodes": 14722,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 953,
   "1/2-1/2": 135,
-  "1-0": 943
+  "1-0": 944
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 925,
+  "e4": 926,
   "Nf3": 174,
   "d4": 667,
   "Nc3": 32,
@@ -6094,28 +6094,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C21|Center Game: Kieseritzky Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1mdhba6vjc9",
-   "d": "2026-12-14T13:27:48.991Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E60|Indian Defense: West Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1auiepgzjjk",
    "d": "2026-12-14T13:27:57.218Z",
@@ -8941,6 +8931,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D11|Slav Defense: Modern Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1axt1ttdjpi",
+   "d": "2026-12-14T14:17:18.559Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C21|Center Game: Kieseritzky Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
