@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:22:42.584Z",
- "games": 886,
- "api": 751,
- "finished": 832,
+ "updated": "2026-12-14T07:23:13.653Z",
+ "games": 887,
+ "api": 752,
+ "finished": 833,
  "abandoned": 54,
- "plies": 96693,
- "nodes": 6040,
+ "plies": 96796,
+ "nodes": 6049,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 395,
   "1/2-1/2": 59,
-  "1-0": 378
+  "1-0": 379
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 385,
+  "e4": 386,
   "Nf3": 79,
   "d4": 268,
   "Nc3": 14,
@@ -3252,7 +3252,7 @@
    "none": 0
   },
   "C23|Bishop's Opening": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3451,25 +3451,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2ec39bwuwis",
-   "d": "2026-12-14T06:36:40.422Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a21zg114njtm",
    "d": "2026-12-14T06:36:42.517Z",
@@ -6295,6 +6276,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "abuxdn27jg4",
+   "d": "2026-12-14T07:23:05.297Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
