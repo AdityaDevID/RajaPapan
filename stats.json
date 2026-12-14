@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:57:51.794Z",
- "games": 1467,
- "api": 1331,
- "finished": 1412,
+ "updated": "2026-12-14T10:58:45.085Z",
+ "games": 1468,
+ "api": 1332,
+ "finished": 1413,
  "abandoned": 55,
- "plies": 166298,
- "nodes": 10353,
+ "plies": 166444,
+ "nodes": 10361,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 662,
+  "0-1": 663,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 663,
+  "e4": 664,
   "Nf3": 125,
   "d4": 451,
   "Nc3": 20,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5008,25 +5008,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a11gx42bdvln",
-   "d": "2026-12-14T10:03:10.674Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 61,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Anglo-Slav Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11hjjb46id2",
    "d": "2026-12-14T10:03:33.736Z",
@@ -7852,6 +7833,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azo2dlcc5td",
+   "d": "2026-12-14T10:58:40.907Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 146,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
