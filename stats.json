@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:04:24.845Z",
- "games": 367,
- "api": 233,
- "finished": 313,
+ "updated": "2026-12-14T00:07:06.393Z",
+ "games": 368,
+ "api": 234,
+ "finished": 314,
  "abandoned": 54,
- "plies": 39523,
- "nodes": 2275,
+ "plies": 39681,
+ "nodes": 2278,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 160,
+  "0-1": 161,
   "1/2-1/2": 40,
   "1-0": 113
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 155,
   "Nf3": 32,
-  "d4": 107,
+  "d4": 108,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1665,25 +1665,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ap2qs1ywu2r",
-   "d": "2026-12-13T16:57:23.743Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Kiel Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1lso02fekjb",
    "d": "2026-12-13T16:59:04.426Z",
@@ -4522,6 +4503,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Kiel Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apqcdz1u2ux",
+   "d": "2026-12-14T00:06:56.121Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 158,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
