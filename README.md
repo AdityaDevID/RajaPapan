@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-442-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2548-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-443-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2554-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-188-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 10.26 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 10.30 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **442** |
-| 🔌 Di antaranya dari API publik | 307 |
-| ✅ Selesai | 388 |
+| 🎮 Total pertandingan | **443** |
+| 🔌 Di antaranya dari API publik | 308 |
+| ✅ Selesai | 389 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.548** |
-| ♟️ Total langkah dimainkan (semua game) | 49.618 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.554** |
+| ♟️ Total langkah dimainkan (semua game) | 49.878 |
 | 📖 Pembukaan berbeda yang muncul | 188 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 194× (43,9%)
-- `d4` — 125× (28,3%)
-- `c4` — 54× (12,2%)
+- `e4` — 194× (43,8%)
+- `d4` — 125× (28,2%)
+- `c4` — 55× (12,4%)
 - `Nf3` — 40× (9%)
 - `f4` — 9× (2%)
 - `d3` — 4× (0,9%)
@@ -106,8 +106,8 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 8 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
 | 9 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 10 | B01 | Scandinavian Defense: Kiel Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 11 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 12 | A28 | English Opening: King's English Variation, Four Knights Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 11 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 12 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 13 | A46 | Indian Defense: Knights Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 14 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 15 | A05 | Zukertort Opening | **6** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 10.30 WIB | 🤝 Seri | 🔌 API | English Opening: King's English Variation, Four Knights Variation | 260 |
 | 14 Des 2026, 10.26 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 191 |
 | 14 Des 2026, 10.22 WIB | ⚫ Hitam menang | 🔌 API | Scotch Game: Romanishin Variation | 192 |
 | 14 Des 2026, 10.19 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Panov Attack, Modern Defense, Mieses Line | 123 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 10.11 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Icelandic-Palme Gambit | 265 |
 | 14 Des 2026, 10.06 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation, Four Knights Variation | 116 |
 | 14 Des 2026, 10.04 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 133 |
-| 14 Des 2026, 10.02 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Symmetrical Variation | 296 |
 
 ## 🗂️ Cara data disimpan
 
