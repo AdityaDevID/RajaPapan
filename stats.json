@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:30:36.520Z",
- "games": 2415,
- "api": 2279,
- "finished": 2360,
+ "updated": "2026-12-14T16:30:51.637Z",
+ "games": 2416,
+ "api": 2280,
+ "finished": 2361,
  "abandoned": 55,
- "plies": 280742,
- "nodes": 17014,
+ "plies": 280795,
+ "nodes": 17023,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1097,
   "1/2-1/2": 167,
-  "1-0": 1096
+  "1-0": 1097
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1076,
   "Nf3": 195,
-  "d4": 776,
+  "d4": 777,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -6366,7 +6366,7 @@
    "none": 0
   },
   "A80|Dutch Defense: Raphael Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6547,25 +6547,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27kc4kwebo9",
-   "d": "2026-12-14T15:25:48.518Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|Scotch Game: Lolli Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hjv87ibve5",
    "d": "2026-12-14T15:26:13.544Z",
@@ -9391,6 +9372,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Anglo-Lithuanian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9dokuvngba",
+   "d": "2026-12-14T16:30:39.401Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Raphael Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

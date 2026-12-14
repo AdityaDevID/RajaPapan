@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2415-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17014-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2416-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17023-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-717-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.415** |
-| 🔌 Di antaranya dari API publik | 2.279 |
-| ✅ Selesai | 2.360 |
+| 🎮 Total pertandingan | **2.416** |
+| 🔌 Di antaranya dari API publik | 2.280 |
+| ✅ Selesai | 2.361 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.014** |
-| ♟️ Total langkah dimainkan (semua game) | 280.742 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.023** |
+| ♟️ Total langkah dimainkan (semua game) | 280.795 |
 | 📖 Pembukaan berbeda yang muncul | 717 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.076× (44,6%)
-- `d4` — 776× (32,1%)
+- `e4` — 1.076× (44,5%)
+- `d4` — 777× (32,2%)
 - `c4` — 198× (8,2%)
 - `Nf3` — 195× (8,1%)
 - `Nc3` — 34× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.30 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Raphael Variation | 53 |
 | 14 Des 2026, 23.30 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Lithuanian Variation | 175 |
 | 14 Des 2026, 23.29 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack: Double Fianchetto | 123 |
 | 14 Des 2026, 23.29 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Anglo-Slav Opening | 266 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.27 WIB | ⚪ Putih menang | 🔌 API | Philidor Defense: Lion Variation | 209 |
 | 14 Des 2026, 23.26 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense | 144 |
 | 14 Des 2026, 23.26 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian | 86 |
-| 14 Des 2026, 23.25 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Knights Variation | 70 |
 
 ## 🗂️ Cara data disimpan
 
