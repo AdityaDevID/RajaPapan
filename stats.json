@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:02:35.061Z",
- "games": 1484,
- "api": 1348,
- "finished": 1429,
+ "updated": "2026-12-14T11:03:33.491Z",
+ "games": 1485,
+ "api": 1349,
+ "finished": 1430,
  "abandoned": 55,
- "plies": 168110,
- "nodes": 10472,
+ "plies": 168205,
+ "nodes": 10482,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 673,
   "1/2-1/2": 96,
-  "1-0": 660
+  "1-0": 661
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 674,
   "Nf3": 126,
-  "d4": 455,
+  "d4": 456,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -5041,28 +5041,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A45|Indian Defense: Tartakower Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1tvm95hx6bg",
-   "d": "2026-12-14T10:11:03.253Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Queen's Gambit Invitation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aryf18qbmp1",
    "d": "2026-12-14T10:11:12.828Z",
@@ -7888,6 +7878,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1x25x2t5k9p",
+   "d": "2026-12-14T11:03:29.592Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Tartakower Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
