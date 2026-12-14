@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-781-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5206-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-782-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5215-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-335-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **781** |
-| 🔌 Di antaranya dari API publik | 646 |
-| ✅ Selesai | 727 |
+| 🎮 Total pertandingan | **782** |
+| 🔌 Di antaranya dari API publik | 647 |
+| ✅ Selesai | 728 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.206** |
-| ♟️ Total langkah dimainkan (semua game) | 84.996 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.215** |
+| ♟️ Total langkah dimainkan (semua game) | 85.279 |
 | 📖 Pembukaan berbeda yang muncul | 335 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 341× (43,7%)
-- `d4` — 234× (30%)
+- `e4` — 342× (43,7%)
+- `d4` — 234× (29,9%)
 - `c4` — 80× (10,2%)
 - `Nf3` — 71× (9,1%)
 - `f4` — 13× (1,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.50 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense | 283 |
 | 14 Des 2026, 13.50 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 87 |
 | 14 Des 2026, 13.50 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Agincourt Defense | 84 |
 | 14 Des 2026, 13.49 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Advance Variation | 130 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.48 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Brandics Gambit | 155 |
 | 14 Des 2026, 13.48 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian | 100 |
 | 14 Des 2026, 13.48 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Advance Variation, Paulsen Attack | 68 |
-| 14 Des 2026, 13.47 WIB | ⚪ Putih menang | 🔌 API | Four Knights Game | 87 |
 
 ## 🗂️ Cara data disimpan
 
