@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:46:18.110Z",
- "games": 2610,
- "api": 2474,
- "finished": 2555,
+ "updated": "2026-12-14T17:46:31.990Z",
+ "games": 2611,
+ "api": 2475,
+ "finished": 2556,
  "abandoned": 55,
- "plies": 305420,
- "nodes": 18278,
+ "plies": 305500,
+ "nodes": 18287,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1177,
+  "0-1": 1178,
   "1/2-1/2": 188,
   "1-0": 1190
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1170,
-  "Nf3": 207,
+  "Nf3": 208,
   "d4": 836,
   "Nc3": 37,
   "g3": 31,
@@ -1272,7 +1272,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "a163wosge62i",
-   "d": "2026-12-14T16:49:31.115Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "B06|Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ykwbc2d4xu",
    "d": "2026-12-14T16:50:32.420Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "e4",
     "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1klehm38cz5",
+   "d": "2026-12-14T17:46:28.107Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
