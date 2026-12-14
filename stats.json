@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:56:49.938Z",
- "games": 1007,
- "api": 872,
- "finished": 953,
+ "updated": "2026-12-14T07:57:02.326Z",
+ "games": 1008,
+ "api": 873,
+ "finished": 954,
  "abandoned": 54,
- "plies": 110995,
- "nodes": 6957,
+ "plies": 111165,
+ "nodes": 6965,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 449,
+  "0-1": 450,
   "1/2-1/2": 63,
   "1-0": 441
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 443,
+  "e4": 444,
   "Nf3": 88,
   "d4": 307,
   "Nc3": 14,
@@ -3880,28 +3880,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B21|Sicilian Defense: Morphy Gambit, Andreaschek Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2ghzw7gat3b",
-   "d": "2026-12-14T07:13:51.209Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 118,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1naomquv02k",
    "d": "2026-12-14T07:13:50.374Z",
@@ -6727,6 +6717,25 @@
     "col": "",
     "fm": "d4",
     "op": "D10|Slav Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9kquk4sab2",
+   "d": "2026-12-14T07:56:58.077Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 170,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Morphy Gambit, Andreaschek Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
