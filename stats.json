@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:47:10.995Z",
- "games": 2616,
- "api": 2480,
- "finished": 2561,
+ "updated": "2026-12-14T17:47:47.476Z",
+ "games": 2617,
+ "api": 2481,
+ "finished": 2562,
  "abandoned": 55,
- "plies": 305894,
- "nodes": 18326,
+ "plies": 305969,
+ "nodes": 18328,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1181,
   "1/2-1/2": 188,
-  "1-0": 1192
+  "1-0": 1193
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1173,
+  "e4": 1174,
   "Nf3": 208,
   "d4": 837,
   "Nc3": 37,
@@ -2055,7 +2055,7 @@
    "none": 0
   },
   "C47|Four Knights Game: Scotch Variation, Belgrade Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "a1u6n1v2pba5",
-   "d": "2026-12-14T16:51:48.709Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2ehy4e7fh1b",
    "d": "2026-12-14T16:51:53.702Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1zq4h1drmra",
+   "d": "2026-12-14T17:47:42.469Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Scotch Variation, Belgrade Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
