@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:27:17.450Z",
- "games": 456,
- "api": 321,
- "finished": 402,
+ "updated": "2026-12-14T04:32:07.822Z",
+ "games": 457,
+ "api": 322,
+ "finished": 403,
  "abandoned": 54,
- "plies": 51766,
- "nodes": 2599,
+ "plies": 52022,
+ "nodes": 2600,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 202,
+  "0-1": 203,
   "1/2-1/2": 45,
   "1-0": 155
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 201,
-  "Nf3": 43,
+  "Nf3": 44,
   "d4": 127,
   "Nc3": 3,
   "g3": 3,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 19,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a26dj15g6aza",
-   "d": "2026-12-13T21:13:39.259Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 172,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1zjeftl6odt",
    "d": "2026-12-13T21:15:11.998Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aitk8u7mppp",
+   "d": "2026-12-14T04:31:58.685Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 256,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
