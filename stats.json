@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:59:22.062Z",
- "games": 2204,
- "api": 2068,
- "finished": 2149,
+ "updated": "2026-12-14T14:59:29.606Z",
+ "games": 2205,
+ "api": 2069,
+ "finished": 2150,
  "abandoned": 55,
- "plies": 255007,
- "nodes": 15563,
+ "plies": 255205,
+ "nodes": 15570,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1002,
+  "0-1": 1003,
   "1/2-1/2": 148,
   "1-0": 999
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 976,
+  "e4": 977,
   "Nf3": 179,
   "d4": 712,
   "Nc3": 34,
@@ -3414,7 +3414,7 @@
    "none": 0
   },
   "C23|Bishop's Opening: Boi Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6260,25 +6260,6 @@
  },
  "recent": [
   {
-   "gid": "a14y822gkv1j",
-   "d": "2026-12-14T14:06:28.740Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: French Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2elzifjp1kz",
    "d": "2026-12-14T14:06:55.575Z",
    "c": {
@@ -9103,6 +9084,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqvmuzupuxt",
+   "d": "2026-12-14T14:59:25.303Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 198,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening: Boi Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.59 WIB · 685 pembukaan berbeda dari 2.204 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.59 WIB · 685 pembukaan berbeda dari 2.205 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -98,29 +98,29 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 89 | C26 | Vienna Game: Falkbeer Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 90 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 91 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 92 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 93 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 94 | A40 | English Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 95 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **5** | 0 / 0 | 0 | 0 | 0 |
-| 96 | A46 | Indian Defense: Spielmann-Indian | **5** | 0 / 0 | 0 | 0 | 0 |
-| 97 | C55 | Italian Game: Two Knights Defense | **5** | 3 / 0 | 0 | 0 | 1 |
-| 98 | C41 | Philidor Defense: Exchange Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 99 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 100 | D05 | Queen's Pawn Game: Colle System | **5** | 0 / 0 | 0 | 0 | 0 |
-| 101 | C00 | Rat Defense: Small Center Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 102 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 103 | B20 | Sicilian Defense | **5** | 3 / 0 | 0 | 0 | 2 |
-| 104 | B40 | Sicilian Defense: French Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 105 | B32 | Sicilian Defense: Open | **5** | 0 / 0 | 0 | 0 | 0 |
-| 106 | D10 | Slav Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 107 | C25 | Vienna Game: Anderssen Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 108 | C25 | Vienna Game: Paulsen Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 109 | A04 | Zukertort Opening: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 110 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 111 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 112 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 113 | C23 | Bishop's Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 114 | C23 | Bishop's Opening: Boi Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 92 | C23 | Bishop's Opening: Boi Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 93 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 94 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 95 | A40 | English Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 96 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **5** | 0 / 0 | 0 | 0 | 0 |
+| 97 | A46 | Indian Defense: Spielmann-Indian | **5** | 0 / 0 | 0 | 0 | 0 |
+| 98 | C55 | Italian Game: Two Knights Defense | **5** | 3 / 0 | 0 | 0 | 1 |
+| 99 | C41 | Philidor Defense: Exchange Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 100 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 101 | D05 | Queen's Pawn Game: Colle System | **5** | 0 / 0 | 0 | 0 | 0 |
+| 102 | C00 | Rat Defense: Small Center Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 103 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
+| 104 | B20 | Sicilian Defense | **5** | 3 / 0 | 0 | 0 | 2 |
+| 105 | B40 | Sicilian Defense: French Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 106 | B32 | Sicilian Defense: Open | **5** | 0 / 0 | 0 | 0 | 0 |
+| 107 | D10 | Slav Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 108 | C25 | Vienna Game: Anderssen Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 109 | C25 | Vienna Game: Paulsen Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 110 | A04 | Zukertort Opening: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 111 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 112 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 113 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 114 | C23 | Bishop's Opening | **4** | 0 / 0 | 0 | 0 | 0 |
 | 115 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
 | 116 | A84 | Dutch Defense | **4** | 0 / 0 | 0 | 0 | 0 |
 | 117 | A10 | English Opening: Anglo-Dutch Defense | **4** | 0 / 0 | 0 | 0 | 0 |

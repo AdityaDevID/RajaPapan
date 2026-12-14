@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2204-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15563-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2205-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15570-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-685-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.204** |
-| 🔌 Di antaranya dari API publik | 2.068 |
-| ✅ Selesai | 2.149 |
+| 🎮 Total pertandingan | **2.205** |
+| 🔌 Di antaranya dari API publik | 2.069 |
+| ✅ Selesai | 2.150 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.563** |
-| ♟️ Total langkah dimainkan (semua game) | 255.007 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.570** |
+| ♟️ Total langkah dimainkan (semua game) | 255.205 |
 | 📖 Pembukaan berbeda yang muncul | 685 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 976× (44,3%)
+- `e4` — 977× (44,3%)
 - `d4` — 712× (32,3%)
 - `c4` — 180× (8,2%)
 - `Nf3` — 179× (8,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.59 WIB | ⚫ Hitam menang | 🔌 API | Bishop's Opening: Boi Variation | 198 |
 | 14 Des 2026, 21.59 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Agincourt Defense | 108 |
 | 14 Des 2026, 21.59 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 187 |
 | 14 Des 2026, 21.58 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 156 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.57 WIB | ⚫ Hitam menang | 🔌 API | Owen Defense | 152 |
 | 14 Des 2026, 21.56 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: Classical Variation | 64 |
 | 14 Des 2026, 21.56 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense | 235 |
-| 14 Des 2026, 21.56 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: O'Kelly Variation, Wing Gambit | 133 |
 
 ## 🗂️ Cara data disimpan
 
