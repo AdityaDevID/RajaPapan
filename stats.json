@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:03:13.507Z",
- "games": 824,
- "api": 689,
- "finished": 770,
+ "updated": "2026-12-14T07:03:18.608Z",
+ "games": 825,
+ "api": 690,
+ "finished": 771,
  "abandoned": 54,
- "plies": 89495,
- "nodes": 5547,
+ "plies": 89590,
+ "nodes": 5552,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 363,
   "1/2-1/2": 58,
-  "1-0": 349
+  "1-0": 350
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 359,
+  "e4": 360,
   "Nf3": 75,
   "d4": 250,
   "Nc3": 11,
@@ -3045,7 +3045,7 @@
    "none": 0
   },
   "C12|French Defense: Classical, 4. Bg5": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3307,25 +3307,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2xgk9v5l0m",
-   "d": "2026-12-14T06:18:31.120Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 150,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26wd93ncmbw",
    "d": "2026-12-14T06:18:34.727Z",
@@ -6151,6 +6132,25 @@
     "col": "",
     "fm": "d4",
     "op": "D20|Queen's Gambit Accepted: Accelerated Mannheim Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14ejz5b3zzn",
+   "d": "2026-12-14T07:03:11.987Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C12|French Defense: Classical, 4. Bg5",
     "rt": {},
     "acc": 0,
     "stars": 0,
