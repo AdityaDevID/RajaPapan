@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:20:51.294Z",
- "games": 2548,
- "api": 2412,
- "finished": 2493,
+ "updated": "2026-12-14T17:21:33.269Z",
+ "games": 2549,
+ "api": 2413,
+ "finished": 2494,
  "abandoned": 55,
- "plies": 297288,
- "nodes": 17878,
+ "plies": 297472,
+ "nodes": 17886,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1147,
-  "1/2-1/2": 183,
+  "1/2-1/2": 184,
   "1-0": 1163
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1138,
-  "Nf3": 201,
+  "Nf3": 202,
   "d4": 820,
   "Nc3": 35,
   "g3": 30,
@@ -2415,7 +2415,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense, King's Knight Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "a1zrgwi7jbrf",
-   "d": "2026-12-14T16:22:54.018Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C05|French Defense: Tarrasch Variation, Closed Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "amvzwrdqdsg",
    "d": "2026-12-14T16:23:05.632Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2gmrvuw1xf0",
+   "d": "2026-12-14T17:21:29.688Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
