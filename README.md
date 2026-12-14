@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-907-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6207-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-908-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6215-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-383-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **907** |
-| 🔌 Di antaranya dari API publik | 772 |
-| ✅ Selesai | 853 |
+| 🎮 Total pertandingan | **908** |
+| 🔌 Di antaranya dari API publik | 773 |
+| ✅ Selesai | 854 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.207** |
-| ♟️ Total langkah dimainkan (semua game) | 99.066 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.215** |
+| ♟️ Total langkah dimainkan (semua game) | 99.232 |
 | 📖 Pembukaan berbeda yang muncul | 383 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 - `e4` — 392× (43,2%)
 - `d4` — 276× (30,4%)
-- `c4` — 91× (10%)
+- `c4` — 92× (10,1%)
 - `Nf3` — 81× (8,9%)
 - `f4` — 15× (1,7%)
 - `Nc3` — 14× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.29 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense | 166 |
 | 14 Des 2026, 14.29 WIB | ⚪ Putih menang | 🔌 API | King's Gambit Declined: Falkbeer Countergambit, Blackburne Attack | 85 |
 | 14 Des 2026, 14.29 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian: Kudischewitsch Gambit | 234 |
 | 14 Des 2026, 14.28 WIB | ⚪ Putih menang | 🔌 API | Old Indian Defense: Tartakower-Indian | 43 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Symmetrical Variation | 190 |
 | 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | Rubinstein Opening | 78 |
 | 14 Des 2026, 14.27 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit | 131 |
-| 14 Des 2026, 14.26 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 91 |
 
 ## 🗂️ Cara data disimpan
 
