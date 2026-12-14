@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:35:13.384Z",
- "games": 1590,
- "api": 1454,
- "finished": 1535,
+ "updated": "2026-12-14T11:35:26.208Z",
+ "games": 1591,
+ "api": 1455,
+ "finished": 1536,
  "abandoned": 55,
- "plies": 180102,
- "nodes": 11219,
+ "plies": 180255,
+ "nodes": 11227,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 728,
   "1/2-1/2": 100,
-  "1-0": 707
+  "1-0": 708
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 723,
-  "Nf3": 136,
+  "Nf3": 137,
   "d4": 489,
   "Nc3": 22,
   "g3": 14,
@@ -5230,28 +5230,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D45|Semi-Slav Defense: Accelerated Meran Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "acyy98z08do",
-   "d": "2026-12-14T10:48:47.923Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "av9474e6he",
    "d": "2026-12-14T10:49:00.478Z",
@@ -8077,6 +8067,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ya529hynpf",
+   "d": "2026-12-14T11:35:22.812Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D45|Semi-Slav Defense: Accelerated Meran Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
