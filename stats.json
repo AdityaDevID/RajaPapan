@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:15:45.630Z",
- "games": 1198,
- "api": 1062,
- "finished": 1143,
+ "updated": "2026-12-14T09:15:50.447Z",
+ "games": 1199,
+ "api": 1063,
+ "finished": 1144,
  "abandoned": 55,
- "plies": 133799,
- "nodes": 8381,
+ "plies": 133889,
+ "nodes": 8388,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 538,
+  "0-1": 539,
   "1/2-1/2": 82,
   "1-0": 523
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 537,
+  "e4": 538,
   "Nf3": 102,
   "d4": 365,
   "Nc3": 16,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4351,25 +4351,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a133ds3e4lbm",
-   "d": "2026-12-14T08:11:33.288Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 222,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1jjk04gupvj",
    "d": "2026-12-14T08:11:40.552Z",
@@ -7202,6 +7183,25 @@
     "col": "",
     "fm": "d4",
     "op": "E90|King's Indian Defense: Normal Variation, Rare Defenses",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2a5569lpoh",
+   "d": "2026-12-14T09:15:42.845Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
