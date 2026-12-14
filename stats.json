@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:53:17.480Z",
- "games": 1288,
- "api": 1152,
- "finished": 1233,
+ "updated": "2026-12-14T09:53:24.223Z",
+ "games": 1289,
+ "api": 1153,
+ "finished": 1234,
  "abandoned": 55,
- "plies": 144200,
- "nodes": 9031,
+ "plies": 144438,
+ "nodes": 9041,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 576,
+  "0-1": 577,
   "1/2-1/2": 85,
   "1-0": 572
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 583,
+  "e4": 584,
   "Nf3": 106,
   "d4": 390,
   "Nc3": 16,
@@ -957,7 +957,7 @@
    "none": 0
   },
   "B00|Pirc Defense": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4631,25 +4631,6 @@
  },
  "recent": [
   {
-   "gid": "a206j2mdyw18",
-   "d": "2026-12-14T08:49:01.818Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Mieses-Kotrč Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "axvm7maqwnx",
    "d": "2026-12-14T08:49:16.497Z",
    "c": {
@@ -7481,6 +7462,25 @@
     "col": "",
     "fm": "g3",
     "op": "C25|Vienna Game: Paulsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6xzxvfjbm4",
+   "d": "2026-12-14T09:53:20.365Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 238,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Pirc Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
