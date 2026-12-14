@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:49:04.575Z",
- "games": 1442,
- "api": 1306,
- "finished": 1387,
+ "updated": "2026-12-14T10:49:16.528Z",
+ "games": 1443,
+ "api": 1307,
+ "finished": 1388,
  "abandoned": 55,
- "plies": 163531,
- "nodes": 10161,
+ "plies": 163571,
+ "nodes": 10171,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 646,
+  "0-1": 647,
   "1/2-1/2": 96,
   "1-0": 645
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 6,
-  "b3": 13,
+  "b3": 14,
   "Na3": 3
  },
  "openings": {
@@ -2388,7 +2388,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Modern Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4963,25 +4963,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1wdvhao1q15",
-   "d": "2026-12-14T09:54:11.737Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D31|Semi-Slav Defense: Accelerated Move Order",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "as36ox9v0t9",
    "d": "2026-12-14T09:54:37.565Z",
@@ -7807,6 +7788,25 @@
     "col": "",
     "fm": "d4",
     "op": "D48|Semi-Slav Defense: Meran Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5bjx6yzwea",
+   "d": "2026-12-14T10:49:13.087Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 40,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
