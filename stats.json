@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:38:05.628Z",
- "games": 1599,
- "api": 1463,
- "finished": 1544,
+ "updated": "2026-12-14T11:38:09.502Z",
+ "games": 1600,
+ "api": 1464,
+ "finished": 1545,
  "abandoned": 55,
- "plies": 180987,
- "nodes": 11287,
+ "plies": 181241,
+ "nodes": 11294,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 730,
-  "1/2-1/2": 100,
+  "1/2-1/2": 101,
   "1-0": 714
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 727,
+  "e4": 728,
   "Nf3": 138,
   "d4": 492,
   "Nc3": 22,
@@ -120,7 +120,7 @@
    "none": 0
   },
   "C44|King's Knight Opening: Normal Variation": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5252,25 +5252,6 @@
  },
  "recent": [
   {
-   "gid": "amazjbryk3i",
-   "d": "2026-12-14T10:51:14.686Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Modern Transfer",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aqcpn2hk7he",
    "d": "2026-12-14T10:51:37.866Z",
    "c": {
@@ -8095,6 +8076,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "atdi95yzgdk",
+   "d": "2026-12-14T11:38:02.645Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 254,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Knight Opening: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
