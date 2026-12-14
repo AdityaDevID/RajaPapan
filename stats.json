@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:16:31.994Z",
- "games": 669,
- "api": 534,
- "finished": 615,
+ "updated": "2026-12-14T06:16:35.685Z",
+ "games": 670,
+ "api": 535,
+ "finished": 616,
  "abandoned": 54,
- "plies": 73122,
- "nodes": 4312,
+ "plies": 73282,
+ "nodes": 4319,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 299,
+  "0-1": 300,
   "1/2-1/2": 53,
   "1-0": 263
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 288,
   "Nf3": 58,
-  "d4": 200,
+  "d4": 201,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 6,
+   "n": 7,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2767,25 +2767,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "adv5zntzp7z",
-   "d": "2026-12-14T05:34:49.609Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1qxflo6gthr",
    "d": "2026-12-14T05:35:23.815Z",
@@ -5611,6 +5592,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Tübingen Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agt8cvdr6d9",
+   "d": "2026-12-14T06:16:29.596Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 160,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
