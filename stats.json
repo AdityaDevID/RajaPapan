@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:05:38.324Z",
- "games": 2053,
- "api": 1917,
- "finished": 1998,
+ "updated": "2026-12-14T14:06:30.685Z",
+ "games": 2054,
+ "api": 1918,
+ "finished": 1999,
  "abandoned": 55,
- "plies": 235716,
- "nodes": 14489,
+ "plies": 235831,
+ "nodes": 14496,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 935,
   "1/2-1/2": 133,
-  "1-0": 930
+  "1-0": 931
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 909,
+  "e4": 910,
   "Nf3": 171,
   "d4": 657,
   "Nc3": 32,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6053,25 +6053,6 @@
  },
  "recent": [
   {
-   "gid": "a1xuf4p3ys07",
-   "d": "2026-12-14T13:18:57.842Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Zukertort Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2g5gl0xysfa",
    "d": "2026-12-14T13:19:05.190Z",
    "c": {
@@ -8896,6 +8877,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akvvn3c01af",
+   "d": "2026-12-14T14:06:14.384Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
