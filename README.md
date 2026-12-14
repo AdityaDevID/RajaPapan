@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2246-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15846-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2247-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15853-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-693-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.246** |
-| 🔌 Di antaranya dari API publik | 2.110 |
-| ✅ Selesai | 2.191 |
+| 🎮 Total pertandingan | **2.247** |
+| 🔌 Di antaranya dari API publik | 2.111 |
+| ✅ Selesai | 2.192 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.846** |
-| ♟️ Total langkah dimainkan (semua game) | 259.831 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.853** |
+| ♟️ Total langkah dimainkan (semua game) | 260.123 |
 | 📖 Pembukaan berbeda yang muncul | 693 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 996× (44,3%)
+- `e4` — 997× (44,4%)
 - `d4` — 726× (32,3%)
 - `c4` — 183× (8,1%)
 - `Nf3` — 182× (8,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.18 WIB | 🤝 Seri | 🔌 API | King's Pawn Game: Mengarini's Opening | 292 |
 | 14 Des 2026, 22.17 WIB | ⚪ Putih menang | 🔌 API | Tarrasch Defense | 127 |
 | 14 Des 2026, 22.17 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: West Indian Defense | 65 |
 | 14 Des 2026, 22.16 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Janowski Variation | 142 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.15 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack: Symmetrical Defense | 59 |
 | 14 Des 2026, 22.15 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Paulsen Variation | 130 |
 | 14 Des 2026, 22.14 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Keres Variation | 68 |
-| 14 Des 2026, 22.14 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation | 154 |
 
 ## 🗂️ Cara data disimpan
 

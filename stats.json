@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:18:03.973Z",
- "games": 2246,
- "api": 2110,
- "finished": 2191,
+ "updated": "2026-12-14T15:18:38.899Z",
+ "games": 2247,
+ "api": 2111,
+ "finished": 2192,
  "abandoned": 55,
- "plies": 259831,
- "nodes": 15846,
+ "plies": 260123,
+ "nodes": 15853,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1019,
-  "1/2-1/2": 150,
+  "1/2-1/2": 151,
   "1-0": 1022
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 996,
+  "e4": 997,
   "Nf3": 182,
   "d4": 726,
   "Nc3": 34,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6332,25 +6332,6 @@
  },
  "recent": [
   {
-   "gid": "a1ixro4ghx7g",
-   "d": "2026-12-14T14:20:56.633Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 219,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D30|Queen's Gambit Declined",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a10bnaoblbja",
    "d": "2026-12-14T14:20:50.972Z",
    "c": {
@@ -9175,6 +9156,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D32|Tarrasch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vepw9cp4ru",
+   "d": "2026-12-14T15:18:29.409Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 292,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
