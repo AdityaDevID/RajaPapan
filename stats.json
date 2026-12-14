@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:34:03.830Z",
- "games": 1393,
- "api": 1257,
- "finished": 1338,
+ "updated": "2026-12-14T10:34:43.005Z",
+ "games": 1394,
+ "api": 1258,
+ "finished": 1339,
  "abandoned": 55,
- "plies": 157470,
- "nodes": 9782,
+ "plies": 157579,
+ "nodes": 9789,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 622,
   "1/2-1/2": 95,
-  "1-0": 621
+  "1-0": 622
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 625,
+  "e4": 626,
   "Nf3": 118,
   "d4": 432,
   "Nc3": 17,
@@ -651,7 +651,7 @@
    "none": 0
   },
   "C00|French Defense: Two Knights Variation": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4847,25 +4847,6 @@
  },
  "recent": [
   {
-   "gid": "a18db0f1aorz",
-   "d": "2026-12-14T09:32:58.809Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22d9goklkr2",
    "d": "2026-12-14T09:34:12.772Z",
    "c": {
@@ -7690,6 +7671,25 @@
     "col": "",
     "fm": "c4",
     "op": "A12|Réti Opening: Anglo-Slav Variation, Capablanca Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2eknrvgdjxa",
+   "d": "2026-12-14T10:34:37.764Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Two Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

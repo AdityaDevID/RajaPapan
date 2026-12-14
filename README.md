@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1393-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9782-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1394-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9789-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-528-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.393** |
-| 🔌 Di antaranya dari API publik | 1.257 |
-| ✅ Selesai | 1.338 |
+| 🎮 Total pertandingan | **1.394** |
+| 🔌 Di antaranya dari API publik | 1.258 |
+| ✅ Selesai | 1.339 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.782** |
-| ♟️ Total langkah dimainkan (semua game) | 157.470 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.789** |
+| ♟️ Total langkah dimainkan (semua game) | 157.579 |
 | 📖 Pembukaan berbeda yang muncul | 528 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 625× (44,9%)
+- `e4` — 626× (44,9%)
 - `d4` — 432× (31%)
 - `c4` — 119× (8,5%)
 - `Nf3` — 118× (8,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.34 WIB | ⚪ Putih menang | 🔌 API | French Defense: Two Knights Variation | 109 |
 | 14 Des 2026, 17.34 WIB | ⚫ Hitam menang | 🔌 API | Réti Opening: Anglo-Slav Variation, Capablanca Variation | 138 |
 | 14 Des 2026, 17.33 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 94 |
 | 14 Des 2026, 17.33 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 298 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.31 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 191 |
 | 14 Des 2026, 17.31 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 94 |
 | 14 Des 2026, 17.31 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 81 |
-| 14 Des 2026, 17.30 WIB | ⚪ Putih menang | 🔌 API | Gunderam Defense | 77 |
 
 ## 🗂️ Cara data disimpan
 
