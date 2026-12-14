@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:21:26.115Z",
- "games": 2252,
- "api": 2116,
- "finished": 2197,
+ "updated": "2026-12-14T15:21:33.924Z",
+ "games": 2253,
+ "api": 2117,
+ "finished": 2198,
  "abandoned": 55,
- "plies": 260988,
- "nodes": 15882,
+ "plies": 261071,
+ "nodes": 15887,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1022,
   "1/2-1/2": 152,
-  "1-0": 1023
+  "1-0": 1024
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 998,
+  "e4": 999,
   "Nf3": 183,
   "d4": 727,
   "Nc3": 34,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6341,25 +6341,6 @@
  },
  "recent": [
   {
-   "gid": "a2qwbq4tzbx",
-   "d": "2026-12-14T14:22:49.823Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 222,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1s7lcqsfcha",
    "d": "2026-12-14T14:23:17.867Z",
    "c": {
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "d4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajziqlcycs6",
+   "d": "2026-12-14T15:21:22.660Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
