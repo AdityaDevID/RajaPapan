@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:51:12.004Z",
- "games": 1283,
- "api": 1147,
- "finished": 1228,
+ "updated": "2026-12-14T09:51:17.060Z",
+ "games": 1284,
+ "api": 1148,
+ "finished": 1229,
  "abandoned": 55,
- "plies": 143739,
- "nodes": 8992,
+ "plies": 143862,
+ "nodes": 9000,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 574,
   "1/2-1/2": 85,
-  "1-0": 569
+  "1-0": 570
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 582,
   "Nf3": 106,
-  "d4": 387,
+  "d4": 388,
   "Nc3": 16,
   "g3": 12,
   "d3": 4,
@@ -4618,28 +4618,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A84|Dutch Defense: Normal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1nl9ie8c5e5",
-   "d": "2026-12-14T08:47:28.053Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Pirc Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a13sjqrk9p0f",
    "d": "2026-12-14T08:47:30.409Z",
@@ -7472,6 +7462,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahs1xg2f7d5",
+   "d": "2026-12-14T09:51:09.444Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A84|Dutch Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
