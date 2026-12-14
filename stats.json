@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T03:06:40.986Z",
- "games": 435,
- "api": 300,
- "finished": 381,
+ "updated": "2026-12-14T03:11:26.223Z",
+ "games": 436,
+ "api": 301,
+ "finished": 382,
  "abandoned": 54,
- "plies": 48516,
- "nodes": 2524,
+ "plies": 48781,
+ "nodes": 2530,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 192,
   "1/2-1/2": 44,
-  "1-0": 145
+  "1-0": 146
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 190,
+  "e4": 191,
   "Nf3": 40,
   "d4": 122,
   "Nc3": 3,
@@ -1412,7 +1412,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Icelandic-Palme Gambit": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1764,25 +1764,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1s9gl9rf6xs",
-   "d": "2026-12-13T20:16:42.654Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "au90x5trpug",
    "d": "2026-12-13T20:19:08.918Z",
@@ -4628,6 +4609,25 @@
     "col": "",
     "fm": "c4",
     "op": "A35|English Opening: Symmetrical Variation, Four Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26o31ezl75a",
+   "d": "2026-12-14T03:11:17.346Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 265,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
