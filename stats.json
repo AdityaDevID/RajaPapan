@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:29:49.692Z",
- "games": 420,
- "api": 286,
- "finished": 366,
+ "updated": "2026-12-14T02:31:23.791Z",
+ "games": 421,
+ "api": 287,
+ "finished": 367,
  "abandoned": 54,
- "plies": 46726,
+ "plies": 46814,
  "nodes": 2487,
  "accSum": 7199,
  "accN": 81,
@@ -14,7 +14,7 @@
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 183,
+  "0-1": 184,
   "1/2-1/2": 44,
   "1-0": 139
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 182,
+  "e4": 183,
   "Nf3": 40,
   "d4": 118,
   "Nc3": 3,
@@ -665,7 +665,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1737,25 +1737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aofyyma9en2",
-   "d": "2026-12-13T19:42:07.709Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A27|English Opening: King's English Variation, Three Knights System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aae7jnm7l9g",
    "d": "2026-12-13T19:44:21.339Z",
@@ -4594,6 +4575,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a247t3ruhvuw",
+   "d": "2026-12-14T02:31:13.520Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
