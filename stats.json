@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:23:17.105Z",
- "games": 2553,
- "api": 2417,
- "finished": 2498,
+ "updated": "2026-12-14T17:23:23.653Z",
+ "games": 2554,
+ "api": 2418,
+ "finished": 2499,
  "abandoned": 55,
- "plies": 297844,
- "nodes": 17916,
+ "plies": 297928,
+ "nodes": 17924,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1149,
+  "0-1": 1150,
   "1/2-1/2": 184,
   "1-0": 1165
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1139,
   "Nf3": 204,
-  "d4": 820,
+  "d4": 821,
   "Nc3": 35,
   "g3": 31,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 40,
+   "n": 41,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "a25ucw90dgkj",
-   "d": "2026-12-14T16:25:00.656Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A11|Réti Opening: Anglo-Slav Variation, Gurevich System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1rqxauyc6dj",
    "d": "2026-12-14T16:25:44.820Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening: Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ao04v83r5al",
+   "d": "2026-12-14T17:23:16.459Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
