@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:32:56.545Z",
- "games": 507,
- "api": 372,
- "finished": 453,
+ "updated": "2026-12-14T05:33:04.549Z",
+ "games": 508,
+ "api": 373,
+ "finished": 454,
  "abandoned": 54,
- "plies": 57183,
- "nodes": 2968,
+ "plies": 57226,
+ "nodes": 2978,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 226,
   "1/2-1/2": 46,
-  "1-0": 181
+  "1-0": 182
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 217,
   "Nf3": 49,
-  "d4": 146,
+  "d4": 147,
   "Nc3": 3,
   "g3": 4,
   "d3": 4,
@@ -2005,28 +2005,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Queen's Pawn Game: Modern Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "apsbkvrixac",
-   "d": "2026-12-13T23:43:04.074Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 272,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A43|Benoni Defense: Hawk Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a5k8mm4w40c",
    "d": "2026-12-13T23:44:35.878Z",
@@ -4859,6 +4849,25 @@
     "col": "",
     "fm": "f4",
     "op": "A02|Bird Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1umxhsl1b49",
+   "d": "2026-12-14T05:33:01.138Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 43,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
