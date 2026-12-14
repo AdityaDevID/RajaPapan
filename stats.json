@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:27:16.412Z",
- "games": 1566,
- "api": 1430,
- "finished": 1511,
+ "updated": "2026-12-14T11:27:26.334Z",
+ "games": 1567,
+ "api": 1431,
+ "finished": 1512,
  "abandoned": 55,
- "plies": 177165,
- "nodes": 11031,
+ "plies": 177252,
+ "nodes": 11039,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 714,
   "1/2-1/2": 98,
-  "1-0": 699
+  "1-0": 700
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 716,
   "Nf3": 133,
-  "d4": 477,
+  "d4": 478,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -2874,7 +2874,7 @@
    "none": 0
   },
   "A46|Indian Defense: Knights Variation, Alburt-Miles Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5179,25 +5179,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1sai8cluqob",
-   "d": "2026-12-14T10:40:37.419Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B32|Sicilian Defense: Löwenthal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "alxxx3mc7kz",
    "d": "2026-12-14T10:41:07.948Z",
@@ -8023,6 +8004,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q64r1bbzge",
+   "d": "2026-12-14T11:27:22.468Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
