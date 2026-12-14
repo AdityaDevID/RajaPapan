@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:47:43.486Z",
- "games": 2173,
- "api": 2037,
- "finished": 2118,
+ "updated": "2026-12-14T14:48:02.854Z",
+ "games": 2174,
+ "api": 2038,
+ "finished": 2119,
  "abandoned": 55,
- "plies": 250654,
- "nodes": 15331,
+ "plies": 250768,
+ "nodes": 15337,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 987,
+  "0-1": 988,
   "1/2-1/2": 146,
   "1-0": 985
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 963,
+  "e4": 964,
   "Nf3": 176,
   "d4": 703,
   "Nc3": 34,
@@ -2136,7 +2136,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "auaubqc3a2z",
-   "d": "2026-12-14T13:56:33.406Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Queen's Knight",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1rjzj8t1iu5",
    "d": "2026-12-14T13:57:32.469Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a224bxn1wrt1",
+   "d": "2026-12-14T14:47:58.363Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
