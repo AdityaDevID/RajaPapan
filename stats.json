@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:52:37.845Z",
- "games": 2012,
- "api": 1876,
- "finished": 1957,
+ "updated": "2026-12-14T13:52:43.780Z",
+ "games": 2013,
+ "api": 1877,
+ "finished": 1958,
  "abandoned": 55,
- "plies": 230867,
- "nodes": 14217,
+ "plies": 231128,
+ "nodes": 14226,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 915,
-  "1/2-1/2": 131,
+  "1/2-1/2": 132,
   "1-0": 911
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 892,
+  "e4": 893,
   "Nf3": 168,
   "d4": 642,
   "Nc3": 30,
@@ -4332,7 +4332,7 @@
    "none": 0
   },
   "B22|Sicilian Defense: Alapin Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5989,25 +5989,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "avx41jp6izw",
-   "d": "2026-12-14T13:06:14.437Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 135,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ad3dkz6nlg",
    "d": "2026-12-14T13:06:05.045Z",
@@ -8833,6 +8814,25 @@
     "col": "",
     "fm": "d4",
     "op": "D06|Queen's Gambit Declined: Marshall Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a43xxwvk72c",
+   "d": "2026-12-14T13:52:35.581Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 261,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B22|Sicilian Defense: Alapin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
