@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1726-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12166-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1727-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12172-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-602-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.726** |
-| 🔌 Di antaranya dari API publik | 1.590 |
-| ✅ Selesai | 1.671 |
+| 🎮 Total pertandingan | **1.727** |
+| 🔌 Di antaranya dari API publik | 1.591 |
+| ✅ Selesai | 1.672 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.166** |
-| ♟️ Total langkah dimainkan (semua game) | 196.166 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.172** |
+| ♟️ Total langkah dimainkan (semua game) | 196.264 |
 | 📖 Pembukaan berbeda yang muncul | 602 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 784× (45,4%)
-- `d4` — 535× (31%)
+- `d4` — 536× (31%)
 - `Nf3` — 146× (8,5%)
 - `c4` — 142× (8,2%)
 - `Nc3` — 25× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.15 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Bellon Gambit | 98 |
 | 14 Des 2026, 19.15 WIB | ⚪ Putih menang | 🔌 API | London System | 119 |
 | 14 Des 2026, 19.14 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation | 196 |
 | 14 Des 2026, 19.14 WIB | ⚪ Putih menang | 🔌 API | King's Knight Opening | 63 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.13 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Spielmann-Indian | 153 |
 | 14 Des 2026, 19.13 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 120 |
 | 14 Des 2026, 19.13 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Reversed Mexican Defense | 83 |
-| 14 Des 2026, 19.13 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 94 |
 
 ## 🗂️ Cara data disimpan
 
