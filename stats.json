@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:20:19.882Z",
- "games": 875,
- "api": 740,
- "finished": 821,
+ "updated": "2026-12-14T07:20:27.332Z",
+ "games": 876,
+ "api": 741,
+ "finished": 822,
  "abandoned": 54,
- "plies": 95050,
- "nodes": 5943,
+ "plies": 95159,
+ "nodes": 5952,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 391,
   "1/2-1/2": 58,
-  "1-0": 372
+  "1-0": 373
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 383,
   "Nf3": 78,
   "d4": 263,
-  "Nc3": 13,
+  "Nc3": 14,
   "g3": 5,
   "d3": 4,
   "f4": 14,
@@ -390,7 +390,7 @@
    "none": 0
   },
   "A00|Van Geet Opening": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3434,25 +3434,6 @@
  },
  "recent": [
   {
-   "gid": "az88uzpbqem",
-   "d": "2026-12-14T06:33:27.436Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1tydjc1bwdx",
    "d": "2026-12-14T06:32:20.788Z",
    "c": {
@@ -6277,6 +6258,25 @@
     "col": "",
     "fm": "d4",
     "op": "D41|Queen's Gambit Declined: Semi-Tarrasch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae92iyf0wgh",
+   "d": "2026-12-14T07:20:22.794Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

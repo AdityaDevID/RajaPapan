@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-875-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5943-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-876-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5952-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-371-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **875** |
-| 🔌 Di antaranya dari API publik | 740 |
-| ✅ Selesai | 821 |
+| 🎮 Total pertandingan | **876** |
+| 🔌 Di antaranya dari API publik | 741 |
+| ✅ Selesai | 822 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.943** |
-| ♟️ Total langkah dimainkan (semua game) | 95.050 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.952** |
+| ♟️ Total langkah dimainkan (semua game) | 95.159 |
 | 📖 Pembukaan berbeda yang muncul | 371 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,12 +78,12 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 383× (43,8%)
-- `d4` — 263× (30,1%)
+- `e4` — 383× (43,7%)
+- `d4` — 263× (30%)
 - `c4` — 89× (10,2%)
 - `Nf3` — 78× (8,9%)
+- `Nc3` — 14× (1,6%)
 - `f4` — 14× (1,6%)
-- `Nc3` — 13× (1,5%)
 - `b4` — 7× (0,8%)
 - `g3` — 5× (0,6%)
 - `d3` — 4× (0,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.20 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening | 109 |
 | 14 Des 2026, 14.20 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Semi-Tarrasch Defense | 111 |
 | 14 Des 2026, 14.19 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 48 |
 | 14 Des 2026, 14.19 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Normal Variation | 156 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.18 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Franco-Nimzowitsch Variation | 81 |
 | 14 Des 2026, 14.18 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 174 |
 | 14 Des 2026, 14.18 WIB | ⚪ Putih menang | 🔌 API | Barnes Opening | 101 |
-| 14 Des 2026, 14.17 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Advance Variation | 128 |
 
 ## 🗂️ Cara data disimpan
 
