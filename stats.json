@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:25:53.289Z",
- "games": 477,
- "api": 342,
- "finished": 423,
+ "updated": "2026-12-14T05:25:56.422Z",
+ "games": 478,
+ "api": 343,
+ "finished": 424,
  "abandoned": 54,
- "plies": 54498,
- "nodes": 2686,
+ "plies": 54562,
+ "nodes": 2694,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 211,
+  "0-1": 212,
   "1/2-1/2": 46,
   "1-0": 166
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 208,
+  "e4": 209,
   "Nf3": 45,
   "d4": 135,
   "Nc3": 3,
@@ -1833,28 +1833,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C44|King's Pawn Game: Tayler Opening": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a31ftdigjmi",
-   "d": "2026-12-13T22:01:59.221Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acvyaak4tng",
    "d": "2026-12-13T22:05:56.497Z",
@@ -4687,6 +4677,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2806vfo7lsi",
+   "d": "2026-12-14T05:25:12.561Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
