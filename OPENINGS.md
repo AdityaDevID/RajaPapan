@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.13 WIB · 433 pembukaan berbeda dari 1.057 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.13 WIB · 433 pembukaan berbeda dari 1.058 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -48,26 +48,26 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 39 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
 | 40 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 41 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 42 | B00 | Nimzowitsch Defense: Woodchuck Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 43 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 44 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 45 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 46 | B20 | Sicilian Defense: Keres Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 47 | A00 | Van Geet Opening | **5** | 1 / 0 | 0 | 0 | 1 |
-| 48 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 50 | A43 | Benoni Defense: French Benoni | **4** | 0 / 0 | 0 | 0 | 0 |
-| 51 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 52 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 53 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
-| 54 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 55 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 56 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
-| 57 | C00 | French Defense: St. George Defense, Three Pawn Attack | **4** | 0 / 0 | 0 | 0 | 0 |
-| 58 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 59 | C40 | King's Knight Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 60 | C20 | King's Pawn Game: Mengarini's Opening | **4** | 0 / 0 | 0 | 0 | 0 |
-| 61 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 42 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 43 | B00 | Nimzowitsch Defense: Woodchuck Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 44 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 45 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
+| 46 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 47 | B20 | Sicilian Defense: Keres Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A00 | Van Geet Opening | **5** | 1 / 0 | 0 | 0 | 1 |
+| 49 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 51 | A43 | Benoni Defense: French Benoni | **4** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 53 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 54 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
+| 55 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 56 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 57 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
+| 58 | C00 | French Defense: St. George Defense, Three Pawn Attack | **4** | 0 / 0 | 0 | 0 | 0 |
+| 59 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 60 | C40 | King's Knight Opening | **4** | 0 / 0 | 0 | 0 | 0 |
+| 61 | C20 | King's Pawn Game: Mengarini's Opening | **4** | 0 / 0 | 0 | 0 | 0 |
 | 62 | A06 | Nimzo-Larsen Attack: Classical Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 63 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 64 | A53 | Old Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |

@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:13:30.314Z",
- "games": 1057,
- "api": 922,
- "finished": 1003,
+ "updated": "2026-12-14T08:13:38.012Z",
+ "games": 1058,
+ "api": 923,
+ "finished": 1004,
  "abandoned": 54,
- "plies": 116730,
- "nodes": 7337,
+ "plies": 116967,
+ "nodes": 7340,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 481,
-  "1/2-1/2": 66,
+  "1/2-1/2": 67,
   "1-0": 456
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 466,
   "Nf3": 93,
-  "d4": 325,
+  "d4": 326,
   "Nc3": 14,
   "g3": 7,
   "d3": 4,
@@ -1146,7 +1146,7 @@
    "none": 0
   },
   "A50|Mexican Defense: Horsefly Gambit": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3992,25 +3992,6 @@
  },
  "recent": [
   {
-   "gid": "a1g4a5dza35f",
-   "d": "2026-12-14T07:29:18.818Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 166,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A56|Benoni Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aspctwriq9g",
    "d": "2026-12-14T07:29:40.322Z",
    "c": {
@@ -6835,6 +6816,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1018xkjlp9b",
+   "d": "2026-12-14T08:13:34.632Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 237,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Mexican Defense: Horsefly Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
