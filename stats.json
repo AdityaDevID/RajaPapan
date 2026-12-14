@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:56:10.858Z",
- "games": 1003,
- "api": 868,
- "finished": 949,
+ "updated": "2026-12-14T07:56:18.258Z",
+ "games": 1004,
+ "api": 869,
+ "finished": 950,
  "abandoned": 54,
- "plies": 110566,
- "nodes": 6924,
+ "plies": 110668,
+ "nodes": 6934,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 446,
+  "0-1": 447,
   "1/2-1/2": 63,
   "1-0": 440
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 441,
-  "Nf3": 87,
+  "Nf3": 88,
   "d4": 306,
   "Nc3": 14,
   "g3": 6,
@@ -3306,7 +3306,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Reversed Nimzowitsch": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3874,25 +3874,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a216625ybi55",
-   "d": "2026-12-14T07:11:38.579Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 57,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A81|Dutch Defense: Fianchetto Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1fqn1rkznv6",
    "d": "2026-12-14T07:13:01.222Z",
@@ -6718,6 +6699,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11bo39nilw3",
+   "d": "2026-12-14T07:56:08.110Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
     "rt": {},
     "acc": 0,
     "stars": 0,
