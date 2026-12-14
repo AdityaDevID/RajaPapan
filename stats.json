@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:50:57.484Z",
- "games": 1824,
- "api": 1688,
- "finished": 1769,
+ "updated": "2026-12-14T12:51:34.369Z",
+ "games": 1825,
+ "api": 1689,
+ "finished": 1770,
  "abandoned": 55,
- "plies": 208151,
- "nodes": 12883,
+ "plies": 208230,
+ "nodes": 12889,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 825,
   "1/2-1/2": 117,
-  "1-0": 827
+  "1-0": 828
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 828,
-  "Nf3": 157,
+  "Nf3": 158,
   "d4": 566,
   "Nc3": 25,
   "g3": 17,
@@ -5680,28 +5680,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A12|Réti Opening: Anglo-Slav Variation, Torre System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a27ucc7kee0j",
-   "d": "2026-12-14T11:59:57.952Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 140,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11za8qsgjye",
    "d": "2026-12-14T12:00:23.964Z",
@@ -8527,6 +8517,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2cs8cn69lt2",
+   "d": "2026-12-14T12:51:30.528Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A12|Réti Opening: Anglo-Slav Variation, Torre System",
     "rt": {},
     "acc": 0,
     "stars": 0,
