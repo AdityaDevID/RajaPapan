@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.07 WIB · 431 pembukaan berbeda dari 1.039 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.07 WIB · 431 pembukaan berbeda dari 1.040 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -33,12 +33,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 24 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 25 | B00 | Nimzowitsch Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 26 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 27 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 28 | A13 | English Opening: Agincourt Defense | **6** | 1 / 0 | 0 | 0 | 1 |
-| 29 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 30 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 31 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
-| 32 | B50 | Sicilian Defense | **6** | 1 / 0 | 0 | 0 | 1 |
+| 27 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
+| 28 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 29 | A13 | English Opening: Agincourt Defense | **6** | 1 / 0 | 0 | 0 | 1 |
+| 30 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 31 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 32 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
 | 33 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
 | 34 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
 | 35 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |

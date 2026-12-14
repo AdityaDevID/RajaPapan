@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:07:26.463Z",
- "games": 1039,
- "api": 904,
- "finished": 985,
+ "updated": "2026-12-14T08:07:37.384Z",
+ "games": 1040,
+ "api": 905,
+ "finished": 986,
  "abandoned": 54,
- "plies": 114627,
- "nodes": 7199,
+ "plies": 114719,
+ "nodes": 7205,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 470,
+  "0-1": 471,
   "1/2-1/2": 66,
   "1-0": 449
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 457,
+  "e4": 458,
   "Nf3": 91,
   "d4": 320,
   "Nc3": 14,
@@ -111,7 +111,7 @@
    "none": 0
   },
   "B50|Sicilian Defense": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3974,25 +3974,6 @@
  },
  "recent": [
   {
-   "gid": "a2895pnsx3gu",
-   "d": "2026-12-14T07:24:29.346Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Valencian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a24ccqp71ah7",
    "d": "2026-12-14T07:24:35.424Z",
    "c": {
@@ -6817,6 +6798,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1m2px7kpgpg",
+   "d": "2026-12-14T08:07:23.303Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
