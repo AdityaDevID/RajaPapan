@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:59:15.757Z",
- "games": 2650,
- "api": 2514,
- "finished": 2595,
+ "updated": "2026-12-14T17:59:23.817Z",
+ "games": 2651,
+ "api": 2515,
+ "finished": 2596,
  "abandoned": 55,
- "plies": 309883,
- "nodes": 18552,
+ "plies": 310013,
+ "nodes": 18555,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1200,
+  "0-1": 1201,
   "1/2-1/2": 188,
   "1-0": 1207
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1185,
+  "e4": 1186,
   "Nf3": 214,
   "d4": 848,
   "Nc3": 37,
@@ -138,7 +138,7 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed": {
-   "n": 11,
+   "n": 12,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "a2dunsbgrv0d",
-   "d": "2026-12-14T17:03:17.799Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 175,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: The Squirrel",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1c2f4qcyarc",
    "d": "2026-12-14T17:03:42.746Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Herrstrom Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12u0l17k2ix",
+   "d": "2026-12-14T17:59:16.141Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,
