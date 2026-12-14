@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:29:39.436Z",
- "games": 1573,
- "api": 1437,
- "finished": 1518,
+ "updated": "2026-12-14T11:29:53.177Z",
+ "games": 1574,
+ "api": 1438,
+ "finished": 1519,
  "abandoned": 55,
- "plies": 178013,
- "nodes": 11082,
+ "plies": 178088,
+ "nodes": 11090,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 718,
   "1/2-1/2": 99,
-  "1-0": 701
+  "1-0": 702
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 718,
   "Nf3": 134,
-  "d4": 480,
+  "d4": 481,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -4215,7 +4215,7 @@
    "none": 0
   },
   "B13|Caro-Kann Defense: Exchange Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5197,25 +5197,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "avmnugz01ca",
-   "d": "2026-12-14T10:40:50.822Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 142,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ox88mi4o5",
    "d": "2026-12-14T10:43:16.892Z",
@@ -8041,6 +8022,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apjxnrqzz2v",
+   "d": "2026-12-14T11:29:48.736Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B13|Caro-Kann Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1573-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11082-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1574-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11090-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-567-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.573** |
-| 🔌 Di antaranya dari API publik | 1.437 |
-| ✅ Selesai | 1.518 |
+| 🎮 Total pertandingan | **1.574** |
+| 🔌 Di antaranya dari API publik | 1.438 |
+| ✅ Selesai | 1.519 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.082** |
-| ♟️ Total langkah dimainkan (semua game) | 178.013 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.090** |
+| ♟️ Total langkah dimainkan (semua game) | 178.088 |
 | 📖 Pembukaan berbeda yang muncul | 567 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,9 +79,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 718× (45,6%)
-- `d4` — 480× (30,5%)
+- `d4` — 481× (30,6%)
 - `Nf3` — 134× (8,5%)
-- `c4` — 133× (8,5%)
+- `c4` — 133× (8,4%)
 - `Nc3` — 22× (1,4%)
 - `f4` — 21× (1,3%)
 - `g3` — 14× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.29 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Exchange Variation | 75 |
 | 14 Des 2026, 18.29 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 78 |
 | 14 Des 2026, 18.29 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Closed | 161 |
 | 14 Des 2026, 18.29 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: El Columpio Defense | 42 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.27 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Knights Variation, Alburt-Miles Variation | 87 |
 | 14 Des 2026, 18.27 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 58 |
 | 14 Des 2026, 18.26 WIB | ⚪ Putih menang | 🔌 API | Kádas Opening | 111 |
-| 14 Des 2026, 18.26 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Reversed Sicilian | 81 |
 
 ## 🗂️ Cara data disimpan
 
