@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1365-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9590-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1366-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9594-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-523-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.365** |
-| 🔌 Di antaranya dari API publik | 1.229 |
-| ✅ Selesai | 1.310 |
+| 🎮 Total pertandingan | **1.366** |
+| 🔌 Di antaranya dari API publik | 1.230 |
+| ✅ Selesai | 1.311 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.590** |
-| ♟️ Total langkah dimainkan (semua game) | 154.201 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.594** |
+| ♟️ Total langkah dimainkan (semua game) | 154.321 |
 | 📖 Pembukaan berbeda yang muncul | 523 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 615× (45,1%)
+- `e4` — 616× (45,1%)
 - `d4` — 421× (30,8%)
 - `Nf3` — 115× (8,4%)
 - `c4` — 115× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.25 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Hyperaccelerated Pterodactyl | 120 |
 | 14 Des 2026, 17.25 WIB | 🤝 Seri | 🔌 API | Vienna Game: Mengarini Variation | 260 |
 | 14 Des 2026, 17.25 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 104 |
 | 14 Des 2026, 17.25 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 159 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.23 WIB | ⚪ Putih menang | 🔌 API | Catalan Opening | 137 |
 | 14 Des 2026, 17.23 WIB | 🤝 Seri | 🔌 API | English Opening: Symmetrical Variation | 241 |
 | 14 Des 2026, 17.23 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 275 |
-| 14 Des 2026, 17.23 WIB | ⚫ Hitam menang | 🔌 API | Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit | 130 |
 
 ## 🗂️ Cara data disimpan
 

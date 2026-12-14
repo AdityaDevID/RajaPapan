@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:25:36.742Z",
- "games": 1365,
- "api": 1229,
- "finished": 1310,
+ "updated": "2026-12-14T10:25:44.932Z",
+ "games": 1366,
+ "api": 1230,
+ "finished": 1311,
  "abandoned": 55,
- "plies": 154201,
- "nodes": 9590,
+ "plies": 154321,
+ "nodes": 9594,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 610,
+  "0-1": 611,
   "1/2-1/2": 94,
   "1-0": 606
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 615,
+  "e4": 616,
   "Nf3": 115,
   "d4": 421,
   "Nc3": 17,
@@ -2019,7 +2019,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Pterodactyl": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4801,25 +4801,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "az66da5x96x",
-   "d": "2026-12-14T09:23:07.828Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26ivquieo0w",
    "d": "2026-12-14T09:23:38.750Z",
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "e4",
     "op": "C26|Vienna Game: Mengarini Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqobm30roo9",
+   "d": "2026-12-14T10:25:36.605Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
     "rt": {},
     "acc": 0,
     "stars": 0,
