@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:28:48.621Z",
- "games": 1941,
- "api": 1805,
- "finished": 1886,
+ "updated": "2026-12-14T13:28:53.526Z",
+ "games": 1942,
+ "api": 1806,
+ "finished": 1887,
  "abandoned": 55,
- "plies": 222157,
- "nodes": 13697,
+ "plies": 222340,
+ "nodes": 13705,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 882,
   "1/2-1/2": 125,
-  "1-0": 879
+  "1-0": 880
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 872,
   "Nf3": 163,
-  "d4": 616,
+  "d4": 617,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 24,
+   "n": 25,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5846,25 +5846,6 @@
  },
  "recent": [
   {
-   "gid": "a1ft3m7vc9eb",
-   "d": "2026-12-14T12:39:50.202Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "E60|Indian Defense: West Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "awzcbv6388o",
    "d": "2026-12-14T12:40:11.239Z",
    "c": {
@@ -8689,6 +8670,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2afo86erg1o",
+   "d": "2026-12-14T13:27:57.260Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 183,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
