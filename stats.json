@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:20:49.633Z",
- "games": 878,
- "api": 743,
- "finished": 824,
+ "updated": "2026-12-14T07:20:54.611Z",
+ "games": 879,
+ "api": 744,
+ "finished": 825,
  "abandoned": 54,
- "plies": 95501,
- "nodes": 5969,
+ "plies": 95576,
+ "nodes": 5976,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 391,
   "1/2-1/2": 59,
-  "1-0": 374
+  "1-0": 375
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 383,
+  "e4": 384,
   "Nf3": 78,
   "d4": 265,
   "Nc3": 14,
@@ -111,7 +111,7 @@
    "none": 0
   },
   "B50|Sicilian Defense": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3434,25 +3434,6 @@
  },
  "recent": [
   {
-   "gid": "a22qnjkksqmn",
-   "d": "2026-12-14T06:33:56.453Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 53,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2ftmg858n1d",
    "d": "2026-12-14T06:34:09.817Z",
    "c": {
@@ -6277,6 +6258,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d6x5vkewhr",
+   "d": "2026-12-14T07:20:50.647Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
