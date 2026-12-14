@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:45:07.984Z",
- "games": 1809,
- "api": 1673,
- "finished": 1754,
+ "updated": "2026-12-14T12:45:22.765Z",
+ "games": 1810,
+ "api": 1674,
+ "finished": 1755,
  "abandoned": 55,
- "plies": 206307,
- "nodes": 12767,
+ "plies": 206487,
+ "nodes": 12777,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 819,
+  "0-1": 820,
   "1/2-1/2": 116,
   "1-0": 819
  },
@@ -83,7 +83,7 @@
   "c3": 1,
   "h4": 4,
   "g4": 5,
-  "h3": 2,
+  "h3": 3,
   "a4": 1,
   "f3": 2,
   "a3": 2,
@@ -930,7 +930,7 @@
    "none": 0
   },
   "A00|Clemenz Opening": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5666,25 +5666,6 @@
  },
  "recent": [
   {
-   "gid": "a1cvpnmzwzrk",
-   "d": "2026-12-14T11:55:50.378Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1mnzue3glkn",
    "d": "2026-12-14T11:56:37.373Z",
    "c": {
@@ -8509,6 +8490,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Pirc Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14a054l59ph",
+   "d": "2026-12-14T12:45:19.209Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 180,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "h3",
+    "op": "A00|Clemenz Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
