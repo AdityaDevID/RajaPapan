@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:53:22.802Z",
- "games": 2016,
- "api": 1880,
- "finished": 1961,
+ "updated": "2026-12-14T13:53:51.179Z",
+ "games": 2017,
+ "api": 1881,
+ "finished": 1962,
  "abandoned": 55,
- "plies": 231456,
- "nodes": 14248,
+ "plies": 231544,
+ "nodes": 14258,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 916,
+  "0-1": 917,
   "1/2-1/2": 132,
   "1-0": 913
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 894,
-  "Nf3": 169,
+  "Nf3": 170,
   "d4": 643,
   "Nc3": 30,
   "g3": 18,
@@ -2982,7 +2982,7 @@
    "none": 0
   },
   "A04|Zukertort Opening": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5990,25 +5990,6 @@
  },
  "recent": [
   {
-   "gid": "a1z23yledyh0",
-   "d": "2026-12-14T13:07:07.600Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|Rat Defense: Small Center Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12ta09jg280",
    "d": "2026-12-14T13:07:11.558Z",
    "c": {
@@ -8833,6 +8814,25 @@
     "col": "",
     "fm": "e4",
     "op": "C26|Vienna Game: Falkbeer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28k35813wef",
+   "d": "2026-12-14T13:53:45.858Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

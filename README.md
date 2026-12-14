@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2016-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14248-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2017-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14258-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-655-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.016** |
-| 🔌 Di antaranya dari API publik | 1.880 |
-| ✅ Selesai | 1.961 |
+| 🎮 Total pertandingan | **2.017** |
+| 🔌 Di antaranya dari API publik | 1.881 |
+| ✅ Selesai | 1.962 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.248** |
-| ♟️ Total langkah dimainkan (semua game) | 231.456 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.258** |
+| ♟️ Total langkah dimainkan (semua game) | 231.544 |
 | 📖 Pembukaan berbeda yang muncul | 655 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,8 +80,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 - `e4` — 894× (44,3%)
 - `d4` — 643× (31,9%)
+- `Nf3` — 170× (8,4%)
 - `c4` — 170× (8,4%)
-- `Nf3` — 169× (8,4%)
 - `Nc3` — 30× (1,5%)
 - `f4` — 27× (1,3%)
 - `b3` — 20× (1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.53 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 88 |
 | 14 Des 2026, 20.53 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Falkbeer Variation | 117 |
 | 14 Des 2026, 20.52 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 84 |
 | 14 Des 2026, 20.52 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 127 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.52 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Queen's Indian Formation | 116 |
 | 14 Des 2026, 20.50 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Accelerated Dragon, Maróczy Bind | 116 |
 | 14 Des 2026, 20.50 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Banzai-Leong Gambit | 68 |
-| 14 Des 2026, 20.50 WIB | ⚪ Putih menang | 🔌 API | Rat Defense: Small Center Defense | 83 |
 
 ## 🗂️ Cara data disimpan
 
