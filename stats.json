@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:16:38.590Z",
- "games": 1730,
- "api": 1594,
- "finished": 1675,
+ "updated": "2026-12-14T12:17:00.621Z",
+ "games": 1731,
+ "api": 1595,
+ "finished": 1676,
  "abandoned": 55,
- "plies": 196625,
- "nodes": 12190,
+ "plies": 196750,
+ "nodes": 12196,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 790,
   "1/2-1/2": 109,
-  "1-0": 776
+  "1-0": 777
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 786,
+  "e4": 787,
   "Nf3": 146,
   "d4": 536,
   "Nc3": 25,
@@ -3117,7 +3117,7 @@
    "none": 0
   },
   "C40|Elephant Gambit": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5521,25 +5521,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1nnk7c4b0ha",
-   "d": "2026-12-14T11:32:17.695Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|East Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1tj389k5kq",
    "d": "2026-12-14T11:32:49.000Z",
@@ -8365,6 +8346,25 @@
     "col": "",
     "fm": "e4",
     "op": "C45|Scotch Game: Romanishin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24gxtzfbvql",
+   "d": "2026-12-14T12:16:56.702Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Elephant Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
