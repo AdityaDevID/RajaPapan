@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:27:44.948Z",
- "games": 1936,
- "api": 1800,
- "finished": 1881,
+ "updated": "2026-12-14T13:27:53.005Z",
+ "games": 1937,
+ "api": 1801,
+ "finished": 1882,
  "abandoned": 55,
- "plies": 221553,
- "nodes": 13661,
+ "plies": 221638,
+ "nodes": 13669,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 881,
   "1/2-1/2": 125,
-  "1-0": 875
+  "1-0": 876
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 872,
   "Nf3": 162,
-  "d4": 613,
+  "d4": 614,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -2505,7 +2505,7 @@
    "none": 0
   },
   "E60|Indian Defense: West Indian Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5837,25 +5837,6 @@
  },
  "recent": [
   {
-   "gid": "a1xq4f2t0ghh",
-   "d": "2026-12-14T12:37:42.145Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Defense: Kingside Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a10391yfl1gn",
    "d": "2026-12-14T12:37:27.535Z",
    "c": {
@@ -8680,6 +8661,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mdhba6vjc9",
+   "d": "2026-12-14T13:27:48.991Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E60|Indian Defense: West Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
