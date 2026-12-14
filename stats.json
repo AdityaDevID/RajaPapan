@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:42:19.187Z",
- "games": 1804,
- "api": 1668,
- "finished": 1749,
+ "updated": "2026-12-14T12:42:25.804Z",
+ "games": 1805,
+ "api": 1669,
+ "finished": 1750,
  "abandoned": 55,
- "plies": 205795,
- "nodes": 12731,
+ "plies": 205855,
+ "nodes": 12736,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 816,
+  "0-1": 817,
   "1/2-1/2": 116,
   "1-0": 817
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 815,
+  "e4": 816,
   "Nf3": 155,
   "d4": 564,
   "Nc3": 25,
@@ -4971,7 +4971,7 @@
    "none": 0
   },
   "C31|King's Gambit Declined: Falkbeer Countergambit, Modern Transfer": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5665,25 +5665,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aqxzu9dcx75",
-   "d": "2026-12-14T11:54:10.271Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a4fvayy75tg",
    "d": "2026-12-14T11:54:29.658Z",
@@ -8509,6 +8490,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "auxdv4fbtny",
+   "d": "2026-12-14T12:42:18.607Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 60,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Modern Transfer",
     "rt": {},
     "acc": 0,
     "stars": 0,
