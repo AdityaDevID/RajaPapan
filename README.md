@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1235-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8644-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1236-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8652-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-484-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.235** |
-| 🔌 Di antaranya dari API publik | 1.099 |
-| ✅ Selesai | 1.180 |
+| 🎮 Total pertandingan | **1.236** |
+| 🔌 Di antaranya dari API publik | 1.100 |
+| ✅ Selesai | 1.181 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.644** |
-| ♟️ Total langkah dimainkan (semua game) | 138.124 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.652** |
+| ♟️ Total langkah dimainkan (semua game) | 138.225 |
 | 📖 Pembukaan berbeda yang muncul | 484 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 556× (45%)
-- `d4` — 376× (30,4%)
+- `d4` — 377× (30,5%)
 - `c4` — 111× (9%)
 - `Nf3` — 104× (8,4%)
 - `f4` — 19× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.29 WIB | ⚪ Putih menang | 🔌 API | Queen's Indian Accelerated | 101 |
 | 14 Des 2026, 16.30 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 93 |
 | 14 Des 2026, 16.29 WIB | ⚪ Putih menang | 🔌 API | Benko Gambit | 145 |
 | 14 Des 2026, 16.29 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 60 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.26 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense | 187 |
 | 14 Des 2026, 16.26 WIB | ⚫ Hitam menang | 🔌 API | Bishop's Opening: Anderssen Gambit | 122 |
 | 14 Des 2026, 16.26 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense | 98 |
-| 14 Des 2026, 16.26 WIB | ⚫ Hitam menang | 🔌 API | Yusupov-Rubinstein System | 268 |
 
 ## 🗂️ Cara data disimpan
 
