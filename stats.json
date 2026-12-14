@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:26:26.702Z",
- "games": 2115,
- "api": 1979,
- "finished": 2060,
+ "updated": "2026-12-14T14:26:35.460Z",
+ "games": 2116,
+ "api": 1980,
+ "finished": 2061,
  "abandoned": 55,
- "plies": 243328,
- "nodes": 14895,
+ "plies": 243452,
+ "nodes": 14901,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 964,
+  "0-1": 965,
   "1/2-1/2": 141,
   "1-0": 955
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 939,
+  "e4": 940,
   "Nf3": 174,
   "d4": 680,
   "Nc3": 32,
@@ -3117,7 +3117,7 @@
    "none": 0
   },
   "C40|Elephant Gambit": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "anylm2pzt6r",
-   "d": "2026-12-14T13:37:31.116Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 162,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22xfb0xsi1k",
    "d": "2026-12-14T13:37:42.061Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19obrrxhlcs",
+   "d": "2026-12-14T14:26:23.439Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Elephant Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
