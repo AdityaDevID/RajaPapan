@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:16:12.439Z",
- "games": 668,
- "api": 533,
- "finished": 614,
+ "updated": "2026-12-14T06:16:31.994Z",
+ "games": 669,
+ "api": 534,
+ "finished": 615,
  "abandoned": 54,
- "plies": 73011,
- "nodes": 4301,
+ "plies": 73122,
+ "nodes": 4312,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 299,
-  "1/2-1/2": 52,
+  "1/2-1/2": 53,
   "1-0": 263
  },
  "out": {
@@ -73,7 +73,7 @@
   "e4": 288,
   "Nf3": 58,
   "d4": 200,
-  "Nc3": 8,
+  "Nc3": 9,
   "g3": 5,
   "d3": 4,
   "f4": 11,
@@ -2755,28 +2755,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Tübingen Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1cm5u3rmaed",
-   "d": "2026-12-14T05:34:45.353Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E60|Indian Defense: Anti-Grünfeld, Basman-Williams Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "adv5zntzp7z",
    "d": "2026-12-14T05:34:49.609Z",
@@ -5602,6 +5592,25 @@
     "col": "",
     "fm": "h4",
     "op": "A00|Kádas Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "acll2s1k1hi",
+   "d": "2026-12-14T06:16:28.272Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Tübingen Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
