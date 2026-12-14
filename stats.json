@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:46:27.182Z",
- "games": 461,
- "api": 326,
- "finished": 407,
+ "updated": "2026-12-14T04:50:42.518Z",
+ "games": 462,
+ "api": 327,
+ "finished": 408,
  "abandoned": 54,
- "plies": 52489,
- "nodes": 2612,
+ "plies": 52709,
+ "nodes": 2613,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 204,
+  "0-1": 205,
   "1/2-1/2": 45,
   "1-0": 158
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 202,
   "Nf3": 44,
-  "d4": 130,
+  "d4": 131,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aungv88u2dh",
-   "d": "2026-12-13T21:21:27.854Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a13ea2sh5s2c",
    "d": "2026-12-13T21:23:50.435Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1tnv3bgnq5m",
+   "d": "2026-12-14T04:50:32.230Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 220,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
