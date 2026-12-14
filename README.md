@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2124-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14966-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2125-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14974-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-673-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.124** |
-| 🔌 Di antaranya dari API publik | 1.988 |
-| ✅ Selesai | 2.069 |
+| 🎮 Total pertandingan | **2.125** |
+| 🔌 Di antaranya dari API publik | 1.989 |
+| ✅ Selesai | 2.070 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.966** |
-| ♟️ Total langkah dimainkan (semua game) | 244.307 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.974** |
+| ♟️ Total langkah dimainkan (semua game) | 244.446 |
 | 📖 Pembukaan berbeda yang muncul | 673 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 945× (44,5%)
+- `e4` — 946× (44,5%)
 - `d4` — 682× (32,1%)
 - `Nf3` — 174× (8,2%)
 - `c4` — 174× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.29 WIB | 🤝 Seri | 🔌 API | Philidor Defense | 139 |
 | 14 Des 2026, 21.29 WIB | ⚪ Putih menang | 🔌 API | French Defense: Rubinstein Variation | 75 |
 | 14 Des 2026, 21.29 WIB | ⚪ Putih menang | 🔌 API | Ware Defense | 127 |
 | 14 Des 2026, 21.28 WIB | ⚪ Putih menang | 🔌 API | Yusupov-Rubinstein System | 95 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.26 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 105 |
 | 14 Des 2026, 21.26 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 168 |
 | 14 Des 2026, 21.26 WIB | ⚫ Hitam menang | 🔌 API | Elephant Gambit | 124 |
-| 14 Des 2026, 21.26 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense, Exchange Variation | 63 |
 
 ## 🗂️ Cara data disimpan
 
