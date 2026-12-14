@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:27:00.722Z",
- "games": 898,
- "api": 763,
- "finished": 844,
+ "updated": "2026-12-14T07:27:24.488Z",
+ "games": 899,
+ "api": 764,
+ "finished": 845,
  "abandoned": 54,
- "plies": 97946,
- "nodes": 6143,
+ "plies": 98077,
+ "nodes": 6150,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 398,
   "1/2-1/2": 59,
-  "1-0": 387
+  "1-0": 388
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 389,
+  "e4": 390,
   "Nf3": 80,
   "d4": 272,
   "Nc3": 14,
@@ -3502,28 +3502,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "an2c5lwk97t",
-   "d": "2026-12-14T06:39:13.673Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1s8iei9qib6",
    "d": "2026-12-14T06:39:31.336Z",
@@ -6349,6 +6339,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a590vvzlwor",
+   "d": "2026-12-14T07:27:20.700Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 131,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
