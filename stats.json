@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:45:13.862Z",
- "games": 2312,
- "api": 2176,
- "finished": 2257,
+ "updated": "2026-12-14T15:45:52.672Z",
+ "games": 2313,
+ "api": 2177,
+ "finished": 2258,
  "abandoned": 55,
- "plies": 267578,
- "nodes": 16296,
+ "plies": 267669,
+ "nodes": 16307,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1052,
   "1/2-1/2": 156,
-  "1-0": 1049
+  "1-0": 1050
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1032,
-  "Nf3": 186,
+  "Nf3": 187,
   "d4": 741,
   "Nc3": 34,
   "g3": 28,
@@ -6391,28 +6391,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Arctic Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1c30g2rxg7e",
-   "d": "2026-12-14T14:43:32.987Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Spielmann-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "al2s0yl8czr",
    "d": "2026-12-14T14:44:04.471Z",
@@ -9238,6 +9228,25 @@
     "col": "",
     "fm": "d4",
     "op": "D10|Slav Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1oifau27x6p",
+   "d": "2026-12-14T15:45:48.389Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Arctic Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
