@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:56:17.619Z",
- "games": 594,
- "api": 459,
- "finished": 540,
+ "updated": "2026-12-14T05:56:21.956Z",
+ "games": 595,
+ "api": 460,
+ "finished": 541,
  "abandoned": 54,
- "plies": 65291,
- "nodes": 3690,
+ "plies": 65411,
+ "nodes": 3698,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 267,
+  "0-1": 268,
   "1/2-1/2": 46,
   "1-0": 227
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 256,
   "Nf3": 53,
-  "d4": 175,
+  "d4": 176,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -551,7 +551,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 4,
+   "n": 5,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2433,25 +2433,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ae8h7n2afrk",
-   "d": "2026-12-14T03:42:56.578Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 178,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2bq49di6ejt",
    "d": "2026-12-14T03:44:05.519Z",
@@ -5277,6 +5258,25 @@
     "col": "",
     "fm": "d4",
     "op": "B27|Pterodactyl Defense: Sicilian, Benoni Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22hueyykt6v",
+   "d": "2026-12-14T05:56:12.006Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
