@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:27:46.087Z",
- "games": 486,
- "api": 351,
- "finished": 432,
+ "updated": "2026-12-14T05:27:50.955Z",
+ "games": 487,
+ "api": 352,
+ "finished": 433,
  "abandoned": 54,
- "plies": 55166,
- "nodes": 2769,
+ "plies": 55219,
+ "nodes": 2775,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 216,
   "1/2-1/2": 46,
-  "1-0": 170
+  "1-0": 171
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 211,
   "Nf3": 47,
-  "d4": 138,
+  "d4": 139,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1887,28 +1887,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D35|Queen's Gambit Declined: Exchange Variation, Positional Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1eursrjcs23",
-   "d": "2026-12-13T22:26:22.704Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 214,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Romanishin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a27b7f4907kz",
    "d": "2026-12-13T22:28:16.703Z",
@@ -4741,6 +4731,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Declined Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gom0n7ygzw",
+   "d": "2026-12-14T05:27:47.558Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D35|Queen's Gambit Declined: Exchange Variation, Positional Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
