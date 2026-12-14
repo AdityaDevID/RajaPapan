@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:58:45.487Z",
- "games": 805,
- "api": 670,
- "finished": 751,
+ "updated": "2026-12-14T06:58:55.146Z",
+ "games": 806,
+ "api": 671,
+ "finished": 752,
  "abandoned": 54,
- "plies": 87616,
- "nodes": 5390,
+ "plies": 87751,
+ "nodes": 5396,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 336
+  "1-0": 337
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 13,
-  "c4": 81,
+  "c4": 82,
   "Nh3": 1,
   "b4": 6,
   "c3": 1,
@@ -3214,28 +3214,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|English Defense: Perrin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1xkhklku2l0",
-   "d": "2026-12-14T06:11:51.280Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 54,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Zilbermints Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "abl3v1w3ot",
    "d": "2026-12-14T06:11:40.577Z",
@@ -6061,6 +6051,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ze3jbpdipr",
+   "d": "2026-12-14T06:55:43.687Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A40|English Defense: Perrin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
