@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:20:40.328Z",
- "games": 1745,
- "api": 1609,
- "finished": 1690,
+ "updated": "2026-12-14T12:22:30.893Z",
+ "games": 1746,
+ "api": 1610,
+ "finished": 1691,
  "abandoned": 55,
- "plies": 198564,
- "nodes": 12285,
+ "plies": 198631,
+ "nodes": 12294,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 796,
   "1/2-1/2": 109,
-  "1-0": 785
+  "1-0": 786
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 794,
   "Nf3": 147,
-  "d4": 541,
+  "d4": 542,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5540,25 +5540,6 @@
  },
  "recent": [
   {
-   "gid": "adr6aefbt2t",
-   "d": "2026-12-14T11:36:42.431Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a17jq0932igh",
    "d": "2026-12-14T11:37:17.705Z",
    "c": {
@@ -8383,6 +8364,25 @@
     "col": "",
     "fm": "d4",
     "op": "A81|Dutch Defense: Fianchetto Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26vdlyebyum",
+   "d": "2026-12-14T12:22:26.906Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
