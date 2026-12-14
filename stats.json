@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:30:56.210Z",
- "games": 1384,
- "api": 1248,
- "finished": 1329,
+ "updated": "2026-12-14T10:31:30.605Z",
+ "games": 1385,
+ "api": 1249,
+ "finished": 1330,
  "abandoned": 55,
- "plies": 156124,
- "nodes": 9726,
+ "plies": 156205,
+ "nodes": 9733,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 617,
   "1/2-1/2": 95,
-  "1-0": 617
+  "1-0": 618
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 622,
+  "e4": 623,
   "Nf3": 116,
   "d4": 429,
   "Nc3": 17,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4828,25 +4828,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a3zfnhx9zh1",
-   "d": "2026-12-14T09:30:02.173Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a8h92vchoph",
    "d": "2026-12-14T09:29:56.462Z",
@@ -7672,6 +7653,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Gunderam Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aatyickxetd",
+   "d": "2026-12-14T10:31:26.522Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
