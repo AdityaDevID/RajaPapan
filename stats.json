@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:27:42.960Z",
- "games": 1094,
- "api": 959,
- "finished": 1040,
+ "updated": "2026-12-14T08:28:20.968Z",
+ "games": 1095,
+ "api": 960,
+ "finished": 1041,
  "abandoned": 54,
- "plies": 121094,
- "nodes": 7619,
+ "plies": 121165,
+ "nodes": 7626,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 498,
   "1/2-1/2": 73,
-  "1-0": 469
+  "1-0": 470
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 480,
   "Nf3": 98,
-  "d4": 335,
+  "d4": 336,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -1857,7 +1857,7 @@
    "none": 0
   },
   "A40|Kangaroo Defense: Keres Defense, Transpositional Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4099,25 +4099,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1g62abvhck4",
-   "d": "2026-12-14T07:39:20.124Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1tcs826tdux",
    "d": "2026-12-14T07:39:43.419Z",
@@ -6943,6 +6924,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Omaha Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b4ked0pvww",
+   "d": "2026-12-14T08:28:15.791Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

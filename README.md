@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1094-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7619-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1095-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7626-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-445-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 15.27 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 15.28 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.094** |
-| 🔌 Di antaranya dari API publik | 959 |
-| ✅ Selesai | 1.040 |
+| 🎮 Total pertandingan | **1.095** |
+| 🔌 Di antaranya dari API publik | 960 |
+| ✅ Selesai | 1.041 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.619** |
-| ♟️ Total langkah dimainkan (semua game) | 121.094 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.626** |
+| ♟️ Total langkah dimainkan (semua game) | 121.165 |
 | 📖 Pembukaan berbeda yang muncul | 445 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 480× (43,9%)
-- `d4` — 335× (30,6%)
-- `Nf3` — 98× (9%)
-- `c4` — 98× (9%)
+- `e4` — 480× (43,8%)
+- `d4` — 336× (30,7%)
+- `Nf3` — 98× (8,9%)
+- `c4` — 98× (8,9%)
 - `f4` — 19× (1,7%)
 - `Nc3` — 15× (1,4%)
 - `g3` — 10× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.28 WIB | ⚪ Putih menang | 🔌 API | Kangaroo Defense: Keres Defense, Transpositional Variation | 71 |
 | 14 Des 2026, 15.27 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Omaha Gambit | 105 |
 | 14 Des 2026, 15.27 WIB | 🤝 Seri | 🔌 API | Slav Defense | 89 |
 | 14 Des 2026, 15.26 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 66 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.25 WIB | 🤝 Seri | 🔌 API | Old Indian Defense: Two Knights Variation | 265 |
 | 14 Des 2026, 15.25 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Romanishin Variation | 166 |
 | 14 Des 2026, 15.25 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Ross Gambit | 154 |
-| 14 Des 2026, 15.25 WIB | ⚪ Putih menang | 🔌 API | King's Knight Opening | 61 |
 
 ## 🗂️ Cara data disimpan
 
