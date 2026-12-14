@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:51:24.407Z",
- "games": 1144,
- "api": 1009,
- "finished": 1090,
+ "updated": "2026-12-14T08:51:47.036Z",
+ "games": 1145,
+ "api": 1010,
+ "finished": 1091,
  "abandoned": 54,
- "plies": 127059,
- "nodes": 7985,
+ "plies": 127216,
+ "nodes": 7994,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 516,
   "1/2-1/2": 78,
-  "1-0": 496
+  "1-0": 497
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 508,
   "Nf3": 100,
-  "d4": 351,
+  "d4": 352,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -3927,7 +3927,7 @@
    "none": 0
   },
   "A84|Dutch Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4225,25 +4225,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a25q5edqpiv5",
-   "d": "2026-12-14T07:53:04.860Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 143,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Nimzowitsch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2gl14r3p0he",
    "d": "2026-12-14T07:53:27.975Z",
@@ -7069,6 +7050,25 @@
     "col": "",
     "fm": "e4",
     "op": "B13|Caro-Kann Defense: Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aei77sxi87t",
+   "d": "2026-12-14T08:51:43.613Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 157,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A84|Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
