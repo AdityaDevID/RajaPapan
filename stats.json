@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:25:11.268Z",
- "games": 697,
- "api": 562,
- "finished": 643,
+ "updated": "2026-12-14T06:25:34.586Z",
+ "games": 698,
+ "api": 563,
+ "finished": 644,
  "abandoned": 54,
- "plies": 76056,
- "nodes": 4539,
+ "plies": 76129,
+ "nodes": 4546,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 310,
   "1/2-1/2": 55,
-  "1-0": 278
+  "1-0": 279
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 303,
   "Nf3": 60,
-  "d4": 208,
+  "d4": 209,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -444,7 +444,7 @@
    "none": 0
   },
   "D06|Queen's Gambit Declined: Marshall Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 1,
    "user": 0,
@@ -2839,25 +2839,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ifm9lbvc3m",
-   "d": "2026-12-14T05:43:04.107Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|King's Knight Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aq8yv3xm2mv",
    "d": "2026-12-14T05:43:23.126Z",
@@ -5683,6 +5664,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gpnui7e97l",
+   "d": "2026-12-14T06:25:31.066Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Marshall Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
