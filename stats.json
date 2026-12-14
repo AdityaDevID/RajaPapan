@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:33:57.869Z",
- "games": 2135,
- "api": 1999,
- "finished": 2080,
+ "updated": "2026-12-14T14:34:10.392Z",
+ "games": 2136,
+ "api": 2000,
+ "finished": 2081,
  "abandoned": 55,
- "plies": 245601,
- "nodes": 15042,
+ "plies": 245718,
+ "nodes": 15051,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 972,
   "1/2-1/2": 143,
-  "1-0": 965
+  "1-0": 966
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 952,
+  "e4": 953,
   "Nf3": 174,
   "d4": 684,
   "Nc3": 33,
@@ -3198,7 +3198,7 @@
    "none": 0
   },
   "B00|St. George Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6170,25 +6170,6 @@
  },
  "recent": [
   {
-   "gid": "a2e85uh6gbxg",
-   "d": "2026-12-14T13:43:26.334Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Anglo-Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2501fxc15tl",
    "d": "2026-12-14T13:43:55.304Z",
    "c": {
@@ -9013,6 +8994,25 @@
     "col": "",
     "fm": "e4",
     "op": "B22|Sicilian Defense: Alapin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22hdrtkbu3p",
+   "d": "2026-12-14T14:32:58.253Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
