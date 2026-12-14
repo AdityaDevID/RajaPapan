@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:28:41.839Z",
- "games": 2122,
- "api": 1986,
- "finished": 2067,
+ "updated": "2026-12-14T14:29:09.917Z",
+ "games": 2123,
+ "api": 1987,
+ "finished": 2068,
  "abandoned": 55,
- "plies": 244105,
- "nodes": 14948,
+ "plies": 244232,
+ "nodes": 14959,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 968,
   "1/2-1/2": 141,
-  "1-0": 958
+  "1-0": 959
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 943,
+  "e4": 944,
   "Nf3": 174,
   "d4": 682,
   "Nc3": 32,
@@ -6130,28 +6130,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Ware Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1rtthn1nwc4",
-   "d": "2026-12-14T13:39:30.893Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ab4bibphksk",
    "d": "2026-12-14T13:39:50.906Z",
@@ -8977,6 +8967,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Yusupov-Rubinstein System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ay7hn0iwsa3",
+   "d": "2026-12-14T14:29:05.344Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 127,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Ware Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
