@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-900-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6157-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-901-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6167-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-381-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **900** |
-| 🔌 Di antaranya dari API publik | 765 |
-| ✅ Selesai | 846 |
+| 🎮 Total pertandingan | **901** |
+| 🔌 Di antaranya dari API publik | 766 |
+| ✅ Selesai | 847 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.157** |
-| ♟️ Total langkah dimainkan (semua game) | 98.155 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.167** |
+| ♟️ Total langkah dimainkan (semua game) | 98.345 |
 | 📖 Pembukaan berbeda yang muncul | 381 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Symmetrical Variation | 190 |
 | 14 Des 2026, 14.27 WIB | ⚫ Hitam menang | 🔌 API | Rubinstein Opening | 78 |
 | 14 Des 2026, 14.27 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit | 131 |
 | 14 Des 2026, 14.26 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 91 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.25 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: London System, with e6 | 149 |
 | 14 Des 2026, 14.25 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 113 |
 | 14 Des 2026, 14.24 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: Old Benoni | 149 |
-| 14 Des 2026, 14.24 WIB | ⚪ Putih menang | 🔌 API | Queen's Indian Accelerated | 83 |
 
 ## 🗂️ Cara data disimpan
 
