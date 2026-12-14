@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:22:04.484Z",
- "games": 883,
- "api": 748,
- "finished": 829,
+ "updated": "2026-12-14T07:22:06.725Z",
+ "games": 884,
+ "api": 749,
+ "finished": 830,
  "abandoned": 54,
- "plies": 96130,
- "nodes": 6011,
+ "plies": 96406,
+ "nodes": 6022,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 393,
+  "0-1": 394,
   "1/2-1/2": 59,
   "1-0": 377
  },
@@ -76,7 +76,7 @@
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
-  "f4": 14,
+  "f4": 15,
   "c4": 89,
   "Nh3": 1,
   "b4": 7,
@@ -3430,28 +3430,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A02|Bird Opening: Hobbs Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1fcr1gcvakr",
-   "d": "2026-12-14T06:35:09.445Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 151,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A56|Benoni Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ap0tftupge",
    "d": "2026-12-14T06:35:43.558Z",
@@ -6277,6 +6267,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adkzgipl6wv",
+   "d": "2026-12-14T07:21:59.689Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 276,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening: Hobbs Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
