@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:25:27.003Z",
- "games": 1364,
- "api": 1228,
- "finished": 1309,
+ "updated": "2026-12-14T10:25:36.742Z",
+ "games": 1365,
+ "api": 1229,
+ "finished": 1310,
  "abandoned": 55,
- "plies": 153941,
- "nodes": 9583,
+ "plies": 154201,
+ "nodes": 9590,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 610,
-  "1/2-1/2": 93,
+  "1/2-1/2": 94,
   "1-0": 606
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 614,
+  "e4": 615,
   "Nf3": 115,
   "d4": 421,
   "Nc3": 17,
@@ -3108,7 +3108,7 @@
    "none": 0
   },
   "C26|Vienna Game: Mengarini Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4801,25 +4801,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ay3hywndcuf",
-   "d": "2026-12-14T09:22:37.784Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C70|Ruy Lopez: Morphy Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "az66da5x96x",
    "d": "2026-12-14T09:23:07.828Z",
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12gkvkbtp9p",
+   "d": "2026-12-14T10:25:18.423Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 260,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C26|Vienna Game: Mengarini Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
