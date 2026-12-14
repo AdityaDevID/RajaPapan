@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:31:47.771Z",
- "games": 2419,
- "api": 2283,
- "finished": 2364,
+ "updated": "2026-12-14T16:32:30.597Z",
+ "games": 2420,
+ "api": 2284,
+ "finished": 2365,
  "abandoned": 55,
- "plies": 281108,
- "nodes": 17048,
+ "plies": 281397,
+ "nodes": 17055,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1099,
-  "1/2-1/2": 167,
+  "1/2-1/2": 168,
   "1-0": 1098
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1076,
   "Nf3": 196,
-  "d4": 778,
+  "d4": 779,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 29,
+   "n": 30,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6557,25 +6557,6 @@
  },
  "recent": [
   {
-   "gid": "a12umu7pydjp",
-   "d": "2026-12-14T15:28:10.800Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D21|Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2bscv854mnt",
    "d": "2026-12-14T15:28:16.603Z",
    "c": {
@@ -9400,6 +9381,25 @@
     "col": "",
     "fm": "c4",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22ski4j85kf",
+   "d": "2026-12-14T16:32:23.416Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 289,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
