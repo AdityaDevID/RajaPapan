@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:15:38.648Z",
- "games": 1344,
- "api": 1208,
- "finished": 1289,
+ "updated": "2026-12-14T10:15:42.766Z",
+ "games": 1345,
+ "api": 1209,
+ "finished": 1290,
  "abandoned": 55,
- "plies": 151283,
- "nodes": 9443,
+ "plies": 151402,
+ "nodes": 9451,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 600,
-  "1/2-1/2": 91,
+  "1/2-1/2": 92,
   "1-0": 598
  },
  "out": {
@@ -77,7 +77,7 @@
   "g3": 13,
   "d3": 4,
   "f4": 20,
-  "c4": 114,
+  "c4": 115,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -2046,7 +2046,7 @@
    "none": 0
   },
   "A21|English Opening: King's English Variation, Kramnik-Shirov Counterattack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4765,25 +4765,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2azbi9orxjd",
-   "d": "2026-12-14T09:13:32.029Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 159,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "akwfk3qlrt0",
    "d": "2026-12-14T09:15:22.464Z",
@@ -7609,6 +7590,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a267wj3jtc2u",
+   "d": "2026-12-14T10:15:35.311Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A21|English Opening: King's English Variation, Kramnik-Shirov Counterattack",
     "rt": {},
     "acc": 0,
     "stars": 0,

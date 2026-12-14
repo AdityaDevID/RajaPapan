@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1344-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9443-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1345-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9451-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-519-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.344** |
-| 🔌 Di antaranya dari API publik | 1.208 |
-| ✅ Selesai | 1.289 |
+| 🎮 Total pertandingan | **1.345** |
+| 🔌 Di antaranya dari API publik | 1.209 |
+| ✅ Selesai | 1.290 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.443** |
-| ♟️ Total langkah dimainkan (semua game) | 151.283 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.451** |
+| ♟️ Total langkah dimainkan (semua game) | 151.402 |
 | 📖 Pembukaan berbeda yang muncul | 519 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,8 +79,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 606× (45,1%)
-- `d4` — 412× (30,7%)
-- `c4` — 114× (8,5%)
+- `d4` — 412× (30,6%)
+- `c4` — 115× (8,6%)
 - `Nf3` — 113× (8,4%)
 - `f4` — 20× (1,5%)
 - `Nc3` — 17× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.15 WIB | 🤝 Seri | 🔌 API | English Opening: King's English Variation, Kramnik-Shirov Counterattack | 119 |
 | 14 Des 2026, 17.15 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 65 |
 | 14 Des 2026, 17.14 WIB | 🤝 Seri | 🔌 API | Nimzo-Larsen Attack: Polish Variation | 246 |
 | 14 Des 2026, 17.14 WIB | 🤝 Seri | 🔌 API | King's Pawn Game | 215 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.12 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Charousek Variation | 69 |
 | 14 Des 2026, 17.12 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | 75 |
 | 14 Des 2026, 17.11 WIB | ⚫ Hitam menang | 🔌 API | Bishop's Opening: Ponziani Gambit | 96 |
-| 14 Des 2026, 17.11 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Queen's Gambit Invitation | 131 |
 
 ## 🗂️ Cara data disimpan
 
