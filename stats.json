@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:49:10.518Z",
- "games": 2179,
- "api": 2043,
- "finished": 2124,
+ "updated": "2026-12-14T14:49:55.976Z",
+ "games": 2180,
+ "api": 2044,
+ "finished": 2125,
  "abandoned": 55,
- "plies": 251526,
- "nodes": 15380,
+ "plies": 251627,
+ "nodes": 15388,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 989,
   "1/2-1/2": 147,
-  "1-0": 988
+  "1-0": 989
  },
  "out": {
   "user": 2,
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 10,
-  "b3": 24,
+  "b3": 25,
   "Na3": 3
  },
  "openings": {
@@ -3945,7 +3945,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Dutch Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6223,25 +6223,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "apy4pjlh6g3",
-   "d": "2026-12-14T13:59:01.358Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 203,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A81|Dutch Defense: Fianchetto Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "atjxhke021k",
    "d": "2026-12-14T13:59:08.084Z",
@@ -9067,6 +9048,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Zukertort Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aj62086ejsd",
+   "d": "2026-12-14T14:49:52.139Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Dutch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
