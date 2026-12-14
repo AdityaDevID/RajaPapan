@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:56:27.685Z",
- "games": 2194,
- "api": 2058,
- "finished": 2139,
+ "updated": "2026-12-14T14:56:52.174Z",
+ "games": 2195,
+ "api": 2059,
+ "finished": 2140,
  "abandoned": 55,
- "plies": 253704,
- "nodes": 15488,
+ "plies": 253837,
+ "nodes": 15496,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 997,
   "1/2-1/2": 148,
-  "1-0": 994
+  "1-0": 995
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 971,
+  "e4": 972,
   "Nf3": 179,
   "d4": 709,
   "Nc3": 34,
@@ -6238,28 +6238,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B28|Sicilian Defense: O'Kelly Variation, Wing Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a14xtnwktmn9",
-   "d": "2026-12-14T14:03:44.235Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11j9r415z21",
    "d": "2026-12-14T14:03:56.725Z",
@@ -9085,6 +9075,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6y5tqo6day",
+   "d": "2026-12-14T14:56:43.178Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 133,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Wing Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
