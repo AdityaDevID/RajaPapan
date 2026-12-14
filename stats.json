@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:32:21.617Z",
- "games": 1103,
- "api": 968,
- "finished": 1049,
+ "updated": "2026-12-14T08:32:26.925Z",
+ "games": 1104,
+ "api": 969,
+ "finished": 1050,
  "abandoned": 54,
- "plies": 122231,
- "nodes": 7687,
+ "plies": 122344,
+ "nodes": 7697,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 501,
   "1/2-1/2": 74,
-  "1-0": 474
+  "1-0": 475
  },
  "out": {
   "user": 2,
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 3,
-  "b3": 7,
+  "b3": 8,
   "Na3": 3
  },
  "openings": {
@@ -2388,7 +2388,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Modern Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4126,25 +4126,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1hbkalvy9fo",
-   "d": "2026-12-14T07:41:38.577Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "a3",
-    "op": "A00|Anderssen's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a122firuzn2b",
    "d": "2026-12-14T07:41:41.341Z",
@@ -6970,6 +6951,25 @@
     "col": "",
     "fm": "d4",
     "op": "E01|Catalan Opening: Open Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahzm2laaqlq",
+   "d": "2026-12-14T08:32:23.486Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
