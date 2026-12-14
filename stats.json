@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:29:39.834Z",
- "games": 493,
- "api": 358,
- "finished": 439,
+ "updated": "2026-12-14T05:30:04.674Z",
+ "games": 494,
+ "api": 359,
+ "finished": 440,
  "abandoned": 54,
- "plies": 55859,
- "nodes": 2835,
+ "plies": 55918,
+ "nodes": 2844,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 218,
   "1/2-1/2": 46,
-  "1-0": 175
+  "1-0": 176
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 215,
   "Nf3": 47,
-  "d4": 139,
+  "d4": 140,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1933,28 +1933,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D31|Queen's Gambit Declined: Janowski Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a15suxar9qp0",
-   "d": "2026-12-13T22:50:43.134Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 163,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "atiu8fv3vd2",
    "d": "2026-12-13T22:52:17.200Z",
@@ -4787,6 +4777,25 @@
     "col": "",
     "fm": "b4",
     "op": "A00|Polish Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ag3879whi94",
+   "d": "2026-12-14T05:29:54.400Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 59,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Janowski Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
