@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:09:19.113Z",
- "games": 1506,
- "api": 1370,
- "finished": 1451,
+ "updated": "2026-12-14T11:09:38.599Z",
+ "games": 1507,
+ "api": 1371,
+ "finished": 1452,
  "abandoned": 55,
- "plies": 170771,
- "nodes": 10622,
+ "plies": 170868,
+ "nodes": 10630,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 684,
   "1/2-1/2": 96,
-  "1-0": 671
+  "1-0": 672
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 688,
   "Nf3": 126,
-  "d4": 461,
+  "d4": 462,
   "Nc3": 21,
   "g3": 13,
   "d3": 4,
@@ -4773,7 +4773,7 @@
    "none": 0
   },
   "E60|King's Indian Defense: Fianchetto Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5089,25 +5089,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a218yzmd8486",
-   "d": "2026-12-14T10:23:07.738Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 275,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1vjj7t1bbl3",
    "d": "2026-12-14T10:23:27.664Z",
@@ -7933,6 +7914,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1x8somdnbq9",
+   "d": "2026-12-14T11:09:35.156Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E60|King's Indian Defense: Fianchetto Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
