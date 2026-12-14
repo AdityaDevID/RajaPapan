@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:53:11.920Z",
- "games": 587,
- "api": 452,
- "finished": 533,
+ "updated": "2026-12-14T05:53:20.668Z",
+ "games": 588,
+ "api": 453,
+ "finished": 534,
  "abandoned": 54,
- "plies": 64339,
- "nodes": 3626,
+ "plies": 64472,
+ "nodes": 3635,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 264,
   "1/2-1/2": 46,
-  "1-0": 223
+  "1-0": 224
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 254,
-  "Nf3": 52,
+  "Nf3": 53,
   "d4": 173,
   "Nc3": 5,
   "g3": 4,
@@ -1325,7 +1325,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2397,25 +2397,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1erdt6rb9v2",
-   "d": "2026-12-14T03:15:05.788Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D03|Queen's Pawn Game: Torre Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ikemo1li84",
    "d": "2026-12-14T03:17:16.100Z",
@@ -5241,6 +5222,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoz0ac944mq",
+   "d": "2026-12-14T05:53:17.076Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 133,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
