@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:39:14.372Z",
- "games": 748,
- "api": 613,
- "finished": 694,
+ "updated": "2026-12-14T06:39:19.211Z",
+ "games": 749,
+ "api": 614,
+ "finished": 695,
  "abandoned": 54,
- "plies": 81328,
- "nodes": 4960,
+ "plies": 81419,
+ "nodes": 4970,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 335,
   "1/2-1/2": 55,
-  "1-0": 304
+  "1-0": 305
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 326,
   "Nf3": 69,
   "d4": 222,
-  "Nc3": 9,
+  "Nc3": 10,
   "g3": 5,
   "d3": 4,
   "f4": 13,
@@ -390,7 +390,7 @@
    "none": 0
   },
   "A00|Van Geet Opening": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3001,25 +3001,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aap2gefk3n4",
-   "d": "2026-12-14T05:56:48.398Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Englund Gambit: Soller Gambit Deferred",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aua2ot7rn6v",
    "d": "2026-12-14T05:56:52.378Z",
@@ -5845,6 +5826,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "an2c5lwk97t",
+   "d": "2026-12-14T06:39:13.673Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
