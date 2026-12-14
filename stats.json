@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:21:58.275Z",
- "games": 1551,
- "api": 1415,
- "finished": 1496,
+ "updated": "2026-12-14T11:22:35.707Z",
+ "games": 1552,
+ "api": 1416,
+ "finished": 1497,
  "abandoned": 55,
- "plies": 175401,
- "nodes": 10932,
+ "plies": 175517,
+ "nodes": 10940,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 707,
+  "0-1": 708,
   "1/2-1/2": 97,
   "1-0": 692
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 709,
+  "e4": 710,
   "Nf3": 131,
   "d4": 473,
   "Nc3": 22,
@@ -3126,7 +3126,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Myers Attack, with a4": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5170,25 +5170,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a19d6do7l0pk",
-   "d": "2026-12-14T10:36:25.315Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Borg Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2d1g34kzpwp",
    "d": "2026-12-14T10:36:55.240Z",
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1plm8ire0ff",
+   "d": "2026-12-14T11:22:32.092Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Myers Attack, with a4",
     "rt": {},
     "acc": 0,
     "stars": 0,
