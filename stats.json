@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:02:28.453Z",
- "games": 2657,
- "api": 2521,
- "finished": 2602,
+ "updated": "2026-12-14T18:02:35.519Z",
+ "games": 2658,
+ "api": 2522,
+ "finished": 2603,
  "abandoned": 55,
- "plies": 310606,
- "nodes": 18602,
+ "plies": 310705,
+ "nodes": 18609,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1204,
   "1/2-1/2": 188,
-  "1-0": 1210
+  "1-0": 1211
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1187,
-  "Nf3": 214,
+  "Nf3": 215,
   "d4": 851,
   "Nc3": 37,
   "g3": 32,
@@ -3918,7 +3918,7 @@
    "none": 0
   },
   "A07|King's Indian Attack: Keres Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "a1hfwyrlarcm",
-   "d": "2026-12-14T17:04:37.729Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B32|Sicilian Defense: Löwenthal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a13gx855g133",
    "d": "2026-12-14T17:04:53.250Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "d4",
     "op": "E11|Bogo-Indian Defense: Grünfeld Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1s2znpyggb",
+   "d": "2026-12-14T18:02:26.461Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
