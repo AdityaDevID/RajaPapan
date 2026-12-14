@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:09:04.755Z",
- "games": 1331,
- "api": 1195,
- "finished": 1276,
+ "updated": "2026-12-14T10:10:12.101Z",
+ "games": 1332,
+ "api": 1196,
+ "finished": 1277,
  "abandoned": 55,
- "plies": 149510,
- "nodes": 9346,
+ "plies": 149701,
+ "nodes": 9351,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 597,
-  "1/2-1/2": 88,
+  "1/2-1/2": 89,
   "1-0": 591
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 600,
+  "e4": 601,
   "Nf3": 111,
   "d4": 408,
   "Nc3": 17,
@@ -4726,28 +4726,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Richter Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aeomhzztj3",
-   "d": "2026-12-14T09:08:12.646Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Max Lange Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "2quefdftmxn1mgp7",
    "d": "2026-12-14T09:08:37.312Z",
@@ -7580,6 +7570,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27ywikks946",
+   "d": "2026-12-14T10:10:08.122Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Richter Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
