@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:11:10.478Z",
- "games": 1881,
- "api": 1745,
- "finished": 1826,
+ "updated": "2026-12-14T13:11:17.319Z",
+ "games": 1882,
+ "api": 1746,
+ "finished": 1827,
  "abandoned": 55,
- "plies": 214886,
- "nodes": 13271,
+ "plies": 215016,
+ "nodes": 13275,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 853,
+  "0-1": 854,
   "1/2-1/2": 120,
   "1-0": 853
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 848,
+  "e4": 849,
   "Nf3": 159,
   "d4": 591,
   "Nc3": 28,
@@ -5707,28 +5707,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C11|French Defense: Classical Variation, Shirov-Anand Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "apehr7nisws",
-   "d": "2026-12-14T12:17:19.720Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D21|Queen's Gambit Accepted: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2dqlcdrwwh9",
    "d": "2026-12-14T12:17:27.176Z",
@@ -8554,6 +8544,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7la3lyp8hn",
+   "d": "2026-12-14T13:09:07.127Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C11|French Defense: Classical Variation, Shirov-Anand Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
