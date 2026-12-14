@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 14.35 WIB · 394 pembukaan berbeda dari 931 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 14.35 WIB · 394 pembukaan berbeda dari 932 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -33,14 +33,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 24 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 25 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
 | 26 | A13 | English Opening: Agincourt Defense | **6** | 1 / 0 | 0 | 0 | 1 |
-| 27 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 28 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 29 | B00 | Nimzowitsch Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 30 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
-| 31 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 33 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 34 | A40 | Horwitz Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 27 | A40 | Horwitz Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 28 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 29 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 30 | B00 | Nimzowitsch Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 31 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
+| 32 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 34 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 35 | B00 | Nimzowitsch Defense: Mikenas Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 36 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
 | 37 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |

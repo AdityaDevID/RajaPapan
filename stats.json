@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:35:08.129Z",
- "games": 931,
- "api": 796,
- "finished": 877,
+ "updated": "2026-12-14T07:35:13.162Z",
+ "games": 932,
+ "api": 797,
+ "finished": 878,
  "abandoned": 54,
- "plies": 101975,
- "nodes": 6383,
+ "plies": 102049,
+ "nodes": 6393,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 414,
+  "0-1": 415,
   "1/2-1/2": 59,
   "1-0": 404
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 400,
   "Nf3": 85,
-  "d4": 284,
+  "d4": 285,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3640,25 +3640,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1byndcpsvta",
-   "d": "2026-12-14T06:50:26.873Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 283,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aub40uoipcl",
    "d": "2026-12-14T06:52:06.124Z",
@@ -6484,6 +6465,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Sicilian Invitation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1m0xqun7xmx",
+   "d": "2026-12-14T07:35:09.242Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
