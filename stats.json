@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:21:14.175Z",
- "games": 2716,
- "api": 2580,
- "finished": 2661,
+ "updated": "2026-12-14T18:21:20.093Z",
+ "games": 2717,
+ "api": 2581,
+ "finished": 2662,
  "abandoned": 55,
- "plies": 317775,
- "nodes": 18996,
+ "plies": 317876,
+ "nodes": 19004,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1220,
   "1/2-1/2": 192,
-  "1-0": 1249
+  "1-0": 1250
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1207,
   "Nf3": 221,
-  "d4": 876,
+  "d4": 877,
   "Nc3": 39,
   "g3": 32,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 38,
+   "n": 39,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6980,25 +6980,6 @@
  },
  "recent": [
   {
-   "gid": "aelnh2n6qc8",
-   "d": "2026-12-14T17:28:39.218Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 147,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "an974jbvfj3",
    "d": "2026-12-14T17:29:17.642Z",
    "c": {
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Heinola-Deppe Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1epft52cxnw",
+   "d": "2026-12-14T18:21:02.113Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
