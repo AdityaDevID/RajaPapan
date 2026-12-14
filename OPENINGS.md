@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 12.42 WIB · 237 pembukaan berbeda dari 546 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 12.42 WIB · 238 pembukaan berbeda dari 547 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -232,17 +232,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 223 | B61 | Sicilian Defense: Richter-Rauzer Variation, Modern Variation | **1** | 0 / 0 | 0 | 0 | 0 |
 | 224 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 225 | B21 | Sicilian Defense: Smith-Morra Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 226 | D10 | Slav Defense: Exchange Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 227 | A50 | Slav Indian | **1** | 0 / 0 | 0 | 0 | 0 |
-| 228 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 229 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 230 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 231 | A00 | Van't Kruijs Opening | **1** | 0 / 0 | 0 | 0 | 0 |
-| 232 | C25 | Vienna Game: Paulsen Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 233 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 234 | A40 | Zaire Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 235 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 236 | A04 | Zukertort Opening: Ross Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 237 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 226 | D11 | Slav Defense: Breyer Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 227 | D10 | Slav Defense: Exchange Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 228 | A50 | Slav Indian | **1** | 0 / 0 | 0 | 0 | 0 |
+| 229 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 230 | A00 | Van Geet Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 231 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 232 | A00 | Van't Kruijs Opening | **1** | 0 / 0 | 0 | 0 | 0 |
+| 233 | C25 | Vienna Game: Paulsen Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 234 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 235 | A40 | Zaire Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 236 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 237 | A04 | Zukertort Opening: Ross Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 238 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)

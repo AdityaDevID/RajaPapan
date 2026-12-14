@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:42:41.313Z",
- "games": 546,
- "api": 411,
- "finished": 492,
+ "updated": "2026-12-14T05:42:44.461Z",
+ "games": 547,
+ "api": 412,
+ "finished": 493,
  "abandoned": 54,
- "plies": 60806,
- "nodes": 3297,
+ "plies": 60892,
+ "nodes": 3306,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 246,
+  "0-1": 247,
   "1/2-1/2": 46,
   "1-0": 200
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 236,
   "Nf3": 51,
-  "d4": 157,
+  "d4": 158,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -2223,28 +2223,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D11|Slav Defense: Breyer Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ab5ndnwsv6j",
-   "d": "2026-12-14T01:27:12.490Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 226,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aky2u6yjofj",
    "d": "2026-12-14T01:28:40.145Z",
@@ -5077,6 +5067,25 @@
     "col": "",
     "fm": "e4",
     "op": "C21|Center Game: Ross Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hgws2q7s9i",
+   "d": "2026-12-14T05:42:38.872Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D11|Slav Defense: Breyer Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
