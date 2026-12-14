@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:39:02.163Z",
- "games": 2440,
- "api": 2304,
- "finished": 2385,
+ "updated": "2026-12-14T16:39:10.915Z",
+ "games": 2441,
+ "api": 2305,
+ "finished": 2386,
  "abandoned": 55,
- "plies": 283615,
- "nodes": 17177,
+ "plies": 283681,
+ "nodes": 17185,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1106,
+  "0-1": 1107,
   "1/2-1/2": 170,
   "1-0": 1109
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1087,
   "Nf3": 196,
-  "d4": 785,
+  "d4": 786,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -1434,7 +1434,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6584,25 +6584,6 @@
  },
  "recent": [
   {
-   "gid": "a4pbj7kprbr",
-   "d": "2026-12-14T15:36:24.324Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D10|Slav Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a9bwi7e1a5g",
    "d": "2026-12-14T15:36:33.908Z",
    "c": {
@@ -9427,6 +9408,25 @@
     "col": "",
     "fm": "c4",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qpdx3b365q",
+   "d": "2026-12-14T16:38:53.697Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
