@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:49:33.139Z",
- "games": 2459,
- "api": 2323,
- "finished": 2404,
+ "updated": "2026-12-14T16:49:37.294Z",
+ "games": 2460,
+ "api": 2324,
+ "finished": 2405,
  "abandoned": 55,
- "plies": 285855,
- "nodes": 17306,
+ "plies": 285958,
+ "nodes": 17315,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1112,
   "1/2-1/2": 172,
-  "1-0": 1120
+  "1-0": 1121
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1097,
-  "Nf3": 197,
+  "Nf3": 198,
   "d4": 788,
   "Nc3": 34,
   "g3": 30,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 34,
+   "n": 35,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6611,25 +6611,6 @@
  },
  "recent": [
   {
-   "gid": "a5kpt4yihq9",
-   "d": "2026-12-14T15:44:44.707Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ah3i10kgyk3",
    "d": "2026-12-14T15:44:55.068Z",
    "c": {
@@ -9454,6 +9435,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20div47t0k6",
+   "d": "2026-12-14T16:49:29.353Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
