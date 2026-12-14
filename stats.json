@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:15:59.786Z",
- "games": 1728,
- "api": 1592,
- "finished": 1673,
+ "updated": "2026-12-14T12:16:05.832Z",
+ "games": 1729,
+ "api": 1593,
+ "finished": 1674,
  "abandoned": 55,
- "plies": 196411,
- "nodes": 12183,
+ "plies": 196502,
+ "nodes": 12189,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 790,
   "1/2-1/2": 109,
-  "1-0": 774
+  "1-0": 775
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 784,
+  "e4": 785,
   "Nf3": 146,
   "d4": 536,
   "Nc3": 25,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5522,25 +5522,6 @@
  },
  "recent": [
   {
-   "gid": "a1g961zggv76",
-   "d": "2026-12-14T11:31:47.645Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening: Mujannah",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2gb0zrds681",
    "d": "2026-12-14T11:31:55.699Z",
    "c": {
@@ -8365,6 +8346,25 @@
     "col": "",
     "fm": "h3",
     "op": "A00|Global Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ai90si9i4yk",
+   "d": "2026-12-14T12:16:02.092Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
