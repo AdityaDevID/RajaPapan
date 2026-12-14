@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:40:17.501Z",
- "games": 1976,
- "api": 1840,
- "finished": 1921,
+ "updated": "2026-12-14T13:41:06.645Z",
+ "games": 1977,
+ "api": 1841,
+ "finished": 1922,
  "abandoned": 55,
- "plies": 226392,
+ "plies": 226527,
  "nodes": 13940,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 896,
   "1/2-1/2": 127,
-  "1-0": 898
+  "1-0": 899
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 884,
+  "e4": 885,
   "Nf3": 166,
   "d4": 628,
   "Nc3": 29,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 49,
+   "n": 50,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5909,25 +5909,6 @@
  },
  "recent": [
   {
-   "gid": "a8zj1df8ngx",
-   "d": "2026-12-14T12:51:49.127Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 257,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E40|Nimzo-Indian Defense: Rubinstein System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1mmprnfylp9",
    "d": "2026-12-14T12:52:11.679Z",
    "c": {
@@ -8752,6 +8733,25 @@
     "col": "",
     "fm": "d4",
     "op": "C02|French Defense: Advance Variation, Nimzowitsch Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rgjczc1pyd",
+   "d": "2026-12-14T13:40:55.808Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
