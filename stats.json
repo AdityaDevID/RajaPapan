@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:26:32.913Z",
- "games": 1368,
- "api": 1232,
- "finished": 1313,
+ "updated": "2026-12-14T10:26:36.560Z",
+ "games": 1369,
+ "api": 1233,
+ "finished": 1314,
  "abandoned": 55,
- "plies": 154514,
- "nodes": 9609,
+ "plies": 154634,
+ "nodes": 9618,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 612,
+  "0-1": 613,
   "1/2-1/2": 94,
   "1-0": 607
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 618,
   "Nf3": 115,
-  "d4": 421,
+  "d4": 422,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4798,28 +4798,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D02|Queen's Pawn Game: Krause Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1tbejos1iga",
-   "d": "2026-12-14T09:24:06.598Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 195,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Morphy Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a35z3cbjoyf",
    "d": "2026-12-14T09:24:07.469Z",
@@ -7645,6 +7635,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aw8muqxvjn3",
+   "d": "2026-12-14T10:26:29.635Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Krause Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
