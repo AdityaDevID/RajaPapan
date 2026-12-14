@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:13:35.969Z",
- "games": 1523,
- "api": 1387,
- "finished": 1468,
+ "updated": "2026-12-14T11:13:41.871Z",
+ "games": 1524,
+ "api": 1388,
+ "finished": 1469,
  "abandoned": 55,
- "plies": 172122,
- "nodes": 10742,
+ "plies": 172245,
+ "nodes": 10753,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 690,
   "1/2-1/2": 96,
-  "1-0": 682
+  "1-0": 683
  },
  "out": {
   "user": 2,
@@ -74,7 +74,7 @@
   "Nf3": 128,
   "d4": 466,
   "Nc3": 21,
-  "g3": 13,
+  "g3": 14,
   "d3": 4,
   "f4": 21,
   "c4": 128,
@@ -5113,28 +5113,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D34|Tarrasch Defense: Prague Variation, Main Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1gvgiyp4rnx",
-   "d": "2026-12-14T10:28:11.355Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A25|English Opening: King's English Variation, Bremen-Hort Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ac9it08tdej",
    "d": "2026-12-14T10:28:36.870Z",
@@ -7960,6 +7950,25 @@
     "col": "",
     "fm": "e4",
     "op": "C27|Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cvff9t7z71",
+   "d": "2026-12-14T11:13:24.681Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "D34|Tarrasch Defense: Prague Variation, Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
