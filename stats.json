@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:57:47.561Z",
- "games": 2334,
- "api": 2198,
- "finished": 2279,
+ "updated": "2026-12-14T15:57:56.073Z",
+ "games": 2335,
+ "api": 2199,
+ "finished": 2280,
  "abandoned": 55,
- "plies": 270664,
- "nodes": 16455,
+ "plies": 270784,
+ "nodes": 16462,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1065,
+  "0-1": 1066,
   "1/2-1/2": 159,
   "1-0": 1055
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1046,
+  "e4": 1047,
   "Nf3": 187,
   "d4": 744,
   "Nc3": 34,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6449,25 +6449,6 @@
  },
  "recent": [
   {
-   "gid": "a1vtnrdyloqg",
-   "d": "2026-12-14T14:52:47.234Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Spielmann-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1pizd4p9kao",
    "d": "2026-12-14T14:53:06.768Z",
    "c": {
@@ -9292,6 +9273,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahvhbvg9a58",
+   "d": "2026-12-14T15:57:38.339Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
