@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:59:45.172Z",
- "games": 1473,
- "api": 1337,
- "finished": 1418,
+ "updated": "2026-12-14T10:59:51.029Z",
+ "games": 1474,
+ "api": 1338,
+ "finished": 1419,
  "abandoned": 55,
- "plies": 166986,
- "nodes": 10389,
+ "plies": 167178,
+ "nodes": 10395,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 668,
+  "0-1": 669,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 667,
+  "e4": 668,
   "Nf3": 125,
   "d4": 453,
   "Nc3": 20,
@@ -5014,28 +5014,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense: Lion Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a21xajtv6c4c",
-   "d": "2026-12-14T10:05:50.955Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 180,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Slav Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1qb7fdbeikq",
    "d": "2026-12-14T10:05:52.845Z",
@@ -7861,6 +7851,25 @@
     "col": "",
     "fm": "e4",
     "op": "C26|Vienna Game: Falkbeer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a254z77x4qpq",
+   "d": "2026-12-14T10:59:43.037Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 192,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Lion Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
