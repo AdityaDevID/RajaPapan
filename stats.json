@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:02:55.135Z",
- "games": 621,
- "api": 486,
- "finished": 567,
+ "updated": "2026-12-14T06:03:00.777Z",
+ "games": 622,
+ "api": 487,
+ "finished": 568,
  "abandoned": 54,
- "plies": 68341,
- "nodes": 3910,
+ "plies": 68394,
+ "nodes": 3912,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 279,
   "1/2-1/2": 49,
-  "1-0": 239
+  "1-0": 240
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 268,
   "Nf3": 55,
-  "d4": 187,
+  "d4": 188,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -335,7 +335,7 @@
    "none": 1
   },
   "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 1,
@@ -2541,25 +2541,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1cnrpus78gv",
-   "d": "2026-12-14T05:17:13.454Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "afpqwmwkm0m",
    "d": "2026-12-14T05:20:40.488Z",
@@ -5385,6 +5366,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3064oyac3o",
+   "d": "2026-12-14T06:02:56.514Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
