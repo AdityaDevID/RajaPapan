@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:29:53.871Z",
- "games": 1382,
- "api": 1246,
- "finished": 1327,
+ "updated": "2026-12-14T10:29:59.959Z",
+ "games": 1383,
+ "api": 1247,
+ "finished": 1328,
  "abandoned": 55,
- "plies": 155913,
- "nodes": 9712,
+ "plies": 156047,
+ "nodes": 9719,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 617,
-  "1/2-1/2": 94,
+  "1/2-1/2": 95,
   "1-0": 616
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 621,
   "Nf3": 116,
-  "d4": 428,
+  "d4": 429,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -1524,7 +1524,7 @@
    "none": 0
   },
   "E61|King's Indian Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4829,25 +4829,6 @@
  },
  "recent": [
   {
-   "gid": "a27fqjy5i2dp",
-   "d": "2026-12-14T09:29:04.777Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 60,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2b2rl4u1gbc",
    "d": "2026-12-14T09:29:10.792Z",
    "c": {
@@ -7672,6 +7653,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g0aw6odyk1",
+   "d": "2026-12-14T10:29:53.120Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 134,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E61|King's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
