@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:49:34.804Z",
- "games": 1445,
- "api": 1309,
- "finished": 1390,
+ "updated": "2026-12-14T10:50:44.856Z",
+ "games": 1446,
+ "api": 1310,
+ "finished": 1391,
  "abandoned": 55,
- "plies": 163823,
- "nodes": 10185,
+ "plies": 163920,
+ "nodes": 10196,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 649,
   "1/2-1/2": 96,
-  "1-0": 645
+  "1-0": 646
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 653,
-  "Nf3": 121,
+  "Nf3": 122,
   "d4": 444,
   "Nc3": 20,
   "g3": 13,
@@ -4960,28 +4960,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Basman Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1wh45v3yn6a",
-   "d": "2026-12-14T09:55:25.322Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a44nav5uj9o",
    "d": "2026-12-14T09:55:26.125Z",
@@ -7807,6 +7797,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Max Lange Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a110x4m98lo0",
+   "d": "2026-12-14T10:50:41.343Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Basman Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
