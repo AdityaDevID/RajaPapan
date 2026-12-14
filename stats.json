@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:18:54.250Z",
- "games": 2390,
- "api": 2254,
- "finished": 2335,
+ "updated": "2026-12-14T16:20:14.952Z",
+ "games": 2391,
+ "api": 2255,
+ "finished": 2336,
  "abandoned": 55,
- "plies": 277422,
- "nodes": 16836,
+ "plies": 277497,
+ "nodes": 16842,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1084,
   "1/2-1/2": 166,
-  "1-0": 1085
+  "1-0": 1086
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1070,
+  "e4": 1071,
   "Nf3": 192,
   "d4": 766,
   "Nc3": 34,
@@ -120,7 +120,7 @@
    "none": 0
   },
   "C44|King's Knight Opening: Normal Variation": {
-   "n": 8,
+   "n": 9,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6512,25 +6512,6 @@
  },
  "recent": [
   {
-   "gid": "aghrgb2biyt",
-   "d": "2026-12-14T15:15:55.515Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B72|Sicilian Defense: Dragon Variation, Classical Variation, Amsterdam Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "arfst79ct7b",
    "d": "2026-12-14T15:16:07.514Z",
    "c": {
@@ -9355,6 +9336,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13orshi9pku",
+   "d": "2026-12-14T16:20:08.814Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Knight Opening: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
