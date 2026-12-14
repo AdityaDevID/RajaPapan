@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.17 WIB · 712 pembukaan berbeda dari 2.386 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.18 WIB · 712 pembukaan berbeda dari 2.387 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -78,14 +78,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 69 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
 | 70 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
 | 71 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 72 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
-| 73 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
-| 74 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 75 | A48 | London System | **7** | 0 / 0 | 0 | 0 | 0 |
-| 76 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 77 | A50 | Queen's Indian Accelerated | **7** | 0 / 0 | 0 | 0 | 0 |
-| 78 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 79 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 72 | C25 | Vienna Game: Max Lange Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 73 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
+| 74 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
+| 75 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 76 | A48 | London System | **7** | 0 / 0 | 0 | 0 | 0 |
+| 77 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 78 | A50 | Queen's Indian Accelerated | **7** | 0 / 0 | 0 | 0 | 0 |
+| 79 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 80 | A06 | Zukertort Opening: Tennison Gambit | **7** | 1 / 1 | 0 | 0 | 1 |
 | 81 | B02 | Alekhine Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 82 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
