@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:15:40.312Z",
- "games": 1529,
- "api": 1393,
- "finished": 1474,
+ "updated": "2026-12-14T11:15:48.141Z",
+ "games": 1530,
+ "api": 1394,
+ "finished": 1475,
  "abandoned": 55,
- "plies": 172867,
- "nodes": 10792,
+ "plies": 172953,
+ "nodes": 10798,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 693,
+  "0-1": 694,
   "1/2-1/2": 96,
   "1-0": 685
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 697,
+  "e4": 698,
   "Nf3": 129,
   "d4": 468,
   "Nc3": 21,
@@ -2937,7 +2937,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense, Three Pawn Attack": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5134,25 +5134,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a271fd8mlsdk",
-   "d": "2026-12-14T10:29:18.446Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ap7wqvga5h4",
    "d": "2026-12-14T10:29:34.643Z",
@@ -7978,6 +7959,25 @@
     "col": "",
     "fm": "d4",
     "op": "D38|Queen's Gambit Declined: Ragozin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ndt4t9u2hs",
+   "d": "2026-12-14T11:15:44.415Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
