@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:53:01.511Z",
- "games": 1651,
- "api": 1515,
- "finished": 1596,
+ "updated": "2026-12-14T11:53:14.693Z",
+ "games": 1652,
+ "api": 1516,
+ "finished": 1597,
  "abandoned": 55,
- "plies": 187453,
- "nodes": 11633,
+ "plies": 187535,
+ "nodes": 11638,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 751,
+  "0-1": 752,
   "1/2-1/2": 106,
   "1-0": 739
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 752,
-  "Nf3": 141,
+  "Nf3": 142,
   "d4": 511,
   "Nc3": 22,
   "g3": 14,
@@ -156,7 +156,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Anti-Torre": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5324,25 +5324,6 @@
  },
  "recent": [
   {
-   "gid": "alz4uvnn52j",
-   "d": "2026-12-14T11:07:53.942Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 158,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D32|Tarrasch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22rqdqhgdf7",
    "d": "2026-12-14T11:08:06.299Z",
    "c": {
@@ -8167,6 +8148,25 @@
     "col": "",
     "fm": "d4",
     "op": "E61|King's Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rs1e6byjla",
+   "d": "2026-12-14T11:53:10.912Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 82,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Anti-Torre",
     "rt": {},
     "acc": 0,
     "stars": 0,
