@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:18:44.528Z",
- "games": 872,
- "api": 737,
- "finished": 818,
+ "updated": "2026-12-14T07:19:54.534Z",
+ "games": 873,
+ "api": 738,
+ "finished": 819,
  "abandoned": 54,
- "plies": 94735,
- "nodes": 5923,
+ "plies": 94891,
+ "nodes": 5930,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 389,
+  "0-1": 390,
   "1/2-1/2": 58,
   "1-0": 371
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 382,
+  "e4": 383,
   "Nf3": 78,
   "d4": 261,
   "Nc3": 13,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3424,25 +3424,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2gbl7r11j5t",
-   "d": "2026-12-14T06:32:40.428Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1pnjcsdfdy4",
    "d": "2026-12-14T06:32:40.814Z",
@@ -6268,6 +6249,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d3girfx9tu",
+   "d": "2026-12-14T07:19:51.193Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
