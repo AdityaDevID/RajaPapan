@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:35:33.301Z",
- "games": 934,
- "api": 799,
- "finished": 880,
+ "updated": "2026-12-14T07:35:45.358Z",
+ "games": 935,
+ "api": 800,
+ "finished": 881,
  "abandoned": 54,
- "plies": 102298,
- "nodes": 6401,
+ "plies": 102451,
+ "nodes": 6411,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 416,
   "1/2-1/2": 59,
-  "1-0": 405
+  "1-0": 406
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 401,
-  "Nf3": 85,
+  "Nf3": 86,
   "d4": 286,
   "Nc3": 14,
   "g3": 5,
@@ -3646,28 +3646,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A47|Pseudo Queen's Indian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a31ws17c4lq",
-   "d": "2026-12-14T06:53:11.286Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 209,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2ch8foj2ngk",
    "d": "2026-12-14T06:53:25.463Z",
@@ -6493,6 +6483,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Kiel Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c8d0monect",
+   "d": "2026-12-14T07:35:41.925Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A47|Pseudo Queen's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
