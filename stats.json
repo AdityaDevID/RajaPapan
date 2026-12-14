@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:16:01.051Z",
- "games": 2241,
- "api": 2105,
- "finished": 2186,
+ "updated": "2026-12-14T15:16:14.459Z",
+ "games": 2242,
+ "api": 2106,
+ "finished": 2187,
  "abandoned": 55,
- "plies": 259177,
- "nodes": 15812,
+ "plies": 259444,
+ "nodes": 15821,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1018,
   "1/2-1/2": 150,
-  "1-0": 1018
+  "1-0": 1019
  },
  "out": {
   "user": 2,
@@ -74,7 +74,7 @@
   "Nf3": 181,
   "d4": 723,
   "Nc3": 34,
-  "g3": 24,
+  "g3": 25,
   "d3": 4,
   "f4": 29,
   "c4": 183,
@@ -6319,28 +6319,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A07|King's Indian Attack: Pachman System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aaq0jvwxszg",
-   "d": "2026-12-14T14:19:10.244Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1n1qys28a3t",
    "d": "2026-12-14T14:20:34.045Z",
@@ -9166,6 +9156,25 @@
     "col": "",
     "fm": "e4",
     "op": "B72|Sicilian Defense: Dragon Variation, Classical Variation, Amsterdam Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arfst79ct7b",
+   "d": "2026-12-14T15:16:07.514Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 267,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A07|King's Indian Attack: Pachman System",
     "rt": {},
     "acc": 0,
     "stars": 0,
