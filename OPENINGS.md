@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 14.14 WIB · 368 pembukaan berbeda dari 860 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 14.14 WIB · 368 pembukaan berbeda dari 861 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -32,12 +32,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 23 | A45 | Indian Defense: Accelerated London System | **6** | 0 / 0 | 0 | 0 | 0 |
 | 24 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
 | 25 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 26 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 27 | A03 | Bird Opening: Dutch Variation | **5** | 4 / 0 | 0 | 0 | 3 |
-| 28 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 29 | C00 | French Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 30 | A40 | Horwitz Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 31 | B00 | Nimzowitsch Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 26 | B00 | Nimzowitsch Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 27 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 28 | A03 | Bird Opening: Dutch Variation | **5** | 4 / 0 | 0 | 0 | 3 |
+| 29 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 30 | C00 | French Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 31 | A40 | Horwitz Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 32 | B00 | Nimzowitsch Defense: Mikenas Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 33 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
 | 34 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
