@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:34:55.698Z",
- "games": 930,
- "api": 795,
- "finished": 876,
+ "updated": "2026-12-14T07:35:08.129Z",
+ "games": 931,
+ "api": 796,
+ "finished": 877,
  "abandoned": 54,
- "plies": 101898,
- "nodes": 6373,
+ "plies": 101975,
+ "nodes": 6383,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 414,
   "1/2-1/2": 59,
-  "1-0": 403
+  "1-0": 404
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 400,
-  "Nf3": 84,
+  "Nf3": 85,
   "d4": 284,
   "Nc3": 14,
   "g3": 5,
@@ -3628,28 +3628,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Sicilian Invitation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2e76iq624g2",
-   "d": "2026-12-14T06:50:26.177Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1byndcpsvta",
    "d": "2026-12-14T06:50:26.873Z",
@@ -6475,6 +6465,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D05|Queen's Pawn Game: Colle System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aihwn4ohxy4",
+   "d": "2026-12-14T07:35:04.982Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Sicilian Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,
