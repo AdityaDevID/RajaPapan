@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:32:24.242Z",
- "games": 919,
- "api": 784,
- "finished": 865,
+ "updated": "2026-12-14T07:32:30.583Z",
+ "games": 920,
+ "api": 785,
+ "finished": 866,
  "abandoned": 54,
- "plies": 100814,
- "nodes": 6289,
+ "plies": 100934,
+ "nodes": 6300,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 409,
+  "0-1": 410,
   "1/2-1/2": 59,
   "1-0": 397
  },
@@ -76,7 +76,7 @@
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
-  "f4": 15,
+  "f4": 16,
   "c4": 92,
   "Nh3": 1,
   "b4": 7,
@@ -3574,28 +3574,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A02|Bird Opening: Horsefly Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "adpxu1ndy0w",
-   "d": "2026-12-14T06:46:25.515Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 275,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E60|Indian Defense: West Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2nlthdkixv",
    "d": "2026-12-14T06:47:20.390Z",
@@ -6421,6 +6411,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Zukertort Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aw1cr9a6mzw",
+   "d": "2026-12-14T07:32:26.682Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening: Horsefly Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
