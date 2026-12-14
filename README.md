@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1483-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10463-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1484-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10472-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-550-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.483** |
-| 🔌 Di antaranya dari API publik | 1.347 |
-| ✅ Selesai | 1.428 |
+| 🎮 Total pertandingan | **1.484** |
+| 🔌 Di antaranya dari API publik | 1.348 |
+| ✅ Selesai | 1.429 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.463** |
-| ♟️ Total langkah dimainkan (semua game) | 168.044 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.472** |
+| ♟️ Total langkah dimainkan (semua game) | 168.110 |
 | 📖 Pembukaan berbeda yang muncul | 550 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,7 +81,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `e4` — 674× (45,4%)
 - `d4` — 455× (30,7%)
 - `Nf3` — 126× (8,5%)
-- `c4` — 124× (8,4%)
+- `c4` — 125× (8,4%)
 - `f4` — 21× (1,4%)
 - `Nc3` — 20× (1,3%)
 - `b3` — 14× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.02 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Agincourt Defense | 66 |
 | 14 Des 2026, 18.02 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game | 117 |
 | 14 Des 2026, 18.02 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 102 |
 | 14 Des 2026, 18.01 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 83 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.00 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game | 53 |
 | 14 Des 2026, 18.00 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense | 122 |
 | 14 Des 2026, 18.00 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Ross Gambit | 92 |
-| 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | Philidor Defense: Lion Variation | 192 |
 
 ## 🗂️ Cara data disimpan
 
