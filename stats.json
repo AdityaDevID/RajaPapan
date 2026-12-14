@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:52:07.205Z",
- "games": 2010,
- "api": 1874,
- "finished": 1955,
+ "updated": "2026-12-14T13:52:27.881Z",
+ "games": 2011,
+ "api": 1875,
+ "finished": 1956,
  "abandoned": 55,
- "plies": 230713,
- "nodes": 14202,
+ "plies": 230772,
+ "nodes": 14211,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 915,
   "1/2-1/2": 131,
-  "1-0": 909
+  "1-0": 910
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 892,
   "Nf3": 168,
   "d4": 641,
-  "Nc3": 29,
+  "Nc3": 30,
   "g3": 18,
   "d3": 4,
   "f4": 27,
@@ -5977,28 +5977,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B82|Sicilian Defense: Scheveningen Variation, Tal Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1vu2z9qlusz",
-   "d": "2026-12-14T13:05:46.696Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 189,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "axk5z8hca94",
    "d": "2026-12-14T13:06:00.899Z",
@@ -8824,6 +8814,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense, Queen's Indian Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1t7z1fgucrn",
+   "d": "2026-12-14T13:52:23.664Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 59,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "B82|Sicilian Defense: Scheveningen Variation, Tal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
