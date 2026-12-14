@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:38:09.046Z",
- "games": 2294,
- "api": 2158,
- "finished": 2239,
+ "updated": "2026-12-14T15:38:41.385Z",
+ "games": 2295,
+ "api": 2159,
+ "finished": 2240,
  "abandoned": 55,
- "plies": 265697,
- "nodes": 16168,
+ "plies": 265778,
+ "nodes": 16176,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1043,
   "1/2-1/2": 156,
-  "1-0": 1040
+  "1-0": 1041
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1024,
+  "e4": 1025,
   "Nf3": 185,
   "d4": 734,
   "Nc3": 34,
@@ -4179,7 +4179,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Wheeler Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6367,25 +6367,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aq4vctl8e1l",
-   "d": "2026-12-14T14:36:12.595Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7u71fwg6dj",
    "d": "2026-12-14T14:36:33.032Z",
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1651iktajp6",
+   "d": "2026-12-14T15:38:37.270Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Wheeler Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
