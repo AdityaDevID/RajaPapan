@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:26:36.560Z",
- "games": 1369,
- "api": 1233,
- "finished": 1314,
+ "updated": "2026-12-14T10:27:20.705Z",
+ "games": 1370,
+ "api": 1234,
+ "finished": 1315,
  "abandoned": 55,
- "plies": 154634,
- "nodes": 9618,
+ "plies": 154831,
+ "nodes": 9627,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 613,
   "1/2-1/2": 94,
-  "1-0": 607
+  "1-0": 608
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 618,
-  "Nf3": 115,
+  "Nf3": 116,
   "d4": 422,
   "Nc3": 17,
   "g3": 13,
@@ -3225,7 +3225,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: St. George Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4810,25 +4810,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a35z3cbjoyf",
-   "d": "2026-12-14T09:24:07.469Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15ewj939gjt",
    "d": "2026-12-14T09:24:07.651Z",
@@ -7654,6 +7635,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Krause Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1t1nmia9jxd",
+   "d": "2026-12-14T10:27:16.524Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 197,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
