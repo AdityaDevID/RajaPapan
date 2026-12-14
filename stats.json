@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:14:27.968Z",
- "games": 1341,
- "api": 1205,
- "finished": 1286,
+ "updated": "2026-12-14T10:14:34.250Z",
+ "games": 1342,
+ "api": 1206,
+ "finished": 1287,
  "abandoned": 55,
- "plies": 150757,
- "nodes": 9418,
+ "plies": 150972,
+ "nodes": 9424,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 600,
-  "1/2-1/2": 89,
+  "1/2-1/2": 90,
   "1-0": 597
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 605,
+  "e4": 606,
   "Nf3": 113,
   "d4": 411,
   "Nc3": 17,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4757,25 +4757,6 @@
  },
  "recent": [
   {
-   "gid": "a1fv25errkzs",
-   "d": "2026-12-14T09:11:54.187Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a13vqin2h470",
    "d": "2026-12-14T09:12:45.124Z",
    "c": {
@@ -7600,6 +7581,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1bkx8gxgt6c",
+   "d": "2026-12-14T10:14:30.538Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 215,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
