@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:21:49.539Z",
- "games": 1077,
- "api": 942,
- "finished": 1023,
+ "updated": "2026-12-14T08:21:58.657Z",
+ "games": 1078,
+ "api": 943,
+ "finished": 1024,
  "abandoned": 54,
- "plies": 119166,
- "nodes": 7487,
+ "plies": 119217,
+ "nodes": 7496,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 488,
   "1/2-1/2": 70,
-  "1-0": 465
+  "1-0": 466
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 474,
   "Nf3": 96,
-  "d4": 329,
+  "d4": 330,
   "Nc3": 15,
   "g3": 9,
   "d3": 4,
@@ -4051,28 +4051,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A41|Rat Defense: English Rat": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1eiiv4uxtzs",
-   "d": "2026-12-14T07:34:09.565Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 162,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D27|Queen's Gambit Accepted: Furman Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avbk0wwf946",
    "d": "2026-12-14T07:34:15.339Z",
@@ -6898,6 +6888,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Lasker Simul Special",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29o06f4bxfc",
+   "d": "2026-12-14T08:21:55.486Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A41|Rat Defense: English Rat",
     "rt": {},
     "acc": 0,
     "stars": 0,
