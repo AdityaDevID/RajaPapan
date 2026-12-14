@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1074-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7466-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1075-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7473-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-440-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.074** |
-| 🔌 Di antaranya dari API publik | 939 |
-| ✅ Selesai | 1.020 |
+| 🎮 Total pertandingan | **1.075** |
+| 🔌 Di antaranya dari API publik | 940 |
+| ✅ Selesai | 1.021 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.466** |
-| ♟️ Total langkah dimainkan (semua game) | 118.959 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.473** |
+| ♟️ Total langkah dimainkan (semua game) | 119.027 |
 | 📖 Pembukaan berbeda yang muncul | 440 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,8 +80,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 - `e4` — 473× (44%)
 - `d4` — 329× (30,6%)
+- `Nf3` — 96× (8,9%)
 - `c4` — 96× (8,9%)
-- `Nf3` — 95× (8,8%)
 - `f4` — 19× (1,8%)
 - `Nc3` — 15× (1,4%)
 - `g3` — 8× (0,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.21 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Attack | 68 |
 | 14 Des 2026, 15.21 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 104 |
 | 14 Des 2026, 15.20 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening: Reversed Norwegian Defense | 118 |
 | 14 Des 2026, 15.20 WIB | ⚪ Putih menang | 🔌 API | Ruy Lopez: Steinitz Defense | 81 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.19 WIB | 🤝 Seri | 🔌 API | Zukertort Opening: Slav Invitation | 191 |
 | 14 Des 2026, 15.18 WIB | ⚪ Putih menang | 🔌 API | King's Indian Defense | 143 |
 | 14 Des 2026, 15.17 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Graz Attack | 70 |
-| 14 Des 2026, 15.16 WIB | ⚪ Putih menang | 🔌 API | Italian Game: Classical Variation, Giuoco Pianissimo, with a6 | 127 |
 
 ## 🗂️ Cara data disimpan
 

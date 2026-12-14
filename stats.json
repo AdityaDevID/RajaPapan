@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:21:25.618Z",
- "games": 1074,
- "api": 939,
- "finished": 1020,
+ "updated": "2026-12-14T08:21:28.171Z",
+ "games": 1075,
+ "api": 940,
+ "finished": 1021,
  "abandoned": 54,
- "plies": 118959,
- "nodes": 7466,
+ "plies": 119027,
+ "nodes": 7473,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 486,
+  "0-1": 487,
   "1/2-1/2": 70,
   "1-0": 464
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 473,
-  "Nf3": 95,
+  "Nf3": 96,
   "d4": 329,
   "Nc3": 15,
   "g3": 8,
@@ -1326,7 +1326,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4054,25 +4054,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aysjzvtn2zc",
-   "d": "2026-12-14T07:33:09.579Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1v89015oodz",
    "d": "2026-12-14T07:33:29.028Z",
@@ -6898,6 +6879,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7ieschhehm",
+   "d": "2026-12-14T08:21:23.715Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
