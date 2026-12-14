@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:33:33.918Z",
- "games": 726,
- "api": 591,
- "finished": 672,
+ "updated": "2026-12-14T06:33:42.767Z",
+ "games": 727,
+ "api": 592,
+ "finished": 673,
  "abandoned": 54,
- "plies": 79067,
- "nodes": 4769,
+ "plies": 79191,
+ "nodes": 4779,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 324,
+  "0-1": 325,
   "1/2-1/2": 55,
   "1-0": 293
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 317,
-  "Nf3": 64,
+  "Nf3": 65,
   "d4": 216,
   "Nc3": 9,
   "g3": 5,
@@ -2917,28 +2917,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A15|English Opening: Anglo-Indian Defense, Grünfeld Formation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a25jsxjn1x1",
-   "d": "2026-12-14T05:50:30.858Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Marshall Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a27i87qml5qm",
    "d": "2026-12-14T05:50:55.656Z",
@@ -5764,6 +5754,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1tydjc1bwdx",
+   "d": "2026-12-14T06:32:20.788Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A15|English Opening: Anglo-Indian Defense, Grünfeld Formation",
     "rt": {},
     "acc": 0,
     "stars": 0,
