@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:24:24.748Z",
- "games": 1752,
- "api": 1616,
- "finished": 1697,
+ "updated": "2026-12-14T12:24:51.709Z",
+ "games": 1753,
+ "api": 1617,
+ "finished": 1698,
  "abandoned": 55,
- "plies": 199384,
- "nodes": 12344,
+ "plies": 199519,
+ "nodes": 12352,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 797,
   "1/2-1/2": 109,
-  "1-0": 791
+  "1-0": 792
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 796,
+  "e4": 797,
   "Nf3": 147,
   "d4": 546,
   "Nc3": 25,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5558,25 +5558,6 @@
  },
  "recent": [
   {
-   "gid": "apsvpddv14o",
-   "d": "2026-12-14T11:39:04.619Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "axshzplnwar",
    "d": "2026-12-14T11:39:16.725Z",
    "c": {
@@ -8401,6 +8382,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ah25a8l5wk",
+   "d": "2026-12-14T12:24:47.967Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
