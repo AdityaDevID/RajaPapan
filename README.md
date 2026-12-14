@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-746-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4941-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-747-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4951-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-323-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **746** |
-| 🔌 Di antaranya dari API publik | 611 |
-| ✅ Selesai | 692 |
+| 🎮 Total pertandingan | **747** |
+| 🔌 Di antaranya dari API publik | 612 |
+| ✅ Selesai | 693 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.941** |
-| ♟️ Total langkah dimainkan (semua game) | 81.008 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.951** |
+| ♟️ Total langkah dimainkan (semua game) | 81.104 |
 | 📖 Pembukaan berbeda yang muncul | 323 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 325× (43,6%)
-- `d4` — 221× (29,6%)
+- `e4` — 325× (43,5%)
+- `d4` — 222× (29,7%)
 - `c4` — 77× (10,3%)
 - `Nf3` — 69× (9,2%)
 - `f4` — 13× (1,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.39 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense | 96 |
 | 14 Des 2026, 13.38 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation | 73 |
 | 14 Des 2026, 13.38 WIB | ⚫ Hitam menang | 🔌 API | Bird Opening: Dutch Variation | 124 |
 | 14 Des 2026, 13.38 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Woodchuck Variation | 74 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.36 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Dutch Variation | 76 |
 | 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 135 |
 | 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Quiet System | 57 |
-| 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 123 |
 
 ## 🗂️ Cara data disimpan
 
