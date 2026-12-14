@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:00:05.417Z",
- "games": 1020,
- "api": 885,
- "finished": 966,
+ "updated": "2026-12-14T08:00:13.342Z",
+ "games": 1021,
+ "api": 886,
+ "finished": 967,
  "abandoned": 54,
- "plies": 112466,
- "nodes": 7049,
+ "plies": 112734,
+ "nodes": 7054,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 457,
+  "0-1": 458,
   "1/2-1/2": 64,
   "1-0": 445
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 449,
   "Nf3": 89,
-  "d4": 313,
+  "d4": 314,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -2874,7 +2874,7 @@
    "none": 0
   },
   "A46|Indian Defense: Knights Variation, Alburt-Miles Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a14yjj5e79uq",
-   "d": "2026-12-14T07:18:32.384Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 106,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C23|Bishop's Opening: Boi Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a14bulnjy6i5",
    "d": "2026-12-14T07:18:40.833Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11r87wkn9sq",
+   "d": "2026-12-14T08:00:09.370Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 268,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
