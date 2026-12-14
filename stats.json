@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:51:21.718Z",
- "games": 988,
- "api": 853,
- "finished": 934,
+ "updated": "2026-12-14T07:51:27.395Z",
+ "games": 989,
+ "api": 854,
+ "finished": 935,
  "abandoned": 54,
- "plies": 108566,
- "nodes": 6813,
+ "plies": 108620,
+ "nodes": 6821,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 439,
+  "0-1": 440,
   "1/2-1/2": 62,
   "1-0": 433
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 430,
+  "e4": 431,
   "Nf3": 87,
   "d4": 303,
   "Nc3": 14,
@@ -3826,28 +3826,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B15|Caro-Kann Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "av6alli0iqz",
-   "d": "2026-12-14T07:08:33.672Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A41|Old Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11597idkz1n",
    "d": "2026-12-14T07:08:57.381Z",
@@ -6673,6 +6663,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19y62c1ibbi",
+   "d": "2026-12-14T07:51:24.015Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 54,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B15|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
