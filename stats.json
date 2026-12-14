@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:31:29.685Z",
- "games": 916,
- "api": 781,
- "finished": 862,
+ "updated": "2026-12-14T07:31:52.919Z",
+ "games": 917,
+ "api": 782,
+ "finished": 863,
  "abandoned": 54,
- "plies": 100186,
- "nodes": 6265,
+ "plies": 100359,
+ "nodes": 6274,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 408,
   "1/2-1/2": 59,
-  "1-0": 395
+  "1-0": 396
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 396,
   "Nf3": 82,
-  "d4": 279,
+  "d4": 280,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 10,
+   "n": 11,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3569,25 +3569,6 @@
  },
  "recent": [
   {
-   "gid": "a29rgy7l98zf",
-   "d": "2026-12-14T06:45:40.662Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a5x5m45pbd4",
    "d": "2026-12-14T06:45:49.489Z",
    "c": {
@@ -6412,6 +6393,25 @@
     "col": "",
     "fm": "d4",
     "op": "D49|Semi-Slav Defense: Meran Variation, Sozin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1o6nfakun1i",
+   "d": "2026-12-14T07:31:49.339Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 173,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
