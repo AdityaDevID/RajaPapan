@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:45:29.697Z",
- "games": 969,
- "api": 834,
- "finished": 915,
+ "updated": "2026-12-14T07:45:32.655Z",
+ "games": 970,
+ "api": 835,
+ "finished": 916,
  "abandoned": 54,
- "plies": 106194,
- "nodes": 6672,
+ "plies": 106305,
+ "nodes": 6681,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 433,
   "1/2-1/2": 60,
-  "1-0": 422
+  "1-0": 423
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 419,
   "Nf3": 87,
-  "d4": 297,
+  "d4": 298,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3784,25 +3784,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1cjke8pdugs",
-   "d": "2026-12-14T07:01:49.443Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1s46oypip8",
    "d": "2026-12-14T07:02:52.215Z",
@@ -6628,6 +6609,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10tgyuu48tu",
+   "d": "2026-12-14T07:45:27.996Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
