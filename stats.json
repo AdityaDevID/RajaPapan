@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:24:19.505Z",
- "games": 1751,
- "api": 1615,
- "finished": 1696,
+ "updated": "2026-12-14T12:24:24.748Z",
+ "games": 1752,
+ "api": 1616,
+ "finished": 1697,
  "abandoned": 55,
- "plies": 199107,
- "nodes": 12337,
+ "plies": 199384,
+ "nodes": 12344,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 797,
   "1/2-1/2": 109,
-  "1-0": 790
+  "1-0": 791
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 795,
+  "e4": 796,
   "Nf3": 147,
   "d4": 546,
   "Nc3": 25,
@@ -2937,7 +2937,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense, Three Pawn Attack": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5557,25 +5557,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1xdl7dbg2m3",
-   "d": "2026-12-14T11:38:44.633Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 190,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "apsvpddv14o",
    "d": "2026-12-14T11:39:04.619Z",
@@ -8401,6 +8382,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense: Senechaud Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10cbtwx25el",
+   "d": "2026-12-14T12:24:16.587Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 277,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,

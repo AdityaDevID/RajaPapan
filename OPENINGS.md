@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.24 WIB · 607 pembukaan berbeda dari 1.751 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.24 WIB · 607 pembukaan berbeda dari 1.752 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -39,12 +39,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 30 | E61 | King's Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
 | 31 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
 | 32 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 33 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 34 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 35 | D02 | Queen's Pawn Game: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 36 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
-| 37 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 38 | C00 | French Defense: St. George Defense, Three Pawn Attack | **8** | 0 / 0 | 0 | 0 | 0 |
+| 33 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 34 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 35 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 36 | D02 | Queen's Pawn Game: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 37 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
+| 38 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 39 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
 | 40 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 41 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
