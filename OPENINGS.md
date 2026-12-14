@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 22.44 WIB · 700 pembukaan berbeda dari 2.311 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 22.45 WIB · 700 pembukaan berbeda dari 2.312 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -74,11 +74,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 65 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
 | 66 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
 | 67 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 68 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 69 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
-| 70 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 71 | D02 | Queen's Pawn Game: Zukertort Variation | **7** | 0 / 1 | 0 | 0 | 1 |
-| 72 | D10 | Slav Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 68 | D10 | Slav Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 69 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 70 | C00 | French Defense | **7** | 1 / 0 | 0 | 0 | 0 |
+| 71 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 72 | D02 | Queen's Pawn Game: Zukertort Variation | **7** | 0 / 1 | 0 | 0 | 1 |
 | 73 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 74 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 75 | A06 | Zukertort Opening: Tennison Gambit | **7** | 1 / 1 | 0 | 0 | 1 |
