@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:52:30.558Z",
- "games": 2322,
- "api": 2186,
- "finished": 2267,
+ "updated": "2026-12-14T15:52:49.653Z",
+ "games": 2323,
+ "api": 2187,
+ "finished": 2268,
  "abandoned": 55,
- "plies": 268913,
- "nodes": 16363,
+ "plies": 269087,
+ "nodes": 16370,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1058,
-  "1/2-1/2": 157,
+  "1/2-1/2": 158,
   "1-0": 1052
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1039,
+  "e4": 1040,
   "Nf3": 187,
   "d4": 743,
   "Nc3": 34,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6431,25 +6431,6 @@
  },
  "recent": [
   {
-   "gid": "aog9yydm3jz",
-   "d": "2026-12-14T14:47:39.417Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 290,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a224bxn1wrt1",
    "d": "2026-12-14T14:47:58.363Z",
    "c": {
@@ -9274,6 +9255,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aie35znjfyh",
+   "d": "2026-12-14T15:52:21.258Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 174,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
