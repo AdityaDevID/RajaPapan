@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:19:07.818Z",
- "games": 677,
- "api": 542,
- "finished": 623,
+ "updated": "2026-12-14T06:19:11.652Z",
+ "games": 678,
+ "api": 543,
+ "finished": 624,
  "abandoned": 54,
- "plies": 73994,
- "nodes": 4375,
+ "plies": 74119,
+ "nodes": 4385,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 302,
   "1/2-1/2": 54,
-  "1-0": 267
+  "1-0": 268
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 293,
   "Nf3": 59,
-  "d4": 202,
+  "d4": 203,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2791,28 +2791,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A45|Indian Defense: Gibbins-Weidenhagen Gambit, Maltese Falcon": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a4btca808cb",
-   "d": "2026-12-14T05:37:00.195Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 55,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1pzdaozzvsg",
    "d": "2026-12-14T05:37:03.039Z",
@@ -5638,6 +5628,25 @@
     "col": "",
     "fm": "d4",
     "op": "D21|Queen's Gambit Accepted: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2c7xcp0k2j6",
+   "d": "2026-12-14T06:18:57.279Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Gibbins-Weidenhagen Gambit, Maltese Falcon",
     "rt": {},
     "acc": 0,
     "stars": 0,
