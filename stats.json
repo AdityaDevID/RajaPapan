@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:03:58.703Z",
- "games": 1856,
- "api": 1720,
- "finished": 1801,
+ "updated": "2026-12-14T13:04:06.248Z",
+ "games": 1857,
+ "api": 1721,
+ "finished": 1802,
  "abandoned": 55,
- "plies": 211756,
- "nodes": 13111,
+ "plies": 211853,
+ "nodes": 13118,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 841,
   "1/2-1/2": 119,
-  "1-0": 841
+  "1-0": 842
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 835,
+  "e4": 836,
   "Nf3": 159,
   "d4": 583,
   "Nc3": 26,
@@ -3801,7 +3801,7 @@
    "none": 0
   },
   "C10|French Defense: Paulsen Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5701,25 +5701,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1qmyf9zr7p2",
-   "d": "2026-12-14T12:09:15.008Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Mengarini's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aclsotjfhf9",
    "d": "2026-12-14T12:09:19.965Z",
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "abjanquy0js",
+   "d": "2026-12-14T12:59:39.100Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
