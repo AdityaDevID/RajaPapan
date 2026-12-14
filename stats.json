@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:19:19.855Z",
- "games": 2248,
- "api": 2112,
- "finished": 2193,
+ "updated": "2026-12-14T15:19:40.820Z",
+ "games": 2249,
+ "api": 2113,
+ "finished": 2194,
  "abandoned": 55,
- "plies": 260245,
- "nodes": 15863,
+ "plies": 260389,
+ "nodes": 15869,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1020,
-  "1/2-1/2": 151,
+  "1/2-1/2": 152,
   "1-0": 1022
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 997,
+  "e4": 998,
   "Nf3": 182,
   "d4": 726,
   "Nc3": 34,
@@ -93,7 +93,7 @@
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -6332,25 +6332,6 @@
  },
  "recent": [
   {
-   "gid": "a17470x47jl2",
-   "d": "2026-12-14T14:21:27.881Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 157,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a29j045nemy",
    "d": "2026-12-14T14:21:43.164Z",
    "c": {
@@ -9175,6 +9156,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahx9nsqh789",
+   "d": "2026-12-14T15:19:32.538Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
