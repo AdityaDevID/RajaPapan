@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:40:10.064Z",
- "games": 539,
- "api": 404,
- "finished": 485,
+ "updated": "2026-12-14T05:40:31.283Z",
+ "games": 540,
+ "api": 405,
+ "finished": 486,
  "abandoned": 54,
- "plies": 60214,
- "nodes": 3238,
+ "plies": 60271,
+ "nodes": 3242,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 243,
   "1/2-1/2": 46,
-  "1-0": 196
+  "1-0": 197
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 231,
+  "e4": 232,
   "Nf3": 50,
   "d4": 156,
   "Nc3": 4,
@@ -2135,7 +2135,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2199,25 +2199,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22il6weuk2v",
-   "d": "2026-12-14T01:10:05.113Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 157,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1nlyfhgd41k",
    "d": "2026-12-14T01:13:19.947Z",
@@ -5050,6 +5031,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Graz Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "abjjsu8zbqa",
+   "d": "2026-12-14T05:40:25.680Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
