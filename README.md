@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1585-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11180-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1586-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11187-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-570-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.585** |
-| 🔌 Di antaranya dari API publik | 1.449 |
-| ✅ Selesai | 1.530 |
+| 🎮 Total pertandingan | **1.586** |
+| 🔌 Di antaranya dari API publik | 1.450 |
+| ✅ Selesai | 1.531 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.180** |
-| ♟️ Total langkah dimainkan (semua game) | 179.401 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.187** |
+| ♟️ Total langkah dimainkan (semua game) | 179.471 |
 | 📖 Pembukaan berbeda yang muncul | 570 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 720× (45,4%)
+- `e4` — 721× (45,5%)
 - `d4` — 488× (30,8%)
 - `Nf3` — 135× (8,5%)
 - `c4` — 133× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.33 WIB | ⚫ Hitam menang | 🔌 API | Center Game Accepted | 70 |
 | 14 Des 2026, 18.33 WIB | ⚫ Hitam menang | 🔌 API | English Defense | 78 |
 | 14 Des 2026, 18.33 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense | 71 |
 | 14 Des 2026, 18.33 WIB | ⚫ Hitam menang | 🔌 API | Old Indian Defense: Czech Variation, with Nc3 | 124 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.31 WIB | ⚪ Putih menang | 🔌 API | Bird Opening: Mujannah | 107 |
 | 14 Des 2026, 18.31 WIB | ⚪ Putih menang | 🔌 API | Horwitz Defense | 109 |
 | 14 Des 2026, 18.30 WIB | ⚫ Hitam menang | 🔌 API | French Defense | 204 |
-| 14 Des 2026, 18.30 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense | 104 |
 
 ## 🗂️ Cara data disimpan
 
