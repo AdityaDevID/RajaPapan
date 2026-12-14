@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:33:33.297Z",
- "games": 1390,
- "api": 1254,
- "finished": 1335,
+ "updated": "2026-12-14T10:33:39.269Z",
+ "games": 1391,
+ "api": 1255,
+ "finished": 1336,
  "abandoned": 55,
- "plies": 156940,
+ "plies": 157238,
  "nodes": 9765,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 619,
+  "0-1": 620,
   "1/2-1/2": 95,
   "1-0": 621
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 624,
+  "e4": 625,
   "Nf3": 118,
   "d4": 431,
   "Nc3": 17,
@@ -327,7 +327,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 14,
+   "n": 15,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -4838,25 +4838,6 @@
  },
  "recent": [
   {
-   "gid": "a1sj2cjou2wt",
-   "d": "2026-12-14T09:31:42.089Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1noswt1i5lf",
    "d": "2026-12-14T09:32:03.750Z",
    "c": {
@@ -7681,6 +7662,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ai1yrimgxw",
+   "d": "2026-12-14T10:33:35.376Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 298,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
     "rt": {},
     "acc": 0,
     "stars": 0,
