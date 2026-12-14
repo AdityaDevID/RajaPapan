@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:37:36.178Z",
- "games": 1405,
- "api": 1269,
- "finished": 1350,
+ "updated": "2026-12-14T10:37:58.780Z",
+ "games": 1406,
+ "api": 1270,
+ "finished": 1351,
  "abandoned": 55,
- "plies": 159063,
- "nodes": 9876,
+ "plies": 159131,
+ "nodes": 9883,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 625,
+  "0-1": 626,
   "1/2-1/2": 95,
   "1-0": 630
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 632,
   "Nf3": 120,
-  "d4": 434,
+  "d4": 435,
   "Nc3": 18,
   "g3": 13,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4873,25 +4873,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "awnio62r1rw",
-   "d": "2026-12-14T09:40:33.579Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 192,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1coosqa4alv",
    "d": "2026-12-14T09:40:41.003Z",
@@ -7717,6 +7698,25 @@
     "col": "",
     "fm": "d4",
     "op": "E61|King's Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29lvpi1m7u3",
+   "d": "2026-12-14T10:37:55.059Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
