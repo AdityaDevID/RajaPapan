@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:14:16.116Z",
- "games": 2529,
- "api": 2393,
- "finished": 2474,
+ "updated": "2026-12-14T17:14:23.085Z",
+ "games": 2530,
+ "api": 2394,
+ "finished": 2475,
  "abandoned": 55,
- "plies": 294703,
- "nodes": 17754,
+ "plies": 294856,
+ "nodes": 17761,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1140,
-  "1/2-1/2": 181,
+  "1/2-1/2": 182,
   "1-0": 1153
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1131,
   "Nf3": 200,
-  "d4": 812,
+  "d4": 813,
   "Nc3": 35,
   "g3": 30,
   "d3": 4,
@@ -3459,7 +3459,7 @@
    "none": 0
   },
   "A50|Queen's Indian Accelerated": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6728,25 +6728,6 @@
  },
  "recent": [
   {
-   "gid": "airfooqi7rn",
-   "d": "2026-12-14T16:16:12.781Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a11xo45ta9e0",
    "d": "2026-12-14T16:16:27.538Z",
    "c": {
@@ -9571,6 +9552,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "av1viq708rn",
+   "d": "2026-12-14T17:14:11.863Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Queen's Indian Accelerated",
     "rt": {},
     "acc": 0,
     "stars": 0,

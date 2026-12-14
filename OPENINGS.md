@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.14 WIB · 737 pembukaan berbeda dari 2.529 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.14 WIB · 737 pembukaan berbeda dari 2.530 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -76,19 +76,19 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 67 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
 | 68 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 69 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 70 | D02 | Queen's Pawn Game: Zukertort Variation | **8** | 0 / 1 | 0 | 0 | 1 |
-| 71 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 72 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 73 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
-| 74 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 75 | A06 | Zukertort Opening: Tennison Gambit | **8** | 1 / 1 | 0 | 0 | 1 |
-| 76 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
-| 77 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 78 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
-| 79 | C00 | French Defense: St. George Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 80 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 81 | C41 | Philidor Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 82 | A50 | Queen's Indian Accelerated | **7** | 0 / 0 | 0 | 0 | 0 |
+| 70 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
+| 71 | D02 | Queen's Pawn Game: Zukertort Variation | **8** | 0 / 1 | 0 | 0 | 1 |
+| 72 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 73 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 74 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
+| 75 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 76 | A06 | Zukertort Opening: Tennison Gambit | **8** | 1 / 1 | 0 | 0 | 1 |
+| 77 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
+| 78 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 79 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
+| 80 | C00 | French Defense: St. George Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 81 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 82 | C41 | Philidor Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 83 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
 | 84 | D11 | Slav Defense: Modern Line | **7** | 0 / 0 | 0 | 0 | 0 |
 | 85 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
