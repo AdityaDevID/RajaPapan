@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:05:06.292Z",
- "games": 469,
- "api": 334,
- "finished": 415,
+ "updated": "2026-12-14T05:08:54.441Z",
+ "games": 470,
+ "api": 335,
+ "finished": 416,
  "abandoned": 54,
- "plies": 53514,
- "nodes": 2631,
+ "plies": 53734,
+ "nodes": 2640,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 207,
+  "0-1": 208,
   "1/2-1/2": 45,
   "1-0": 163
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 57,
+  "c4": 58,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1106,7 +1106,7 @@
    "none": 0
   },
   "A11|English Opening: Caro-Kann Defensive System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1809,25 +1809,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a19sqgfk1uke",
-   "d": "2026-12-13T21:42:17.903Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "g6fmqk5tmxmdbb3c",
    "d": "2026-12-13T21:46:10.675Z",
@@ -4666,6 +4647,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1l4wap3ogp5",
+   "d": "2026-12-14T05:08:46.534Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 220,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A11|English Opening: Caro-Kann Defensive System",
     "rt": {},
     "acc": 0,
     "stars": 0,
