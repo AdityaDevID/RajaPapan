@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:19:34.886Z",
- "games": 2710,
- "api": 2574,
- "finished": 2655,
+ "updated": "2026-12-14T18:19:53.281Z",
+ "games": 2711,
+ "api": 2575,
+ "finished": 2656,
  "abandoned": 55,
- "plies": 316968,
- "nodes": 18967,
+ "plies": 317268,
+ "nodes": 18968,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1219,
+  "0-1": 1220,
   "1/2-1/2": 192,
   "1-0": 1244
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1205,
   "Nf3": 221,
-  "d4": 872,
+  "d4": 873,
   "Nc3": 39,
   "g3": 32,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 44,
+   "n": 45,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6980,25 +6980,6 @@
  },
  "recent": [
   {
-   "gid": "a1i8o666st9h",
-   "d": "2026-12-14T17:25:06.241Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2f2pdq83fvj",
    "d": "2026-12-14T17:25:22.890Z",
    "c": {
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10k99zi4yk6",
+   "d": "2026-12-14T18:19:27.028Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 300,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
