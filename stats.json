@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:44:44.920Z",
- "games": 967,
- "api": 832,
- "finished": 913,
+ "updated": "2026-12-14T07:45:07.254Z",
+ "games": 968,
+ "api": 833,
+ "finished": 914,
  "abandoned": 54,
- "plies": 105930,
- "nodes": 6655,
+ "plies": 106036,
+ "nodes": 6664,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 431,
+  "0-1": 432,
   "1/2-1/2": 60,
   "1-0": 422
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 417,
+  "e4": 418,
   "Nf3": 87,
   "d4": 297,
   "Nc3": 14,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3775,25 +3775,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1mlwnivtjp5",
-   "d": "2026-12-14T07:01:46.228Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 157,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1c0gnn1z02c",
    "d": "2026-12-14T07:01:46.798Z",
@@ -6619,6 +6600,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Paulsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2gci501m2sg",
+   "d": "2026-12-14T07:44:49.901Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
