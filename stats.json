@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:41:29.569Z",
- "games": 1613,
- "api": 1477,
- "finished": 1558,
+ "updated": "2026-12-14T11:41:54.217Z",
+ "games": 1614,
+ "api": 1478,
+ "finished": 1559,
  "abandoned": 55,
- "plies": 182904,
- "nodes": 11369,
+ "plies": 183051,
+ "nodes": 11377,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 737,
   "1/2-1/2": 103,
-  "1-0": 718
+  "1-0": 719
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 14,
   "d3": 4,
   "f4": 22,
-  "c4": 135,
+  "c4": 136,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -579,7 +579,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 21,
+   "n": 22,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5270,25 +5270,6 @@
  },
  "recent": [
   {
-   "gid": "a1i57a0zo9au",
-   "d": "2026-12-14T10:56:56.432Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 52,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1d7ccr6e7qe",
    "d": "2026-12-14T10:57:17.339Z",
    "c": {
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avrhzs79jmi",
+   "d": "2026-12-14T11:41:50.453Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
