@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2565-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17990-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2566-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17998-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-745-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.565** |
-| 🔌 Di antaranya dari API publik | 2.429 |
-| ✅ Selesai | 2.510 |
+| 🎮 Total pertandingan | **2.566** |
+| 🔌 Di antaranya dari API publik | 2.430 |
+| ✅ Selesai | 2.511 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.990** |
-| ♟️ Total langkah dimainkan (semua game) | 299.526 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.998** |
+| ♟️ Total langkah dimainkan (semua game) | 299.693 |
 | 📖 Pembukaan berbeda yang muncul | 745 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -86,7 +86,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `g3` — 31× (1,2%)
 - `f4` — 31× (1,2%)
 - `b3` — 30× (1,2%)
-- `e3` — 13× (0,5%)
+- `e3` — 14× (0,5%)
 - `b4` — 8× (0,3%)
 
 ## 📖 Pembukaan yang sudah dimainkan
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.28 WIB | ⚪ Putih menang | 🔌 API | Van't Kruijs Opening | 167 |
 | 15 Des 2026, 00.27 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Pfeiffer Gambit | 94 |
 | 15 Des 2026, 00.27 WIB | 🤝 Seri | 🔌 API | Semi-Slav Defense: Chigorin Defense | 282 |
 | 15 Des 2026, 00.27 WIB | ⚪ Putih menang | 🔌 API | Petrov's Defense: Modern Attack, Center Attack | 93 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.24 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 119 |
 | 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 100 |
 | 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 64 |
-| 15 Des 2026, 00.24 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 144 |
 
 ## 🗂️ Cara data disimpan
 

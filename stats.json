@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:28:01.309Z",
- "games": 2565,
- "api": 2429,
- "finished": 2510,
+ "updated": "2026-12-14T17:28:17.760Z",
+ "games": 2566,
+ "api": 2430,
+ "finished": 2511,
  "abandoned": 55,
- "plies": 299526,
- "nodes": 17990,
+ "plies": 299693,
+ "nodes": 17998,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1156,
   "1/2-1/2": 186,
-  "1-0": 1168
+  "1-0": 1169
  },
  "out": {
   "user": 2,
@@ -87,7 +87,7 @@
   "a4": 2,
   "f3": 2,
   "a3": 2,
-  "e3": 13,
+  "e3": 14,
   "b3": 30,
   "Na3": 3
  },
@@ -2091,7 +2091,7 @@
    "none": 0
   },
   "A00|Van't Kruijs Opening": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6800,25 +6800,6 @@
  },
  "recent": [
   {
-   "gid": "a9dokuvngba",
-   "d": "2026-12-14T16:30:39.401Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 53,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense: Raphael Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "anasvbrubqg",
    "d": "2026-12-14T16:30:44.638Z",
    "c": {
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Pfeiffer Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2fmq00ja66f",
+   "d": "2026-12-14T17:28:13.142Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 167,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
