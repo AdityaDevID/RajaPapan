@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.46 WIB · 501 pembukaan berbeda dari 1.278 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.47 WIB · 501 pembukaan berbeda dari 1.279 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -38,16 +38,16 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 29 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **8** | 0 / 0 | 0 | 0 | 0 |
 | 30 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
 | 31 | A50 | Slav Indian | **8** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 33 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 34 | D30 | Queen's Gambit Declined | **7** | 0 / 0 | 0 | 0 | 0 |
-| 35 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 36 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
-| 37 | B20 | Sicilian Defense: Keres Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 38 | A43 | Benoni Defense: French Benoni | **6** | 0 / 0 | 0 | 0 | 0 |
-| 39 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 40 | A30 | English Opening: Symmetrical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 41 | A00 | Hungarian Opening | **6** | 1 / 0 | 0 | 0 | 1 |
+| 32 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 33 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 34 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 35 | D30 | Queen's Gambit Declined | **7** | 0 / 0 | 0 | 0 | 0 |
+| 36 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 37 | B50 | Sicilian Defense | **7** | 1 / 0 | 0 | 0 | 1 |
+| 38 | B20 | Sicilian Defense: Keres Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 39 | A43 | Benoni Defense: French Benoni | **6** | 0 / 0 | 0 | 0 | 0 |
+| 40 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 41 | A30 | English Opening: Symmetrical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 42 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 43 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
 | 44 | D02 | Queen's Pawn Game: Symmetrical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
