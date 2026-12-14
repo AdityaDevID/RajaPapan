@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:09:58.362Z",
- "games": 846,
- "api": 711,
- "finished": 792,
+ "updated": "2026-12-14T07:10:03.502Z",
+ "games": 847,
+ "api": 712,
+ "finished": 793,
  "abandoned": 54,
- "plies": 91753,
- "nodes": 5712,
+ "plies": 91780,
+ "nodes": 5720,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 371,
   "1/2-1/2": 58,
-  "1-0": 363
+  "1-0": 364
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 372,
+  "e4": 373,
   "Nf3": 75,
   "d4": 255,
   "Nc3": 12,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3397,25 +3397,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ajnggrcv6sq",
-   "d": "2026-12-14T06:25:07.798Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 265,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1gpnui7e97l",
    "d": "2026-12-14T06:25:31.066Z",
@@ -6241,6 +6222,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Accelerated Panov Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqrbpxzk16x",
+   "d": "2026-12-14T07:09:57.345Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 27,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
