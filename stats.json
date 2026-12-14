@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:03:18.608Z",
- "games": 825,
- "api": 690,
- "finished": 771,
+ "updated": "2026-12-14T07:03:43.916Z",
+ "games": 826,
+ "api": 691,
+ "finished": 772,
  "abandoned": 54,
- "plies": 89590,
- "nodes": 5552,
+ "plies": 89698,
+ "nodes": 5562,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 363,
+  "0-1": 364,
   "1/2-1/2": 58,
   "1-0": 350
  },
@@ -73,7 +73,7 @@
   "e4": 360,
   "Nf3": 75,
   "d4": 250,
-  "Nc3": 11,
+  "Nc3": 12,
   "g3": 5,
   "d3": 4,
   "f4": 13,
@@ -3304,28 +3304,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Reversed Nimzowitsch": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a26wd93ncmbw",
-   "d": "2026-12-14T06:18:34.727Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C56|Italian Game: Scotch Gambit, Double Gambit Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11forronrlj",
    "d": "2026-12-14T06:19:02.758Z",
@@ -6151,6 +6141,25 @@
     "col": "",
     "fm": "e4",
     "op": "C12|French Defense: Classical, 4. Bg5",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1i3okzavy8n",
+   "d": "2026-12-14T07:03:40.118Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
     "rt": {},
     "acc": 0,
     "stars": 0,
