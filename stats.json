@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:33:21.470Z",
- "games": 510,
- "api": 375,
- "finished": 456,
+ "updated": "2026-12-14T05:33:35.200Z",
+ "games": 511,
+ "api": 376,
+ "finished": 457,
  "abandoned": 54,
- "plies": 57503,
- "nodes": 2986,
+ "plies": 57652,
+ "nodes": 2994,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 227,
   "1/2-1/2": 46,
-  "1-0": 183
+  "1-0": 184
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 217,
+  "e4": 218,
   "Nf3": 49,
   "d4": 149,
   "Nc3": 3,
@@ -2014,28 +2014,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B27|Sicilian Defense: Hyperaccelerated Pterodactyl": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ayvsioix5mx",
-   "d": "2026-12-13T23:48:08.554Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acx75sr3vja",
    "d": "2026-12-13T23:50:49.619Z",
@@ -4868,6 +4858,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24raiqibvog",
+   "d": "2026-12-14T05:33:31.103Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 149,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
     "rt": {},
     "acc": 0,
     "stars": 0,
