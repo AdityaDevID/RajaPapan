@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:53:59.413Z",
- "games": 1457,
- "api": 1321,
- "finished": 1402,
+ "updated": "2026-12-14T10:54:45.529Z",
+ "games": 1458,
+ "api": 1322,
+ "finished": 1403,
  "abandoned": 55,
- "plies": 165070,
- "nodes": 10281,
+ "plies": 165200,
+ "nodes": 10291,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 656,
+  "0-1": 657,
   "1/2-1/2": 96,
   "1-0": 650
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 655,
+  "e4": 656,
   "Nf3": 125,
   "d4": 449,
   "Nc3": 20,
@@ -957,7 +957,7 @@
    "none": 0
   },
   "B00|Pirc Defense": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5000,25 +5000,6 @@
  },
  "recent": [
   {
-   "gid": "a7mgfelrnrg",
-   "d": "2026-12-14T09:58:55.811Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 134,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D30|Queen's Gambit Declined",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1t7184bz5da",
    "d": "2026-12-14T09:59:17.302Z",
    "c": {
@@ -7843,6 +7824,25 @@
     "col": "",
     "fm": "d4",
     "op": "D85|Grünfeld Defense: Exchange Variation, Modern Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aco6p2txhmz",
+   "d": "2026-12-14T10:54:41.655Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Pirc Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
