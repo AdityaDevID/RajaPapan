@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:18:57.648Z",
- "games": 1543,
- "api": 1407,
- "finished": 1488,
+ "updated": "2026-12-14T11:20:15.963Z",
+ "games": 1544,
+ "api": 1408,
+ "finished": 1489,
  "abandoned": 55,
- "plies": 174560,
- "nodes": 10883,
+ "plies": 174658,
+ "nodes": 10891,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 702,
+  "0-1": 703,
   "1/2-1/2": 97,
   "1-0": 689
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 706,
+  "e4": 707,
   "Nf3": 129,
   "d4": 470,
   "Nc3": 22,
@@ -3027,7 +3027,7 @@
    "none": 0
   },
   "B06|Modern Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5170,25 +5170,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2eknrvgdjxa",
-   "d": "2026-12-14T10:34:37.764Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Two Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18lbqjucaw6",
    "d": "2026-12-14T10:35:36.726Z",
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "c4",
     "op": "A34|English Opening: Symmetrical Variation, Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ijzl1kudk5",
+   "d": "2026-12-14T11:20:10.964Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 98,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
