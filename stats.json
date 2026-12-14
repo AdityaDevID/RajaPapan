@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:11:27.116Z",
- "games": 653,
- "api": 518,
- "finished": 599,
+ "updated": "2026-12-14T06:11:44.077Z",
+ "games": 654,
+ "api": 519,
+ "finished": 600,
  "abandoned": 54,
- "plies": 71587,
- "nodes": 4179,
+ "plies": 71683,
+ "nodes": 4186,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 292,
+  "0-1": 293,
   "1/2-1/2": 52,
   "1-0": 255
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 279,
+  "e4": 280,
   "Nf3": 58,
   "d4": 198,
   "Nc3": 7,
@@ -111,7 +111,7 @@
    "none": 0
   },
   "B50|Sicilian Defense": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2686,25 +2686,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1l15p7fpi69",
-   "d": "2026-12-14T05:32:12.912Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hi65no2uh1",
    "d": "2026-12-14T05:32:17.531Z",
@@ -5530,6 +5511,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avzyf3yopqy",
+   "d": "2026-12-14T06:11:40.479Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
