@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:47:24.191Z",
- "games": 1439,
- "api": 1303,
- "finished": 1384,
+ "updated": "2026-12-14T10:47:53.984Z",
+ "games": 1440,
+ "api": 1304,
+ "finished": 1385,
  "abandoned": 55,
- "plies": 163080,
- "nodes": 10139,
+ "plies": 163179,
+ "nodes": 10147,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 644,
   "1/2-1/2": 96,
-  "1-0": 644
+  "1-0": 645
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 649,
+  "e4": 650,
   "Nf3": 121,
   "d4": 443,
   "Nc3": 20,
@@ -4942,28 +4942,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B28|Sicilian Defense: O'Kelly Variation, Venice System, Gambit Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1odw1zspcre",
-   "d": "2026-12-14T09:53:28.387Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 133,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense: Standard Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1d7joj7pt5r",
    "d": "2026-12-14T09:53:01.879Z",
@@ -7789,6 +7779,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Scotch Variation, Belgrade Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wyierj0yp3",
+   "d": "2026-12-14T10:47:49.891Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Venice System, Gambit Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
