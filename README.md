@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2469-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17379-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2470-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17384-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-726-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.469** |
-| 🔌 Di antaranya dari API publik | 2.333 |
-| ✅ Selesai | 2.414 |
+| 🎮 Total pertandingan | **2.470** |
+| 🔌 Di antaranya dari API publik | 2.334 |
+| ✅ Selesai | 2.415 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.379** |
-| ♟️ Total langkah dimainkan (semua game) | 286.971 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.384** |
+| ♟️ Total langkah dimainkan (semua game) | 287.029 |
 | 📖 Pembukaan berbeda yang muncul | 726 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.102× (44,6%)
-- `d4` — 789× (32%)
+- `e4` — 1.103× (44,7%)
+- `d4` — 789× (31,9%)
 - `c4` — 207× (8,4%)
 - `Nf3` — 199× (8,1%)
 - `Nc3` — 34× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.52 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 58 |
 | 14 Des 2026, 23.52 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 165 |
 | 14 Des 2026, 23.51 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Scorpion-Horus Gambit | 84 |
 | 14 Des 2026, 23.51 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation | 122 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.50 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Open | 188 |
 | 14 Des 2026, 23.50 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Open | 43 |
 | 14 Des 2026, 23.49 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 78 |
-| 14 Des 2026, 23.49 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 103 |
 
 ## 🗂️ Cara data disimpan
 
