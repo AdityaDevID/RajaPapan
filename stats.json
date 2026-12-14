@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:53:15.477Z",
- "games": 995,
- "api": 860,
- "finished": 941,
+ "updated": "2026-12-14T07:53:31.748Z",
+ "games": 996,
+ "api": 861,
+ "finished": 942,
  "abandoned": 54,
- "plies": 109379,
- "nodes": 6865,
+ "plies": 109670,
+ "nodes": 6874,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 443,
   "1/2-1/2": 62,
-  "1-0": 436
+  "1-0": 437
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 434,
+  "e4": 435,
   "Nf3": 87,
   "d4": 306,
   "Nc3": 14,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3856,25 +3856,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a24kjtougoo3",
-   "d": "2026-12-14T07:09:52.544Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqrbpxzk16x",
    "d": "2026-12-14T07:09:57.345Z",
@@ -6700,6 +6681,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense: Nimzowitsch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2gl14r3p0he",
+   "d": "2026-12-14T07:53:27.975Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 291,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
