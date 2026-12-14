@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.37 WIB · 531 pembukaan berbeda dari 1.404 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.37 WIB · 531 pembukaan berbeda dari 1.405 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -45,11 +45,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 36 | A30 | English Opening: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 37 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 38 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 39 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 40 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 41 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 42 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 43 | E61 | King's Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 39 | E61 | King's Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 40 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 41 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 42 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 43 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
 | 44 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 45 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
 | 46 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
