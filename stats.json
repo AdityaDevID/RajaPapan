@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:01:40.538Z",
- "games": 617,
- "api": 482,
- "finished": 563,
+ "updated": "2026-12-14T06:02:01.325Z",
+ "games": 618,
+ "api": 483,
+ "finished": 564,
  "abandoned": 54,
- "plies": 67753,
- "nodes": 3882,
+ "plies": 67918,
+ "nodes": 3888,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 277,
   "1/2-1/2": 49,
-  "1-0": 237
+  "1-0": 238
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 267,
   "Nf3": 54,
-  "d4": 185,
+  "d4": 186,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -2520,28 +2520,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Blackmar-Diemer Gambit Accepted: Euwe Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a29vuzkwj2kv",
-   "d": "2026-12-14T05:03:34.172Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Czech-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a28hj5u7s0z4",
    "d": "2026-12-14T05:04:59.566Z",
@@ -5367,6 +5357,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adasplkw8qi",
+   "d": "2026-12-14T06:01:57.845Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 165,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Blackmar-Diemer Gambit Accepted: Euwe Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
