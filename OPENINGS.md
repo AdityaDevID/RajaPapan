@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.06 WIB · 597 pembukaan berbeda dari 1.699 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.06 WIB · 597 pembukaan berbeda dari 1.700 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -67,18 +67,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 58 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 59 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 60 | C20 | King's Pawn Game: Mengarini's Opening | **6** | 0 / 0 | 0 | 0 | 0 |
-| 61 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 62 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 63 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 64 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 65 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
-| 66 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 67 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 68 | C40 | Elephant Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 69 | A15 | English Opening: Anglo-Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 70 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
-| 71 | C44 | King's Knight Opening: Normal Variation | **5** | 1 / 0 | 0 | 0 | 1 |
-| 72 | C44 | King's Pawn Game: Tayler Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 61 | C44 | King's Pawn Game: Tayler Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 62 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 63 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 64 | B01 | Scandinavian Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 65 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 66 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
+| 67 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 68 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 69 | C40 | Elephant Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 70 | A15 | English Opening: Anglo-Indian Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 71 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
+| 72 | C44 | King's Knight Opening: Normal Variation | **5** | 1 / 0 | 0 | 0 | 1 |
 | 73 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 74 | B00 | Pirc Defense | **5** | 1 / 0 | 0 | 0 | 0 |
 | 75 | D02 | Queen's Pawn Game: London System, with e6 | **5** | 0 / 0 | 0 | 0 | 0 |

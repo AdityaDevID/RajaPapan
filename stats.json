@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:06:30.145Z",
- "games": 1699,
- "api": 1563,
- "finished": 1644,
+ "updated": "2026-12-14T12:06:54.336Z",
+ "games": 1700,
+ "api": 1564,
+ "finished": 1645,
  "abandoned": 55,
- "plies": 192876,
- "nodes": 11977,
+ "plies": 192982,
+ "nodes": 11983,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 774,
+  "0-1": 775,
   "1/2-1/2": 109,
   "1-0": 761
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 772,
+  "e4": 773,
   "Nf3": 146,
   "d4": 528,
   "Nc3": 24,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5468,25 +5468,6 @@
  },
  "recent": [
   {
-   "gid": "arrb4hy3lkz",
-   "d": "2026-12-14T11:21:38.154Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 165,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a23naodk2ugt",
    "d": "2026-12-14T11:21:51.207Z",
    "c": {
@@ -8311,6 +8292,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11broye3ksf",
+   "d": "2026-12-14T12:06:50.493Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
