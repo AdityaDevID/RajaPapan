@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:26:05.985Z",
- "games": 895,
- "api": 760,
- "finished": 841,
+ "updated": "2026-12-14T07:26:09.511Z",
+ "games": 896,
+ "api": 761,
+ "finished": 842,
  "abandoned": 54,
- "plies": 97648,
- "nodes": 6118,
+ "plies": 97795,
+ "nodes": 6127,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 397,
   "1/2-1/2": 59,
-  "1-0": 385
+  "1-0": 386
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 387,
+  "e4": 388,
   "Nf3": 80,
   "d4": 271,
   "Nc3": 14,
@@ -3484,28 +3484,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C31|King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1b61nnwq70t",
-   "d": "2026-12-14T06:38:59.715Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1oppobwebnj",
    "d": "2026-12-14T06:39:00.553Z",
@@ -6331,6 +6321,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a50r0ufihhm",
+   "d": "2026-12-14T07:26:02.701Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
