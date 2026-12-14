@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2533-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2534-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17783-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-739-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.533** |
-| 🔌 Di antaranya dari API publik | 2.397 |
-| ✅ Selesai | 2.478 |
+| 🎮 Total pertandingan | **2.534** |
+| 🔌 Di antaranya dari API publik | 2.398 |
+| ✅ Selesai | 2.479 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.783** |
-| ♟️ Total langkah dimainkan (semua game) | 295.119 |
+| ♟️ Total langkah dimainkan (semua game) | 295.249 |
 | 📖 Pembukaan berbeda yang muncul | 739 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 - `e4` — 1.133× (44,7%)
 - `d4` — 814× (32,1%)
-- `c4` — 208× (8,2%)
+- `c4` — 209× (8,2%)
 - `Nf3` — 200× (7,9%)
 - `Nc3` — 35× (1,4%)
 - `f4` — 31× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.15 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation | 130 |
 | 15 Des 2026, 00.15 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense | 99 |
 | 15 Des 2026, 00.14 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Forgacs Variation | 76 |
 | 15 Des 2026, 00.14 WIB | ⚫ Hitam menang | 🔌 API | Italian Game: Giuoco Pianissimo, Dubois Variation | 88 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.12 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 140 |
 | 15 Des 2026, 00.12 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense: Toikkanen Gambit | 146 |
 | 15 Des 2026, 00.12 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: Old Benoni | 82 |
-| 15 Des 2026, 00.10 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Max Lange Defense | 189 |
 
 ## 🗂️ Cara data disimpan
 

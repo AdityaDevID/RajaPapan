@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.15 WIB · 739 pembukaan berbeda dari 2.533 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.15 WIB · 739 pembukaan berbeda dari 2.534 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -60,17 +60,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 51 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
 | 52 | A03 | Bird Opening: Dutch Variation | **9** | 4 / 0 | 0 | 0 | 3 |
 | 53 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **9** | 0 / 0 | 0 | 0 | 0 |
-| 54 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 55 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
-| 56 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 57 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
-| 58 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 59 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 60 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
-| 61 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
-| 62 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
-| 63 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 64 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 54 | A28 | English Opening: King's English Variation, Four Knights Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 55 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 56 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
+| 57 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 58 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
+| 59 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 60 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 61 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
+| 62 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
+| 63 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
+| 64 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
 | 65 | C00 | French Defense | **8** | 1 / 0 | 0 | 0 | 0 |
 | 66 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 67 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
