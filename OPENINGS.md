@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.20 WIB · 634 pembukaan berbeda dari 1.912 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.21 WIB · 634 pembukaan berbeda dari 1.913 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -64,13 +64,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 55 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
 | 56 | A03 | Bird Opening: Dutch Variation | **7** | 4 / 0 | 0 | 0 | 3 |
 | 57 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 58 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 59 | C44 | King's Pawn Game: Tayler Opening | **7** | 0 / 0 | 0 | 0 | 0 |
-| 60 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 61 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 62 | B23 | Sicilian Defense: Closed, Traditional | **7** | 3 / 0 | 0 | 0 | 3 |
-| 63 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
-| 64 | A15 | English Opening: Anglo-Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 58 | A15 | English Opening: Anglo-Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 59 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 60 | C44 | King's Pawn Game: Tayler Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 61 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 62 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 63 | B23 | Sicilian Defense: Closed, Traditional | **7** | 3 / 0 | 0 | 0 | 3 |
+| 64 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
 | 65 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 66 | C00 | French Defense | **6** | 1 / 0 | 0 | 0 | 0 |
 | 67 | C10 | French Defense: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
