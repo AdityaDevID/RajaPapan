@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:19:39.728Z",
- "games": 679,
- "api": 544,
- "finished": 625,
+ "updated": "2026-12-14T06:19:47.377Z",
+ "games": 680,
+ "api": 545,
+ "finished": 626,
  "abandoned": 54,
- "plies": 74226,
- "nodes": 4392,
+ "plies": 74373,
+ "nodes": 4400,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 302,
   "1/2-1/2": 54,
-  "1-0": 269
+  "1-0": 270
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 293,
+  "e4": 294,
   "Nf3": 59,
   "d4": 204,
   "Nc3": 9,
@@ -2800,28 +2800,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C68|Ruy Lopez: Exchange Variation, Keres Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1u5jltpf4u3",
-   "d": "2026-12-14T05:38:15.528Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1b8t3vcoh6d",
    "d": "2026-12-14T05:38:28.456Z",
@@ -5647,6 +5637,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "atjoo035mjh",
+   "d": "2026-12-14T06:19:43.304Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C68|Ruy Lopez: Exchange Variation, Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
