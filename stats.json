@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:40:49.931Z",
- "games": 950,
- "api": 815,
- "finished": 896,
+ "updated": "2026-12-14T07:41:29.684Z",
+ "games": 951,
+ "api": 816,
+ "finished": 897,
  "abandoned": 54,
- "plies": 104027,
- "nodes": 6521,
+ "plies": 104235,
+ "nodes": 6529,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 421,
+  "0-1": 422,
   "1/2-1/2": 59,
   "1-0": 416
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 411,
   "Nf3": 87,
-  "d4": 289,
+  "d4": 290,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -2874,7 +2874,7 @@
    "none": 0
   },
   "A46|Indian Defense: Knights Variation, Alburt-Miles Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3703,25 +3703,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a102w222nags",
-   "d": "2026-12-14T06:57:41.604Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 55,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: Drazic Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aboh973bcyi",
    "d": "2026-12-14T06:56:59.030Z",
@@ -6547,6 +6528,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q7nvy7qn0x",
+   "d": "2026-12-14T07:41:12.615Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 208,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
