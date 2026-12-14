@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:57:45.372Z",
- "games": 801,
- "api": 666,
- "finished": 747,
+ "updated": "2026-12-14T06:58:01.393Z",
+ "games": 802,
+ "api": 667,
+ "finished": 748,
  "abandoned": 54,
- "plies": 87369,
- "nodes": 5362,
+ "plies": 87467,
+ "nodes": 5369,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 356,
+  "0-1": 357,
   "1/2-1/2": 58,
   "1-0": 333
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 351,
+  "e4": 352,
   "Nf3": 72,
   "d4": 242,
   "Nc3": 10,
@@ -2937,7 +2937,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense, Three Pawn Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3208,25 +3208,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1s9mw8pchvc",
-   "d": "2026-12-14T06:10:58.114Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "an4ily9y88s",
    "d": "2026-12-14T06:11:23.598Z",
@@ -6052,6 +6033,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: Drazic Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aboh973bcyi",
+   "d": "2026-12-14T06:56:59.030Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 98,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
