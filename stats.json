@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:45:22.765Z",
- "games": 1810,
- "api": 1674,
- "finished": 1755,
+ "updated": "2026-12-14T12:45:35.783Z",
+ "games": 1811,
+ "api": 1675,
+ "finished": 1756,
  "abandoned": 55,
- "plies": 206487,
- "nodes": 12777,
+ "plies": 206541,
+ "nodes": 12782,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 820,
+  "0-1": 821,
   "1/2-1/2": 116,
   "1-0": 819
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 819,
+  "e4": 820,
   "Nf3": 156,
   "d4": 564,
   "Nc3": 25,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 31,
+   "n": 32,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5666,25 +5666,6 @@
  },
  "recent": [
   {
-   "gid": "a1mnzue3glkn",
-   "d": "2026-12-14T11:56:37.373Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "arnrhkui5og",
    "d": "2026-12-14T11:56:29.878Z",
    "c": {
@@ -8509,6 +8490,25 @@
     "col": "",
     "fm": "h3",
     "op": "A00|Clemenz Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ze7hhwr2gg",
+   "d": "2026-12-14T12:45:26.538Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 54,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
