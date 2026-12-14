@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:28:53.526Z",
- "games": 1942,
- "api": 1806,
- "finished": 1887,
+ "updated": "2026-12-14T13:29:34.957Z",
+ "games": 1943,
+ "api": 1807,
+ "finished": 1888,
  "abandoned": 55,
- "plies": 222340,
- "nodes": 13705,
+ "plies": 222502,
+ "nodes": 13711,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 882,
+  "0-1": 883,
   "1/2-1/2": 125,
   "1-0": 880
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 872,
+  "e4": 873,
   "Nf3": 163,
   "d4": 617,
   "Nc3": 29,
@@ -5223,7 +5223,7 @@
    "none": 0
   },
   "C10|French Defense: Hecht-Reefschläger Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5845,25 +5845,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "awzcbv6388o",
-   "d": "2026-12-14T12:40:11.239Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A53|Old Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "apcsfp14n0n",
    "d": "2026-12-14T12:40:10.599Z",
@@ -8689,6 +8670,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8qjxh71582",
+   "d": "2026-12-14T13:29:28.581Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 162,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Hecht-Reefschläger Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
