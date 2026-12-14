@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:06:00.403Z",
- "games": 1325,
- "api": 1189,
- "finished": 1270,
+ "updated": "2026-12-14T10:06:06.250Z",
+ "games": 1326,
+ "api": 1190,
+ "finished": 1271,
  "abandoned": 55,
- "plies": 148733,
- "nodes": 9311,
+ "plies": 148873,
+ "nodes": 9312,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 593,
+  "0-1": 594,
   "1/2-1/2": 87,
   "1-0": 590
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 598,
+  "e4": 599,
   "Nf3": 110,
   "d4": 405,
   "Nc3": 17,
@@ -3045,7 +3045,7 @@
    "none": 0
   },
   "C12|French Defense: Classical, 4. Bg5": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4720,25 +4720,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aiscn882i1m",
-   "d": "2026-12-14T09:06:10.677Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aa8q8bbrmzj",
    "d": "2026-12-14T09:06:19.418Z",
@@ -7571,6 +7552,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|Scotch Game: Napoleon Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1lvvq1bq79k",
+   "d": "2026-12-14T10:05:53.846Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 140,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C12|French Defense: Classical, 4. Bg5",
     "rt": {},
     "acc": 0,
     "stars": 0,
