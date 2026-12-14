@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:23:57.643Z",
- "games": 1360,
- "api": 1224,
- "finished": 1305,
+ "updated": "2026-12-14T10:24:29.068Z",
+ "games": 1361,
+ "api": 1225,
+ "finished": 1306,
  "abandoned": 55,
- "plies": 153455,
- "nodes": 9559,
+ "plies": 153616,
+ "nodes": 9566,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 608,
   "1/2-1/2": 93,
-  "1-0": 604
+  "1-0": 605
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 611,
-  "Nf3": 114,
+  "Nf3": 115,
   "d4": 421,
   "Nc3": 17,
   "g3": 13,
@@ -1704,7 +1704,7 @@
    "none": 0
   },
   "A06|Nimzo-Larsen Attack: Classical Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4802,25 +4802,6 @@
  },
  "recent": [
   {
-   "gid": "a1sbmflj7zcl",
-   "d": "2026-12-14T09:20:42.427Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 135,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Panov Transfer",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aqjiaqqgcx5",
    "d": "2026-12-14T09:21:25.565Z",
    "c": {
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2cnrcjt677l",
+   "d": "2026-12-14T10:24:25.473Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 161,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
