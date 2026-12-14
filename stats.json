@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:30:40.633Z",
- "games": 498,
- "api": 363,
- "finished": 444,
+ "updated": "2026-12-14T05:30:53.750Z",
+ "games": 499,
+ "api": 364,
+ "finished": 445,
  "abandoned": 54,
- "plies": 56454,
- "nodes": 2881,
+ "plies": 56538,
+ "nodes": 2891,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 220,
+  "0-1": 221,
   "1/2-1/2": 46,
   "1-0": 178
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 217,
   "Nf3": 47,
-  "d4": 142,
+  "d4": 143,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -585,7 +585,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 3,
+   "n": 4,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -1972,25 +1972,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "asobenuzul8",
-   "d": "2026-12-13T23:03:48.219Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 206,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11z53q8mpg3",
    "d": "2026-12-13T23:12:43.984Z",
@@ -4823,6 +4804,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a199vdfp1jwg",
+   "d": "2026-12-14T05:30:50.350Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
