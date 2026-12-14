@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:22:57.619Z",
- "games": 2103,
- "api": 1967,
- "finished": 2048,
+ "updated": "2026-12-14T14:23:25.542Z",
+ "games": 2104,
+ "api": 1968,
+ "finished": 2049,
  "abandoned": 55,
- "plies": 242208,
- "nodes": 14824,
+ "plies": 242298,
+ "nodes": 14829,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 959,
+  "0-1": 960,
   "1/2-1/2": 139,
   "1-0": 950
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 934,
+  "e4": 935,
   "Nf3": 174,
   "d4": 673,
   "Nc3": 32,
@@ -6112,28 +6112,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B15|Caro-Kann Defense: Main Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1khjschlo0x",
-   "d": "2026-12-14T13:32:48.818Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 234,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D32|Tarrasch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18g38gzp0rv",
    "d": "2026-12-14T13:33:12.899Z",
@@ -8959,6 +8949,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1s7lcqsfcha",
+   "d": "2026-12-14T14:23:17.867Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B15|Caro-Kann Defense: Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
