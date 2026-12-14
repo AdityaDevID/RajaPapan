@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:02:58.136Z",
- "games": 1170,
- "api": 1035,
- "finished": 1116,
+ "updated": "2026-12-14T09:03:47.121Z",
+ "games": 1171,
+ "api": 1036,
+ "finished": 1117,
  "abandoned": 54,
- "plies": 130726,
- "nodes": 8167,
+ "plies": 130857,
+ "nodes": 8175,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 525,
   "1/2-1/2": 81,
-  "1-0": 510
+  "1-0": 511
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 523,
   "Nf3": 101,
-  "d4": 355,
+  "d4": 356,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 17,
+   "n": 18,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -4271,25 +4271,6 @@
  },
  "recent": [
   {
-   "gid": "a11r87wkn9sq",
-   "d": "2026-12-14T08:00:09.370Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 268,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "atzduul64i3",
    "d": "2026-12-14T08:00:41.277Z",
    "c": {
@@ -7114,6 +7095,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16z7deogosy",
+   "d": "2026-12-14T09:03:43.521Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 131,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
