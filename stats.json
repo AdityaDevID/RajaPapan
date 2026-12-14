@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:54:22.395Z",
- "games": 2476,
- "api": 2340,
- "finished": 2421,
+ "updated": "2026-12-14T16:54:37.960Z",
+ "games": 2477,
+ "api": 2341,
+ "finished": 2422,
  "abandoned": 55,
- "plies": 287937,
- "nodes": 17424,
+ "plies": 288054,
+ "nodes": 17432,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1121,
   "1/2-1/2": 172,
-  "1-0": 1128
+  "1-0": 1129
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1106,
-  "Nf3": 199,
+  "Nf3": 200,
   "d4": 792,
   "Nc3": 34,
   "g3": 30,
@@ -1326,7 +1326,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6629,25 +6629,6 @@
  },
  "recent": [
   {
-   "gid": "a1rd2l3nzqev",
-   "d": "2026-12-14T15:54:04.573Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 134,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22god5lizoz",
    "d": "2026-12-14T15:54:03.955Z",
    "c": {
@@ -9472,6 +9453,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Queen's Knight",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1p9jkdy17yq",
+   "d": "2026-12-14T16:54:33.583Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
