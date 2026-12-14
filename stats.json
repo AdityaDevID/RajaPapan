@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:06:49.176Z",
- "games": 636,
- "api": 501,
- "finished": 582,
+ "updated": "2026-12-14T06:07:03.517Z",
+ "games": 637,
+ "api": 502,
+ "finished": 583,
  "abandoned": 54,
- "plies": 69913,
- "nodes": 4034,
+ "plies": 70019,
+ "nodes": 4044,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 286,
+  "0-1": 287,
   "1/2-1/2": 51,
   "1-0": 245
  },
@@ -73,7 +73,7 @@
   "e4": 275,
   "Nf3": 56,
   "d4": 191,
-  "Nc3": 6,
+  "Nc3": 7,
   "g3": 5,
   "d3": 4,
   "f4": 10,
@@ -2620,28 +2620,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Queen's Pawn Game: Chigorin Variation, Irish Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1gom0n7ygzw",
-   "d": "2026-12-14T05:27:47.558Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 53,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D35|Queen's Gambit Declined: Exchange Variation, Positional Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "anitaqprbsa",
    "d": "2026-12-14T05:28:06.980Z",
@@ -5467,6 +5457,25 @@
     "col": "",
     "fm": "e4",
     "op": "C42|Petrov's Defense: Stafford Gambit Accepted",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16w15no8pdl",
+   "d": "2026-12-14T06:07:00.036Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "D00|Queen's Pawn Game: Chigorin Variation, Irish Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
