@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:06:22.978Z",
- "games": 1177,
- "api": 1042,
- "finished": 1123,
+ "updated": "2026-12-14T09:06:34.479Z",
+ "games": 1178,
+ "api": 1043,
+ "finished": 1124,
  "abandoned": 54,
- "plies": 131344,
- "nodes": 8226,
+ "plies": 131475,
+ "nodes": 8233,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 528,
   "1/2-1/2": 81,
-  "1-0": 514
+  "1-0": 515
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 527,
   "Nf3": 101,
-  "d4": 357,
+  "d4": 358,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -3279,7 +3279,7 @@
    "none": 0
   },
   "D11|Slav Defense: Modern Line": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4288,25 +4288,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a7qr4bpxb1q",
-   "d": "2026-12-14T08:04:52.221Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C23|Bishop's Opening: Calabrese Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "av03b4ffkrw",
    "d": "2026-12-14T08:04:55.245Z",
@@ -7132,6 +7113,25 @@
     "col": "",
     "fm": "e4",
     "op": "B32|Sicilian Defense: Open",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9h0jo7vw0k",
+   "d": "2026-12-14T09:06:30.985Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 131,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D11|Slav Defense: Modern Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
