@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:46:49.946Z",
- "games": 563,
- "api": 428,
- "finished": 509,
+ "updated": "2026-12-14T05:46:58.105Z",
+ "games": 564,
+ "api": 429,
+ "finished": 510,
  "abandoned": 54,
- "plies": 62511,
- "nodes": 3440,
+ "plies": 62601,
+ "nodes": 3444,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 252,
+  "0-1": 253,
   "1/2-1/2": 46,
   "1-0": 211
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 244,
+  "e4": 245,
   "Nf3": 51,
   "d4": 164,
   "Nc3": 5,
@@ -2295,28 +2295,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C45|Scotch Game: Steinitz Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a3yarvoaac9",
-   "d": "2026-12-14T02:14:50.573Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1yvlehhtrez",
    "d": "2026-12-14T02:17:43.935Z",
@@ -5149,6 +5139,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3jm8qwquol",
+   "d": "2026-12-14T05:46:46.571Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Steinitz Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
