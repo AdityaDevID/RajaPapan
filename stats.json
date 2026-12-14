@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:12:30.466Z",
- "games": 1715,
- "api": 1579,
- "finished": 1660,
+ "updated": "2026-12-14T12:12:37.414Z",
+ "games": 1716,
+ "api": 1580,
+ "finished": 1661,
  "abandoned": 55,
- "plies": 194822,
- "nodes": 12091,
+ "plies": 194958,
+ "nodes": 12096,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 784,
+  "0-1": 785,
   "1/2-1/2": 109,
   "1-0": 767
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 781,
+  "e4": 782,
   "Nf3": 146,
   "d4": 530,
   "Nc3": 24,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 39,
+   "n": 40,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5495,25 +5495,6 @@
  },
  "recent": [
   {
-   "gid": "avipwte63x2",
-   "d": "2026-12-14T11:27:12.533Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Myers Attack, with a4",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1q64r1bbzge",
    "d": "2026-12-14T11:27:22.468Z",
    "c": {
@@ -8338,6 +8319,25 @@
     "col": "",
     "fm": "e4",
     "op": "B32|Sicilian Defense: Open",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1viebf59x44",
+   "d": "2026-12-14T12:12:29.981Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
