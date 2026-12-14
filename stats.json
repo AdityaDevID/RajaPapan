@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:07:37.657Z",
- "games": 2360,
- "api": 2224,
- "finished": 2305,
+ "updated": "2026-12-14T16:07:58.781Z",
+ "games": 2361,
+ "api": 2225,
+ "finished": 2306,
  "abandoned": 55,
- "plies": 274010,
- "nodes": 16623,
+ "plies": 274083,
+ "nodes": 16628,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1075,
   "1/2-1/2": 163,
-  "1-0": 1067
+  "1-0": 1068
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1058,
   "Nf3": 188,
-  "d4": 755,
+  "d4": 756,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -2973,7 +2973,7 @@
    "none": 0
   },
   "A60|Benoni Defense: Modern Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6476,25 +6476,6 @@
  },
  "recent": [
   {
-   "gid": "a25sfkmxugyz",
-   "d": "2026-12-14T15:01:56.781Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B28|Sicilian Defense: O'Kelly Variation, Aronin System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a144kbb7deki",
    "d": "2026-12-14T15:02:12.373Z",
    "c": {
@@ -9319,6 +9300,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13ghy6zzrhc",
+   "d": "2026-12-14T16:07:54.365Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A60|Benoni Defense: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
