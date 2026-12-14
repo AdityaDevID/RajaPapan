@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:02:41.126Z",
- "games": 2499,
- "api": 2363,
- "finished": 2444,
+ "updated": "2026-12-14T17:02:48.899Z",
+ "games": 2500,
+ "api": 2364,
+ "finished": 2445,
  "abandoned": 55,
- "plies": 290472,
- "nodes": 17568,
+ "plies": 290577,
+ "nodes": 17575,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1129,
   "1/2-1/2": 175,
-  "1-0": 1140
+  "1-0": 1141
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1115,
+  "e4": 1116,
   "Nf3": 200,
   "d4": 801,
   "Nc3": 34,
@@ -2496,7 +2496,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6665,25 +6665,6 @@
  },
  "recent": [
   {
-   "gid": "a191ruaj0nt5",
-   "d": "2026-12-14T16:03:20.998Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Marshall Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a5ubrx4vys2",
    "d": "2026-12-14T16:03:50.368Z",
    "c": {
@@ -9508,6 +9489,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qj85izr36b",
+   "d": "2026-12-14T17:02:43.178Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
