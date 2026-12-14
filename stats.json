@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:15:35.703Z",
- "games": 2081,
- "api": 1945,
- "finished": 2026,
+ "updated": "2026-12-14T14:16:29.142Z",
+ "games": 2082,
+ "api": 1946,
+ "finished": 2027,
  "abandoned": 55,
- "plies": 239321,
- "nodes": 14677,
+ "plies": 239371,
+ "nodes": 14685,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 950,
+  "0-1": 951,
   "1/2-1/2": 135,
   "1-0": 941
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 922,
+  "e4": 923,
   "Nf3": 172,
   "d4": 667,
   "Nc3": 32,
@@ -6085,28 +6085,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C27|Vienna Game: Frankenstein-Dracula Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1yyse9gtywi",
-   "d": "2026-12-14T13:26:38.831Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense, King's Indian Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "attmgfsp3s",
    "d": "2026-12-14T13:26:35.747Z",
@@ -8932,6 +8922,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening, Inverted Hanham",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15w1q15k9g9",
+   "d": "2026-12-14T14:16:23.780Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 50,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C27|Vienna Game: Frankenstein-Dracula Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
