@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:21:47.259Z",
- "games": 2550,
- "api": 2414,
- "finished": 2495,
+ "updated": "2026-12-14T17:22:25.003Z",
+ "games": 2551,
+ "api": 2415,
+ "finished": 2496,
  "abandoned": 55,
- "plies": 297535,
- "nodes": 17890,
+ "plies": 297601,
+ "nodes": 17898,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1147,
+  "0-1": 1148,
   "1/2-1/2": 184,
   "1-0": 1164
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1139,
-  "Nf3": 202,
+  "Nf3": 203,
   "d4": 820,
   "Nc3": 35,
   "g3": 30,
@@ -3630,7 +3630,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Sicilian Invitation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "aap9aakb0l5",
-   "d": "2026-12-14T16:23:03.098Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "alx78cgacxu",
    "d": "2026-12-14T16:23:51.172Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: El Columpio Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21fhyauvbx",
+   "d": "2026-12-14T17:22:20.705Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Sicilian Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,
