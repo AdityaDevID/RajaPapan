@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 14.08 WIB · 365 pembukaan berbeda dari 839 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 14.09 WIB · 365 pembukaan berbeda dari 840 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -20,10 +20,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 11 | A45 | Indian Defense | **9** | 2 / 0 | 0 | 0 | 1 |
 | 12 | B01 | Scandinavian Defense: Kiel Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 13 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
-| 14 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 15 | A40 | Queen's Pawn Game: Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 16 | A05 | Zukertort Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 17 | B12 | Caro-Kann Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 14 | B12 | Caro-Kann Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 15 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 16 | A40 | Queen's Pawn Game: Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 17 | A05 | Zukertort Opening | **8** | 0 / 0 | 0 | 0 | 0 |
 | 18 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 19 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 20 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |

@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-839-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5669-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-840-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5677-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-365-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 14.08 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 14.09 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **839** |
-| 🔌 Di antaranya dari API publik | 704 |
-| ✅ Selesai | 785 |
+| 🎮 Total pertandingan | **840** |
+| 🔌 Di antaranya dari API publik | 705 |
+| ✅ Selesai | 786 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.669** |
-| ♟️ Total langkah dimainkan (semua game) | 90.915 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.677** |
+| ♟️ Total langkah dimainkan (semua game) | 91.004 |
 | 📖 Pembukaan berbeda yang muncul | 365 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 366× (43,6%)
+- `e4` — 367× (43,7%)
 - `d4` — 255× (30,4%)
 - `c4` — 85× (10,1%)
 - `Nf3` — 75× (8,9%)
@@ -109,10 +109,10 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 11 | A45 | Indian Defense | **9** | 2 / 0 | 0 | 0 | 1 |
 | 12 | B01 | Scandinavian Defense: Kiel Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 13 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
-| 14 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 15 | A40 | Queen's Pawn Game: Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 16 | A05 | Zukertort Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 17 | B12 | Caro-Kann Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 14 | B12 | Caro-Kann Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 15 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 16 | A40 | Queen's Pawn Game: Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 17 | A05 | Zukertort Opening | **8** | 0 / 0 | 0 | 0 | 0 |
 | 18 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 19 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 20 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.08 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 89 |
 | 14 Des 2026, 14.08 WIB | ⚪ Putih menang | 🔌 API | Old Indian Defense | 69 |
 | 14 Des 2026, 14.06 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Paulsen Variation | 72 |
 | 14 Des 2026, 14.08 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation, Reversed Sicilian | 74 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.06 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: O'Kelly Variation, Maróczy Bind | 105 |
 | 14 Des 2026, 14.06 WIB | ⚪ Putih menang | 🔌 API | Kangaroo Defense: Keres Defense, Transpositional Variation | 53 |
 | 14 Des 2026, 14.06 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Grob Variation | 97 |
-| 14 Des 2026, 14.05 WIB | ⚪ Putih menang | 🔌 API | English Opening: Agincourt Defense | 75 |
 
 ## 🗂️ Cara data disimpan
 
