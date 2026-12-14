@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:09:56.743Z",
- "games": 2520,
- "api": 2384,
- "finished": 2465,
+ "updated": "2026-12-14T17:10:12.179Z",
+ "games": 2521,
+ "api": 2385,
+ "finished": 2466,
  "abandoned": 55,
- "plies": 293313,
- "nodes": 17689,
+ "plies": 293460,
+ "nodes": 17695,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1138,
   "1/2-1/2": 178,
-  "1-0": 1149
+  "1-0": 1150
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1127,
+  "e4": 1128,
   "Nf3": 200,
   "d4": 809,
   "Nc3": 35,
@@ -498,7 +498,7 @@
    "none": 0
   },
   "C00|French Defense: Knight Variation": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6719,25 +6719,6 @@
  },
  "recent": [
   {
-   "gid": "a1jyqdravcb9",
-   "d": "2026-12-14T16:13:01.252Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "C12|French Defense: Classical, 4. Bg5",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "afm0z8genvy",
    "d": "2026-12-14T16:13:34.267Z",
    "c": {
@@ -9562,6 +9543,25 @@
     "col": "",
     "fm": "e4",
     "op": "C45|Scotch Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ayb8xtep4tw",
+   "d": "2026-12-14T17:10:06.844Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
