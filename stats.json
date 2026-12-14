@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:22:54.957Z",
- "games": 1355,
- "api": 1219,
- "finished": 1300,
+ "updated": "2026-12-14T10:23:11.308Z",
+ "games": 1356,
+ "api": 1220,
+ "finished": 1301,
  "abandoned": 55,
- "plies": 152596,
- "nodes": 9528,
+ "plies": 152726,
+ "nodes": 9535,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 606,
+  "0-1": 607,
   "1/2-1/2": 92,
   "1-0": 602
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 610,
   "Nf3": 113,
-  "d4": 418,
+  "d4": 419,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4789,28 +4789,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ajcp2v2scdw",
-   "d": "2026-12-14T09:18:36.803Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "axa07f71cfi",
    "d": "2026-12-14T09:19:32.368Z",
@@ -7636,6 +7626,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Borg Defense: Borg Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1po237d0ebw",
+   "d": "2026-12-14T10:23:05.136Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
