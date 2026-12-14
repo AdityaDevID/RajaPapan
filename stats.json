@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:46:58.105Z",
- "games": 564,
- "api": 429,
- "finished": 510,
+ "updated": "2026-12-14T05:47:19.483Z",
+ "games": 565,
+ "api": 430,
+ "finished": 511,
  "abandoned": 54,
- "plies": 62601,
- "nodes": 3444,
+ "plies": 62711,
+ "nodes": 3451,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 253,
+  "0-1": 254,
   "1/2-1/2": 46,
   "1-0": 211
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 245,
+  "e4": 246,
   "Nf3": 51,
   "d4": 164,
   "Nc3": 5,
@@ -497,7 +497,7 @@
    "none": 0
   },
   "C00|French Defense: Knight Variation": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2307,25 +2307,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1yvlehhtrez",
-   "d": "2026-12-14T02:17:43.935Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 160,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1jtthz6k650",
    "d": "2026-12-14T02:20:57.490Z",
@@ -5158,6 +5139,25 @@
     "col": "",
     "fm": "e4",
     "op": "C45|Scotch Game: Steinitz Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1p5pha0zwo9",
+   "d": "2026-12-14T05:47:16.143Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
