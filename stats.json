@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:21:02.642Z",
- "games": 2096,
- "api": 1960,
- "finished": 2041,
+ "updated": "2026-12-14T14:21:10.678Z",
+ "games": 2097,
+ "api": 1961,
+ "finished": 2042,
  "abandoned": 55,
- "plies": 241220,
- "nodes": 14773,
+ "plies": 241439,
+ "nodes": 14779,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 956,
-  "1/2-1/2": 137,
+  "1/2-1/2": 138,
   "1-0": 948
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 930,
   "Nf3": 174,
-  "d4": 671,
+  "d4": 672,
   "Nc3": 32,
   "g3": 20,
   "d3": 4,
@@ -1344,7 +1344,7 @@
    "none": 0
   },
   "D30|Queen's Gambit Declined": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6116,25 +6116,6 @@
  },
  "recent": [
   {
-   "gid": "af0s2j6jwh5",
-   "d": "2026-12-14T13:30:16.097Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1xzd9oe77cj",
    "d": "2026-12-14T13:31:05.182Z",
    "c": {
@@ -8959,6 +8940,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ixro4ghx7g",
+   "d": "2026-12-14T14:20:56.633Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 219,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D30|Queen's Gambit Declined",
     "rt": {},
     "acc": 0,
     "stars": 0,

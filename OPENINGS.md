@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.21 WIB · 669 pembukaan berbeda dari 2.096 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.21 WIB · 669 pembukaan berbeda dari 2.097 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -34,11 +34,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 25 | A50 | Slav Indian | **14** | 0 / 0 | 0 | 0 | 0 |
 | 26 | D02 | Queen's Pawn Game: Symmetrical Variation | **13** | 0 / 0 | 0 | 0 | 0 |
 | 27 | B21 | Sicilian Defense: Smith-Morra Gambit | **13** | 1 / 0 | 0 | 0 | 1 |
-| 28 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
-| 29 | A30 | English Opening: Symmetrical Variation | **11** | 0 / 0 | 0 | 0 | 0 |
-| 30 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 31 | C40 | King's Knight Opening | **11** | 0 / 0 | 0 | 0 | 0 |
-| 32 | D30 | Queen's Gambit Declined | **11** | 0 / 0 | 0 | 0 | 0 |
+| 28 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
+| 29 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
+| 30 | A30 | English Opening: Symmetrical Variation | **11** | 0 / 0 | 0 | 0 | 0 |
+| 31 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 32 | C40 | King's Knight Opening | **11** | 0 / 0 | 0 | 0 | 0 |
 | 33 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
 | 34 | B20 | Sicilian Defense: Keres Variation | **11** | 0 / 0 | 0 | 0 | 0 |
 | 35 | A80 | Dutch Defense | **10** | 2 / 0 | 0 | 0 | 2 |
