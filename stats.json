@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:17:51.932Z",
- "games": 2245,
- "api": 2109,
- "finished": 2190,
+ "updated": "2026-12-14T15:18:03.973Z",
+ "games": 2246,
+ "api": 2110,
+ "finished": 2191,
  "abandoned": 55,
- "plies": 259704,
- "nodes": 15839,
+ "plies": 259831,
+ "nodes": 15846,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1019,
   "1/2-1/2": 150,
-  "1-0": 1021
+  "1-0": 1022
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 996,
-  "Nf3": 181,
+  "Nf3": 182,
   "d4": 726,
   "Nc3": 34,
   "g3": 25,
@@ -5079,7 +5079,7 @@
    "none": 0
   },
   "D32|Tarrasch Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6331,25 +6331,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aqzv4azpogs",
-   "d": "2026-12-14T14:20:44.219Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ixro4ghx7g",
    "d": "2026-12-14T14:20:56.633Z",
@@ -9175,6 +9156,25 @@
     "col": "",
     "fm": "d4",
     "op": "E60|Indian Defense: West Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aypkwrg4b46",
+   "d": "2026-12-14T15:17:56.312Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 127,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D32|Tarrasch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
