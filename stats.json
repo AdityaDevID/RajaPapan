@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:08:28.377Z",
- "games": 641,
- "api": 506,
- "finished": 587,
+ "updated": "2026-12-14T06:08:31.775Z",
+ "games": 642,
+ "api": 507,
+ "finished": 588,
  "abandoned": 54,
- "plies": 70441,
- "nodes": 4075,
+ "plies": 70619,
+ "nodes": 4084,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 288,
+  "0-1": 289,
   "1/2-1/2": 52,
   "1-0": 247
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 277,
   "Nf3": 57,
-  "d4": 192,
+  "d4": 193,
   "Nc3": 7,
   "g3": 5,
   "d3": 4,
@@ -2638,28 +2638,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Englund Gambit: Mosquito Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "akkztzihk9u",
-   "d": "2026-12-14T05:29:15.364Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 179,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B61|Sicilian Defense: Richter-Rauzer Variation, Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1pp9hc4utvx",
    "d": "2026-12-14T05:29:29.053Z",
@@ -5485,6 +5475,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Apocalypse Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aatzkkupals",
+   "d": "2026-12-14T06:07:51.563Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 178,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Englund Gambit: Mosquito Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
