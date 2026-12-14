@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:51:03.449Z",
- "games": 579,
- "api": 444,
- "finished": 525,
+ "updated": "2026-12-14T05:51:23.274Z",
+ "games": 580,
+ "api": 445,
+ "finished": 526,
  "abandoned": 54,
- "plies": 63771,
- "nodes": 3556,
+ "plies": 63843,
+ "nodes": 3564,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 260,
+  "0-1": 261,
   "1/2-1/2": 46,
   "1-0": 219
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 252,
+  "e4": 253,
   "Nf3": 51,
   "d4": 170,
   "Nc3": 5,
@@ -704,7 +704,7 @@
    "none": 1
   },
   "C20|King's Pawn Game: Leonardis Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2379,32 +2379,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "66z0yz0hmxmoe9f7",
-   "d": "2026-12-14T02:54:16.857Z",
-   "c": {
-    "api": 0,
-    "f": 1,
-    "p": 32,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "0",
-    "col": "w",
-    "fm": "c4",
-    "op": "D10|Slav Defense: Exchange Variation",
-    "rt": {
-     "book": 2,
-     "best": 7,
-     "good": 3,
-     "mistake": 2,
-     "excellent": 1,
-     "inacc": 1
-    },
-    "acc": 84,
-    "stars": 3,
-    "pts": 185
-   }
-  },
   {
    "gid": "a2ce5dr04njm",
    "d": "2026-12-14T02:54:28.685Z",
@@ -5230,6 +5204,25 @@
     "col": "",
     "fm": "e4",
     "op": "C33|King's Gambit Accepted: Bishop's Gambit, Bledow Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15t5vdww6p1",
+   "d": "2026-12-14T05:51:19.668Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Leonardis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

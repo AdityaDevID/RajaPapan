@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-579-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3556-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-580-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3564-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-254-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **579** |
-| 🔌 Di antaranya dari API publik | 444 |
-| ✅ Selesai | 525 |
+| 🎮 Total pertandingan | **580** |
+| 🔌 Di antaranya dari API publik | 445 |
+| ✅ Selesai | 526 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.556** |
-| ♟️ Total langkah dimainkan (semua game) | 63.771 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.564** |
+| ♟️ Total langkah dimainkan (semua game) | 63.843 |
 | 📖 Pembukaan berbeda yang muncul | 254 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 252× (43,5%)
-- `d4` — 170× (29,4%)
+- `e4` — 253× (43,6%)
+- `d4` — 170× (29,3%)
 - `c4` — 66× (11,4%)
 - `Nf3` — 51× (8,8%)
 - `f4` — 10× (1,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.51 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Leonardis Variation | 72 |
 | 14 Des 2026, 12.50 WIB | ⚫ Hitam menang | 🔌 API | King's Gambit Accepted: Bishop's Gambit, Bledow Variation | 66 |
 | 14 Des 2026, 12.50 WIB | ⚪ Putih menang | 🔌 API | English Opening: Caro-Kann Defensive System | 47 |
 | 14 Des 2026, 12.50 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Marshall Defense | 69 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.49 WIB | ⚪ Putih menang | 🔌 API | King's Indian Defense | 45 |
 | 14 Des 2026, 12.49 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Colle System, Anti-Colle | 113 |
 | 14 Des 2026, 12.48 WIB | ⚪ Putih menang | 🔌 API | Gunderam Defense | 53 |
-| 14 Des 2026, 12.48 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order | 75 |
 
 ## 🗂️ Cara data disimpan
 
