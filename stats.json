@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:40:14.508Z",
- "games": 2302,
- "api": 2166,
- "finished": 2247,
+ "updated": "2026-12-14T15:40:23.067Z",
+ "games": 2303,
+ "api": 2167,
+ "finished": 2248,
  "abandoned": 55,
- "plies": 266581,
- "nodes": 16223,
+ "plies": 266639,
+ "nodes": 16228,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1047,
+  "0-1": 1048,
   "1/2-1/2": 156,
   "1-0": 1044
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1029,
+  "e4": 1030,
   "Nf3": 185,
   "d4": 737,
   "Nc3": 34,
@@ -6373,28 +6373,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C57|Italian Game: Two Knights Defense, Traxler Counterattack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a14tyxg78v2j",
-   "d": "2026-12-14T14:39:29.926Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Indian Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aw4medi385b",
    "d": "2026-12-14T14:40:05.495Z",
@@ -9220,6 +9210,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense: Raphael Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a158apzq36fk",
+   "d": "2026-12-14T15:40:17.811Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C57|Italian Game: Two Knights Defense, Traxler Counterattack",
     "rt": {},
     "acc": 0,
     "stars": 0,
