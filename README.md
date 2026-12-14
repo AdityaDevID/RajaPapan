@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2272-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16011-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2273-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16020-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-697-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.272** |
-| 🔌 Di antaranya dari API publik | 2.136 |
-| ✅ Selesai | 2.217 |
+| 🎮 Total pertandingan | **2.273** |
+| 🔌 Di antaranya dari API publik | 2.137 |
+| ✅ Selesai | 2.218 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.011** |
-| ♟️ Total langkah dimainkan (semua game) | 263.022 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.020** |
+| ♟️ Total langkah dimainkan (semua game) | 263.160 |
 | 📖 Pembukaan berbeda yang muncul | 697 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -84,7 +84,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `Nf3` — 183× (8,1%)
 - `Nc3` — 34× (1,5%)
 - `f4` — 29× (1,3%)
-- `g3` — 26× (1,1%)
+- `g3` — 27× (1,2%)
 - `b3` — 26× (1,1%)
 - `e3` — 10× (0,4%)
 - `b4` — 8× (0,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.28 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 138 |
 | 14 Des 2026, 22.28 WIB | ⚫ Hitam menang | 🔌 API | St. George Defense | 98 |
 | 14 Des 2026, 22.28 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 49 |
 | 14 Des 2026, 22.28 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation | 78 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.25 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Lolli Variation | 79 |
 | 14 Des 2026, 22.25 WIB | ⚪ Putih menang | 🔌 API | French Defense: Schlechter Variation | 81 |
 | 14 Des 2026, 22.25 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Kalashnikov Variation | 121 |
-| 14 Des 2026, 22.25 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Declined Variation | 230 |
 
 ## 🗂️ Cara data disimpan
 
