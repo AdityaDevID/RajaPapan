@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:41:26.989Z",
- "games": 2594,
- "api": 2458,
- "finished": 2539,
+ "updated": "2026-12-14T17:41:58.117Z",
+ "games": 2595,
+ "api": 2459,
+ "finished": 2540,
  "abandoned": 55,
- "plies": 303583,
- "nodes": 18167,
+ "plies": 303816,
+ "nodes": 18174,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1168,
-  "1/2-1/2": 187,
+  "1/2-1/2": 188,
   "1-0": 1184
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1160,
+  "e4": 1161,
   "Nf3": 207,
   "d4": 831,
   "Nc3": 37,
@@ -6832,28 +6832,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Vehre Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1fxrsl4t6qp",
-   "d": "2026-12-14T16:40:49.678Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 168,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26movzywk98",
    "d": "2026-12-14T16:42:04.133Z",
@@ -9679,6 +9669,25 @@
     "col": "",
     "fm": "e4",
     "op": "C63|Ruy Lopez: Schliemann Defense, Schönemann Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kiigiziu80",
+   "d": "2026-12-14T17:41:52.580Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 233,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Vehre Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
