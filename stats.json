@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:24:51.709Z",
- "games": 1753,
- "api": 1617,
- "finished": 1698,
+ "updated": "2026-12-14T12:25:10.285Z",
+ "games": 1754,
+ "api": 1618,
+ "finished": 1699,
  "abandoned": 55,
- "plies": 199519,
- "nodes": 12352,
+ "plies": 199604,
+ "nodes": 12359,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 797,
   "1/2-1/2": 109,
-  "1-0": 792
+  "1-0": 793
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 797,
   "Nf3": 147,
-  "d4": 546,
+  "d4": 547,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -1290,7 +1290,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 19,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5558,25 +5558,6 @@
  },
  "recent": [
   {
-   "gid": "axshzplnwar",
-   "d": "2026-12-14T11:39:16.725Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D63|Queen's Gambit Declined: Orthodox Defense, Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a26o1ut1ydfm",
    "d": "2026-12-14T11:39:05.257Z",
    "c": {
@@ -8401,6 +8382,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2fq991l5idb",
+   "d": "2026-12-14T12:25:06.406Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
