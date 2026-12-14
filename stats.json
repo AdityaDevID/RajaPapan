@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:34:10.392Z",
- "games": 2136,
- "api": 2000,
- "finished": 2081,
+ "updated": "2026-12-14T14:34:18.496Z",
+ "games": 2137,
+ "api": 2001,
+ "finished": 2082,
  "abandoned": 55,
- "plies": 245718,
- "nodes": 15051,
+ "plies": 245850,
+ "nodes": 15059,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 972,
+  "0-1": 973,
   "1/2-1/2": 143,
   "1-0": 966
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 953,
   "Nf3": 174,
-  "d4": 684,
+  "d4": 685,
   "Nc3": 33,
   "g3": 23,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 22,
+   "n": 23,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6170,25 +6170,6 @@
  },
  "recent": [
   {
-   "gid": "a2501fxc15tl",
-   "d": "2026-12-14T13:43:55.304Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22j3u0l8lyr",
    "d": "2026-12-14T13:44:03.090Z",
    "c": {
@@ -9013,6 +8994,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a221n82z7r9d",
+   "d": "2026-12-14T14:34:14.751Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 132,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
