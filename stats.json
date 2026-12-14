@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:50:46.263Z",
- "games": 1823,
- "api": 1687,
- "finished": 1768,
+ "updated": "2026-12-14T12:50:57.484Z",
+ "games": 1824,
+ "api": 1688,
+ "finished": 1769,
  "abandoned": 55,
- "plies": 208053,
- "nodes": 12874,
+ "plies": 208151,
+ "nodes": 12883,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 824,
+  "0-1": 825,
   "1/2-1/2": 117,
   "1-0": 827
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 827,
+  "e4": 828,
   "Nf3": 157,
   "d4": 566,
   "Nc3": 25,
@@ -678,7 +678,7 @@
    "none": 1
   },
   "B01|Scandinavian Defense": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5684,25 +5684,6 @@
  },
  "recent": [
   {
-   "gid": "ac9ppzv0577",
-   "d": "2026-12-14T11:58:57.391Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a27ucc7kee0j",
    "d": "2026-12-14T11:59:57.952Z",
    "c": {
@@ -8527,6 +8508,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2rd97zbowf",
+   "d": "2026-12-14T12:50:53.668Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 98,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
