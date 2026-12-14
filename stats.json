@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:24:34.208Z",
- "games": 1927,
- "api": 1791,
- "finished": 1872,
+ "updated": "2026-12-14T13:24:42.042Z",
+ "games": 1928,
+ "api": 1792,
+ "finished": 1873,
  "abandoned": 55,
- "plies": 220530,
- "nodes": 13601,
+ "plies": 220621,
+ "nodes": 13605,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 875,
   "1/2-1/2": 125,
-  "1-0": 872
+  "1-0": 873
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 868,
+  "e4": 869,
   "Nf3": 162,
   "d4": 609,
   "Nc3": 29,
@@ -5502,7 +5502,7 @@
    "none": 0
   },
   "B21|Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5827,25 +5827,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1kdiowbb2ht",
-   "d": "2026-12-14T12:34:13.764Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C04|French Defense: Tarrasch Variation, Guimard Defense, Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ad68w68n3f4",
    "d": "2026-12-14T12:35:25.859Z",
@@ -8671,6 +8652,25 @@
     "col": "",
     "fm": "e4",
     "op": "C34|King's Gambit Accepted: Greco Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajhqyzpjc7e",
+   "d": "2026-12-14T13:24:24.965Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation",
     "rt": {},
     "acc": 0,
     "stars": 0,
