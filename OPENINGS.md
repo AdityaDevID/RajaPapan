@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.10 WIB · 555 pembukaan berbeda dari 1.509 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.10 WIB · 555 pembukaan berbeda dari 1.510 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -34,9 +34,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 25 | A50 | Slav Indian | **11** | 0 / 0 | 0 | 0 | 0 |
 | 26 | C40 | King's Knight Opening | **10** | 0 / 0 | 0 | 0 | 0 |
 | 27 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |
-| 28 | A05 | King's Indian Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 29 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 30 | A43 | Benoni Defense: French Benoni | **8** | 0 / 0 | 0 | 0 | 0 |
+| 28 | A43 | Benoni Defense: French Benoni | **9** | 0 / 0 | 0 | 0 | 0 |
+| 29 | A05 | King's Indian Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 30 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 31 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 32 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
 | 33 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
