@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:55:58.333Z",
- "games": 1837,
- "api": 1701,
- "finished": 1782,
+ "updated": "2026-12-14T12:56:01.871Z",
+ "games": 1838,
+ "api": 1702,
+ "finished": 1783,
  "abandoned": 55,
- "plies": 209793,
- "nodes": 12974,
+ "plies": 209912,
+ "nodes": 12982,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 831,
   "1/2-1/2": 119,
-  "1-0": 832
+  "1-0": 833
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 830,
   "Nf3": 159,
-  "d4": 573,
+  "d4": 574,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a2aa47yn8qvu",
-   "d": "2026-12-14T12:03:46.067Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|Scotch Game: Scotch Gambit, Göring Gambit Declined",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "artghypy9rr",
    "d": "2026-12-14T12:04:02.776Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "D04|Queen's Pawn Game: Colle System, Anti-Colle",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ahexr6dou6a",
+   "d": "2026-12-14T12:55:57.001Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 119,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
