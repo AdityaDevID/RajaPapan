@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:49:38.511Z",
- "games": 982,
- "api": 847,
- "finished": 928,
+ "updated": "2026-12-14T07:50:00.337Z",
+ "games": 983,
+ "api": 848,
+ "finished": 929,
  "abandoned": 54,
- "plies": 107755,
- "nodes": 6765,
+ "plies": 107820,
+ "nodes": 6772,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 437,
   "1/2-1/2": 61,
-  "1-0": 430
+  "1-0": 431
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 428,
+  "e4": 429,
   "Nf3": 87,
   "d4": 301,
   "Nc3": 14,
@@ -3801,7 +3801,7 @@
    "none": 0
   },
   "C10|French Defense: Paulsen Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3820,25 +3820,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a29phzuvtm2e",
-   "d": "2026-12-14T07:06:42.011Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B28|Sicilian Defense: O'Kelly Variation, Maróczy Bind",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aglek8mwq9w",
    "d": "2026-12-14T07:07:11.936Z",
@@ -6664,6 +6645,25 @@
     "col": "",
     "fm": "e4",
     "op": "C30|King's Gambit Declined: Queen's Knight Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoceh956cap",
+   "d": "2026-12-14T07:49:56.639Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
