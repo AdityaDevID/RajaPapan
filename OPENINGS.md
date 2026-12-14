@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.42 WIB · 619 pembukaan berbeda dari 1.802 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.42 WIB · 619 pembukaan berbeda dari 1.803 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -54,18 +54,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 45 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 46 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
 | 47 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 48 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 49 | C20 | King's Pawn Game: Mengarini's Opening | **7** | 0 / 0 | 0 | 0 | 0 |
-| 50 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 51 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 52 | B01 | Scandinavian Defense | **7** | 1 / 0 | 0 | 0 | 0 |
-| 53 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
-| 54 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
-| 55 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 56 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
-| 57 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 58 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
-| 59 | C40 | Elephant Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 48 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 50 | C20 | King's Pawn Game: Mengarini's Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 51 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 52 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 53 | B01 | Scandinavian Defense | **7** | 1 / 0 | 0 | 0 | 0 |
+| 54 | B23 | Sicilian Defense: Closed | **7** | 1 / 0 | 0 | 0 | 1 |
+| 55 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **7** | 1 / 0 | 0 | 0 | 1 |
+| 56 | A00 | Van Geet Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 57 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
+| 58 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
+| 59 | A80 | Dutch Defense | **6** | 2 / 0 | 0 | 0 | 2 |
 | 60 | A15 | English Opening: Anglo-Indian Defense | **6** | 0 / 0 | 0 | 0 | 0 |
 | 61 | A11 | English Opening: Caro-Kann Defensive System | **6** | 0 / 0 | 0 | 0 | 0 |
 | 62 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |

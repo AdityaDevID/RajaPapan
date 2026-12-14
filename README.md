@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1802-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12717-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1803-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12724-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-619-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.802** |
-| 🔌 Di antaranya dari API publik | 1.666 |
-| ✅ Selesai | 1.747 |
+| 🎮 Total pertandingan | **1.803** |
+| 🔌 Di antaranya dari API publik | 1.667 |
+| ✅ Selesai | 1.748 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.717** |
-| ♟️ Total langkah dimainkan (semua game) | 205.421 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.724** |
+| ♟️ Total langkah dimainkan (semua game) | 205.604 |
 | 📖 Pembukaan berbeda yang muncul | 619 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 814× (45,2%)
+- `e4` — 815× (45,2%)
 - `d4` — 564× (31,3%)
 - `Nf3` — 155× (8,6%)
 - `c4` — 147× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.41 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 183 |
 | 14 Des 2026, 19.42 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Kingside Fianchetto | 87 |
 | 14 Des 2026, 19.41 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Colle System | 122 |
 | 14 Des 2026, 19.41 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order | 63 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.40 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 85 |
 | 14 Des 2026, 19.40 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Kingfisher Gambit | 55 |
 | 14 Des 2026, 19.40 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Nimzowitsch Gambit | 102 |
-| 14 Des 2026, 19.40 WIB | 🤝 Seri | 🔌 API | Old Indian Defense | 145 |
 
 ## 🗂️ Cara data disimpan
 
