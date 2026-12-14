@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:18:35.781Z",
- "games": 871,
- "api": 736,
- "finished": 817,
+ "updated": "2026-12-14T07:18:44.528Z",
+ "games": 872,
+ "api": 737,
+ "finished": 818,
  "abandoned": 54,
- "plies": 94671,
- "nodes": 5915,
+ "plies": 94735,
+ "nodes": 5923,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 388,
+  "0-1": 389,
   "1/2-1/2": 58,
   "1-0": 371
  },
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 14,
-  "c4": 88,
+  "c4": 89,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -2415,7 +2415,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense, King's Knight Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3424,25 +3424,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2g45b4j07fu",
-   "d": "2026-12-14T06:32:00.150Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 142,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2gbl7r11j5t",
    "d": "2026-12-14T06:32:40.428Z",
@@ -6268,6 +6249,25 @@
     "col": "",
     "fm": "e4",
     "op": "C23|Bishop's Opening: Boi Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14bulnjy6i5",
+   "d": "2026-12-14T07:18:40.833Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
