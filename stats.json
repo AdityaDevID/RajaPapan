@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:16:55.141Z",
- "games": 393,
- "api": 259,
- "finished": 339,
+ "updated": "2026-12-14T01:18:55.542Z",
+ "games": 394,
+ "api": 260,
+ "finished": 340,
  "abandoned": 54,
- "plies": 43244,
- "nodes": 2384,
+ "plies": 43355,
+ "nodes": 2390,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 171,
   "1/2-1/2": 43,
-  "1-0": 125
+  "1-0": 126
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 47,
+  "c4": 48,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1689,28 +1689,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A28|English Opening: King's English Variation, Four Knights Variation, Quiet Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aswxbqy6w0",
-   "d": "2026-12-13T18:15:17.801Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 140,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1iqxelrrhfu",
    "d": "2026-12-13T18:17:15.826Z",
@@ -4549,6 +4539,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1g0yyj37p13",
+   "d": "2026-12-14T01:18:46.705Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A28|English Opening: King's English Variation, Four Knights Variation, Quiet Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
