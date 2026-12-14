@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:10:34.127Z",
- "games": 2523,
- "api": 2387,
- "finished": 2468,
+ "updated": "2026-12-14T17:11:39.674Z",
+ "games": 2524,
+ "api": 2388,
+ "finished": 2469,
  "abandoned": 55,
- "plies": 293865,
- "nodes": 17711,
+ "plies": 294054,
+ "nodes": 17719,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1138,
   "1/2-1/2": 179,
-  "1-0": 1151
+  "1-0": 1152
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1129,
+  "e4": 1130,
   "Nf3": 200,
   "d4": 809,
   "Nc3": 35,
@@ -2676,7 +2676,7 @@
    "none": 0
   },
   "C25|Vienna Game: Max Lange Defense": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6719,25 +6719,6 @@
  },
  "recent": [
   {
-   "gid": "a20zn31pytpe",
-   "d": "2026-12-14T16:14:13.465Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C28|Vienna Game: Stanley Variation, Three Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a63jkjcteht",
    "d": "2026-12-14T16:14:13.519Z",
    "c": {
@@ -9562,6 +9543,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "asi2u6nfyn1",
+   "d": "2026-12-14T17:10:58.601Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 189,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

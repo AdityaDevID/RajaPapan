@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.10 WIB · 736 pembukaan berbeda dari 2.523 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.11 WIB · 736 pembukaan berbeda dari 2.524 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -53,10 +53,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 44 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
 | 45 | A48 | Queen's Pawn Game: Barry Attack | **11** | 0 / 0 | 0 | 0 | 0 |
 | 46 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
-| 47 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 48 | A53 | Old Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
-| 49 | B23 | Sicilian Defense: Closed | **10** | 1 / 0 | 0 | 0 | 1 |
-| 50 | C25 | Vienna Game: Max Lange Defense | **10** | 0 / 0 | 0 | 0 | 0 |
+| 47 | C25 | Vienna Game: Max Lange Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A53 | Old Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
+| 50 | B23 | Sicilian Defense: Closed | **10** | 1 / 0 | 0 | 0 | 1 |
 | 51 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
 | 52 | A03 | Bird Opening: Dutch Variation | **9** | 4 / 0 | 0 | 0 | 3 |
 | 53 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **9** | 0 / 0 | 0 | 0 | 0 |
