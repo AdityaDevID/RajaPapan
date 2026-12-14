@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:10:56.871Z",
- "games": 1048,
- "api": 913,
- "finished": 994,
+ "updated": "2026-12-14T08:11:37.892Z",
+ "games": 1049,
+ "api": 914,
+ "finished": 995,
  "abandoned": 54,
- "plies": 115506,
- "nodes": 7260,
+ "plies": 115728,
+ "nodes": 7268,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 476,
+  "0-1": 477,
   "1/2-1/2": 66,
   "1-0": 452
  },
@@ -77,7 +77,7 @@
   "g3": 6,
   "d3": 4,
   "f4": 19,
-  "c4": 94,
+  "c4": 95,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -1551,7 +1551,7 @@
    "none": 0
   },
   "A25|English Opening: King's English Variation, Reversed Closed Sicilian": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3973,25 +3973,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a590vvzlwor",
-   "d": "2026-12-14T07:27:20.700Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1po9lenlby3",
    "d": "2026-12-14T07:27:25.954Z",
@@ -6817,6 +6798,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a133ds3e4lbm",
+   "d": "2026-12-14T08:11:33.288Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 222,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
     "rt": {},
     "acc": 0,
     "stars": 0,
