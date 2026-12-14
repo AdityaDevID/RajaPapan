@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-400-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-401-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2401-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-179-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 08.37 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 08.40 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **400** |
-| 🔌 Di antaranya dari API publik | 266 |
-| ✅ Selesai | 346 |
+| 🎮 Total pertandingan | **401** |
+| 🔌 Di antaranya dari API publik | 267 |
+| ✅ Selesai | 347 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.401** |
-| ♟️ Total langkah dimainkan (semua game) | 44.086 |
+| ♟️ Total langkah dimainkan (semua game) | 44.237 |
 | 📖 Pembukaan berbeda yang muncul | 179 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,14 +78,14 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 170× (42,5%)
-- `d4` — 117× (29,3%)
+- `e4` — 171× (42,6%)
+- `d4` — 117× (29,2%)
 - `c4` — 48× (12%)
 - `Nf3` — 36× (9%)
-- `f4` — 9× (2,3%)
+- `f4` — 9× (2,2%)
 - `d3` — 4× (1%)
-- `Nc3` — 3× (0,8%)
-- `g3` — 3× (0,8%)
+- `Nc3` — 3× (0,7%)
+- `g3` — 3× (0,7%)
 - `b4` — 2× (0,5%)
 - `h4` — 2× (0,5%)
 
@@ -103,8 +103,8 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 5 | E10 | Indian Defense: Anti-Nimzo-Indian | **11** | 0 / 0 | 0 | 0 | 0 |
 | 6 | A20 | English Opening: King's English Variation | **9** | 2 / 0 | 0 | 0 | 1 |
 | 7 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 8 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 9 | B01 | Scandinavian Defense: Kiel Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 8 | B01 | Scandinavian Defense: Kiel Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 9 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 10 | A28 | English Opening: King's English Variation, Four Knights Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 11 | A46 | Indian Defense: Knights Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 12 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 08.40 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 151 |
 | 14 Des 2026, 08.37 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Knights Variation | 112 |
 | 14 Des 2026, 08.35 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 89 |
 | 14 Des 2026, 08.28 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 79 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 08.18 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation, Quiet Line | 111 |
 | 14 Des 2026, 08.16 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 102 |
 | 14 Des 2026, 08.14 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 91 |
-| 14 Des 2026, 08.13 WIB | 🤝 Seri | 🔌 API | Zukertort Opening: Ross Gambit | 198 |
 
 ## 🗂️ Cara data disimpan
 
