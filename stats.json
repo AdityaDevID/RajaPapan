@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:19:08.523Z",
- "games": 2541,
- "api": 2405,
- "finished": 2486,
+ "updated": "2026-12-14T17:19:26.672Z",
+ "games": 2542,
+ "api": 2406,
+ "finished": 2487,
  "abandoned": 55,
- "plies": 296438,
- "nodes": 17833,
+ "plies": 296567,
+ "nodes": 17837,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1146,
   "1/2-1/2": 183,
-  "1-0": 1157
+  "1-0": 1158
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1135,
-  "Nf3": 200,
+  "Nf3": 201,
   "d4": 817,
   "Nc3": 35,
   "g3": 30,
@@ -1326,7 +1326,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6764,25 +6764,6 @@
  },
  "recent": [
   {
-   "gid": "a1h62cdnn33t",
-   "d": "2026-12-14T16:20:25.595Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 171,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2ayj5gum4vi",
    "d": "2026-12-14T16:20:47.090Z",
    "c": {
@@ -9607,6 +9588,25 @@
     "col": "",
     "fm": "c4",
     "op": "A16|English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ehvp41dfnn",
+   "d": "2026-12-14T17:19:22.750Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 129,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
