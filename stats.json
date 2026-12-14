@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:33:14.717Z",
- "games": 925,
- "api": 790,
- "finished": 871,
+ "updated": "2026-12-14T07:33:32.435Z",
+ "games": 926,
+ "api": 791,
+ "finished": 872,
  "abandoned": 54,
- "plies": 101400,
- "nodes": 6340,
+ "plies": 101484,
+ "nodes": 6346,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 411,
+  "0-1": 412,
   "1/2-1/2": 59,
   "1-0": 401
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 398,
   "Nf3": 83,
-  "d4": 282,
+  "d4": 283,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3592,28 +3592,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D07|Queen's Gambit Declined: Chigorin Defense, Main Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1kunqdhe0yr",
-   "d": "2026-12-14T06:48:41.963Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a24k4rcts1hf",
    "d": "2026-12-14T06:49:14.697Z",
@@ -6439,6 +6429,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1v89015oodz",
+   "d": "2026-12-14T07:33:29.028Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
