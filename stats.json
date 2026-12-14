@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:54:07.145Z",
- "games": 2189,
- "api": 2053,
- "finished": 2134,
+ "updated": "2026-12-14T14:54:55.179Z",
+ "games": 2190,
+ "api": 2054,
+ "finished": 2135,
  "abandoned": 55,
- "plies": 252964,
- "nodes": 15458,
+ "plies": 253191,
+ "nodes": 15466,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 994,
   "1/2-1/2": 148,
-  "1-0": 992
+  "1-0": 993
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 969,
   "Nf3": 179,
-  "d4": 706,
+  "d4": 707,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -6220,28 +6220,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A31|English Opening: Symmetrical Variation, Anti-Benoni Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "anabl9834as",
-   "d": "2026-12-14T14:02:40.252Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Center Game: Ross Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aclkfvdpwye",
    "d": "2026-12-14T14:03:25.820Z",
@@ -9067,6 +9057,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aodhtv3ozh1",
+   "d": "2026-12-14T14:54:50.981Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 227,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A31|English Opening: Symmetrical Variation, Anti-Benoni Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
