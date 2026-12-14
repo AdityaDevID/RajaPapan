@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:54:41.926Z",
- "games": 384,
- "api": 250,
- "finished": 330,
+ "updated": "2026-12-14T00:57:55.669Z",
+ "games": 385,
+ "api": 251,
+ "finished": 331,
  "abandoned": 54,
- "plies": 42005,
- "nodes": 2348,
+ "plies": 42177,
+ "nodes": 2355,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 168,
+  "0-1": 169,
   "1/2-1/2": 41,
   "1-0": 121
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 163,
-  "Nf3": 33,
+  "Nf3": 34,
   "d4": 113,
   "Nc3": 3,
   "g3": 3,
@@ -1268,7 +1268,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1683,25 +1683,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2boz0ccqgj8",
-   "d": "2026-12-13T17:42:13.628Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Icelandic-Palme Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a149cltlyy68",
    "d": "2026-12-13T17:56:59.988Z",
@@ -4540,6 +4521,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22agz098snk",
+   "d": "2026-12-14T00:57:45.414Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 172,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
