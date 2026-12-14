@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:00:48.171Z",
- "games": 613,
- "api": 478,
- "finished": 559,
+ "updated": "2026-12-14T06:00:50.088Z",
+ "games": 614,
+ "api": 479,
+ "finished": 560,
  "abandoned": 54,
- "plies": 67193,
- "nodes": 3846,
+ "plies": 67281,
+ "nodes": 3856,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 275,
+  "0-1": 276,
   "1/2-1/2": 48,
   "1-0": 236
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 266,
-  "Nf3": 53,
+  "Nf3": 54,
   "d4": 183,
   "Nc3": 6,
   "g3": 4,
@@ -848,7 +848,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2505,25 +2505,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a4ygc8zypul",
-   "d": "2026-12-14T04:54:13.624Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Queen's Knight",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a66drd0neje",
    "d": "2026-12-14T04:55:43.645Z",
@@ -5349,6 +5330,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1o2ne8fdw2e",
+   "d": "2026-12-14T06:00:46.550Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
