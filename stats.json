@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:57:26.534Z",
- "games": 1010,
- "api": 875,
- "finished": 956,
+ "updated": "2026-12-14T07:57:37.335Z",
+ "games": 1011,
+ "api": 876,
+ "finished": 957,
  "abandoned": 54,
- "plies": 111381,
- "nodes": 6980,
+ "plies": 111525,
+ "nodes": 6987,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 452,
+  "0-1": 453,
   "1/2-1/2": 63,
   "1-0": 441
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 445,
+  "e4": 446,
   "Nf3": 88,
   "d4": 308,
   "Nc3": 14,
@@ -147,7 +147,7 @@
    "none": 0
   },
   "B50|Sicilian Defense: Modern Variations": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3902,25 +3902,6 @@
  },
  "recent": [
   {
-   "gid": "a12fag3g5ev2",
-   "d": "2026-12-14T07:14:46.213Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aep6ebrp9cw",
    "d": "2026-12-14T07:14:59.990Z",
    "c": {
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Döry Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agcebccleru",
+   "d": "2026-12-14T07:57:33.019Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense: Modern Variations",
     "rt": {},
     "acc": 0,
     "stars": 0,

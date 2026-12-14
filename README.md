@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1010-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6980-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1011-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6987-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-423-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.010** |
-| 🔌 Di antaranya dari API publik | 875 |
-| ✅ Selesai | 956 |
+| 🎮 Total pertandingan | **1.011** |
+| 🔌 Di antaranya dari API publik | 876 |
+| ✅ Selesai | 957 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.980** |
-| ♟️ Total langkah dimainkan (semua game) | 111.381 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.987** |
+| ♟️ Total langkah dimainkan (semua game) | 111.525 |
 | 📖 Pembukaan berbeda yang muncul | 423 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 445× (44,1%)
+- `e4` — 446× (44,1%)
 - `d4` — 308× (30,5%)
 - `c4` — 94× (9,3%)
 - `Nf3` — 88× (8,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.57 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Modern Variations | 144 |
 | 14 Des 2026, 14.57 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Döry Indian | 136 |
 | 14 Des 2026, 14.57 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 80 |
 | 14 Des 2026, 14.56 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Morphy Gambit, Andreaschek Gambit | 170 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.56 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Reversed Nimzowitsch | 102 |
 | 14 Des 2026, 14.56 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 115 |
 | 14 Des 2026, 14.55 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense | 299 |
-| 14 Des 2026, 14.54 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense | 74 |
 
 ## 🗂️ Cara data disimpan
 
