@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:22:39.422Z",
- "games": 2102,
- "api": 1966,
- "finished": 2047,
+ "updated": "2026-12-14T14:22:57.619Z",
+ "games": 2103,
+ "api": 1967,
+ "finished": 2048,
  "abandoned": 55,
- "plies": 241986,
- "nodes": 14815,
+ "plies": 242208,
+ "nodes": 14824,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 958,
+  "0-1": 959,
   "1/2-1/2": 139,
   "1-0": 950
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 934,
   "Nf3": 174,
-  "d4": 672,
+  "d4": 673,
   "Nc3": 32,
   "g3": 21,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 35,
+   "n": 36,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6116,25 +6116,6 @@
  },
  "recent": [
   {
-   "gid": "ar8yno08s56",
-   "d": "2026-12-14T13:32:36.168Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A40|English Defense: Poli Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1khjschlo0x",
    "d": "2026-12-14T13:32:48.818Z",
    "c": {
@@ -8959,6 +8940,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2qwbq4tzbx",
+   "d": "2026-12-14T14:22:49.823Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 222,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
