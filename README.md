@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-396-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2390-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-397-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2393-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-179-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 08.22 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 08.27 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **396** |
-| 🔌 Di antaranya dari API publik | 262 |
-| ✅ Selesai | 342 |
+| 🎮 Total pertandingan | **397** |
+| 🔌 Di antaranya dari API publik | 263 |
+| ✅ Selesai | 343 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.390** |
-| ♟️ Total langkah dimainkan (semua game) | 43.580 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.393** |
+| ♟️ Total langkah dimainkan (semua game) | 43.806 |
 | 📖 Pembukaan berbeda yang muncul | 179 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 168× (42,4%)
-- `d4` — 115× (29%)
+- `e4` — 168× (42,3%)
+- `d4` — 116× (29,2%)
 - `c4` — 48× (12,1%)
 - `Nf3` — 36× (9,1%)
 - `f4` — 9× (2,3%)
@@ -111,16 +111,17 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 13 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **6** | 1 / 0 | 0 | 0 | 0 |
 | 14 | A05 | Zukertort Opening | **6** | 0 / 0 | 0 | 0 | 0 |
 | 15 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 16 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 17 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 18 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 19 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 20 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 16 | A46 | Indian Defense: Knights Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 17 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 18 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 19 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
+| 20 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 08.27 WIB | 🤝 Seri | 🔌 API | Indian Defense: Knights Variation | 226 |
 | 14 Des 2026, 08.22 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 77 |
 | 14 Des 2026, 08.21 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Knights Variation | 148 |
 | 14 Des 2026, 08.18 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation, Quiet Line | 111 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 08.10 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 157 |
 | 14 Des 2026, 08.07 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation | 80 |
 | 14 Des 2026, 08.05 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 115 |
-| 14 Des 2026, 08.03 WIB | 🤝 Seri | 🔌 API | Modern Defense: Two Knights Variation, Suttles Variation | 259 |
 
 ## 🗂️ Cara data disimpan
 
