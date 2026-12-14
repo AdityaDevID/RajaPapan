@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.17 WIB · 668 pembukaan berbeda dari 2.087 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.18 WIB · 668 pembukaan berbeda dari 2.088 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -35,13 +35,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 26 | D02 | Queen's Pawn Game: Symmetrical Variation | **12** | 0 / 0 | 0 | 0 | 0 |
 | 27 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
 | 28 | B21 | Sicilian Defense: Smith-Morra Gambit | **12** | 1 / 0 | 0 | 0 | 1 |
-| 29 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
-| 30 | C40 | King's Knight Opening | **11** | 0 / 0 | 0 | 0 | 0 |
-| 31 | D30 | Queen's Gambit Declined | **11** | 0 / 0 | 0 | 0 | 0 |
-| 32 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
-| 33 | A80 | Dutch Defense | **10** | 2 / 0 | 0 | 0 | 2 |
-| 34 | A15 | English Opening: Anglo-Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
-| 35 | A30 | English Opening: Symmetrical Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 29 | A30 | English Opening: Symmetrical Variation | **11** | 0 / 0 | 0 | 0 | 0 |
+| 30 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
+| 31 | C40 | King's Knight Opening | **11** | 0 / 0 | 0 | 0 | 0 |
+| 32 | D30 | Queen's Gambit Declined | **11** | 0 / 0 | 0 | 0 | 0 |
+| 33 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
+| 34 | A80 | Dutch Defense | **10** | 2 / 0 | 0 | 0 | 2 |
+| 35 | A15 | English Opening: Anglo-Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
 | 36 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 37 | C20 | King's Pawn Game: Mengarini's Opening | **10** | 0 / 0 | 0 | 0 | 0 |
 | 38 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
