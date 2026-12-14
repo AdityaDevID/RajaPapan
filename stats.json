@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:54:09.035Z",
- "games": 2327,
- "api": 2191,
- "finished": 2272,
+ "updated": "2026-12-14T15:54:15.973Z",
+ "games": 2328,
+ "api": 2192,
+ "finished": 2273,
  "abandoned": 55,
- "plies": 269663,
- "nodes": 16400,
+ "plies": 269897,
+ "nodes": 16409,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1061,
+  "0-1": 1062,
   "1/2-1/2": 159,
   "1-0": 1052
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1043,
+  "e4": 1044,
   "Nf3": 187,
   "d4": 743,
   "Nc3": 34,
@@ -678,7 +678,7 @@
    "none": 1
   },
   "B01|Scandinavian Defense": {
-   "n": 8,
+   "n": 9,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6431,25 +6431,6 @@
  },
  "recent": [
   {
-   "gid": "akroumi6of0",
-   "d": "2026-12-14T14:48:53.007Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 150,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening: Sicilian Invitation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a5gla15qhgm",
    "d": "2026-12-14T14:49:06.006Z",
    "c": {
@@ -9274,6 +9255,25 @@
     "col": "",
     "fm": "e4",
     "op": "B02|Alekhine Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22god5lizoz",
+   "d": "2026-12-14T15:54:03.955Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 234,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

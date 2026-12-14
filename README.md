@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2327-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16400-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2328-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16409-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-704-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.327** |
-| 🔌 Di antaranya dari API publik | 2.191 |
-| ✅ Selesai | 2.272 |
+| 🎮 Total pertandingan | **2.328** |
+| 🔌 Di antaranya dari API publik | 2.192 |
+| ✅ Selesai | 2.273 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.400** |
-| ♟️ Total langkah dimainkan (semua game) | 269.663 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.409** |
+| ♟️ Total langkah dimainkan (semua game) | 269.897 |
 | 📖 Pembukaan berbeda yang muncul | 704 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.043× (44,8%)
+- `e4` — 1.044× (44,8%)
 - `d4` — 743× (31,9%)
 - `c4` — 191× (8,2%)
 - `Nf3` — 187× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.54 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense | 234 |
 | 14 Des 2026, 22.54 WIB | ⚫ Hitam menang | 🔌 API | Alekhine Defense: Normal Variation | 134 |
 | 14 Des 2026, 22.53 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense: Modern Variation | 62 |
 | 14 Des 2026, 22.53 WIB | 🤝 Seri | 🔌 API | King's Pawn Game: Mengarini's Opening | 248 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.50 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense | 258 |
 | 14 Des 2026, 22.50 WIB | ⚪ Putih menang | 🔌 API | Ruy Lopez: Morphy Defense | 121 |
 | 14 Des 2026, 22.48 WIB | ⚫ Hitam menang | 🔌 API | Philidor Defense: Lion Variation, Lion's Claw, with Be2 and c6 | 46 |
-| 14 Des 2026, 22.48 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 109 |
 
 ## 🗂️ Cara data disimpan
 
