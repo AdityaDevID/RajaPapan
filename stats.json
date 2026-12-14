@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:11:29.571Z",
- "games": 852,
- "api": 717,
- "finished": 798,
+ "updated": "2026-12-14T07:11:36.756Z",
+ "games": 853,
+ "api": 718,
+ "finished": 799,
  "abandoned": 54,
- "plies": 92595,
- "nodes": 5755,
+ "plies": 92666,
+ "nodes": 5762,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 375,
   "1/2-1/2": 58,
-  "1-0": 365
+  "1-0": 366
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 375,
+  "e4": 376,
   "Nf3": 76,
   "d4": 255,
   "Nc3": 12,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3406,25 +3406,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27e978sjuj9",
-   "d": "2026-12-14T06:26:30.595Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 50,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ashj7sg1dxj",
    "d": "2026-12-14T06:27:14.344Z",
@@ -6250,6 +6231,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "alqsx01y0ff",
+   "d": "2026-12-14T07:11:33.436Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
