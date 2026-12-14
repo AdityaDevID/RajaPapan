@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:40:37.587Z",
- "games": 1120,
- "api": 985,
- "finished": 1066,
+ "updated": "2026-12-14T08:40:48.172Z",
+ "games": 1121,
+ "api": 986,
+ "finished": 1067,
  "abandoned": 54,
- "plies": 124219,
- "nodes": 7816,
+ "plies": 124424,
+ "nodes": 7826,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 508,
-  "1/2-1/2": 76,
+  "1/2-1/2": 77,
   "1-0": 482
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 491,
+  "e4": 492,
   "Nf3": 100,
   "d4": 347,
   "Nc3": 15,
@@ -4177,28 +4177,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Wheeler Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a15kfejnukcw",
-   "d": "2026-12-14T07:45:35.895Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a199cy5eqa7i",
    "d": "2026-12-14T07:45:44.233Z",
@@ -7024,6 +7014,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Clam Variation, King's Gambit Reversed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2eg0ss0089y",
+   "d": "2026-12-14T08:40:44.673Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 205,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Wheeler Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
