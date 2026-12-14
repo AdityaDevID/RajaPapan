@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:39:43.200Z",
- "games": 536,
- "api": 401,
- "finished": 482,
+ "updated": "2026-12-14T05:40:02.429Z",
+ "games": 537,
+ "api": 402,
+ "finished": 483,
  "abandoned": 54,
- "plies": 59831,
- "nodes": 3213,
+ "plies": 59955,
+ "nodes": 3219,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 241,
+  "0-1": 242,
   "1/2-1/2": 46,
   "1-0": 195
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 229,
+  "e4": 230,
   "Nf3": 50,
   "d4": 156,
   "Nc3": 4,
@@ -496,7 +496,7 @@
    "none": 0
   },
   "C00|French Defense: Knight Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2180,25 +2180,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1od9py8zm4r",
-   "d": "2026-12-14T01:03:58.014Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 259,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "B06|Modern Defense: Two Knights Variation, Suttles Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "auasx9kr3a4",
    "d": "2026-12-14T01:05:54.188Z",
@@ -5031,6 +5012,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23pleetw2j0",
+   "d": "2026-12-14T05:39:58.006Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
