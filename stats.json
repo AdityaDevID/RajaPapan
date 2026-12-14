@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:25:44.932Z",
- "games": 1366,
- "api": 1230,
- "finished": 1311,
+ "updated": "2026-12-14T10:25:50.632Z",
+ "games": 1367,
+ "api": 1231,
+ "finished": 1312,
  "abandoned": 55,
- "plies": 154321,
- "nodes": 9594,
+ "plies": 154436,
+ "nodes": 9602,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 611,
   "1/2-1/2": 94,
-  "1-0": 606
+  "1-0": 607
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 616,
+  "e4": 617,
   "Nf3": 115,
   "d4": 421,
   "Nc3": 17,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 22,
+   "n": 23,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4802,25 +4802,6 @@
  },
  "recent": [
   {
-   "gid": "a26ivquieo0w",
-   "d": "2026-12-14T09:23:38.750Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C22|Center Game: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1sa313zz8ov",
    "d": "2026-12-14T09:23:44.971Z",
    "c": {
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "e4",
     "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "abl0wchml3a",
+   "d": "2026-12-14T10:25:38.121Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
