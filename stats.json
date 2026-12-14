@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:34:27.191Z",
- "games": 1247,
- "api": 1111,
- "finished": 1192,
+ "updated": "2026-12-14T09:35:43.851Z",
+ "games": 1248,
+ "api": 1112,
+ "finished": 1193,
  "abandoned": 55,
- "plies": 139373,
+ "plies": 139623,
  "nodes": 8740,
  "accSum": 7283,
  "accN": 82,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 563,
-  "1/2-1/2": 84,
+  "1/2-1/2": 85,
   "1-0": 545
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 563,
   "Nf3": 104,
-  "d4": 378,
+  "d4": 379,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -1461,7 +1461,7 @@
    "none": 0
   },
   "A48|Queen's Pawn Game: Barry Attack": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4487,25 +4487,6 @@
  },
  "recent": [
   {
-   "gid": "a10uq7ubehdk",
-   "d": "2026-12-14T08:29:34.236Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation, Costa's Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1n33nwm7d1d",
    "d": "2026-12-14T08:30:38.667Z",
    "c": {
@@ -7337,6 +7318,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "augfllvx7uf",
+   "d": "2026-12-14T09:35:40.336Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 250,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|Queen's Pawn Game: Barry Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
