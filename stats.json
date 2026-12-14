@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:12:47.670Z",
- "games": 1053,
- "api": 918,
- "finished": 999,
+ "updated": "2026-12-14T08:13:03.724Z",
+ "games": 1054,
+ "api": 919,
+ "finished": 1000,
  "abandoned": 54,
- "plies": 116104,
- "nodes": 7305,
+ "plies": 116210,
+ "nodes": 7313,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 479,
+  "0-1": 480,
   "1/2-1/2": 66,
   "1-0": 454
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 465,
   "Nf3": 93,
-  "d4": 323,
+  "d4": 324,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3992,25 +3992,6 @@
  },
  "recent": [
   {
-   "gid": "amvrzd1wna5",
-   "d": "2026-12-14T07:27:52.321Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 169,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ya664iwbgy",
    "d": "2026-12-14T07:28:18.939Z",
    "c": {
@@ -6835,6 +6816,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: French Connection",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3zxshulf7x",
+   "d": "2026-12-14T08:12:59.817Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
