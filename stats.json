@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:00:49.957Z",
- "games": 1315,
- "api": 1179,
- "finished": 1260,
+ "updated": "2026-12-14T10:01:21.537Z",
+ "games": 1316,
+ "api": 1180,
+ "finished": 1261,
  "abandoned": 55,
- "plies": 147458,
- "nodes": 9238,
+ "plies": 147543,
+ "nodes": 9245,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 589,
   "1/2-1/2": 86,
-  "1-0": 585
+  "1-0": 586
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 594,
+  "e4": 595,
   "Nf3": 110,
   "d4": 400,
   "Nc3": 17,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 26,
+   "n": 27,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4711,25 +4711,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "afxbt5hb2sf",
-   "d": "2026-12-14T09:01:53.308Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ttvvpiu71t",
    "d": "2026-12-14T09:02:17.578Z",
@@ -7562,6 +7543,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a66etdeovsb",
+   "d": "2026-12-14T10:01:17.506Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
