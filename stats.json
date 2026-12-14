@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:35:50.005Z",
- "games": 399,
- "api": 265,
- "finished": 345,
+ "updated": "2026-12-14T01:37:35.484Z",
+ "games": 400,
+ "api": 266,
+ "finished": 346,
  "abandoned": 54,
- "plies": 43974,
- "nodes": 2397,
+ "plies": 44086,
+ "nodes": 2401,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 172,
+  "0-1": 173,
   "1/2-1/2": 44,
   "1-0": 129
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 170,
   "Nf3": 36,
-  "d4": 116,
+  "d4": 117,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1187,7 +1187,7 @@
    "none": 0
   },
   "A46|Indian Defense: Knights Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1701,25 +1701,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "af19guyiczb",
-   "d": "2026-12-13T18:30:27.489Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 138,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26nsvu5nznj",
    "d": "2026-12-13T18:31:33.296Z",
@@ -4558,6 +4539,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "al7dth1grut",
+   "d": "2026-12-14T01:37:27.084Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
