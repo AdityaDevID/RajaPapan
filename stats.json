@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:49:56.952Z",
- "games": 779,
- "api": 644,
- "finished": 725,
+ "updated": "2026-12-14T06:50:27.155Z",
+ "games": 780,
+ "api": 645,
+ "finished": 726,
  "abandoned": 54,
- "plies": 84825,
- "nodes": 5189,
+ "plies": 84909,
+ "nodes": 5198,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 347,
+  "0-1": 348,
   "1/2-1/2": 56,
   "1-0": 322
  },
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 13,
-  "c4": 79,
+  "c4": 80,
   "Nh3": 1,
   "b4": 6,
   "c3": 1,
@@ -642,7 +642,7 @@
    "none": 1
   },
   "A13|English Opening: Agincourt Defense": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3100,25 +3100,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1l8uuw8avto",
-   "d": "2026-12-14T06:04:54.663Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "atmpqovya41",
    "d": "2026-12-14T06:05:22.115Z",
@@ -5944,6 +5925,25 @@
     "col": "",
     "fm": "e4",
     "op": "C02|French Defense: Advance Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1bre9ht0fsu",
+   "d": "2026-12-14T06:50:23.821Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A13|English Opening: Agincourt Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
