@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:04:06.614Z",
- "games": 1689,
- "api": 1553,
- "finished": 1634,
+ "updated": "2026-12-14T12:04:14.861Z",
+ "games": 1690,
+ "api": 1554,
+ "finished": 1635,
  "abandoned": 55,
- "plies": 191516,
- "nodes": 11904,
+ "plies": 191620,
+ "nodes": 11912,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 769,
+  "0-1": 770,
   "1/2-1/2": 108,
   "1-0": 757
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 770,
+  "e4": 771,
   "Nf3": 145,
   "d4": 521,
   "Nc3": 24,
@@ -5419,28 +5419,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C25|Vienna Game: Giraffe Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "arelhsxvd4z",
-   "d": "2026-12-14T11:18:14.457Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A84|Dutch Defense: Rubinstein Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "arq99tonp92",
    "d": "2026-12-14T11:18:21.934Z",
@@ -8266,6 +8256,25 @@
     "col": "",
     "fm": "d4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kdku1zrz2b",
+   "d": "2026-12-14T12:04:10.925Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Giraffe Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
