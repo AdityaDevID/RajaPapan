@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:06:35.471Z",
- "games": 832,
- "api": 697,
- "finished": 778,
+ "updated": "2026-12-14T07:06:47.715Z",
+ "games": 833,
+ "api": 698,
+ "finished": 779,
  "abandoned": 54,
- "plies": 90313,
- "nodes": 5610,
+ "plies": 90418,
+ "nodes": 5618,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 365,
   "1/2-1/2": 58,
-  "1-0": 355
+  "1-0": 356
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 363,
+  "e4": 364,
   "Nf3": 75,
   "d4": 252,
   "Nc3": 12,
@@ -3340,28 +3340,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B28|Sicilian Defense: O'Kelly Variation, Maróczy Bind": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1xwm815migo",
-   "d": "2026-12-14T06:20:51.474Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a202mom1p7n4",
    "d": "2026-12-14T06:21:25.806Z",
@@ -6187,6 +6177,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29phzuvtm2e",
+   "d": "2026-12-14T07:06:42.011Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B28|Sicilian Defense: O'Kelly Variation, Maróczy Bind",
     "rt": {},
     "acc": 0,
     "stars": 0,
