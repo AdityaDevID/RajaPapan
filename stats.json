@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:41:52.489Z",
- "games": 2305,
- "api": 2169,
- "finished": 2250,
+ "updated": "2026-12-14T15:42:36.426Z",
+ "games": 2306,
+ "api": 2170,
+ "finished": 2251,
  "abandoned": 55,
- "plies": 266823,
- "nodes": 16243,
+ "plies": 266880,
+ "nodes": 16253,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1050,
   "1/2-1/2": 156,
-  "1-0": 1044
+  "1-0": 1045
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1030,
+  "e4": 1031,
   "Nf3": 185,
   "d4": 738,
   "Nc3": 34,
@@ -6382,28 +6382,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: La Bourdonnais Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1lbi9hk5y07",
-   "d": "2026-12-14T14:40:40.842Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1qsuu7vdy5m",
    "d": "2026-12-14T14:40:46.163Z",
@@ -9229,6 +9219,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azxfyerxv11",
+   "d": "2026-12-14T15:42:32.810Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: La Bourdonnais Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
