@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:41:57.276Z",
- "games": 956,
- "api": 821,
- "finished": 902,
+ "updated": "2026-12-14T07:42:00.812Z",
+ "games": 957,
+ "api": 822,
+ "finished": 903,
  "abandoned": 54,
- "plies": 104723,
- "nodes": 6568,
+ "plies": 104815,
+ "nodes": 6575,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 425,
+  "0-1": 426,
   "1/2-1/2": 59,
   "1-0": 418
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 412,
+  "e4": 413,
   "Nf3": 87,
   "d4": 293,
   "Nc3": 14,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3730,25 +3730,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1sr6uq0wlz6",
-   "d": "2026-12-14T06:59:00.565Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ijfphtjfld",
    "d": "2026-12-14T06:58:33.186Z",
@@ -6574,6 +6555,25 @@
     "col": "",
     "fm": "d4",
     "op": "D52|Queen's Gambit Declined: Cambridge Springs Defense, Bogoljubow Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ar08coxxrhv",
+   "d": "2026-12-14T07:41:57.299Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
