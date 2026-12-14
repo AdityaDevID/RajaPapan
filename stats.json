@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:30:01.304Z",
- "games": 2128,
- "api": 1992,
- "finished": 2073,
+ "updated": "2026-12-14T14:30:21.197Z",
+ "games": 2129,
+ "api": 1993,
+ "finished": 2074,
  "abandoned": 55,
- "plies": 244797,
- "nodes": 14993,
+ "plies": 244886,
+ "nodes": 15003,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 970,
   "1/2-1/2": 142,
-  "1-0": 961
+  "1-0": 962
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 949,
   "Nf3": 174,
   "d4": 682,
-  "Nc3": 32,
+  "Nc3": 33,
   "g3": 22,
   "d3": 4,
   "f4": 28,
@@ -6148,28 +6148,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Kluever Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "azgpuicpzls",
-   "d": "2026-12-14T13:41:33.873Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 172,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit: Paulsen Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "anft8a2izt5",
    "d": "2026-12-14T13:41:38.664Z",
@@ -8995,6 +8985,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24wmpy52i3w",
+   "d": "2026-12-14T14:30:11.802Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Kluever Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
