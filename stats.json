@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:17:28.383Z",
- "games": 1534,
- "api": 1398,
- "finished": 1479,
+ "updated": "2026-12-14T11:17:46.517Z",
+ "games": 1535,
+ "api": 1399,
+ "finished": 1480,
  "abandoned": 55,
- "plies": 173442,
- "nodes": 10818,
+ "plies": 173578,
+ "nodes": 10828,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 697,
+  "0-1": 698,
   "1/2-1/2": 96,
   "1-0": 686
  },
@@ -73,7 +73,7 @@
   "e4": 701,
   "Nf3": 129,
   "d4": 468,
-  "Nc3": 21,
+  "Nc3": 22,
   "g3": 14,
   "d3": 4,
   "f4": 21,
@@ -5140,28 +5140,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Liebig Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aatyickxetd",
-   "d": "2026-12-14T10:31:26.522Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "awxjtjukb5w",
    "d": "2026-12-14T10:31:29.212Z",
@@ -7987,6 +7977,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aprh71nm3ae",
+   "d": "2026-12-14T11:17:42.816Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Liebig Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
