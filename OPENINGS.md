@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.39 WIB · 679 pembukaan berbeda dari 2.152 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.39 WIB · 679 pembukaan berbeda dari 2.153 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -70,17 +70,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 61 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
 | 62 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
 | 63 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 64 | C44 | King's Knight Opening: Normal Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 65 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 66 | B20 | Sicilian Defense: Myers Attack, with a4 | **7** | 0 / 0 | 0 | 0 | 0 |
-| 67 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 68 | A81 | Dutch Defense: Fianchetto Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 69 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 70 | C00 | French Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 71 | C10 | French Defense: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 72 | C00 | French Defense: Queen's Knight | **6** | 0 / 0 | 0 | 0 | 0 |
-| 73 | C00 | French Defense: St. George Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 74 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 64 | A50 | Indian Defense: Normal Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 65 | C44 | King's Knight Opening: Normal Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 66 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 67 | B20 | Sicilian Defense: Myers Attack, with a4 | **7** | 0 / 0 | 0 | 0 | 0 |
+| 68 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 69 | A81 | Dutch Defense: Fianchetto Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 70 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 71 | C00 | French Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 72 | C10 | French Defense: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 73 | C00 | French Defense: Queen's Knight | **6** | 0 / 0 | 0 | 0 | 0 |
+| 74 | C00 | French Defense: St. George Defense | **6** | 0 / 0 | 0 | 0 | 0 |
 | 75 | A48 | London System | **6** | 0 / 0 | 0 | 0 | 0 |
 | 76 | A50 | Mexican Defense: Horsefly Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
 | 77 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |

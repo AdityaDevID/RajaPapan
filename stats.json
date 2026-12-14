@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:39:01.918Z",
- "games": 2152,
- "api": 2016,
- "finished": 2097,
+ "updated": "2026-12-14T14:39:34.198Z",
+ "games": 2153,
+ "api": 2017,
+ "finished": 2098,
  "abandoned": 55,
- "plies": 247783,
- "nodes": 15179,
+ "plies": 247848,
+ "nodes": 15184,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 980,
   "1/2-1/2": 145,
-  "1-0": 972
+  "1-0": 973
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 958,
   "Nf3": 175,
-  "d4": 692,
+  "d4": 693,
   "Nc3": 33,
   "g3": 23,
   "d3": 4,
@@ -1497,7 +1497,7 @@
    "none": 0
   },
   "A50|Indian Defense: Normal Variation": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6206,25 +6206,6 @@
  },
  "recent": [
   {
-   "gid": "azlfygphz40",
-   "d": "2026-12-14T13:48:53.623Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 218,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D30|Queen's Gambit Declined",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1o8x10viipp",
    "d": "2026-12-14T13:50:26.873Z",
    "c": {
@@ -9049,6 +9030,25 @@
     "col": "",
     "fm": "d4",
     "op": "A81|Dutch Defense: Fianchetto Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14tyxg78v2j",
+   "d": "2026-12-14T14:39:29.926Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

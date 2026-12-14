@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2152-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15179-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2153-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15184-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-679-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.152** |
-| 🔌 Di antaranya dari API publik | 2.016 |
-| ✅ Selesai | 2.097 |
+| 🎮 Total pertandingan | **2.153** |
+| 🔌 Di antaranya dari API publik | 2.017 |
+| ✅ Selesai | 2.098 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.179** |
-| ♟️ Total langkah dimainkan (semua game) | 247.783 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.184** |
+| ♟️ Total langkah dimainkan (semua game) | 247.848 |
 | 📖 Pembukaan berbeda yang muncul | 679 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 958× (44,5%)
-- `d4` — 692× (32,2%)
+- `d4` — 693× (32,2%)
 - `Nf3` — 175× (8,1%)
 - `c4` — 175× (8,1%)
 - `Nc3` — 33× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.39 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Normal Variation | 65 |
 | 14 Des 2026, 21.38 WIB | 🤝 Seri | 🔌 API | Dutch Defense: Fianchetto Attack | 269 |
 | 14 Des 2026, 21.38 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Paulsen Variation | 76 |
 | 14 Des 2026, 21.37 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Staunton Gambit, Chigorin Variation | 77 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.36 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense | 272 |
 | 14 Des 2026, 21.36 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 69 |
 | 14 Des 2026, 21.35 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 84 |
-| 14 Des 2026, 21.35 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 107 |
 
 ## 🗂️ Cara data disimpan
 
