@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:47:47.476Z",
- "games": 2617,
- "api": 2481,
- "finished": 2562,
+ "updated": "2026-12-14T17:47:56.211Z",
+ "games": 2618,
+ "api": 2482,
+ "finished": 2563,
  "abandoned": 55,
- "plies": 305969,
- "nodes": 18328,
+ "plies": 306099,
+ "nodes": 18334,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1181,
+  "0-1": 1182,
   "1/2-1/2": 188,
   "1-0": 1193
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1174,
+  "e4": 1175,
   "Nf3": 208,
   "d4": 837,
   "Nc3": 37,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 35,
+   "n": 36,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "a2ehy4e7fh1b",
-   "d": "2026-12-14T16:51:53.702Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Scorpion-Horus Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vwotu75h5t",
    "d": "2026-12-14T16:52:30.794Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Scotch Variation, Belgrade Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26stey72jrh",
+   "d": "2026-12-14T17:47:52.247Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
