@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:18:03.646Z",
- "games": 2537,
- "api": 2401,
- "finished": 2482,
+ "updated": "2026-12-14T17:18:13.803Z",
+ "games": 2538,
+ "api": 2402,
+ "finished": 2483,
  "abandoned": 55,
- "plies": 295760,
- "nodes": 17803,
+ "plies": 295859,
+ "nodes": 17811,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1144,
   "1/2-1/2": 183,
-  "1-0": 1155
+  "1-0": 1156
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1134,
   "Nf3": 200,
-  "d4": 815,
+  "d4": 816,
   "Nc3": 35,
   "g3": 30,
   "d3": 4,
@@ -2244,7 +2244,7 @@
    "none": 0
   },
   "A40|Slav Indian: Kudischewitsch Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6746,25 +6746,6 @@
  },
  "recent": [
   {
-   "gid": "a2cuvvpvmcor",
-   "d": "2026-12-14T16:18:02.574Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2dx8yvfrx4y",
    "d": "2026-12-14T16:18:22.556Z",
    "c": {
@@ -9589,6 +9570,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Chigorin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fyvpm8hlot",
+   "d": "2026-12-14T17:18:08.923Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Slav Indian: Kudischewitsch Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,

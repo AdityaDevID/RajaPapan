@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2537-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17803-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2538-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17811-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-739-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.537** |
-| 🔌 Di antaranya dari API publik | 2.401 |
-| ✅ Selesai | 2.482 |
+| 🎮 Total pertandingan | **2.538** |
+| 🔌 Di antaranya dari API publik | 2.402 |
+| ✅ Selesai | 2.483 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.803** |
-| ♟️ Total langkah dimainkan (semua game) | 295.760 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.811** |
+| ♟️ Total langkah dimainkan (semua game) | 295.859 |
 | 📖 Pembukaan berbeda yang muncul | 739 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 1.134× (44,7%)
-- `d4` — 815× (32,1%)
+- `d4` — 816× (32,2%)
 - `c4` — 210× (8,3%)
 - `Nf3` — 200× (7,9%)
 - `Nc3` — 35× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.18 WIB | ⚪ Putih menang | 🔌 API | Slav Indian: Kudischewitsch Gambit | 99 |
 | 15 Des 2026, 00.17 WIB | 🤝 Seri | 🔌 API | French Defense: Chigorin Variation | 242 |
 | 15 Des 2026, 00.17 WIB | ⚪ Putih menang | 🔌 API | Horwitz Defense | 169 |
 | 15 Des 2026, 00.16 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation, Two Knights Variation | 100 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.14 WIB | ⚫ Hitam menang | 🔌 API | Italian Game: Giuoco Pianissimo, Dubois Variation | 88 |
 | 15 Des 2026, 00.14 WIB | 🤝 Seri | 🔌 API | Queen's Indian Accelerated | 153 |
 | 15 Des 2026, 00.14 WIB | 🤝 Seri | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 176 |
-| 15 Des 2026, 00.13 WIB | ⚪ Putih menang | 🔌 API | Petrov's Defense: Modern Attack | 105 |
 
 ## 🗂️ Cara data disimpan
 
