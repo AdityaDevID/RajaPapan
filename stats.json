@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:25:28.140Z",
- "games": 1929,
- "api": 1793,
- "finished": 1874,
+ "updated": "2026-12-14T13:25:54.758Z",
+ "games": 1930,
+ "api": 1794,
+ "finished": 1875,
  "abandoned": 55,
- "plies": 220693,
- "nodes": 13613,
+ "plies": 220775,
+ "nodes": 13616,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 876,
+  "0-1": 877,
   "1/2-1/2": 125,
   "1-0": 873
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 870,
+  "e4": 871,
   "Nf3": 162,
   "d4": 609,
   "Nc3": 29,
@@ -120,7 +120,7 @@
    "none": 0
   },
   "C44|King's Knight Opening: Normal Variation": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5837,25 +5837,6 @@
  },
  "recent": [
   {
-   "gid": "a1d4n7w0xkrv",
-   "d": "2026-12-14T12:35:27.817Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 180,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1gr0n4pqwhb",
    "d": "2026-12-14T12:35:39.625Z",
    "c": {
@@ -8680,6 +8661,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Toikkanen Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1dbffhky119",
+   "d": "2026-12-14T13:25:49.057Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 82,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Knight Opening: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
