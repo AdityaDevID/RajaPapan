@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.23 WIB · 714 pembukaan berbeda dari 2.402 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.24 WIB · 714 pembukaan berbeda dari 2.403 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -51,15 +51,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 42 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
 | 43 | A00 | Van't Kruijs Opening | **11** | 0 / 0 | 0 | 0 | 0 |
 | 44 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
-| 45 | A48 | Queen's Pawn Game: Barry Attack | **10** | 0 / 0 | 0 | 0 | 0 |
-| 46 | B23 | Sicilian Defense: Closed | **10** | 1 / 0 | 0 | 0 | 1 |
-| 47 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
-| 48 | A46 | Indian Defense: Knights Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 50 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
-| 51 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 52 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
-| 53 | A53 | Old Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 45 | A53 | Old Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
+| 46 | A48 | Queen's Pawn Game: Barry Attack | **10** | 0 / 0 | 0 | 0 | 0 |
+| 47 | B23 | Sicilian Defense: Closed | **10** | 1 / 0 | 0 | 0 | 1 |
+| 48 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
+| 49 | A46 | Indian Defense: Knights Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 51 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
+| 52 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 53 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
 | 54 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
 | 55 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
 | 56 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
