@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:31:30.605Z",
- "games": 1385,
- "api": 1249,
- "finished": 1330,
+ "updated": "2026-12-14T10:31:33.212Z",
+ "games": 1386,
+ "api": 1250,
+ "finished": 1331,
  "abandoned": 55,
- "plies": 156205,
- "nodes": 9733,
+ "plies": 156299,
+ "nodes": 9736,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 617,
+  "0-1": 618,
   "1/2-1/2": 95,
   "1-0": 618
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 623,
-  "Nf3": 116,
+  "Nf3": 117,
   "d4": 429,
   "Nc3": 17,
   "g3": 13,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 32,
+   "n": 33,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4829,25 +4829,6 @@
  },
  "recent": [
   {
-   "gid": "a8h92vchoph",
-   "d": "2026-12-14T09:29:56.462Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 101,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Queen's Indian Accelerated",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "af96gv3p79f",
    "d": "2026-12-14T09:30:31.149Z",
    "c": {
@@ -7672,6 +7653,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awxjtjukb5w",
+   "d": "2026-12-14T10:31:29.212Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
