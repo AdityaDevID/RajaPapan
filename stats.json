@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:36:06.907Z",
- "games": 1112,
- "api": 977,
- "finished": 1058,
+ "updated": "2026-12-14T08:36:19.389Z",
+ "games": 1113,
+ "api": 978,
+ "finished": 1059,
  "abandoned": 54,
- "plies": 123380,
- "nodes": 7757,
+ "plies": 123563,
+ "nodes": 7762,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 506,
   "1/2-1/2": 75,
-  "1-0": 477
+  "1-0": 478
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 487,
+  "e4": 488,
   "Nf3": 100,
   "d4": 343,
   "Nc3": 15,
@@ -3117,7 +3117,7 @@
    "none": 0
   },
   "C40|Elephant Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4153,25 +4153,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a8q0dlnjksd",
-   "d": "2026-12-14T07:43:46.747Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqyz9zhw7dx",
    "d": "2026-12-14T07:43:51.239Z",
@@ -6997,6 +6978,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A46|Indian Defense: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kilzvxfv57",
+   "d": "2026-12-14T08:36:15.867Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 183,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Elephant Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
