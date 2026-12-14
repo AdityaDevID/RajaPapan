@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:20:27.332Z",
- "games": 876,
- "api": 741,
- "finished": 822,
+ "updated": "2026-12-14T07:20:42.255Z",
+ "games": 877,
+ "api": 742,
+ "finished": 823,
  "abandoned": 54,
- "plies": 95159,
- "nodes": 5952,
+ "plies": 95338,
+ "nodes": 5961,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 391,
-  "1/2-1/2": 58,
+  "1/2-1/2": 59,
   "1-0": 373
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 383,
   "Nf3": 78,
-  "d4": 263,
+  "d4": 264,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -2082,7 +2082,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System, with e6": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3433,25 +3433,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1tydjc1bwdx",
-   "d": "2026-12-14T06:32:20.788Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A15|English Opening: Anglo-Indian Defense, Grünfeld Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1gzi6c0wsj0",
    "d": "2026-12-14T06:33:40.965Z",
@@ -6277,6 +6258,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ak7478e4wsa",
+   "d": "2026-12-14T07:20:32.306Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 179,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System, with e6",
     "rt": {},
     "acc": 0,
     "stars": 0,
