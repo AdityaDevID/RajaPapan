@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.17 WIB · 603 pembukaan berbeda dari 1.734 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.17 WIB · 603 pembukaan berbeda dari 1.735 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -70,17 +70,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 61 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 62 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 63 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 64 | C44 | King's Pawn Game: Tayler Opening | **6** | 0 / 0 | 0 | 0 | 0 |
-| 65 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 66 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
-| 67 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 68 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 69 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
-| 70 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 71 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 72 | A11 | English Opening: Caro-Kann Defensive System | **5** | 0 / 0 | 0 | 0 | 0 |
-| 73 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
-| 74 | C44 | King's Knight Opening: Normal Variation | **5** | 1 / 0 | 0 | 0 | 1 |
+| 64 | C44 | King's Knight Opening: Normal Variation | **6** | 1 / 0 | 0 | 0 | 1 |
+| 65 | C44 | King's Pawn Game: Tayler Opening | **6** | 0 / 0 | 0 | 0 | 0 |
+| 66 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 67 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
+| 68 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 69 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 70 | B20 | Sicilian Defense: Myers Attack, with a4 | **6** | 0 / 0 | 0 | 0 | 0 |
+| 71 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 72 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 73 | A11 | English Opening: Caro-Kann Defensive System | **5** | 0 / 0 | 0 | 0 | 0 |
+| 74 | C00 | French Defense: Queen's Knight | **5** | 0 / 0 | 0 | 0 | 0 |
 | 75 | A48 | London System | **5** | 0 / 0 | 0 | 0 | 0 |
 | 76 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 77 | A01 | Nimzo-Larsen Attack: Modern Variation | **5** | 0 / 0 | 0 | 0 | 0 |

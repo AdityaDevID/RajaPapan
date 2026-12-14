@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:17:36.840Z",
- "games": 1734,
- "api": 1598,
- "finished": 1679,
+ "updated": "2026-12-14T12:17:40.489Z",
+ "games": 1735,
+ "api": 1599,
+ "finished": 1680,
  "abandoned": 55,
- "plies": 197077,
- "nodes": 12211,
+ "plies": 197221,
+ "nodes": 12218,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 792,
+  "0-1": 793,
   "1/2-1/2": 109,
   "1-0": 778
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 788,
+  "e4": 789,
   "Nf3": 146,
   "d4": 538,
   "Nc3": 25,
@@ -120,7 +120,7 @@
    "none": 0
   },
   "C44|King's Knight Opening: Normal Variation": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5522,25 +5522,6 @@
  },
  "recent": [
   {
-   "gid": "awozkwizk34",
-   "d": "2026-12-14T11:33:37.815Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|English Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2e6o0z07f9g",
    "d": "2026-12-14T11:33:53.154Z",
    "c": {
@@ -8365,6 +8346,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Tartakower Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a80mb22ee2p",
+   "d": "2026-12-14T12:17:27.213Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Knight Opening: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
