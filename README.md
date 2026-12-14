@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1897-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13374-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1898-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13382-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-628-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.897** |
-| 🔌 Di antaranya dari API publik | 1.761 |
-| ✅ Selesai | 1.842 |
+| 🎮 Total pertandingan | **1.898** |
+| 🔌 Di antaranya dari API publik | 1.762 |
+| ✅ Selesai | 1.843 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.374** |
-| ♟️ Total langkah dimainkan (semua game) | 217.114 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.382** |
+| ♟️ Total langkah dimainkan (semua game) | 217.205 |
 | 📖 Pembukaan berbeda yang muncul | 628 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 854× (45%)
+- `e4` — 855× (45%)
 - `d4` — 598× (31,5%)
 - `Nf3` — 160× (8,4%)
 - `c4` — 156× (8,2%)
@@ -97,7 +97,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
 | 1 | B01 | Scandinavian Defense: Marshall Variation | **49** | 0 / 0 | 0 | 0 | 0 |
-| 2 | B12 | Caro-Kann Defense | **46** | 0 / 0 | 0 | 0 | 0 |
+| 2 | B12 | Caro-Kann Defense | **47** | 0 / 0 | 0 | 0 | 0 |
 | 3 | D02 | Queen's Pawn Game: London System | **36** | 0 / 0 | 0 | 0 | 0 |
 | 4 | C20 | King's Pawn Game | **33** | 0 / 0 | 0 | 0 | 0 |
 | 5 | D00 | Queen's Pawn Game | **28** | 2 / 0 | 0 | 0 | 1 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.16 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 91 |
 | 14 Des 2026, 20.15 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense | 151 |
 | 14 Des 2026, 20.15 WIB | ⚪ Putih menang | 🔌 API | Kangaroo Defense: Keres Defense, Transpositional Variation | 271 |
 | 14 Des 2026, 20.15 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack, with e6 | 89 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.14 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Morphy Gambit, Andreaschek Gambit | 72 |
 | 14 Des 2026, 20.14 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Tayler Opening | 136 |
 | 14 Des 2026, 20.13 WIB | 🤝 Seri | 🔌 API | English Opening: Agincourt Defense | 131 |
-| 14 Des 2026, 20.13 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Indian Defense: Romanishin Variation | 86 |
 
 ## 🗂️ Cara data disimpan
 
