@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:36:56.908Z",
- "games": 739,
- "api": 604,
- "finished": 685,
+ "updated": "2026-12-14T06:37:00.323Z",
+ "games": 740,
+ "api": 605,
+ "finished": 686,
  "abandoned": 54,
- "plies": 80235,
- "nodes": 4880,
+ "plies": 80311,
+ "nodes": 4890,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 329,
+  "0-1": 330,
   "1/2-1/2": 55,
   "1-0": 301
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 323,
-  "Nf3": 68,
+  "Nf3": 69,
   "d4": 219,
   "Nc3": 9,
   "g3": 5,
@@ -2658,7 +2658,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Dutch Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2992,25 +2992,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27vfmfavh6a",
-   "d": "2026-12-14T05:54:12.794Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "abtr4tga79x",
    "d": "2026-12-14T05:54:12.648Z",
@@ -5836,6 +5817,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1uee1vmngbb",
+   "d": "2026-12-14T06:36:54.495Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Dutch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
