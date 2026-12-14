@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:36:45.809Z",
- "games": 737,
- "api": 602,
- "finished": 683,
+ "updated": "2026-12-14T06:36:50.943Z",
+ "games": 738,
+ "api": 603,
+ "finished": 684,
  "abandoned": 54,
- "plies": 80043,
- "nodes": 4861,
+ "plies": 80100,
+ "nodes": 4869,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 329,
   "1/2-1/2": 55,
-  "1-0": 299
+  "1-0": 300
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 323,
-  "Nf3": 66,
+  "Nf3": 67,
   "d4": 219,
   "Nc3": 9,
   "g3": 5,
@@ -2838,7 +2838,7 @@
    "none": 0
   },
   "A05|Zukertort Opening: Quiet System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2983,25 +2983,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aoz0ac944mq",
-   "d": "2026-12-14T05:53:17.076Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 133,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1rbba2zfcwp",
    "d": "2026-12-14T05:53:42.398Z",
@@ -5827,6 +5808,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21zg114njtm",
+   "d": "2026-12-14T06:36:42.517Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening: Quiet System",
     "rt": {},
     "acc": 0,
     "stars": 0,
