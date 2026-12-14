@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:05:16.581Z",
- "games": 1032,
- "api": 897,
- "finished": 978,
+ "updated": "2026-12-14T08:05:22.050Z",
+ "games": 1033,
+ "api": 898,
+ "finished": 979,
  "abandoned": 54,
- "plies": 113889,
- "nodes": 7145,
+ "plies": 113975,
+ "nodes": 7155,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 465,
+  "0-1": 466,
   "1/2-1/2": 65,
   "1-0": 448
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 456,
-  "Nf3": 90,
+  "Nf3": 91,
   "d4": 317,
   "Nc3": 14,
   "g3": 6,
@@ -3934,28 +3934,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Black Mustang Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "az8vzoe7ng2",
-   "d": "2026-12-14T07:21:54.332Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 266,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "adkzgipl6wv",
    "d": "2026-12-14T07:21:59.689Z",
@@ -6781,6 +6771,25 @@
     "col": "",
     "fm": "d4",
     "op": "A84|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17p5k380ef3",
+   "d": "2026-12-14T08:05:12.427Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Black Mustang Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
