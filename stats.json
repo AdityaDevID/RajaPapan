@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:04:55.931Z",
- "games": 1694,
- "api": 1558,
- "finished": 1639,
+ "updated": "2026-12-14T12:05:00.167Z",
+ "games": 1695,
+ "api": 1559,
+ "finished": 1640,
  "abandoned": 55,
- "plies": 192075,
- "nodes": 11941,
+ "plies": 192195,
+ "nodes": 11948,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 771,
+  "0-1": 772,
   "1/2-1/2": 108,
   "1-0": 760
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 771,
   "Nf3": 145,
-  "d4": 525,
+  "d4": 526,
   "Nc3": 24,
   "g3": 15,
   "d3": 4,
@@ -5437,28 +5437,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E15|Queen's Indian Defense: Fianchetto Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a8fyyby5t16",
-   "d": "2026-12-14T11:20:30.628Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Van Geet Opening: Berlin Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2027gp3g8px",
    "d": "2026-12-14T11:20:37.909Z",
@@ -8284,6 +8274,25 @@
     "col": "",
     "fm": "d4",
     "op": "E62|King's Indian Defense: Fianchetto Variation, Delayed Fianchetto",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af4s3uh8uu3",
+   "d": "2026-12-14T12:04:47.439Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E15|Queen's Indian Defense: Fianchetto Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
