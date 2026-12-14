@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:23:00.911Z",
- "games": 2552,
- "api": 2416,
- "finished": 2497,
+ "updated": "2026-12-14T17:23:17.105Z",
+ "games": 2553,
+ "api": 2417,
+ "finished": 2498,
  "abandoned": 55,
- "plies": 297731,
- "nodes": 17906,
+ "plies": 297844,
+ "nodes": 17916,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1149,
   "1/2-1/2": 184,
-  "1-0": 1164
+  "1-0": 1165
  },
  "out": {
   "user": 2,
@@ -74,7 +74,7 @@
   "Nf3": 204,
   "d4": 820,
   "Nc3": 35,
-  "g3": 30,
+  "g3": 31,
   "d3": 4,
   "f4": 31,
   "c4": 211,
@@ -5943,7 +5943,7 @@
    "none": 0
   },
   "A00|Hungarian Opening: Indian Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6772,25 +6772,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2evn510dox4",
-   "d": "2026-12-14T16:24:20.960Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A53|Old Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25ucw90dgkj",
    "d": "2026-12-14T16:25:00.656Z",
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack, with e6",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1m8rea7jq5k",
+   "d": "2026-12-14T17:22:58.464Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening: Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
