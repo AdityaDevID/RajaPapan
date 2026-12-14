@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:55:08.791Z",
- "games": 2637,
- "api": 2501,
- "finished": 2582,
+ "updated": "2026-12-14T17:55:22.542Z",
+ "games": 2638,
+ "api": 2502,
+ "finished": 2583,
  "abandoned": 55,
- "plies": 308346,
- "nodes": 18467,
+ "plies": 308421,
+ "nodes": 18476,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1192,
   "1/2-1/2": 188,
-  "1-0": 1202
+  "1-0": 1203
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1180,
-  "Nf3": 211,
+  "Nf3": 212,
   "d4": 845,
   "Nc3": 37,
   "g3": 32,
@@ -4017,7 +4017,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Slav Invitation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "arwpdktpvp6",
-   "d": "2026-12-14T16:58:31.303Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Hanham Variation, Schlechter Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a11yej0n8yar",
    "d": "2026-12-14T16:59:01.882Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "c4",
     "op": "A34|English Opening: Symmetrical Variation, Three Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6ur66udtpj",
+   "d": "2026-12-14T17:55:04.540Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Slav Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,
