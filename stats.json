@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:53:57.931Z",
- "games": 789,
- "api": 654,
- "finished": 735,
+ "updated": "2026-12-14T06:54:26.120Z",
+ "games": 790,
+ "api": 655,
+ "finished": 736,
  "abandoned": 54,
- "plies": 86191,
- "nodes": 5275,
+ "plies": 86351,
+ "nodes": 5285,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 349,
+  "0-1": 350,
   "1/2-1/2": 57,
   "1-0": 329
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 348,
   "Nf3": 71,
-  "d4": 235,
+  "d4": 236,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -3133,28 +3133,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D01|Rapport-Jobava System": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1qtfeq0x2s",
-   "d": "2026-12-14T06:08:21.491Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aet04rhh2mf",
    "d": "2026-12-14T06:07:54.035Z",
@@ -5980,6 +5970,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "an7ze08xrb7",
+   "d": "2026-12-14T06:54:22.543Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 160,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D01|Rapport-Jobava System",
     "rt": {},
     "acc": 0,
     "stars": 0,
