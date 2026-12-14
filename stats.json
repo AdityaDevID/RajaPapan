@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:08:07.364Z",
- "games": 1702,
- "api": 1566,
- "finished": 1647,
+ "updated": "2026-12-14T12:08:11.597Z",
+ "games": 1703,
+ "api": 1567,
+ "finished": 1648,
  "abandoned": 55,
- "plies": 193205,
- "nodes": 12000,
+ "plies": 193281,
+ "nodes": 12007,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 776,
+  "0-1": 777,
   "1/2-1/2": 109,
   "1-0": 762
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 774,
+  "e4": 775,
   "Nf3": 146,
   "d4": 528,
   "Nc3": 24,
@@ -2397,7 +2397,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5468,25 +5468,6 @@
  },
  "recent": [
   {
-   "gid": "a1hmq4w4bwnx",
-   "d": "2026-12-14T11:22:51.206Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E61|King's Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ymzuyrhtrm",
    "d": "2026-12-14T11:23:02.547Z",
    "c": {
@@ -8311,6 +8292,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20ug35bbk2g",
+   "d": "2026-12-14T12:08:02.218Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
