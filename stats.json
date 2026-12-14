@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:24:38.557Z",
- "games": 2260,
- "api": 2124,
- "finished": 2205,
+ "updated": "2026-12-14T15:25:09.699Z",
+ "games": 2261,
+ "api": 2125,
+ "finished": 2206,
  "abandoned": 55,
- "plies": 261781,
- "nodes": 15934,
+ "plies": 261954,
+ "nodes": 15941,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1025,
-  "1/2-1/2": 152,
+  "1/2-1/2": 153,
   "1-0": 1028
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1003,
+  "e4": 1004,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -624,7 +624,7 @@
    "none": 0
   },
   "A06|Zukertort Opening: Tennison Gambit": {
-   "n": 6,
+   "n": 7,
    "w": 1,
    "b": 1,
    "user": 0,
@@ -6341,25 +6341,6 @@
  },
  "recent": [
   {
-   "gid": "azze86s7a4u",
-   "d": "2026-12-14T14:24:41.142Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Slav Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a27wks7od4zt",
    "d": "2026-12-14T14:24:57.640Z",
    "c": {
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Chigorin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xsqkutsabo",
+   "d": "2026-12-14T15:25:03.018Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 173,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A06|Zukertort Opening: Tennison Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
