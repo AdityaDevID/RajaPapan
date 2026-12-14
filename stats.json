@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:46:46.070Z",
- "games": 562,
- "api": 427,
- "finished": 508,
+ "updated": "2026-12-14T05:46:49.946Z",
+ "games": 563,
+ "api": 428,
+ "finished": 509,
  "abandoned": 54,
- "plies": 62460,
- "nodes": 3432,
+ "plies": 62511,
+ "nodes": 3440,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 252,
   "1/2-1/2": 46,
-  "1-0": 210
+  "1-0": 211
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 244,
   "Nf3": 51,
-  "d4": 163,
+  "d4": 164,
   "Nc3": 5,
   "g3": 4,
   "d3": 4,
@@ -1955,7 +1955,7 @@
    "none": 0
   },
   "A50|Slav Indian": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2298,25 +2298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ad9904a05wq",
-   "d": "2026-12-14T02:14:01.368Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 202,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A35|English Opening: Symmetrical Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a3yarvoaac9",
    "d": "2026-12-14T02:14:50.573Z",
@@ -5149,6 +5130,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a283cm95qjf4",
+   "d": "2026-12-14T05:46:46.669Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Slav Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
