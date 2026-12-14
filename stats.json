@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:33:35.200Z",
- "games": 511,
- "api": 376,
- "finished": 457,
+ "updated": "2026-12-14T05:33:40.920Z",
+ "games": 512,
+ "api": 377,
+ "finished": 458,
  "abandoned": 54,
- "plies": 57652,
- "nodes": 2994,
+ "plies": 57689,
+ "nodes": 3003,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 227,
   "1/2-1/2": 46,
-  "1-0": 184
+  "1-0": 185
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 218,
+  "e4": 219,
   "Nf3": 49,
   "d4": 149,
   "Nc3": 3,
@@ -2023,28 +2023,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A43|Benoni Defense: French Benoni": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "acx75sr3vja",
-   "d": "2026-12-13T23:50:49.619Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 190,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a12k61g3llph",
    "d": "2026-12-13T23:54:05.320Z",
@@ -4877,6 +4867,25 @@
     "col": "",
     "fm": "e4",
     "op": "B27|Sicilian Defense: Hyperaccelerated Pterodactyl",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10egu8jm5p0",
+   "d": "2026-12-14T05:33:37.526Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 37,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
