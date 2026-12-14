@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:25:56.422Z",
- "games": 478,
- "api": 343,
- "finished": 424,
+ "updated": "2026-12-14T05:26:01.431Z",
+ "games": 479,
+ "api": 344,
+ "finished": 425,
  "abandoned": 54,
- "plies": 54562,
- "nodes": 2694,
+ "plies": 54638,
+ "nodes": 2704,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 212,
+  "0-1": 213,
   "1/2-1/2": 46,
   "1-0": 166
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 209,
-  "Nf3": 45,
+  "Nf3": 46,
   "d4": 135,
   "Nc3": 3,
   "g3": 3,
@@ -1842,28 +1842,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A09|Réti Opening": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "acvyaak4tng",
-   "d": "2026-12-13T22:05:56.497Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 206,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "B43|Sicilian Defense: Kan Variation, Wing Attack, Spraggett Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "axueot4etwc",
    "d": "2026-12-13T22:07:12.411Z",
@@ -4696,6 +4686,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ay6xc0pqpbo",
+   "d": "2026-12-14T05:25:53.825Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A09|Réti Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
