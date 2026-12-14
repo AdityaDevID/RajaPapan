@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-831-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5605-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-832-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5610-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-361-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **831** |
-| 🔌 Di antaranya dari API publik | 696 |
-| ✅ Selesai | 777 |
+| 🎮 Total pertandingan | **832** |
+| 🔌 Di antaranya dari API publik | 697 |
+| ✅ Selesai | 778 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.605** |
-| ♟️ Total langkah dimainkan (semua game) | 90.260 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.610** |
+| ♟️ Total langkah dimainkan (semua game) | 90.313 |
 | 📖 Pembukaan berbeda yang muncul | 361 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 363× (43,7%)
-- `d4` — 251× (30,2%)
+- `e4` — 363× (43,6%)
+- `d4` — 252× (30,3%)
 - `c4` — 84× (10,1%)
 - `Nf3` — 75× (9%)
 - `f4` — 13× (1,6%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.06 WIB | ⚪ Putih menang | 🔌 API | Kangaroo Defense: Keres Defense, Transpositional Variation | 53 |
 | 14 Des 2026, 14.06 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Grob Variation | 97 |
 | 14 Des 2026, 14.05 WIB | ⚪ Putih menang | 🔌 API | English Opening: Agincourt Defense | 75 |
 | 14 Des 2026, 14.04 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Torre Attack, Gossip Variation | 65 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.03 WIB | ⚪ Putih menang | 🔌 API | French Defense: Classical, 4. Bg5 | 95 |
 | 14 Des 2026, 14.03 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Accepted: Accelerated Mannheim Variation | 109 |
 | 14 Des 2026, 14.03 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 120 |
-| 14 Des 2026, 14.02 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 122 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 14.06 WIB · 361 pembukaan berbeda dari 831 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 14.06 WIB · 361 pembukaan berbeda dari 832 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -52,27 +52,27 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 43 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
 | 44 | C00 | French Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
 | 45 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 46 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 47 | B00 | Nimzowitsch Defense: Mikenas Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 48 | D30 | Queen's Gambit Declined | **4** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A40 | Queen's Pawn Game | **4** | 0 / 0 | 0 | 0 | 0 |
-| 50 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
-| 51 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
-| 52 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 53 | A00 | Van Geet Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 54 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 55 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 56 | A43 | Benoni Defense: French Benoni | **3** | 0 / 0 | 0 | 0 | 0 |
-| 57 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 58 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 59 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 60 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 61 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 62 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
-| 63 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 64 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 65 | A00 | Kádas Opening | **3** | 2 / 0 | 0 | 0 | 2 |
-| 66 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 46 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 47 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 48 | B00 | Nimzowitsch Defense: Mikenas Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 49 | D30 | Queen's Gambit Declined | **4** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A40 | Queen's Pawn Game | **4** | 0 / 0 | 0 | 0 | 0 |
+| 51 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
+| 52 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
+| 53 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 54 | A00 | Van Geet Opening | **4** | 1 / 0 | 0 | 0 | 1 |
+| 55 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 56 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 57 | A43 | Benoni Defense: French Benoni | **3** | 0 / 0 | 0 | 0 | 0 |
+| 58 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 59 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 60 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 61 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 62 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 63 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
+| 64 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
+| 65 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 66 | A00 | Kádas Opening | **3** | 2 / 0 | 0 | 0 | 2 |
 | 67 | E61 | King's Indian Defense | **3** | 0 / 0 | 0 | 0 | 0 |
 | 68 | C20 | King's Pawn Game: Leonardis Variation | **3** | 1 / 0 | 0 | 0 | 0 |
 | 69 | C20 | King's Pawn Game: Mengarini's Opening | **3** | 0 / 0 | 0 | 0 | 0 |

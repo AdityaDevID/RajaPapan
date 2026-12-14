@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:06:14.409Z",
- "games": 831,
- "api": 696,
- "finished": 777,
+ "updated": "2026-12-14T07:06:35.471Z",
+ "games": 832,
+ "api": 697,
+ "finished": 778,
  "abandoned": 54,
- "plies": 90260,
- "nodes": 5605,
+ "plies": 90313,
+ "nodes": 5610,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 365,
   "1/2-1/2": 58,
-  "1-0": 354
+  "1-0": 355
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 363,
   "Nf3": 75,
-  "d4": 251,
+  "d4": 252,
   "Nc3": 12,
   "g3": 5,
   "d3": 4,
@@ -1857,7 +1857,7 @@
    "none": 0
   },
   "A40|Kangaroo Defense: Keres Defense, Transpositional Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3343,25 +3343,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2ctqa4xoseu",
-   "d": "2026-12-14T06:20:39.936Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1xwm815migo",
    "d": "2026-12-14T06:20:51.474Z",
@@ -6187,6 +6168,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Grob Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "au6ti7tfsh7",
+   "d": "2026-12-14T07:06:31.736Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
