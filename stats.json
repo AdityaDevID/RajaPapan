@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:21:01.517Z",
- "games": 2393,
- "api": 2257,
- "finished": 2338,
+ "updated": "2026-12-14T16:21:14.338Z",
+ "games": 2394,
+ "api": 2258,
+ "finished": 2339,
  "abandoned": 55,
- "plies": 277785,
- "nodes": 16852,
+ "plies": 277912,
+ "nodes": 16862,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1084,
   "1/2-1/2": 166,
-  "1-0": 1088
+  "1-0": 1089
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 29,
   "d3": 4,
   "f4": 29,
-  "c4": 194,
+  "c4": 195,
   "Nh3": 1,
   "b4": 8,
   "c3": 2,
@@ -1542,7 +1542,7 @@
    "none": 0
   },
   "A10|English Opening: Anglo-Dutch Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6512,25 +6512,6 @@
  },
  "recent": [
   {
-   "gid": "a29hl5lcazjb",
-   "d": "2026-12-14T15:16:54.800Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 142,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D31|Queen's Gambit Declined: Janowski Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aiksah2qxz5",
    "d": "2026-12-14T15:17:44.151Z",
    "c": {
@@ -9355,6 +9336,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Kiel Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b3d8902hf1",
+   "d": "2026-12-14T16:21:07.256Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 127,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A10|English Opening: Anglo-Dutch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
