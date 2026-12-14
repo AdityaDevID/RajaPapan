@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:29:20.164Z",
- "games": 1378,
- "api": 1242,
- "finished": 1323,
+ "updated": "2026-12-14T10:29:24.458Z",
+ "games": 1379,
+ "api": 1243,
+ "finished": 1324,
  "abandoned": 55,
- "plies": 155586,
- "nodes": 9681,
+ "plies": 155653,
+ "nodes": 9688,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 616,
   "1/2-1/2": 94,
-  "1-0": 613
+  "1-0": 614
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 620,
+  "e4": 621,
   "Nf3": 116,
   "d4": 426,
   "Nc3": 17,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4828,25 +4828,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a26ykdc5u1he",
-   "d": "2026-12-14T09:26:43.280Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 187,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ap45g2on62h",
    "d": "2026-12-14T09:27:03.939Z",
@@ -7672,6 +7653,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ano3q3jmmvc",
+   "d": "2026-12-14T10:29:17.622Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
