@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:34:54.169Z",
- "games": 520,
- "api": 385,
- "finished": 466,
+ "updated": "2026-12-14T05:35:27.469Z",
+ "games": 521,
+ "api": 386,
+ "finished": 467,
  "abandoned": 54,
- "plies": 58508,
- "nodes": 3075,
+ "plies": 58608,
+ "nodes": 3082,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 232,
+  "0-1": 233,
   "1/2-1/2": 46,
   "1-0": 188
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 223,
   "Nf3": 49,
-  "d4": 150,
+  "d4": 151,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -2068,28 +2068,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B27|Pterodactyl Defense: Sicilian, Anhanguera": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a15gr0u8ccey",
-   "d": "2026-12-14T00:14:09.828Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Kiel Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1mlmtg5spcp",
    "d": "2026-12-14T00:22:39.086Z",
@@ -4922,6 +4912,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qxflo6gthr",
+   "d": "2026-12-14T05:35:23.815Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B27|Pterodactyl Defense: Sicilian, Anhanguera",
     "rt": {},
     "acc": 0,
     "stars": 0,
