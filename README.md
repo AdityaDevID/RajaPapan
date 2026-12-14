@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-715-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4677-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-716-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4683-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-310-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **715** |
-| 🔌 Di antaranya dari API publik | 580 |
-| ✅ Selesai | 661 |
+| 🎮 Total pertandingan | **716** |
+| 🔌 Di antaranya dari API publik | 581 |
+| ✅ Selesai | 662 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.677** |
-| ♟️ Total langkah dimainkan (semua game) | 77.832 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.683** |
+| ♟️ Total langkah dimainkan (semua game) | 78.131 |
 | 📖 Pembukaan berbeda yang muncul | 310 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,9 +79,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 312× (43,6%)
-- `d4` — 213× (29,8%)
+- `d4` — 213× (29,7%)
 - `c4` — 75× (10,5%)
-- `Nf3` — 62× (8,7%)
+- `Nf3` — 63× (8,8%)
 - `f4` — 12× (1,7%)
 - `Nc3` — 9× (1,3%)
 - `b4` — 6× (0,8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.30 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack: Classical Variation | 299 |
 | 14 Des 2026, 13.30 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 156 |
 | 14 Des 2026, 13.29 WIB | ⚫ Hitam menang | 🔌 API | Horwitz Defense | 72 |
 | 14 Des 2026, 13.29 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Omaha Gambit | 116 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.28 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 72 |
 | 14 Des 2026, 13.28 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 146 |
 | 14 Des 2026, 13.28 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Drazic Variation | 79 |
-| 14 Des 2026, 13.27 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Ulysses Gambit | 67 |
 
 ## 🗂️ Cara data disimpan
 
