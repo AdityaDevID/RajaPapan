@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:23:43.769Z",
- "games": 1217,
- "api": 1081,
- "finished": 1162,
+ "updated": "2026-12-14T09:23:48.488Z",
+ "games": 1218,
+ "api": 1082,
+ "finished": 1163,
  "abandoned": 55,
- "plies": 136020,
- "nodes": 8514,
+ "plies": 136124,
+ "nodes": 8523,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 550,
+  "0-1": 551,
   "1/2-1/2": 84,
   "1-0": 528
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 551,
   "Nf3": 102,
-  "d4": 369,
+  "d4": 370,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -4384,28 +4384,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D06|Queen's Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1imcl73pmiz",
-   "d": "2026-12-14T08:19:22.303Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 191,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Slav Invitation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "af8l9fa6qdn",
    "d": "2026-12-14T08:19:33.839Z",
@@ -7238,6 +7228,25 @@
     "col": "",
     "fm": "e4",
     "op": "C22|Center Game: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sa313zz8ov",
+   "d": "2026-12-14T09:23:44.971Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
