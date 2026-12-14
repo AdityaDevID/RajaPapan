@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:51:47.449Z",
- "games": 1826,
- "api": 1690,
- "finished": 1771,
+ "updated": "2026-12-14T12:52:07.486Z",
+ "games": 1827,
+ "api": 1691,
+ "finished": 1772,
  "abandoned": 55,
- "plies": 208383,
- "nodes": 12896,
+ "plies": 208640,
+ "nodes": 12900,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 825,
-  "1/2-1/2": 117,
+  "1/2-1/2": 118,
   "1-0": 829
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 828,
   "Nf3": 158,
-  "d4": 567,
+  "d4": 568,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -2532,7 +2532,7 @@
    "none": 0
   },
   "E40|Nimzo-Indian Defense: Rubinstein System": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5693,25 +5693,6 @@
  },
  "recent": [
   {
-   "gid": "a9cej76p7nb",
-   "d": "2026-12-14T12:00:31.204Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 141,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Laroche Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12qbk8mla7o",
    "d": "2026-12-14T12:00:37.598Z",
    "c": {
@@ -8536,6 +8517,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8zj1df8ngx",
+   "d": "2026-12-14T12:51:49.127Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 257,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System",
     "rt": {},
     "acc": 0,
     "stars": 0,
