@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:08:55.449Z",
- "games": 2364,
- "api": 2228,
- "finished": 2309,
+ "updated": "2026-12-14T16:09:45.938Z",
+ "games": 2365,
+ "api": 2229,
+ "finished": 2310,
  "abandoned": 55,
- "plies": 274472,
- "nodes": 16652,
+ "plies": 274542,
+ "nodes": 16657,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1077,
+  "0-1": 1078,
   "1/2-1/2": 164,
   "1-0": 1068
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1059,
   "Nf3": 188,
-  "d4": 757,
+  "d4": 758,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -6481,28 +6481,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D32|Tarrasch Defense: Schara Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2d8yw6awdd6",
-   "d": "2026-12-14T15:03:56.318Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajfnfiv86vo",
    "d": "2026-12-14T15:04:34.252Z",
@@ -9328,6 +9318,25 @@
     "col": "",
     "fm": "g4",
     "op": "A00|Grob Opening: Spike, Hurst Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3u4vl1pu7d",
+   "d": "2026-12-14T16:09:27.712Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D32|Tarrasch Defense: Schara Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
