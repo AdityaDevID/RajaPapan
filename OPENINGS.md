@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.29 WIB · 310 pembukaan berbeda dari 713 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.29 WIB · 310 pembukaan berbeda dari 714 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -40,28 +40,28 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 31 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
 | 32 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
 | 33 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 34 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 35 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 36 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
-| 37 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
-| 38 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 39 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **4** | 1 / 0 | 0 | 0 | 1 |
-| 40 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 41 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
-| 42 | A43 | Benoni Defense: French Benoni | **3** | 0 / 0 | 0 | 0 | 0 |
-| 43 | B12 | Caro-Kann Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 44 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 45 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 46 | A80 | Dutch Defense | **3** | 2 / 0 | 0 | 0 | 2 |
-| 47 | A13 | English Opening: Agincourt Defense | **3** | 1 / 0 | 0 | 0 | 1 |
-| 48 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 50 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 51 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
-| 52 | C00 | French Defense: Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 53 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
-| 54 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 55 | A40 | Horwitz Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 34 | A40 | Horwitz Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 35 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
+| 36 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 37 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 38 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
+| 39 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 40 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **4** | 1 / 0 | 0 | 0 | 1 |
+| 41 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
+| 42 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
+| 43 | A43 | Benoni Defense: French Benoni | **3** | 0 / 0 | 0 | 0 | 0 |
+| 44 | B12 | Caro-Kann Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 45 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 46 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 47 | A80 | Dutch Defense | **3** | 2 / 0 | 0 | 0 | 2 |
+| 48 | A13 | English Opening: Agincourt Defense | **3** | 1 / 0 | 0 | 0 | 1 |
+| 49 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 51 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 52 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 53 | C00 | French Defense: Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 54 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
+| 55 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
 | 56 | A45 | Indian Defense: Accelerated London System | **3** | 0 / 0 | 0 | 0 | 0 |
 | 57 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
 | 58 | A00 | Kádas Opening | **3** | 2 / 0 | 0 | 0 | 2 |

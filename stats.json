@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:29:43.896Z",
- "games": 713,
- "api": 578,
- "finished": 659,
+ "updated": "2026-12-14T06:29:55.166Z",
+ "games": 714,
+ "api": 579,
+ "finished": 660,
  "abandoned": 54,
- "plies": 77604,
- "nodes": 4662,
+ "plies": 77676,
+ "nodes": 4671,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 318,
+  "0-1": 319,
   "1/2-1/2": 55,
   "1-0": 286
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 311,
   "Nf3": 62,
-  "d4": 212,
+  "d4": 213,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2884,25 +2884,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a3jm8qwquol",
-   "d": "2026-12-14T05:46:46.571Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Steinitz Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1p5pha0zwo9",
    "d": "2026-12-14T05:47:16.143Z",
@@ -5728,6 +5709,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Omaha Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2f80cs4tbi5",
+   "d": "2026-12-14T06:29:52.070Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
