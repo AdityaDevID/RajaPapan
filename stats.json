@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:15:50.447Z",
- "games": 1199,
- "api": 1063,
- "finished": 1144,
+ "updated": "2026-12-14T09:16:41.110Z",
+ "games": 1200,
+ "api": 1064,
+ "finished": 1145,
  "abandoned": 55,
- "plies": 133889,
- "nodes": 8388,
+ "plies": 133980,
+ "nodes": 8395,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 539,
   "1/2-1/2": 82,
-  "1-0": 523
+  "1-0": 524
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 538,
+  "e4": 539,
   "Nf3": 102,
   "d4": 365,
   "Nc3": 16,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 20,
+   "n": 21,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4351,25 +4351,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1jjk04gupvj",
-   "d": "2026-12-14T08:11:40.552Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aj0ccp0v7ex",
    "d": "2026-12-14T08:11:57.018Z",
@@ -7202,6 +7183,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10w34xoyi5q",
+   "d": "2026-12-14T09:16:37.536Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
