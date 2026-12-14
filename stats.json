@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:45:57.724Z",
- "games": 2608,
- "api": 2472,
- "finished": 2553,
+ "updated": "2026-12-14T17:46:04.229Z",
+ "games": 2609,
+ "api": 2473,
+ "finished": 2554,
  "abandoned": 55,
- "plies": 305189,
- "nodes": 18264,
+ "plies": 305306,
+ "nodes": 18272,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1176,
   "1/2-1/2": 188,
-  "1-0": 1189
+  "1-0": 1190
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1169,
   "Nf3": 207,
-  "d4": 835,
+  "d4": 836,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -4197,7 +4197,7 @@
    "none": 0
   },
   "D06|Queen's Gambit Declined: Austrian Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6853,25 +6853,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ajl94ielkrh",
-   "d": "2026-12-14T16:49:21.897Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20div47t0k6",
    "d": "2026-12-14T16:49:29.353Z",
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aokfeoi8kkm",
+   "d": "2026-12-14T17:45:59.564Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Austrian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
