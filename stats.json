@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:25:08.653Z",
- "games": 2404,
- "api": 2268,
- "finished": 2349,
+ "updated": "2026-12-14T16:25:52.860Z",
+ "games": 2405,
+ "api": 2269,
+ "finished": 2350,
  "abandoned": 55,
- "plies": 278907,
- "nodes": 16931,
+ "plies": 279017,
+ "nodes": 16937,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1091,
+  "0-1": 1092,
   "1/2-1/2": 166,
   "1-0": 1092
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1075,
-  "Nf3": 193,
+  "Nf3": 194,
   "d4": 771,
   "Nc3": 34,
   "g3": 29,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 33,
+   "n": 34,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6521,25 +6521,6 @@
  },
  "recent": [
   {
-   "gid": "ac7aodrgcul",
-   "d": "2026-12-14T15:22:27.285Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1er19y0rx64",
    "d": "2026-12-14T15:22:46.938Z",
    "c": {
@@ -9364,6 +9345,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A11|Réti Opening: Anglo-Slav Variation, Gurevich System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rqxauyc6dj",
+   "d": "2026-12-14T16:25:44.820Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
