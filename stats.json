@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:09:41.097Z",
- "games": 2680,
- "api": 2544,
- "finished": 2625,
+ "updated": "2026-12-14T18:10:41.534Z",
+ "games": 2681,
+ "api": 2545,
+ "finished": 2626,
  "abandoned": 55,
- "plies": 313574,
- "nodes": 18753,
+ "plies": 313797,
+ "nodes": 18761,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1212,
   "1/2-1/2": 190,
-  "1-0": 1223
+  "1-0": 1224
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1193,
+  "e4": 1194,
   "Nf3": 219,
   "d4": 862,
   "Nc3": 37,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6917,25 +6917,6 @@
  },
  "recent": [
   {
-   "gid": "a26i6ylzwv0y",
-   "d": "2026-12-14T17:14:27.566Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C50|Italian Game: Giuoco Pianissimo, Dubois Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1xnd4zcy8kq",
    "d": "2026-12-14T17:14:39.271Z",
    "c": {
@@ -9760,6 +9741,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Chigorin Variation, Irish Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akh1qay75d2",
+   "d": "2026-12-14T18:10:31.499Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 223,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
