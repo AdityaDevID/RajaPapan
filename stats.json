@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:58:45.085Z",
- "games": 1468,
- "api": 1332,
- "finished": 1413,
+ "updated": "2026-12-14T10:58:50.871Z",
+ "games": 1469,
+ "api": 1333,
+ "finished": 1414,
  "abandoned": 55,
- "plies": 166444,
- "nodes": 10361,
+ "plies": 166578,
+ "nodes": 10367,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 663,
+  "0-1": 664,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 664,
   "Nf3": 125,
-  "d4": 451,
+  "d4": 452,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -5005,28 +5005,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A54|Old Indian Defense: Ukrainian Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a11hjjb46id2",
-   "d": "2026-12-14T10:03:33.736Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a262qg8ktd8j",
    "d": "2026-12-14T10:03:54.543Z",
@@ -7852,6 +7842,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Max Lange Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1316wa0f1va",
+   "d": "2026-12-14T10:58:44.491Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 134,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A54|Old Indian Defense: Ukrainian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
