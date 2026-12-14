@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:27:36.627Z",
- "games": 1761,
- "api": 1625,
- "finished": 1706,
+ "updated": "2026-12-14T12:28:03.734Z",
+ "games": 1762,
+ "api": 1626,
+ "finished": 1707,
  "abandoned": 55,
- "plies": 200737,
- "nodes": 12410,
+ "plies": 200865,
+ "nodes": 12420,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 798,
+  "0-1": 799,
   "1/2-1/2": 111,
   "1-0": 797
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 799,
+  "e4": 800,
   "Nf3": 148,
   "d4": 549,
   "Nc3": 25,
@@ -3027,7 +3027,7 @@
    "none": 0
   },
   "B06|Modern Defense": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5584,25 +5584,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ar6pww1mfzb",
-   "d": "2026-12-14T11:41:17.429Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|King's Indian Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a215tfm1nynh",
    "d": "2026-12-14T11:41:11.752Z",
@@ -8428,6 +8409,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Pseudo-Spanish Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9i35z8mt6i",
+   "d": "2026-12-14T12:27:59.775Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 128,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
