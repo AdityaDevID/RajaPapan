@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:20:14.361Z",
- "games": 1351,
- "api": 1215,
- "finished": 1296,
+ "updated": "2026-12-14T10:20:43.928Z",
+ "games": 1352,
+ "api": 1216,
+ "finished": 1297,
  "abandoned": 55,
- "plies": 152015,
- "nodes": 9493,
+ "plies": 152223,
+ "nodes": 9501,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 603,
+  "0-1": 604,
   "1/2-1/2": 92,
   "1-0": 601
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 607,
+  "e4": 608,
   "Nf3": 113,
   "d4": 417,
   "Nc3": 17,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4783,25 +4783,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "acbza6jf069",
-   "d": "2026-12-14T09:17:24.082Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 132,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ffa0uk4lz4",
    "d": "2026-12-14T09:17:39.555Z",
@@ -7627,6 +7608,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1p9m1mcbqft",
+   "d": "2026-12-14T10:20:39.864Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 208,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
