@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:48:02.041Z",
- "games": 976,
- "api": 841,
- "finished": 922,
+ "updated": "2026-12-14T07:48:07.644Z",
+ "games": 977,
+ "api": 842,
+ "finished": 923,
  "abandoned": 54,
- "plies": 107003,
- "nodes": 6718,
+ "plies": 107078,
+ "nodes": 6726,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 435,
   "1/2-1/2": 61,
-  "1-0": 426
+  "1-0": 427
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 422,
+  "e4": 423,
   "Nf3": 87,
   "d4": 301,
   "Nc3": 14,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3793,25 +3793,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1w3p8za3dqj",
-   "d": "2026-12-14T07:04:05.058Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 257,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Danish Gambit Declined: Sörensen Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acnozdz5em",
    "d": "2026-12-14T07:04:55.173Z",
@@ -6637,6 +6618,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2azu69g068u",
+   "d": "2026-12-14T07:48:03.883Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
