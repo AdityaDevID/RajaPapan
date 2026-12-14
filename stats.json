@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:32:07.216Z",
- "games": 1242,
- "api": 1106,
- "finished": 1187,
+ "updated": "2026-12-14T09:32:31.433Z",
+ "games": 1243,
+ "api": 1107,
+ "finished": 1188,
  "abandoned": 55,
- "plies": 138953,
- "nodes": 8700,
+ "plies": 139039,
+ "nodes": 8709,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 560,
+  "0-1": 561,
   "1/2-1/2": 84,
   "1-0": 543
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 559,
   "Nf3": 104,
-  "d4": 377,
+  "d4": 378,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 13,
+   "n": 14,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -4487,25 +4487,6 @@
  },
  "recent": [
   {
-   "gid": "a1595ge52rfs",
-   "d": "2026-12-14T08:27:34.085Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D10|Slav Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "agvt4zndzct",
    "d": "2026-12-14T08:27:37.962Z",
    "c": {
@@ -7337,6 +7318,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1077etpmg8p",
+   "d": "2026-12-14T09:32:27.959Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
