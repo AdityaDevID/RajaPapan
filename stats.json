@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:39:10.915Z",
- "games": 2441,
- "api": 2305,
- "finished": 2386,
+ "updated": "2026-12-14T16:39:41.365Z",
+ "games": 2442,
+ "api": 2306,
+ "finished": 2387,
  "abandoned": 55,
- "plies": 283681,
- "nodes": 17185,
+ "plies": 283778,
+ "nodes": 17191,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1107,
   "1/2-1/2": 170,
-  "1-0": 1109
+  "1-0": 1110
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1087,
+  "e4": 1088,
   "Nf3": 196,
   "d4": 786,
   "Nc3": 34,
@@ -4908,7 +4908,7 @@
    "none": 0
   },
   "C40|Elephant Gambit: Paulsen Countergambit": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6583,25 +6583,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a9bwi7e1a5g",
-   "d": "2026-12-14T15:36:33.908Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 241,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "akoafuznqo",
    "d": "2026-12-14T15:37:34.646Z",
@@ -9427,6 +9408,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ticbx54i5p",
+   "d": "2026-12-14T16:39:37.352Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Elephant Gambit: Paulsen Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
