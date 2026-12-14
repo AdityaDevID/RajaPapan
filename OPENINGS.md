@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.12 WIB · 664 pembukaan berbeda dari 2.072 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.12 WIB · 665 pembukaan berbeda dari 2.073 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -644,32 +644,33 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 635 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
 | 636 | B82 | Sicilian Defense: Scheveningen Variation, Tal Variation | **1** | 0 / 0 | 0 | 0 | 0 |
 | 637 | B21 | Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 638 | D16 | Slav Defense: Alapin Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 639 | D11 | Slav Defense: Breyer Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 640 | D15 | Slav Defense: Schlechter Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 641 | B00 | St. George Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 642 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 643 | D34 | Tarrasch Defense: Prague Variation, Main Line | **1** | 0 / 0 | 0 | 0 | 0 |
-| 644 | C46 | Three Knights Opening | **1** | 0 / 0 | 0 | 0 | 0 |
-| 645 | A46 | Torre Attack: Classical Defense, Nimzowitsch Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 646 | A45 | Trompowsky Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 647 | A00 | Van Geet Opening: Battambang Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 648 | A00 | Van Geet Opening: Düsseldorf Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 649 | A00 | Van Geet Opening: Hulsemann Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 650 | A00 | Van Geet Opening: Liebig Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 651 | A00 | Van Geet Opening: Melleby Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 652 | A00 | Van Geet Opening: Myers Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 653 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 654 | A00 | Van Geet Opening: Tübingen Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 655 | A00 | Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 656 | C25 | Vienna Game: Giraffe Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 657 | C26 | Vienna Game: Mieses Variation, Erben Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 658 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 659 | A04 | Zukertort Defense: Kingside Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 660 | A04 | Zukertort Opening: Basman Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 661 | A04 | Zukertort Opening: Queen's Gambit Invitation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 662 | A06 | Zukertort Opening: Santasiere's Folly | **1** | 0 / 0 | 0 | 0 | 0 |
-| 663 | A04 | Zukertort Opening: Slav Invitation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 664 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 638 | B21 | Sicilian Defense: Smith-Morra Gambit Accepted, Pin Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 639 | D16 | Slav Defense: Alapin Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 640 | D11 | Slav Defense: Breyer Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 641 | D15 | Slav Defense: Schlechter Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 642 | B00 | St. George Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 643 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 644 | D34 | Tarrasch Defense: Prague Variation, Main Line | **1** | 0 / 0 | 0 | 0 | 0 |
+| 645 | C46 | Three Knights Opening | **1** | 0 / 0 | 0 | 0 | 0 |
+| 646 | A46 | Torre Attack: Classical Defense, Nimzowitsch Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 647 | A45 | Trompowsky Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 648 | A00 | Van Geet Opening: Battambang Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 649 | A00 | Van Geet Opening: Düsseldorf Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 650 | A00 | Van Geet Opening: Hulsemann Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 651 | A00 | Van Geet Opening: Liebig Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 652 | A00 | Van Geet Opening: Melleby Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 653 | A00 | Van Geet Opening: Myers Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 654 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 655 | A00 | Van Geet Opening: Tübingen Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 656 | A00 | Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 657 | C25 | Vienna Game: Giraffe Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 658 | C26 | Vienna Game: Mieses Variation, Erben Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 659 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 660 | A04 | Zukertort Defense: Kingside Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 661 | A04 | Zukertort Opening: Basman Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 662 | A04 | Zukertort Opening: Queen's Gambit Invitation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 663 | A06 | Zukertort Opening: Santasiere's Folly | **1** | 0 / 0 | 0 | 0 | 0 |
+| 664 | A04 | Zukertort Opening: Slav Invitation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 665 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)
