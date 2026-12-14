@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1054-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7313-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1055-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7320-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-433-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.054** |
-| 🔌 Di antaranya dari API publik | 919 |
-| ✅ Selesai | 1.000 |
+| 🎮 Total pertandingan | **1.055** |
+| 🔌 Di antaranya dari API publik | 920 |
+| ✅ Selesai | 1.001 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.313** |
-| ♟️ Total langkah dimainkan (semua game) | 116.210 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.320** |
+| ♟️ Total langkah dimainkan (semua game) | 116.351 |
 | 📖 Pembukaan berbeda yang muncul | 433 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 465× (44,1%)
+- `e4` — 466× (44,2%)
 - `d4` — 324× (30,7%)
 - `c4` — 95× (9%)
 - `Nf3` — 93× (8,8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.13 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 141 |
 | 14 Des 2026, 15.12 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 106 |
 | 14 Des 2026, 15.12 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: French Connection | 55 |
 | 14 Des 2026, 15.12 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Rossolimo Variation | 161 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.10 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Keres Variation | 153 |
 | 14 Des 2026, 15.10 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 110 |
 | 14 Des 2026, 15.10 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Barry Attack | 38 |
-| 14 Des 2026, 15.10 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 100 |
 
 ## 🗂️ Cara data disimpan
 
