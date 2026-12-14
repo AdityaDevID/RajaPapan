@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:22:01.581Z",
- "games": 882,
- "api": 747,
- "finished": 828,
+ "updated": "2026-12-14T07:22:04.484Z",
+ "games": 883,
+ "api": 748,
+ "finished": 829,
  "abandoned": 54,
- "plies": 95864,
- "nodes": 6005,
+ "plies": 96130,
+ "nodes": 6011,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 392,
+  "0-1": 393,
   "1/2-1/2": 59,
   "1-0": 377
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 384,
+  "e4": 385,
   "Nf3": 78,
   "d4": 267,
   "Nc3": 14,
@@ -111,7 +111,7 @@
    "none": 0
   },
   "B50|Sicilian Defense": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3434,25 +3434,6 @@
  },
  "recent": [
   {
-   "gid": "au78hu65pbr",
-   "d": "2026-12-14T06:34:48.668Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1fcr1gcvakr",
    "d": "2026-12-14T06:35:09.445Z",
    "c": {
@@ -6277,6 +6258,25 @@
     "col": "",
     "fm": "d4",
     "op": "A81|Dutch Defense: Fianchetto Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "az8vzoe7ng2",
+   "d": "2026-12-14T07:21:54.332Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 266,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
