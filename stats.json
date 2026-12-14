@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:07:40.360Z",
- "games": 1701,
- "api": 1565,
- "finished": 1646,
+ "updated": "2026-12-14T12:08:07.364Z",
+ "games": 1702,
+ "api": 1566,
+ "finished": 1647,
  "abandoned": 55,
- "plies": 193088,
- "nodes": 11992,
+ "plies": 193205,
+ "nodes": 12000,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 776,
   "1/2-1/2": 109,
-  "1-0": 761
+  "1-0": 762
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 15,
   "d3": 4,
   "f4": 23,
-  "c4": 138,
+  "c4": 139,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -2172,7 +2172,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5468,25 +5468,6 @@
  },
  "recent": [
   {
-   "gid": "a1plm8ire0ff",
-   "d": "2026-12-14T11:22:32.092Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Myers Attack, with a4",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1hmq4w4bwnx",
    "d": "2026-12-14T11:22:51.206Z",
    "c": {
@@ -8311,6 +8292,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ah01ca68hbd",
+   "d": "2026-12-14T12:08:03.105Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
