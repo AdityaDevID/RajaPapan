@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:57:27.317Z",
- "games": 602,
- "api": 467,
- "finished": 548,
+ "updated": "2026-12-14T05:57:44.811Z",
+ "games": 603,
+ "api": 468,
+ "finished": 549,
  "abandoned": 54,
- "plies": 66251,
- "nodes": 3758,
+ "plies": 66309,
+ "nodes": 3768,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 270,
+  "0-1": 271,
   "1/2-1/2": 47,
   "1-0": 231
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 261,
+  "e4": 262,
   "Nf3": 53,
   "d4": 178,
   "Nc3": 6,
@@ -2457,28 +2457,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B20|Sicilian Defense: Keres Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ab2vtevxkvr",
-   "d": "2026-12-14T04:13:42.640Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aj2d31t05jx",
    "d": "2026-12-14T04:17:41.507Z",
@@ -5304,6 +5294,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1z3vqndvmuv",
+   "d": "2026-12-14T05:57:40.598Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
