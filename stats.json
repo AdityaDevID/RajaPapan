@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:09:53.103Z",
- "games": 2366,
- "api": 2230,
- "finished": 2311,
+ "updated": "2026-12-14T16:10:00.206Z",
+ "games": 2367,
+ "api": 2231,
+ "finished": 2312,
  "abandoned": 55,
- "plies": 274652,
- "nodes": 16663,
+ "plies": 274873,
+ "nodes": 16668,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1079,
   "1/2-1/2": 164,
-  "1-0": 1068
+  "1-0": 1069
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1060,
   "Nf3": 188,
-  "d4": 758,
+  "d4": 759,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 40,
+   "n": 41,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6494,25 +6494,6 @@
  },
  "recent": [
   {
-   "gid": "a27ruu5promu",
-   "d": "2026-12-14T15:05:58.325Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1kthvubja09",
    "d": "2026-12-14T15:06:23.182Z",
    "c": {
@@ -9337,6 +9318,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cp63wgt3x7",
+   "d": "2026-12-14T16:09:50.926Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 221,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
