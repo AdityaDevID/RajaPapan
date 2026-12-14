@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:50:53.595Z",
- "games": 2623,
- "api": 2487,
- "finished": 2568,
+ "updated": "2026-12-14T17:51:10.058Z",
+ "games": 2624,
+ "api": 2488,
+ "finished": 2569,
  "abandoned": 55,
- "plies": 306684,
- "nodes": 18375,
+ "plies": 306864,
+ "nodes": 18381,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1184,
+  "0-1": 1185,
   "1/2-1/2": 188,
   "1-0": 1196
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1175,
+  "e4": 1176,
   "Nf3": 209,
   "d4": 840,
   "Nc3": 37,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 39,
+   "n": 40,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6872,25 +6872,6 @@
  },
  "recent": [
   {
-   "gid": "a28nv21tpuxd",
-   "d": "2026-12-14T16:54:00.716Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a25kvgp9otzm",
    "d": "2026-12-14T16:54:13.855Z",
    "c": {
@@ -9715,6 +9696,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Anti-Torre",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adroxkb4lfu",
+   "d": "2026-12-14T17:51:05.672Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 180,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
