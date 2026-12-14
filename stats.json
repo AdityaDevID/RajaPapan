@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:38:03.256Z",
- "games": 1253,
- "api": 1117,
- "finished": 1198,
+ "updated": "2026-12-14T09:38:29.947Z",
+ "games": 1254,
+ "api": 1118,
+ "finished": 1199,
  "abandoned": 55,
- "plies": 140306,
- "nodes": 8779,
+ "plies": 140397,
+ "nodes": 8785,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 563,
   "1/2-1/2": 85,
-  "1-0": 550
+  "1-0": 551
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 566,
   "Nf3": 104,
-  "d4": 380,
+  "d4": 381,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -4062,7 +4062,7 @@
    "none": 0
   },
   "D82|Grünfeld Defense: Brinckmann Attack": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4513,25 +4513,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ahzm2laaqlq",
-   "d": "2026-12-14T08:32:23.486Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7kxtvzjr9z",
    "d": "2026-12-14T08:34:13.338Z",
@@ -7364,6 +7345,25 @@
     "col": "",
     "fm": "e4",
     "op": "B31|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Fianchetto Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20b07iqs182",
+   "d": "2026-12-14T09:38:24.387Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D82|Grünfeld Defense: Brinckmann Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
