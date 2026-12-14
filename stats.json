@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:19:24.308Z",
- "games": 1738,
- "api": 1602,
- "finished": 1683,
+ "updated": "2026-12-14T12:19:30.064Z",
+ "games": 1739,
+ "api": 1603,
+ "finished": 1684,
  "abandoned": 55,
- "plies": 197680,
- "nodes": 12236,
+ "plies": 197858,
+ "nodes": 12245,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 793,
+  "0-1": 794,
   "1/2-1/2": 109,
   "1-0": 781
  },
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 23,
-  "c4": 142,
+  "c4": 143,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -5527,28 +5527,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A18|English Opening: Mikenas-Carls Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1muuhkeyaa6",
-   "d": "2026-12-14T11:34:30.513Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 175,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C10|French Defense: Hecht-Reefschläger Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1vhpqc8845o",
    "d": "2026-12-14T11:35:10.023Z",
@@ -8374,6 +8364,25 @@
     "col": "",
     "fm": "d4",
     "op": "D30|Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ambkibl9oi5",
+   "d": "2026-12-14T12:19:22.030Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 178,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A18|English Opening: Mikenas-Carls Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
