@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:36:55.727Z",
- "games": 527,
- "api": 392,
- "finished": 473,
+ "updated": "2026-12-14T05:37:04.900Z",
+ "games": 528,
+ "api": 393,
+ "finished": 474,
  "abandoned": 54,
- "plies": 59061,
- "nodes": 3139,
+ "plies": 59116,
+ "nodes": 3147,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 236,
   "1/2-1/2": 46,
-  "1-0": 191
+  "1-0": 192
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 225,
+  "e4": 226,
   "Nf3": 49,
   "d4": 154,
   "Nc3": 4,
@@ -1900,7 +1900,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2108,25 +2108,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1c2a17zkkog",
-   "d": "2026-12-14T00:37:07.791Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "adbvnbg71rp",
    "d": "2026-12-14T00:40:47.286Z",
@@ -4959,6 +4940,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4btca808cb",
+   "d": "2026-12-14T05:37:00.195Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
