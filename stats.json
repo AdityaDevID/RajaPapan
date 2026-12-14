@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:33:36.807Z",
- "games": 2133,
- "api": 1997,
- "finished": 2078,
+ "updated": "2026-12-14T14:33:44.447Z",
+ "games": 2134,
+ "api": 1998,
+ "finished": 2079,
  "abandoned": 55,
- "plies": 245329,
- "nodes": 15029,
+ "plies": 245478,
+ "nodes": 15034,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 972,
   "1/2-1/2": 143,
-  "1-0": 963
+  "1-0": 964
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 950,
+  "e4": 951,
   "Nf3": 174,
   "d4": 684,
   "Nc3": 33,
@@ -6157,28 +6157,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense: Hanham Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2a9wpef9q3",
-   "d": "2026-12-14T13:43:13.933Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A84|Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1uy3ph30twu",
    "d": "2026-12-14T13:43:30.044Z",
@@ -9004,6 +8994,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Tartakower Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajnrjhsi3sz",
+   "d": "2026-12-14T14:33:36.425Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 149,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Hanham Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
