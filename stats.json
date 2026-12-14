@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:35:28.963Z",
- "games": 1110,
- "api": 975,
- "finished": 1056,
+ "updated": "2026-12-14T08:36:01.326Z",
+ "games": 1111,
+ "api": 976,
+ "finished": 1057,
  "abandoned": 54,
- "plies": 123052,
- "nodes": 7740,
+ "plies": 123124,
+ "nodes": 7748,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 505,
+  "0-1": 506,
   "1/2-1/2": 74,
   "1-0": 477
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 487,
-  "Nf3": 98,
+  "Nf3": 99,
   "d4": 343,
   "Nc3": 15,
   "g3": 10,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 15,
+   "n": 16,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4154,25 +4154,6 @@
  },
  "recent": [
   {
-   "gid": "a1b4otkaooop",
-   "d": "2026-12-14T07:42:35.602Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a249g0sf87jg",
    "d": "2026-12-14T07:42:38.337Z",
    "c": {
@@ -6997,6 +6978,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, Riemann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aiw4zmo16xh",
+   "d": "2026-12-14T08:35:57.368Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

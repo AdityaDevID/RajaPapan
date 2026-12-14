@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1110-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7740-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1111-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7748-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-451-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 15.35 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 15.36 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.110** |
-| 🔌 Di antaranya dari API publik | 975 |
-| ✅ Selesai | 1.056 |
+| 🎮 Total pertandingan | **1.111** |
+| 🔌 Di antaranya dari API publik | 976 |
+| ✅ Selesai | 1.057 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.740** |
-| ♟️ Total langkah dimainkan (semua game) | 123.052 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.748** |
+| ♟️ Total langkah dimainkan (semua game) | 123.124 |
 | 📖 Pembukaan berbeda yang muncul | 451 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 487× (43,9%)
+- `e4` — 487× (43,8%)
 - `d4` — 343× (30,9%)
-- `Nf3` — 98× (8,8%)
+- `Nf3` — 99× (8,9%)
 - `c4` — 98× (8,8%)
 - `f4` — 19× (1,7%)
 - `Nc3` — 15× (1,4%)
@@ -102,10 +102,10 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 4 | D00 | Queen's Pawn Game | **17** | 2 / 0 | 0 | 0 | 1 |
 | 5 | A20 | English Opening: King's English Variation | **16** | 2 / 0 | 0 | 0 | 1 |
 | 6 | E10 | Indian Defense: Anti-Nimzo-Indian | **16** | 0 / 0 | 0 | 0 | 0 |
-| 7 | B12 | Caro-Kann Defense | **15** | 0 / 0 | 0 | 0 | 0 |
-| 8 | C20 | King's Pawn Game | **15** | 0 / 0 | 0 | 0 | 0 |
-| 9 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **15** | 0 / 0 | 0 | 0 | 0 |
-| 10 | A06 | Zukertort Opening | **15** | 1 / 0 | 0 | 0 | 1 |
+| 7 | A06 | Zukertort Opening | **16** | 1 / 0 | 0 | 0 | 1 |
+| 8 | B12 | Caro-Kann Defense | **15** | 0 / 0 | 0 | 0 | 0 |
+| 9 | C20 | King's Pawn Game | **15** | 0 / 0 | 0 | 0 | 0 |
+| 10 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 11 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
 | 12 | A45 | Indian Defense | **12** | 2 / 0 | 0 | 0 | 1 |
 | 13 | A40 | Queen's Pawn Game | **12** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.35 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 72 |
 | 14 Des 2026, 15.35 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Riemann Defense | 47 |
 | 14 Des 2026, 15.34 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 122 |
 | 14 Des 2026, 15.34 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Falkbeer Variation | 82 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.32 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack: Modern Variation | 113 |
 | 14 Des 2026, 15.32 WIB | ⚪ Putih menang | 🔌 API | Catalan Opening: Open Defense | 211 |
 | 14 Des 2026, 15.31 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Zurich Gambit | 49 |
-| 14 Des 2026, 15.31 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined | 220 |
 
 ## 🗂️ Cara data disimpan
 
