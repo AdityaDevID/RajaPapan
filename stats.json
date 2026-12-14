@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:17:51.860Z",
- "games": 454,
- "api": 319,
- "finished": 400,
+ "updated": "2026-12-14T04:25:24.672Z",
+ "games": 455,
+ "api": 320,
+ "finished": 401,
  "abandoned": 54,
- "plies": 51553,
+ "plies": 51657,
  "nodes": 2593,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 201,
+  "0-1": 202,
   "1/2-1/2": 45,
   "1-0": 154
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 200,
+  "e4": 201,
   "Nf3": 42,
   "d4": 127,
   "Nc3": 3,
@@ -1196,7 +1196,7 @@
    "none": 0
   },
   "C40|Latvian Gambit Accepted: Bilguer Variation": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "agc71zzjj59",
-   "d": "2026-12-13T21:06:09.502Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a12eejvn978v",
    "d": "2026-12-13T21:11:00.964Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ahjwm1pw46",
+   "d": "2026-12-14T04:25:15.685Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Latvian Gambit Accepted: Bilguer Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
