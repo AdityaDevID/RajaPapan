@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:25:39.908Z",
- "games": 894,
- "api": 759,
- "finished": 840,
+ "updated": "2026-12-14T07:26:05.985Z",
+ "games": 895,
+ "api": 760,
+ "finished": 841,
  "abandoned": 54,
- "plies": 97548,
- "nodes": 6107,
+ "plies": 97648,
+ "nodes": 6118,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 396,
+  "0-1": 397,
   "1/2-1/2": 59,
   "1-0": 385
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 1,
   "e3": 1,
-  "b3": 2,
+  "b3": 3,
   "Na3": 3
  },
  "openings": {
@@ -3475,28 +3475,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A01|Nimzo-Larsen Attack: Symmetrical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1r7l3469umu",
-   "d": "2026-12-14T06:38:09.561Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A03|Bird Opening: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1b61nnwq70t",
    "d": "2026-12-14T06:38:59.715Z",
@@ -6322,6 +6312,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System, with e6",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aq47b5ldupq",
+   "d": "2026-12-14T07:26:00.922Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
