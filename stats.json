@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:34:15.169Z",
- "games": 516,
- "api": 381,
- "finished": 462,
+ "updated": "2026-12-14T05:34:20.209Z",
+ "games": 517,
+ "api": 382,
+ "finished": 463,
  "abandoned": 54,
- "plies": 58065,
- "nodes": 3040,
+ "plies": 58136,
+ "nodes": 3049,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 229,
   "1/2-1/2": 46,
-  "1-0": 187
+  "1-0": 188
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 4,
   "d3": 4,
   "f4": 10,
-  "c4": 61,
+  "c4": 62,
   "Nh3": 1,
   "b4": 4,
   "c3": 1,
@@ -2041,28 +2041,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A21|English Opening: King's English Variation, Kramnik-Shirov Counterattack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "avwn6ebo7we",
-   "d": "2026-12-14T00:04:15.539Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 139,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Kiel Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "apqcdz1u2ux",
    "d": "2026-12-14T00:06:56.121Z",
@@ -4895,6 +4885,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed, Traditional",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9stu7aa1ea",
+   "d": "2026-12-14T05:34:11.970Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A21|English Opening: King's English Variation, Kramnik-Shirov Counterattack",
     "rt": {},
     "acc": 0,
     "stars": 0,
