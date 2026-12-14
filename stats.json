@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:18:52.795Z",
- "games": 2540,
- "api": 2404,
- "finished": 2485,
+ "updated": "2026-12-14T17:19:08.523Z",
+ "games": 2541,
+ "api": 2405,
+ "finished": 2486,
  "abandoned": 55,
- "plies": 296358,
- "nodes": 17827,
+ "plies": 296438,
+ "nodes": 17833,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1145,
+  "0-1": 1146,
   "1/2-1/2": 183,
   "1-0": 1157
  },
@@ -77,7 +77,7 @@
   "g3": 30,
   "d3": 4,
   "f4": 31,
-  "c4": 210,
+  "c4": 211,
   "Nh3": 3,
   "b4": 8,
   "c3": 2,
@@ -6751,28 +6751,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A16|English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a13orshi9pku",
-   "d": "2026-12-14T16:20:08.814Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Knight Opening: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1h62cdnn33t",
    "d": "2026-12-14T16:20:25.595Z",
@@ -9598,6 +9588,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ukv88zzba2",
+   "d": "2026-12-14T17:18:53.085Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A16|English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
