@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:30:31.961Z",
- "games": 911,
- "api": 776,
- "finished": 857,
+ "updated": "2026-12-14T07:30:52.147Z",
+ "games": 912,
+ "api": 777,
+ "finished": 858,
  "abandoned": 54,
- "plies": 99573,
- "nodes": 6232,
+ "plies": 99665,
+ "nodes": 6238,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 406,
+  "0-1": 407,
   "1/2-1/2": 59,
   "1-0": 392
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 394,
   "Nf3": 81,
-  "d4": 277,
+  "d4": 278,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3550,25 +3550,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a10n4q0rz8ot",
-   "d": "2026-12-14T06:43:36.712Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 61,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2csihcfk1m",
    "d": "2026-12-14T06:44:10.521Z",
@@ -6394,6 +6375,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24ug8lpabvw",
+   "d": "2026-12-14T07:30:48.204Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
