@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 19.05 WIB · 596 pembukaan berbeda dari 1.696 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 19.05 WIB · 596 pembukaan berbeda dari 1.697 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -38,15 +38,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 29 | C40 | King's Knight Opening | **10** | 0 / 0 | 0 | 0 | 0 |
 | 30 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |
 | 31 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 32 | D02 | Queen's Pawn Game: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 33 | B20 | Sicilian Defense: Keres Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 34 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
-| 35 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A30 | English Opening: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 37 | C00 | French Defense: St. George Defense, Three Pawn Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 38 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 39 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
-| 40 | D02 | Queen's Pawn Game: Anti-Torre | **8** | 1 / 0 | 0 | 1 | 0 |
+| 32 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 33 | D02 | Queen's Pawn Game: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 34 | B20 | Sicilian Defense: Keres Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 35 | B21 | Sicilian Defense: Smith-Morra Gambit | **9** | 1 / 0 | 0 | 0 | 1 |
+| 36 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A30 | English Opening: Symmetrical Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 38 | C00 | French Defense: St. George Defense, Three Pawn Attack | **8** | 0 / 0 | 0 | 0 | 0 |
+| 39 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 40 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
 | 41 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
 | 42 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
 | 43 | A00 | Van't Kruijs Opening | **8** | 0 / 0 | 0 | 0 | 0 |

@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1696-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11956-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1697-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11960-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-596-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.696** |
-| 🔌 Di antaranya dari API publik | 1.560 |
-| ✅ Selesai | 1.641 |
+| 🎮 Total pertandingan | **1.697** |
+| 🔌 Di antaranya dari API publik | 1.561 |
+| ✅ Selesai | 1.642 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.956** |
-| ♟️ Total langkah dimainkan (semua game) | 192.459 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.960** |
+| ♟️ Total langkah dimainkan (semua game) | 192.715 |
 | 📖 Pembukaan berbeda yang muncul | 596 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 771× (45,5%)
+- `e4` — 771× (45,4%)
 - `d4` — 527× (31,1%)
-- `Nf3` — 145× (8,5%)
+- `Nf3` — 146× (8,6%)
 - `c4` — 138× (8,1%)
 - `Nc3` — 24× (1,4%)
 - `f4` — 23× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.05 WIB | 🤝 Seri | 🔌 API | Queen's Pawn Game: Anti-Torre | 256 |
 | 14 Des 2026, 19.05 WIB | ⚫ Hitam menang | 🔌 API | Englund Gambit: Hartlaub-Charlick Gambit | 264 |
 | 14 Des 2026, 19.04 WIB | ⚫ Hitam menang | 🔌 API | Queen's Indian Defense: Fianchetto Variation | 120 |
 | 14 Des 2026, 19.04 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense: Fianchetto Variation, Delayed Fianchetto | 88 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.04 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Giraffe Attack | 104 |
 | 14 Des 2026, 19.04 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 145 |
 | 14 Des 2026, 19.03 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Scotch Gambit, Göring Gambit Declined | 87 |
-| 14 Des 2026, 19.03 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Classical Variation, Richter Attack | 74 |
 
 ## 🗂️ Cara data disimpan
 
