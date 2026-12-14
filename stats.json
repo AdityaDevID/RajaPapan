@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:34:52.065Z",
- "games": 733,
- "api": 598,
- "finished": 679,
+ "updated": "2026-12-14T06:35:13.033Z",
+ "games": 734,
+ "api": 599,
+ "finished": 680,
  "abandoned": 54,
- "plies": 79648,
- "nodes": 4827,
+ "plies": 79799,
+ "nodes": 4835,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 328,
   "1/2-1/2": 55,
-  "1-0": 296
+  "1-0": 297
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 321,
   "Nf3": 66,
-  "d4": 217,
+  "d4": 218,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2953,28 +2953,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A56|Benoni Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2f53qik8gya",
-   "d": "2026-12-14T05:52:49.720Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agy4hlx711",
    "d": "2026-12-14T05:52:56.764Z",
@@ -5800,6 +5790,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fcr1gcvakr",
+   "d": "2026-12-14T06:35:09.445Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 151,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A56|Benoni Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
