@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:47:56.211Z",
- "games": 2618,
- "api": 2482,
- "finished": 2563,
+ "updated": "2026-12-14T17:48:03.372Z",
+ "games": 2619,
+ "api": 2483,
+ "finished": 2564,
  "abandoned": 55,
- "plies": 306099,
- "nodes": 18334,
+ "plies": 306178,
+ "nodes": 18341,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1182,
   "1/2-1/2": 188,
-  "1-0": 1193
+  "1-0": 1194
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1175,
   "Nf3": 208,
-  "d4": 837,
+  "d4": 838,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -6850,28 +6850,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E10|Indian Defense: Dzindzi-Indian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1vwotu75h5t",
-   "d": "2026-12-14T16:52:30.794Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 165,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1qnvumjkbc9",
    "d": "2026-12-14T16:52:29.043Z",
@@ -9697,6 +9687,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8aeff43ugs",
+   "d": "2026-12-14T17:47:48.989Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Dzindzi-Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
