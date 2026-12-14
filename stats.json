@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:00:49.190Z",
- "games": 814,
- "api": 679,
- "finished": 760,
+ "updated": "2026-12-14T07:00:57.089Z",
+ "games": 815,
+ "api": 680,
+ "finished": 761,
  "abandoned": 54,
- "plies": 88539,
- "nodes": 5464,
+ "plies": 88597,
+ "nodes": 5473,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 357,
+  "0-1": 358,
   "1/2-1/2": 58,
   "1-0": 345
  },
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 13,
-  "c4": 82,
+  "c4": 83,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -3277,28 +3277,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D11|Slav Defense: Modern Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2g5zez3i8pw",
-   "d": "2026-12-14T06:14:52.368Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Scotch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7259mnydtz",
    "d": "2026-12-14T06:15:46.916Z",
@@ -6124,6 +6114,25 @@
     "col": "",
     "fm": "b4",
     "op": "A06|Zukertort Opening: Santasiere's Folly",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awre6ecbdpz",
+   "d": "2026-12-14T07:00:53.568Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "D11|Slav Defense: Modern Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
