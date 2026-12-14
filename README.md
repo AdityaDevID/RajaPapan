@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2554-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17924-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2555-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17928-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-742-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.554** |
-| 🔌 Di antaranya dari API publik | 2.418 |
-| ✅ Selesai | 2.499 |
+| 🎮 Total pertandingan | **2.555** |
+| 🔌 Di antaranya dari API publik | 2.419 |
+| ✅ Selesai | 2.500 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.924** |
-| ♟️ Total langkah dimainkan (semua game) | 297.928 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.928** |
+| ♟️ Total langkah dimainkan (semua game) | 298.187 |
 | 📖 Pembukaan berbeda yang muncul | 742 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.139× (44,6%)
+- `e4` — 1.140× (44,6%)
 - `d4` — 821× (32,1%)
 - `c4` — 211× (8,3%)
 - `Nf3` — 204× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.23 WIB | 🤝 Seri | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit | 259 |
 | 15 Des 2026, 00.23 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Modern Defense | 84 |
 | 15 Des 2026, 00.22 WIB | ⚪ Putih menang | 🔌 API | Hungarian Opening: Indian Defense | 113 |
 | 15 Des 2026, 00.22 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Attack, with e6 | 130 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.20 WIB | ⚪ Putih menang | 🔌 API | Old Indian Defense | 79 |
 | 15 Des 2026, 00.20 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense | 190 |
 | 15 Des 2026, 00.20 WIB | ⚪ Putih menang | 🔌 API | Barnes Defense | 91 |
-| 15 Des 2026, 00.19 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 57 |
 
 ## 🗂️ Cara data disimpan
 

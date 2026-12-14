@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:23:23.653Z",
- "games": 2554,
- "api": 2418,
- "finished": 2499,
+ "updated": "2026-12-14T17:23:46.635Z",
+ "games": 2555,
+ "api": 2419,
+ "finished": 2500,
  "abandoned": 55,
- "plies": 297928,
- "nodes": 17924,
+ "plies": 298187,
+ "nodes": 17928,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1150,
-  "1/2-1/2": 184,
+  "1/2-1/2": 185,
   "1-0": 1165
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1139,
+  "e4": 1140,
   "Nf3": 204,
   "d4": 821,
   "Nc3": 35,
@@ -3504,7 +3504,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "a1rqxauyc6dj",
-   "d": "2026-12-14T16:25:44.820Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "agofep2g75a",
    "d": "2026-12-14T16:25:49.264Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2f6rsle949i",
+   "d": "2026-12-14T17:23:42.198Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 259,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Bielefelder Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
