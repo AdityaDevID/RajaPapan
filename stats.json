@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:04:57.863Z",
- "games": 628,
- "api": 493,
- "finished": 574,
+ "updated": "2026-12-14T06:05:19.476Z",
+ "games": 629,
+ "api": 494,
+ "finished": 575,
  "abandoned": 54,
- "plies": 68946,
- "nodes": 3961,
+ "plies": 69004,
+ "nodes": 3973,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 281,
+  "0-1": 282,
   "1/2-1/2": 49,
   "1-0": 244
  },
@@ -88,7 +88,8 @@
   "f3": 1,
   "a3": 1,
   "e3": 1,
-  "b3": 2
+  "b3": 2,
+  "Na3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -2574,28 +2575,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Sodium Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ay6xc0pqpbo",
-   "d": "2026-12-14T05:25:53.825Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A09|Réti Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wugj5qvzwa",
    "d": "2026-12-14T05:26:16.151Z",
@@ -5421,6 +5412,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense: Modern Variations",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2begsafgc1o",
+   "d": "2026-12-14T06:05:14.354Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Na3",
+    "op": "A00|Sodium Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
