@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:13:55.993Z",
- "games": 2233,
- "api": 2097,
- "finished": 2178,
+ "updated": "2026-12-14T15:14:04.449Z",
+ "games": 2234,
+ "api": 2098,
+ "finished": 2179,
  "abandoned": 55,
- "plies": 258214,
- "nodes": 15768,
+ "plies": 258319,
+ "nodes": 15776,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1014,
   "1/2-1/2": 149,
-  "1-0": 1015
+  "1-0": 1016
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 992,
+  "e4": 993,
   "Nf3": 180,
   "d4": 720,
   "Nc3": 34,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 54,
+   "n": 55,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6305,25 +6305,6 @@
  },
  "recent": [
   {
-   "gid": "al8to214ahn",
-   "d": "2026-12-14T14:16:51.662Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 204,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a28bqppmoed2",
    "d": "2026-12-14T14:17:06.399Z",
    "c": {
@@ -9148,6 +9129,25 @@
     "col": "",
     "fm": "d4",
     "op": "D04|Queen's Pawn Game: Colle System, Anti-Colle",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27warpqu53c",
+   "d": "2026-12-14T15:13:53.518Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
