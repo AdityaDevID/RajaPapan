@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2609-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18272-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2610-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18278-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-751-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.609** |
-| 🔌 Di antaranya dari API publik | 2.473 |
-| ✅ Selesai | 2.554 |
+| 🎮 Total pertandingan | **2.610** |
+| 🔌 Di antaranya dari API publik | 2.474 |
+| ✅ Selesai | 2.555 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.272** |
-| ♟️ Total langkah dimainkan (semua game) | 305.306 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.278** |
+| ♟️ Total langkah dimainkan (semua game) | 305.420 |
 | 📖 Pembukaan berbeda yang muncul | 751 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.169× (44,8%)
+- `e4` — 1.170× (44,8%)
 - `d4` — 836× (32%)
 - `c4` — 214× (8,2%)
 - `Nf3` — 207× (7,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.46 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Two Knights Attack, Mindeno Variation | 114 |
 | 15 Des 2026, 00.45 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Austrian Defense | 117 |
 | 15 Des 2026, 00.45 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense | 55 |
 | 15 Des 2026, 00.44 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Hopton Attack | 78 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.44 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 42 |
 | 15 Des 2026, 00.44 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Normal Variation | 185 |
 | 15 Des 2026, 00.43 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 130 |
-| 15 Des 2026, 00.43 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Max Lange Defense | 48 |
 
 ## 🗂️ Cara data disimpan
 

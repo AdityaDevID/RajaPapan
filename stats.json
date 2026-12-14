@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:46:04.229Z",
- "games": 2609,
- "api": 2473,
- "finished": 2554,
+ "updated": "2026-12-14T17:46:18.110Z",
+ "games": 2610,
+ "api": 2474,
+ "finished": 2555,
  "abandoned": 55,
- "plies": 305306,
- "nodes": 18272,
+ "plies": 305420,
+ "nodes": 18278,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1176,
+  "0-1": 1177,
   "1/2-1/2": 188,
   "1-0": 1190
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1169,
+  "e4": 1170,
   "Nf3": 207,
   "d4": 836,
   "Nc3": 37,
@@ -5124,7 +5124,7 @@
    "none": 0
   },
   "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6853,25 +6853,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a20div47t0k6",
-   "d": "2026-12-14T16:49:29.353Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a163wosge62i",
    "d": "2026-12-14T16:49:31.115Z",
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "d4",
     "op": "D06|Queen's Gambit Declined: Austrian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a172louenh8u",
+   "d": "2026-12-14T17:46:13.926Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
