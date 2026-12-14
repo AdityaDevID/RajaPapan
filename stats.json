@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:36:38.785Z",
- "games": 1595,
- "api": 1459,
- "finished": 1540,
+ "updated": "2026-12-14T11:36:45.560Z",
+ "games": 1596,
+ "api": 1460,
+ "finished": 1541,
  "abandoned": 55,
- "plies": 180642,
- "nodes": 11255,
+ "plies": 180754,
+ "nodes": 11262,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 729,
+  "0-1": 730,
   "1/2-1/2": 100,
   "1-0": 711
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 724,
   "Nf3": 138,
-  "d4": 491,
+  "d4": 492,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 18,
+   "n": 19,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5243,25 +5243,6 @@
  },
  "recent": [
   {
-   "gid": "a110x4m98lo0",
-   "d": "2026-12-14T10:50:41.343Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 97,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Basman Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1iw8u4160u8",
    "d": "2026-12-14T10:50:41.194Z",
    "c": {
@@ -8086,6 +8067,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adr6aefbt2t",
+   "d": "2026-12-14T11:36:42.431Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
