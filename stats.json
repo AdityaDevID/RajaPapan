@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:43:11.579Z",
- "games": 760,
- "api": 625,
- "finished": 706,
+ "updated": "2026-12-14T06:43:21.758Z",
+ "games": 761,
+ "api": 626,
+ "finished": 707,
  "abandoned": 54,
- "plies": 82520,
- "nodes": 5057,
+ "plies": 82679,
+ "nodes": 5065,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 339,
   "1/2-1/2": 55,
-  "1-0": 312
+  "1-0": 313
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 332,
+  "e4": 333,
   "Nf3": 69,
   "d4": 226,
   "Nc3": 10,
@@ -3043,28 +3043,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C12|French Defense: Classical, 4. Bg5": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1jhob4yue0l",
-   "d": "2026-12-14T06:00:10.054Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 42,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Leonardis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1stiip0b8qc",
    "d": "2026-12-14T06:00:28.572Z",
@@ -5890,6 +5880,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajplbdffq5x",
+   "d": "2026-12-14T06:43:18.258Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 159,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C12|French Defense: Classical, 4. Bg5",
     "rt": {},
     "acc": 0,
     "stars": 0,
