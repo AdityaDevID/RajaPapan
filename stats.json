@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:23:14.414Z",
- "games": 418,
- "api": 284,
- "finished": 364,
+ "updated": "2026-12-14T02:28:40.911Z",
+ "games": 419,
+ "api": 285,
+ "finished": 365,
  "abandoned": 54,
- "plies": 46365,
- "nodes": 2482,
+ "plies": 46657,
+ "nodes": 2487,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 182,
+  "0-1": 183,
   "1/2-1/2": 44,
   "1-0": 138
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 181,
-  "Nf3": 39,
+  "Nf3": 40,
   "d4": 118,
   "Nc3": 3,
   "g3": 3,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1737,25 +1737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aj03e6vskh2",
-   "d": "2026-12-13T19:36:51.159Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 146,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a3kl4utootb",
    "d": "2026-12-13T19:40:59.609Z",
@@ -4594,6 +4575,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axkxrtgesm6",
+   "d": "2026-12-14T02:28:32.441Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 292,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
