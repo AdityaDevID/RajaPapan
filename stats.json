@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:13:46.858Z",
- "games": 1719,
- "api": 1583,
- "finished": 1664,
+ "updated": "2026-12-14T12:13:53.138Z",
+ "games": 1720,
+ "api": 1584,
+ "finished": 1665,
  "abandoned": 55,
- "plies": 195255,
- "nodes": 12122,
+ "plies": 195408,
+ "nodes": 12130,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 787,
   "1/2-1/2": 109,
-  "1-0": 768
+  "1-0": 769
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 782,
   "Nf3": 146,
-  "d4": 531,
+  "d4": 532,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -5491,28 +5491,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A46|Indian Defense: Spielmann-Indian": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "acee6agyzos",
-   "d": "2026-12-14T11:27:59.618Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 250,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A22|English Opening: Carls-Bremen System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1kegt62o2ib",
    "d": "2026-12-14T11:29:14.584Z",
@@ -8338,6 +8328,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a182a0jr7f3q",
+   "d": "2026-12-14T12:13:45.368Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Spielmann-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
