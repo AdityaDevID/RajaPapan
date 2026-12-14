@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:25:03.301Z",
- "games": 2112,
- "api": 1976,
- "finished": 2057,
+ "updated": "2026-12-14T14:25:54.844Z",
+ "games": 2113,
+ "api": 1977,
+ "finished": 2058,
  "abandoned": 55,
- "plies": 243031,
- "nodes": 14885,
+ "plies": 243085,
+ "nodes": 14891,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 963,
+  "0-1": 964,
   "1/2-1/2": 140,
   "1-0": 954
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 938,
   "Nf3": 174,
-  "d4": 678,
+  "d4": 679,
   "Nc3": 32,
   "g3": 21,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 32,
+   "n": 33,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "a1qvr9mjv0vf",
-   "d": "2026-12-14T13:35:35.163Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 159,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit: Paulsen Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1k3bou9ipdb",
    "d": "2026-12-14T13:36:05.003Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "e4",
     "op": "C23|Bishop's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29d379qd2c9",
+   "d": "2026-12-14T14:25:49.466Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 54,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
