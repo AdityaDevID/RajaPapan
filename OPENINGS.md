@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.19 WIB · 301 pembukaan berbeda dari 678 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.19 WIB · 301 pembukaan berbeda dari 679 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -32,15 +32,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 23 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 24 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
 | 25 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 26 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 27 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 28 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 29 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 30 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 31 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 33 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 34 | A40 | Queen's Pawn Game: Modern Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 26 | A40 | Queen's Pawn Game: Modern Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 27 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 28 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 29 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 30 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 31 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
+| 32 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
+| 34 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 35 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
 | 36 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
 | 37 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |

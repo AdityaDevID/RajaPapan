@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:19:11.652Z",
- "games": 678,
- "api": 543,
- "finished": 624,
+ "updated": "2026-12-14T06:19:39.728Z",
+ "games": 679,
+ "api": 544,
+ "finished": 625,
  "abandoned": 54,
- "plies": 74119,
- "nodes": 4385,
+ "plies": 74226,
+ "nodes": 4392,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 302,
   "1/2-1/2": 54,
-  "1-0": 268
+  "1-0": 269
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 293,
   "Nf3": 59,
-  "d4": 203,
+  "d4": 204,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2803,25 +2803,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1pzdaozzvsg",
-   "d": "2026-12-14T05:37:03.039Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1u5jltpf4u3",
    "d": "2026-12-14T05:38:15.528Z",
@@ -5647,6 +5628,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Gibbins-Weidenhagen Gambit, Maltese Falcon",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1upbguhzmhp",
+   "d": "2026-12-14T06:19:36.088Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 107,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
