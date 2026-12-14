@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:32:26.925Z",
- "games": 1104,
- "api": 969,
- "finished": 1050,
+ "updated": "2026-12-14T08:34:16.894Z",
+ "games": 1105,
+ "api": 970,
+ "finished": 1051,
  "abandoned": 54,
- "plies": 122344,
- "nodes": 7697,
+ "plies": 122439,
+ "nodes": 7704,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 501,
   "1/2-1/2": 74,
-  "1-0": 475
+  "1-0": 476
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 483,
   "Nf3": 98,
-  "d4": 341,
+  "d4": 342,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -4123,28 +4123,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E11|Bogo-Indian Defense: Retreat Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a122firuzn2b",
-   "d": "2026-12-14T07:41:41.341Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D31|Queen's Gambit Declined: Charousek Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae3w4cs23ti",
    "d": "2026-12-14T07:41:48.200Z",
@@ -6970,6 +6960,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7kxtvzjr9z",
+   "d": "2026-12-14T08:34:13.338Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E11|Bogo-Indian Defense: Retreat Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
