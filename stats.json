@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:45:53.110Z",
- "games": 768,
- "api": 633,
- "finished": 714,
+ "updated": "2026-12-14T06:46:18.347Z",
+ "games": 769,
+ "api": 634,
+ "finished": 715,
  "abandoned": 54,
- "plies": 83333,
- "nodes": 5115,
+ "plies": 83608,
+ "nodes": 5121,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 342,
   "1/2-1/2": 55,
-  "1-0": 317
+  "1-0": 318
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 336,
   "Nf3": 69,
-  "d4": 230,
+  "d4": 231,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -3061,28 +3061,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E24|Nimzo-Indian Defense: Sämisch Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "al0jgjerisu",
-   "d": "2026-12-14T06:02:35.495Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Knight Opening: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2d0gnozxw5v",
    "d": "2026-12-14T06:02:37.726Z",
@@ -5908,6 +5898,25 @@
     "col": "",
     "fm": "d4",
     "op": "A49|Indian Defense: Przepiorka Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a235xhqkc8bq",
+   "d": "2026-12-14T06:46:12.600Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 275,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E24|Nimzo-Indian Defense: Sämisch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
