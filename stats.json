@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:43:09.246Z",
- "games": 1621,
- "api": 1485,
- "finished": 1566,
+ "updated": "2026-12-14T11:43:51.913Z",
+ "games": 1622,
+ "api": 1486,
+ "finished": 1567,
  "abandoned": 55,
- "plies": 183839,
- "nodes": 11431,
+ "plies": 183947,
+ "nodes": 11439,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 742,
+  "0-1": 743,
   "1/2-1/2": 103,
   "1-0": 721
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 736,
   "Nf3": 140,
-  "d4": 499,
+  "d4": 500,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -3711,7 +3711,7 @@
    "none": 0
   },
   "D31|Queen's Gambit Declined: Charousek Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5269,25 +5269,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "av4ik80n50j",
-   "d": "2026-12-14T10:59:28.374Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|King's Knight Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1zwurj53qch",
    "d": "2026-12-14T10:59:41.090Z",
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1736j8x7d36",
+   "d": "2026-12-14T11:43:48.471Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Charousek Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
