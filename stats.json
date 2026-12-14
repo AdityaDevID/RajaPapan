@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:48:11.777Z",
- "games": 773,
- "api": 638,
- "finished": 719,
+ "updated": "2026-12-14T06:48:23.095Z",
+ "games": 774,
+ "api": 639,
+ "finished": 720,
  "abandoned": 54,
- "plies": 84123,
- "nodes": 5150,
+ "plies": 84223,
+ "nodes": 5157,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 343,
+  "0-1": 344,
   "1/2-1/2": 55,
   "1-0": 321
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 338,
   "Nf3": 69,
-  "d4": 232,
+  "d4": 233,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -1956,7 +1956,7 @@
    "none": 0
   },
   "A50|Slav Indian": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3091,25 +3091,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a22gha7vef03",
-   "d": "2026-12-14T06:03:27.444Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C48|Four Knights Game: Spanish Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acdc08tozf8",
    "d": "2026-12-14T06:03:35.724Z",
@@ -5935,6 +5916,25 @@
     "col": "",
     "fm": "e4",
     "op": "C02|French Defense: Advance Variation, Paulsen Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "azofsaogj4s",
+   "d": "2026-12-14T06:48:19.900Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Slav Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
