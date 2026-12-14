@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:05:12.411Z",
- "games": 1491,
- "api": 1355,
- "finished": 1436,
+ "updated": "2026-12-14T11:05:23.672Z",
+ "games": 1492,
+ "api": 1356,
+ "finished": 1437,
  "abandoned": 55,
- "plies": 168808,
- "nodes": 10525,
+ "plies": 168884,
+ "nodes": 10535,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 674,
+  "0-1": 675,
   "1/2-1/2": 96,
   "1-0": 666
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 678,
+  "e4": 679,
   "Nf3": 126,
   "d4": 457,
   "Nc3": 20,
@@ -5059,28 +5059,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B21|Sicilian Defense: McDonnell Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1bkx8gxgt6c",
-   "d": "2026-12-14T10:14:30.538Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 215,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1jql301kefw",
    "d": "2026-12-14T10:14:58.050Z",
@@ -7906,6 +7896,25 @@
     "col": "",
     "fm": "c4",
     "op": "A56|Benoni Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12asxfo562v",
+   "d": "2026-12-14T11:05:11.394Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: McDonnell Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
