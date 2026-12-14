@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1068-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7417-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1069-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7424-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-437-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.068** |
-| 🔌 Di antaranya dari API publik | 933 |
-| ✅ Selesai | 1.014 |
+| 🎮 Total pertandingan | **1.069** |
+| 🔌 Di antaranya dari API publik | 934 |
+| ✅ Selesai | 1.015 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.417** |
-| ♟️ Total langkah dimainkan (semua game) | 118.273 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.424** |
+| ♟️ Total langkah dimainkan (semua game) | 118.418 |
 | 📖 Pembukaan berbeda yang muncul | 437 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 470× (44%)
+- `e4` — 471× (44,1%)
 - `d4` — 328× (30,7%)
 - `c4` — 96× (9%)
 - `Nf3` — 94× (8,8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.19 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 145 |
 | 14 Des 2026, 15.19 WIB | 🤝 Seri | 🔌 API | Zukertort Opening: Slav Invitation | 191 |
 | 14 Des 2026, 15.18 WIB | ⚪ Putih menang | 🔌 API | King's Indian Defense | 143 |
 | 14 Des 2026, 15.17 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Graz Attack | 70 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.15 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 77 |
 | 14 Des 2026, 15.14 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Agincourt Defense | 168 |
 | 14 Des 2026, 15.14 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Melleby Gambit | 74 |
-| 14 Des 2026, 15.13 WIB | 🤝 Seri | 🔌 API | King's Pawn Game: Mengarini's Opening | 236 |
 
 ## 🗂️ Cara data disimpan
 

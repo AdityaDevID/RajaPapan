@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.19 WIB · 437 pembukaan berbeda dari 1.068 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.19 WIB · 437 pembukaan berbeda dari 1.069 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -47,18 +47,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 38 | B21 | Sicilian Defense: Smith-Morra Gambit | **6** | 1 / 0 | 0 | 0 | 1 |
 | 39 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
 | 40 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 41 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 42 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 43 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 44 | B00 | Nimzowitsch Defense: Woodchuck Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 45 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 46 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 47 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 48 | B20 | Sicilian Defense: Keres Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 49 | A00 | Van Geet Opening | **5** | 1 / 0 | 0 | 0 | 1 |
-| 50 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 51 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
-| 52 | A43 | Benoni Defense: French Benoni | **4** | 0 / 0 | 0 | 0 | 0 |
+| 41 | A43 | Benoni Defense: French Benoni | **5** | 0 / 0 | 0 | 0 | 0 |
+| 42 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 43 | C20 | King's Pawn Game: Mengarini's Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 44 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 45 | B00 | Nimzowitsch Defense: Woodchuck Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 46 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 47 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
+| 48 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 49 | B20 | Sicilian Defense: Keres Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 50 | A00 | Van Geet Opening | **5** | 1 / 0 | 0 | 0 | 1 |
+| 51 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
 | 53 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
 | 54 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
 | 55 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
