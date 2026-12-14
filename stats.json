@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:40:02.782Z",
- "games": 1975,
- "api": 1839,
- "finished": 1920,
+ "updated": "2026-12-14T13:40:17.501Z",
+ "games": 1976,
+ "api": 1840,
+ "finished": 1921,
  "abandoned": 55,
- "plies": 226322,
- "nodes": 13932,
+ "plies": 226392,
+ "nodes": 13940,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 895,
+  "0-1": 896,
   "1/2-1/2": 127,
   "1-0": 898
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 884,
   "Nf3": 166,
-  "d4": 627,
+  "d4": 628,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -5896,28 +5896,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C02|French Defense: Advance Variation, Nimzowitsch Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a27eub4lngyr",
-   "d": "2026-12-14T12:51:35.742Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a8zj1df8ngx",
    "d": "2026-12-14T12:51:49.127Z",
@@ -8743,6 +8733,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apbnw2aihid",
+   "d": "2026-12-14T13:40:13.055Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "C02|French Defense: Advance Variation, Nimzowitsch Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
