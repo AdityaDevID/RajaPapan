@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:36:01.326Z",
- "games": 1111,
- "api": 976,
- "finished": 1057,
+ "updated": "2026-12-14T08:36:06.907Z",
+ "games": 1112,
+ "api": 977,
+ "finished": 1058,
  "abandoned": 54,
- "plies": 123124,
- "nodes": 7748,
+ "plies": 123380,
+ "nodes": 7757,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 506,
-  "1/2-1/2": 74,
+  "1/2-1/2": 75,
   "1-0": 477
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 487,
-  "Nf3": 99,
+  "Nf3": 100,
   "d4": 343,
   "Nc3": 15,
   "g3": 10,
@@ -3756,7 +3756,7 @@
    "none": 0
   },
   "A46|Indian Defense: London System": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4153,25 +4153,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a249g0sf87jg",
-   "d": "2026-12-14T07:42:38.337Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 229,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a8q0dlnjksd",
    "d": "2026-12-14T07:43:46.747Z",
@@ -6997,6 +6978,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a63q42lmor6",
+   "d": "2026-12-14T08:35:58.746Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 256,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A46|Indian Defense: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
