@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:25:27.096Z",
- "games": 475,
- "api": 340,
- "finished": 421,
+ "updated": "2026-12-14T05:25:47.810Z",
+ "games": 476,
+ "api": 341,
+ "finished": 422,
  "abandoned": 54,
- "plies": 54345,
- "nodes": 2668,
+ "plies": 54424,
+ "nodes": 2676,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 210,
   "1/2-1/2": 46,
-  "1-0": 165
+  "1-0": 166
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 208,
   "Nf3": 45,
-  "d4": 133,
+  "d4": 134,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1824,28 +1824,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A48|East Indian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1bk4qa3v2tw",
-   "d": "2026-12-13T21:59:27.780Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 167,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1oj0v8b47nk",
    "d": "2026-12-13T22:00:41.713Z",
@@ -4678,6 +4668,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afv4y5j6cht",
+   "d": "2026-12-14T05:25:44.232Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|East Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
