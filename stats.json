@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:44:36.859Z",
- "games": 1990,
- "api": 1854,
- "finished": 1935,
+ "updated": "2026-12-14T13:45:52.689Z",
+ "games": 1991,
+ "api": 1855,
+ "finished": 1936,
  "abandoned": 55,
- "plies": 227938,
- "nodes": 14040,
+ "plies": 227994,
+ "nodes": 14046,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 905,
+  "0-1": 906,
   "1/2-1/2": 128,
   "1-0": 902
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 887,
+  "e4": 888,
   "Nf3": 167,
   "d4": 635,
   "Nc3": 29,
@@ -192,7 +192,7 @@
    "none": 1
   },
   "B23|Sicilian Defense: Closed, Traditional": {
-   "n": 7,
+   "n": 8,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -5936,25 +5936,6 @@
  },
  "recent": [
   {
-   "gid": "auv7i4d8uum",
-   "d": "2026-12-14T12:56:18.227Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 146,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System, with e6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a21aonsvfir8",
    "d": "2026-12-14T12:56:41.254Z",
    "c": {
@@ -8779,6 +8760,25 @@
     "col": "",
     "fm": "d4",
     "op": "D15|Slav Defense: Schlechter Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21myiew6s1j",
+   "d": "2026-12-14T13:45:48.845Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Traditional",
     "rt": {},
     "acc": 0,
     "stars": 0,
