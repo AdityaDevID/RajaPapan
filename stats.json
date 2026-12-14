@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:56:54.151Z",
- "games": 599,
- "api": 464,
- "finished": 545,
+ "updated": "2026-12-14T05:57:02.378Z",
+ "games": 600,
+ "api": 465,
+ "finished": 546,
  "abandoned": 54,
- "plies": 65738,
- "nodes": 3736,
+ "plies": 65881,
+ "nodes": 3744,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 269,
   "1/2-1/2": 46,
-  "1-0": 230
+  "1-0": 231
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 258,
+  "e4": 259,
   "Nf3": 53,
   "d4": 178,
   "Nc3": 6,
@@ -839,7 +839,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Dragon": {
-   "n": 3,
+   "n": 4,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2460,25 +2460,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "asiphrrxgl3",
-   "d": "2026-12-14T04:08:55.636Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 224,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a194beypum7d",
    "d": "2026-12-14T04:10:47.825Z",
@@ -5304,6 +5285,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Englund Gambit: Soller Gambit Deferred",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aua2ot7rn6v",
+   "d": "2026-12-14T05:56:52.378Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 143,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
     "rt": {},
     "acc": 0,
     "stars": 0,
