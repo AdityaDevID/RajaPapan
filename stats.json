@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:48:44.492Z",
- "games": 2318,
- "api": 2182,
- "finished": 2263,
+ "updated": "2026-12-14T15:48:51.133Z",
+ "games": 2319,
+ "api": 2183,
+ "finished": 2264,
  "abandoned": 55,
- "plies": 268220,
- "nodes": 16338,
+ "plies": 268266,
+ "nodes": 16346,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1056,
+  "0-1": 1057,
   "1/2-1/2": 156,
   "1-0": 1051
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1035,
+  "e4": 1036,
   "Nf3": 187,
   "d4": 743,
   "Nc3": 34,
@@ -6418,28 +6418,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense: Lion Variation, Lion's Claw, with Be2 and c6": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a22anwuhhh76",
-   "d": "2026-12-14T14:46:01.958Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 197,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2gkpmcohlzu",
    "d": "2026-12-14T14:47:04.645Z",
@@ -9265,6 +9255,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2c8z34mzxz9",
+   "d": "2026-12-14T15:48:45.430Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 46,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Lion Variation, Lion's Claw, with Be2 and c6",
     "rt": {},
     "acc": 0,
     "stars": 0,
