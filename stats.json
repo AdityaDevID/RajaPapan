@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:19:52.842Z",
- "games": 681,
- "api": 546,
- "finished": 627,
+ "updated": "2026-12-14T06:20:43.517Z",
+ "games": 682,
+ "api": 547,
+ "finished": 628,
  "abandoned": 54,
- "plies": 74456,
- "nodes": 4407,
+ "plies": 74512,
+ "nodes": 4415,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 302,
+  "0-1": 303,
   "1/2-1/2": 54,
   "1-0": 271
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 295,
   "Nf3": 59,
-  "d4": 204,
+  "d4": 205,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2818,28 +2818,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Kennedy Variation, Main Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2g7y71sr7bs",
-   "d": "2026-12-14T05:38:54.647Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a12rclftvf3g",
    "d": "2026-12-14T05:38:57.339Z",
@@ -5665,6 +5655,25 @@
     "col": "",
     "fm": "e4",
     "op": "B34|Sicilian Defense: Accelerated Dragon, Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ctqa4xoseu",
+   "d": "2026-12-14T06:20:39.936Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
