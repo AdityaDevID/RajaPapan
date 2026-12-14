@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:03:39.324Z",
- "games": 2042,
- "api": 1906,
- "finished": 1987,
+ "updated": "2026-12-14T14:03:42.940Z",
+ "games": 2043,
+ "api": 1907,
+ "finished": 1988,
  "abandoned": 55,
- "plies": 234577,
- "nodes": 14417,
+ "plies": 234701,
+ "nodes": 14424,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 929,
+  "0-1": 930,
   "1/2-1/2": 133,
   "1-0": 925
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 905,
   "Nf3": 170,
-  "d4": 653,
+  "d4": 654,
   "Nc3": 31,
   "g3": 19,
   "d3": 4,
@@ -3459,7 +3459,7 @@
    "none": 0
   },
   "A50|Queen's Indian Accelerated": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6034,25 +6034,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aiveqp39qpc",
-   "d": "2026-12-14T13:14:41.882Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 219,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: French Variation, Open",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acfdqodu7lf",
    "d": "2026-12-14T13:14:58.934Z",
@@ -8878,6 +8859,25 @@
     "col": "",
     "fm": "d4",
     "op": "D10|Slav Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6u7h6g47wq",
+   "d": "2026-12-14T14:03:37.914Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Queen's Indian Accelerated",
     "rt": {},
     "acc": 0,
     "stars": 0,
