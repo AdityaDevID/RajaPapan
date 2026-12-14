@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:15:29.967Z",
- "games": 1197,
- "api": 1061,
- "finished": 1142,
+ "updated": "2026-12-14T09:15:45.630Z",
+ "games": 1198,
+ "api": 1062,
+ "finished": 1143,
  "abandoned": 55,
- "plies": 133700,
- "nodes": 8374,
+ "plies": 133799,
+ "nodes": 8381,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 538,
   "1/2-1/2": 82,
-  "1-0": 522
+  "1-0": 523
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 537,
   "Nf3": 102,
-  "d4": 364,
+  "d4": 365,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -4339,28 +4339,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E90|King's Indian Defense: Normal Variation, Rare Defenses": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "alm24nc0tmk",
-   "d": "2026-12-14T08:10:53.270Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a133ds3e4lbm",
    "d": "2026-12-14T08:11:33.288Z",
@@ -7193,6 +7183,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqqyx9mslq4",
+   "d": "2026-12-14T09:15:41.527Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E90|King's Indian Defense: Normal Variation, Rare Defenses",
     "rt": {},
     "acc": 0,
     "stars": 0,
