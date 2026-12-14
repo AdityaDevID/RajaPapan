@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:37:18.904Z",
- "games": 2433,
- "api": 2297,
- "finished": 2378,
+ "updated": "2026-12-14T16:37:24.173Z",
+ "games": 2434,
+ "api": 2298,
+ "finished": 2379,
  "abandoned": 55,
- "plies": 282936,
+ "plies": 283059,
  "nodes": 17133,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1102,
   "1/2-1/2": 170,
-  "1-0": 1106
+  "1-0": 1107
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1082,
+  "e4": 1083,
   "Nf3": 196,
   "d4": 784,
   "Nc3": 34,
@@ -624,7 +624,7 @@
    "none": 0
   },
   "A06|Zukertort Opening: Tennison Gambit": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 1,
    "user": 0,
@@ -6584,25 +6584,6 @@
  },
  "recent": [
   {
-   "gid": "a1n5fgfpo6e9",
-   "d": "2026-12-14T15:33:52.446Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 230,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a5ga5eqbod5",
    "d": "2026-12-14T15:33:53.148Z",
    "c": {
@@ -9427,6 +9408,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqdkpmpgxpa",
+   "d": "2026-12-14T16:37:14.362Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A06|Zukertort Opening: Tennison Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
