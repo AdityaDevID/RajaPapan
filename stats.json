@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:46:06.256Z",
- "games": 973,
- "api": 838,
- "finished": 919,
+ "updated": "2026-12-14T07:46:19.140Z",
+ "games": 974,
+ "api": 839,
+ "finished": 920,
  "abandoned": 54,
- "plies": 106603,
+ "plies": 106787,
  "nodes": 6700,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 434,
+  "0-1": 435,
   "1/2-1/2": 60,
   "1-0": 425
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 420,
+  "e4": 421,
   "Nf3": 87,
   "d4": 300,
   "Nc3": 14,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 42,
+   "n": 43,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3784,25 +3784,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a18bhr3baqnr",
-   "d": "2026-12-14T07:03:07.293Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D20|Queen's Gambit Accepted: Accelerated Mannheim Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a14ejz5b3zzn",
    "d": "2026-12-14T07:03:11.987Z",
@@ -6628,6 +6609,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4k3ptsgxro",
+   "d": "2026-12-14T07:46:14.942Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
