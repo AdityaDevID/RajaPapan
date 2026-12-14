@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:57:00.258Z",
- "games": 1464,
- "api": 1328,
- "finished": 1409,
+ "updated": "2026-12-14T10:57:21.994Z",
+ "games": 1465,
+ "api": 1329,
+ "finished": 1410,
  "abandoned": 55,
- "plies": 165790,
- "nodes": 10333,
+ "plies": 165962,
+ "nodes": 10340,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 659,
+  "0-1": 660,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 660,
+  "e4": 661,
   "Nf3": 125,
   "d4": 451,
   "Nc3": 20,
@@ -4996,28 +4996,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C21|Danish Gambit Accepted: Svenonius Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ax5eysp63c",
-   "d": "2026-12-14T10:00:43.124Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a66etdeovsb",
    "d": "2026-12-14T10:01:17.506Z",
@@ -7843,6 +7833,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1d7ccr6e7qe",
+   "d": "2026-12-14T10:57:17.339Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 172,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C21|Danish Gambit Accepted: Svenonius Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
