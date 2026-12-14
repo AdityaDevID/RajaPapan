@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:55:16.913Z",
- "games": 593,
- "api": 458,
- "finished": 539,
+ "updated": "2026-12-14T05:56:17.619Z",
+ "games": 594,
+ "api": 459,
+ "finished": 540,
  "abandoned": 54,
- "plies": 65153,
- "nodes": 3680,
+ "plies": 65291,
+ "nodes": 3690,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 266,
+  "0-1": 267,
   "1/2-1/2": 46,
   "1-0": 227
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 256,
   "Nf3": 53,
-  "d4": 174,
+  "d4": 175,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -2421,28 +2421,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B27|Pterodactyl Defense: Sicilian, Benoni Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ubp1vbdlon",
-   "d": "2026-12-14T03:33:54.278Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae8h7n2afrk",
    "d": "2026-12-14T03:42:56.578Z",
@@ -5268,6 +5258,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2epgkbl0esm",
+   "d": "2026-12-14T05:56:14.142Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 138,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B27|Pterodactyl Defense: Sicilian, Benoni Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
