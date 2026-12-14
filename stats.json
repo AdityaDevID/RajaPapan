@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:25:18.032Z",
- "games": 474,
- "api": 339,
- "finished": 420,
+ "updated": "2026-12-14T05:25:27.096Z",
+ "games": 475,
+ "api": 340,
+ "finished": 421,
  "abandoned": 54,
- "plies": 54130,
- "nodes": 2664,
+ "plies": 54345,
+ "nodes": 2668,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 210,
-  "1/2-1/2": 45,
+  "1/2-1/2": 46,
   "1-0": 165
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 208,
-  "Nf3": 44,
+  "Nf3": 45,
   "d4": 133,
   "Nc3": 3,
   "g3": 3,
@@ -1322,7 +1322,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1827,25 +1827,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a26colrxaoqf",
-   "d": "2026-12-13T21:56:23.737Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 290,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1bk4qa3v2tw",
    "d": "2026-12-13T21:59:27.780Z",
@@ -4678,6 +4659,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17wumraw1yf",
+   "d": "2026-12-14T05:25:23.537Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 215,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
