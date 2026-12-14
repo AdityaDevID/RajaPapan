@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:13:16.895Z",
- "games": 1520,
- "api": 1384,
- "finished": 1465,
+ "updated": "2026-12-14T11:13:25.637Z",
+ "games": 1521,
+ "api": 1385,
+ "finished": 1466,
  "abandoned": 55,
- "plies": 171834,
- "nodes": 10718,
+ "plies": 172025,
+ "nodes": 10728,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 689,
   "1/2-1/2": 96,
-  "1-0": 680
+  "1-0": 681
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 694,
+  "e4": 695,
   "Nf3": 128,
   "d4": 466,
   "Nc3": 21,
@@ -5104,28 +5104,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Bird Invitation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a18vo0q4ptzg",
-   "d": "2026-12-14T10:27:23.036Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 111,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ai6k2ris6cr",
    "d": "2026-12-14T10:27:10.439Z",
@@ -7951,6 +7941,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "advh9v5k953",
+   "d": "2026-12-14T11:13:12.427Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Bird Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,
