@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:56:21.956Z",
- "games": 595,
- "api": 460,
- "finished": 541,
+ "updated": "2026-12-14T05:56:23.864Z",
+ "games": 596,
+ "api": 461,
+ "finished": 542,
  "abandoned": 54,
- "plies": 65411,
- "nodes": 3698,
+ "plies": 65486,
+ "nodes": 3707,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 268,
   "1/2-1/2": 46,
-  "1-0": 227
+  "1-0": 228
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 256,
+  "e4": 257,
   "Nf3": 53,
   "d4": 176,
   "Nc3": 6,
@@ -1874,7 +1874,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2433,25 +2433,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2bq49di6ejt",
-   "d": "2026-12-14T03:44:05.519Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aasrvpr4v3f",
    "d": "2026-12-14T03:49:02.748Z",
@@ -5277,6 +5258,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21rtouqkpve",
+   "d": "2026-12-14T05:56:20.479Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
