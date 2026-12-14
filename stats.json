@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:06:03.882Z",
- "games": 2217,
- "api": 2081,
- "finished": 2162,
+ "updated": "2026-12-14T15:06:29.114Z",
+ "games": 2218,
+ "api": 2082,
+ "finished": 2163,
  "abandoned": 55,
- "plies": 256339,
- "nodes": 15666,
+ "plies": 256396,
+ "nodes": 15673,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1009,
   "1/2-1/2": 149,
-  "1-0": 1004
+  "1-0": 1005
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 982,
+  "e4": 983,
   "Nf3": 180,
   "d4": 715,
   "Nc3": 34,
@@ -6292,28 +6292,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B40|Sicilian Defense: Marshall Counterattack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a288elscr0js",
-   "d": "2026-12-14T14:10:00.784Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Czech-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ao8ih2jar0c",
    "d": "2026-12-14T14:10:35.487Z",
@@ -9139,6 +9129,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kthvubja09",
+   "d": "2026-12-14T15:06:23.182Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: Marshall Counterattack",
     "rt": {},
     "acc": 0,
     "stars": 0,
