@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:47:23.854Z",
- "games": 1634,
- "api": 1498,
- "finished": 1579,
+ "updated": "2026-12-14T11:47:52.016Z",
+ "games": 1635,
+ "api": 1499,
+ "finished": 1580,
  "abandoned": 55,
- "plies": 185212,
- "nodes": 11524,
+ "plies": 185280,
+ "nodes": 11528,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 746,
+  "0-1": 747,
   "1/2-1/2": 104,
   "1-0": 729
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 740,
+  "e4": 741,
   "Nf3": 141,
   "d4": 506,
   "Nc3": 22,
@@ -3540,7 +3540,7 @@
    "none": 0
   },
   "C22|Center Game: Berger Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5296,25 +5296,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1x25x2t5k9p",
-   "d": "2026-12-14T11:03:29.592Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Tartakower Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2aigrjsf5q5",
    "d": "2026-12-14T11:03:46.020Z",
@@ -8140,6 +8121,25 @@
     "col": "",
     "fm": "e4",
     "op": "B45|Sicilian Defense: Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a236nmicdlze",
+   "d": "2026-12-14T11:47:39.836Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C22|Center Game: Berger Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
