@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:40:24.222Z",
- "games": 2155,
- "api": 2019,
- "finished": 2100,
+ "updated": "2026-12-14T14:40:44.716Z",
+ "games": 2156,
+ "api": 2020,
+ "finished": 2101,
  "abandoned": 55,
- "plies": 248237,
- "nodes": 15201,
+ "plies": 248354,
+ "nodes": 15211,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 981,
   "1/2-1/2": 145,
-  "1-0": 974
+  "1-0": 975
  },
  "out": {
   "user": 2,
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 10,
-  "b3": 23,
+  "b3": 24,
   "Na3": 3
  },
  "openings": {
@@ -3477,7 +3477,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Symmetrical Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6205,25 +6205,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1c64s4zo2gg",
-   "d": "2026-12-14T13:50:40.591Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 143,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A49|Indian Defense: Przepiorka Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15l3t87mdiu",
    "d": "2026-12-14T13:50:40.878Z",
@@ -9049,6 +9030,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Tübingen Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1lbi9hk5y07",
+   "d": "2026-12-14T14:40:40.842Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
