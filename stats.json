@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:42:20.835Z",
- "games": 958,
- "api": 823,
- "finished": 904,
+ "updated": "2026-12-14T07:42:28.092Z",
+ "games": 959,
+ "api": 824,
+ "finished": 905,
  "abandoned": 54,
- "plies": 104911,
- "nodes": 6585,
+ "plies": 104974,
+ "nodes": 6592,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 427,
   "1/2-1/2": 59,
-  "1-0": 418
+  "1-0": 419
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 413,
+  "e4": 414,
   "Nf3": 87,
   "d4": 293,
   "Nc3": 14,
@@ -3736,28 +3736,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Kennedy Variation, Hammer Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "al1orcrhxhr",
-   "d": "2026-12-14T06:58:56.354Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hzie9b3c1x",
    "d": "2026-12-14T06:59:29.370Z",
@@ -6583,6 +6573,25 @@
     "col": "",
     "fm": "f4",
     "op": "A03|Bird Opening: Williams Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aa5t3hknofg",
+   "d": "2026-12-14T07:42:24.549Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Hammer Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
