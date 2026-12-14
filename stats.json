@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:23:32.526Z",
- "games": 2259,
- "api": 2123,
- "finished": 2204,
+ "updated": "2026-12-14T15:24:38.557Z",
+ "games": 2260,
+ "api": 2124,
+ "finished": 2205,
  "abandoned": 55,
- "plies": 261695,
- "nodes": 15925,
+ "plies": 261781,
+ "nodes": 15934,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1024,
+  "0-1": 1025,
   "1/2-1/2": 152,
   "1-0": 1028
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1002,
+  "e4": 1003,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -5457,7 +5457,7 @@
    "none": 0
   },
   "C00|French Defense: Chigorin Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6340,25 +6340,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1gde430xnvu",
-   "d": "2026-12-14T14:24:33.887Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 177,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "azze86s7a4u",
    "d": "2026-12-14T14:24:41.142Z",
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fwg52r6ibx",
+   "d": "2026-12-14T15:24:32.213Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Chigorin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
