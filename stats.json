@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:05:25.265Z",
- "games": 630,
- "api": 495,
- "finished": 576,
+ "updated": "2026-12-14T06:05:28.433Z",
+ "games": 631,
+ "api": 496,
+ "finished": 577,
  "abandoned": 54,
- "plies": 69074,
- "nodes": 3983,
+ "plies": 69167,
+ "nodes": 3990,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 283,
   "1/2-1/2": 49,
-  "1-0": 244
+  "1-0": 245
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 273,
+  "e4": 274,
   "Nf3": 55,
   "d4": 189,
   "Nc3": 6,
@@ -2584,28 +2584,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C42|Petrov's Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "acffj0li8r2",
-   "d": "2026-12-14T05:25:55.334Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g4",
-    "op": "A00|Grob Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1w307hkghmh",
    "d": "2026-12-14T05:26:35.248Z",
@@ -5431,6 +5421,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "atmpqovya41",
+   "d": "2026-12-14T06:05:22.115Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 93,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
