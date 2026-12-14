@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:36:33.964Z",
- "games": 936,
- "api": 801,
- "finished": 882,
+ "updated": "2026-12-14T07:36:39.261Z",
+ "games": 937,
+ "api": 802,
+ "finished": 883,
  "abandoned": 54,
- "plies": 102516,
- "nodes": 6417,
+ "plies": 102603,
+ "nodes": 6425,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 416,
   "1/2-1/2": 59,
-  "1-0": 407
+  "1-0": 408
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 402,
+  "e4": 403,
   "Nf3": 86,
   "d4": 286,
   "Nc3": 14,
@@ -3664,28 +3664,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C21|Center Game Accepted": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ph1va1ilfi",
-   "d": "2026-12-14T06:53:31.020Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1n894ee1psl",
    "d": "2026-12-14T06:53:33.221Z",
@@ -6511,6 +6501,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: French Variation, Open",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "acnzu2zzcm2",
+   "d": "2026-12-14T07:36:32.884Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C21|Center Game Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
