@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2350-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16563-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2351-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16566-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-708-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.350** |
-| 🔌 Di antaranya dari API publik | 2.214 |
-| ✅ Selesai | 2.295 |
+| 🎮 Total pertandingan | **2.351** |
+| 🔌 Di antaranya dari API publik | 2.215 |
+| ✅ Selesai | 2.296 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.563** |
-| ♟️ Total langkah dimainkan (semua game) | 272.732 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.566** |
+| ♟️ Total langkah dimainkan (semua game) | 272.853 |
 | 📖 Pembukaan berbeda yang muncul | 708 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.053× (44,8%)
+- `e4` — 1.054× (44,8%)
 - `d4` — 752× (32%)
 - `c4` — 193× (8,2%)
 - `Nf3` — 187× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.03 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Closed | 121 |
 | 14 Des 2026, 23.03 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Marshall Defense | 63 |
 | 14 Des 2026, 23.03 WIB | ⚫ Hitam menang | 🔌 API | Rapport-Jobava System | 84 |
 | 14 Des 2026, 23.03 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Löwenthal Variation | 259 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.02 WIB | ⚫ Hitam menang | 🔌 API | Italian Game: Giuoco Piano | 92 |
 | 14 Des 2026, 23.01 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Marshall Defense | 82 |
 | 14 Des 2026, 23.00 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Open | 126 |
-| 14 Des 2026, 22.59 WIB | 🤝 Seri | 🔌 API | King's Pawn Game: Leonardis Variation | 190 |
 
 ## 🗂️ Cara data disimpan
 
