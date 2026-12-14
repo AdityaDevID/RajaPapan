@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:34:02.287Z",
- "games": 729,
- "api": 594,
- "finished": 675,
+ "updated": "2026-12-14T06:34:13.597Z",
+ "games": 730,
+ "api": 595,
+ "finished": 676,
  "abandoned": 54,
- "plies": 79343,
- "nodes": 4796,
+ "plies": 79438,
+ "nodes": 4803,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 325,
   "1/2-1/2": 55,
-  "1-0": 295
+  "1-0": 296
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 318,
+  "e4": 319,
   "Nf3": 65,
   "d4": 217,
   "Nc3": 9,
@@ -2935,28 +2935,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: St. George Defense, Three Pawn Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a15t5vdww6p1",
-   "d": "2026-12-14T05:51:19.668Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Leonardis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wlo7hmrqrp",
    "d": "2026-12-14T05:51:36.372Z",
@@ -5782,6 +5772,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ftmg858n1d",
+   "d": "2026-12-14T06:34:09.817Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
