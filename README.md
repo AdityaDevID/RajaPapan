@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2621-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18357-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2622-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18367-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-753-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.621** |
-| 🔌 Di antaranya dari API publik | 2.485 |
-| ✅ Selesai | 2.566 |
+| 🎮 Total pertandingan | **2.622** |
+| 🔌 Di antaranya dari API publik | 2.486 |
+| ✅ Selesai | 2.567 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.357** |
-| ♟️ Total langkah dimainkan (semua game) | 306.437 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.367** |
+| ♟️ Total langkah dimainkan (semua game) | 306.541 |
 | 📖 Pembukaan berbeda yang muncul | 753 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -85,7 +85,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `Nc3` — 37× (1,4%)
 - `f4` — 32× (1,2%)
 - `g3` — 31× (1,2%)
-- `b3` — 30× (1,1%)
+- `b3` — 31× (1,2%)
 - `e3` — 14× (0,5%)
 - `b4` — 8× (0,3%)
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.49 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Classical Variation | 104 |
 | 15 Des 2026, 00.50 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 135 |
 | 15 Des 2026, 00.49 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Chigorin Variation | 124 |
 | 15 Des 2026, 00.47 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Dzindzi-Indian Defense | 79 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.46 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 104 |
 | 15 Des 2026, 00.46 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Myers Defense | 52 |
 | 15 Des 2026, 00.46 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 68 |
-| 15 Des 2026, 00.46 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Tartakower Attack | 95 |
 
 ## 🗂️ Cara data disimpan
 
