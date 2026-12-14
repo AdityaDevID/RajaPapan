@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:49:29.670Z",
- "games": 574,
- "api": 439,
- "finished": 520,
+ "updated": "2026-12-14T05:49:48.519Z",
+ "games": 575,
+ "api": 440,
+ "finished": 521,
  "abandoned": 54,
- "plies": 63419,
- "nodes": 3519,
+ "plies": 63535,
+ "nodes": 3526,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 257,
+  "0-1": 258,
   "1/2-1/2": 46,
   "1-0": 217
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 250,
+  "e4": 251,
   "Nf3": 51,
   "d4": 168,
   "Nc3": 5,
@@ -2358,28 +2358,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C42|Petrov's Defense: Three Knights Game": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1z9an2e1t0v",
-   "d": "2026-12-14T02:37:02.621Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "auxtsfn621o",
    "d": "2026-12-14T02:44:19.051Z",
@@ -5212,6 +5202,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Anglo-Scandinavian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ausfsajgtaz",
+   "d": "2026-12-14T05:49:44.530Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense: Three Knights Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
