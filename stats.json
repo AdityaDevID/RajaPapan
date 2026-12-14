@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:33:25.047Z",
- "games": 1776,
- "api": 1640,
- "finished": 1721,
+ "updated": "2026-12-14T12:34:14.398Z",
+ "games": 1777,
+ "api": 1641,
+ "finished": 1722,
  "abandoned": 55,
- "plies": 202424,
- "nodes": 12515,
+ "plies": 202514,
+ "nodes": 12525,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 804,
+  "0-1": 805,
   "1/2-1/2": 113,
   "1-0": 804
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 807,
-  "Nf3": 149,
+  "Nf3": 150,
   "d4": 554,
   "Nc3": 25,
   "g3": 17,
@@ -4521,7 +4521,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Ware Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5611,25 +5611,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "adobpdn9qm6",
-   "d": "2026-12-14T11:45:08.998Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 215,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E14|Queen's Indian Defense: Spassky System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a10xcr04e68p",
    "d": "2026-12-14T11:45:03.727Z",
@@ -8455,6 +8436,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5mqhyx49e1",
+   "d": "2026-12-14T12:34:10.258Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Ware Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
