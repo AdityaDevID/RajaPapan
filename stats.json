@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:07:59.184Z",
- "games": 2060,
- "api": 1924,
- "finished": 2005,
+ "updated": "2026-12-14T14:08:05.804Z",
+ "games": 2061,
+ "api": 1925,
+ "finished": 2006,
  "abandoned": 55,
- "plies": 236387,
- "nodes": 14541,
+ "plies": 236509,
+ "nodes": 14550,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 939,
+  "0-1": 940,
   "1/2-1/2": 133,
   "1-0": 933
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 912,
+  "e4": 913,
   "Nf3": 171,
   "d4": 658,
   "Nc3": 32,
@@ -1533,7 +1533,7 @@
    "none": 0
   },
   "B06|Modern Defense: Two Knights Variation, Suttles Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6062,25 +6062,6 @@
  },
  "recent": [
   {
-   "gid": "ayp0z57l586",
-   "d": "2026-12-14T13:20:42.266Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed, Traditional",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vz75txdy81",
    "d": "2026-12-14T13:20:33.183Z",
    "c": {
@@ -8905,6 +8886,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q6suame111",
+   "d": "2026-12-14T14:08:00.655Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense: Two Knights Variation, Suttles Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
