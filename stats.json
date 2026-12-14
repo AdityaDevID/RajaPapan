@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:53:41.110Z",
- "games": 1831,
- "api": 1695,
- "finished": 1776,
+ "updated": "2026-12-14T12:54:25.570Z",
+ "games": 1832,
+ "api": 1696,
+ "finished": 1777,
  "abandoned": 55,
- "plies": 209236,
- "nodes": 12932,
+ "plies": 209311,
+ "nodes": 12941,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 828,
   "1/2-1/2": 119,
-  "1-0": 829
+  "1-0": 830
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 828,
   "Nf3": 159,
-  "d4": 570,
+  "d4": 571,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 24,
+   "n": 25,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5693,25 +5693,6 @@
  },
  "recent": [
   {
-   "gid": "a202qs2486ub",
-   "d": "2026-12-14T12:01:53.116Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 60,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2g2sojy7j90",
    "d": "2026-12-14T12:02:04.937Z",
    "c": {
@@ -8536,6 +8517,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a218j15y2unh",
+   "d": "2026-12-14T12:54:12.214Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
