@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:58:06.261Z",
- "games": 1669,
- "api": 1533,
- "finished": 1614,
+ "updated": "2026-12-14T11:58:14.988Z",
+ "games": 1670,
+ "api": 1534,
+ "finished": 1615,
  "abandoned": 55,
- "plies": 189313,
- "nodes": 11760,
+ "plies": 189438,
+ "nodes": 11767,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 760,
   "1/2-1/2": 108,
-  "1-0": 746
+  "1-0": 747
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 761,
+  "e4": 762,
   "Nf3": 143,
   "d4": 517,
   "Nc3": 22,
@@ -1884,7 +1884,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Declined Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5360,25 +5360,6 @@
  },
  "recent": [
   {
-   "gid": "ar47jq8vxw7",
-   "d": "2026-12-14T11:13:08.217Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "advh9v5k953",
    "d": "2026-12-14T11:13:12.427Z",
    "c": {
@@ -8203,6 +8184,25 @@
     "col": "",
     "fm": "e4",
     "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Nimzowitsch-Marshall Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1riv4my8asf",
+   "d": "2026-12-14T11:58:11.374Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Declined Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
