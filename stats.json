@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:45:18.008Z",
- "games": 1628,
- "api": 1492,
- "finished": 1573,
+ "updated": "2026-12-14T11:45:39.168Z",
+ "games": 1629,
+ "api": 1493,
+ "finished": 1574,
  "abandoned": 55,
- "plies": 184713,
- "nodes": 11490,
+ "plies": 184824,
+ "nodes": 11494,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 745,
   "1/2-1/2": 104,
-  "1-0": 724
+  "1-0": 725
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 737,
+  "e4": 738,
   "Nf3": 141,
   "d4": 504,
   "Nc3": 22,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5297,25 +5297,6 @@
  },
  "recent": [
   {
-   "gid": "a15bkxruev5c",
-   "d": "2026-12-14T11:00:55.866Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Blackmar-Diemer Gambit: Lemberger Countergambit, Soller Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a16t5tyfcguf",
    "d": "2026-12-14T11:01:03.659Z",
    "c": {
@@ -8140,6 +8121,25 @@
     "col": "",
     "fm": "e4",
     "op": "B66|Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation, Early Deviations",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a148h6bcgfw0",
+   "d": "2026-12-14T11:45:30.836Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,

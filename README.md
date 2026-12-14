@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1628-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11490-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1629-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11494-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-578-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.628** |
-| 🔌 Di antaranya dari API publik | 1.492 |
-| ✅ Selesai | 1.573 |
+| 🎮 Total pertandingan | **1.629** |
+| 🔌 Di antaranya dari API publik | 1.493 |
+| ✅ Selesai | 1.574 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.490** |
-| ♟️ Total langkah dimainkan (semua game) | 184.713 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.494** |
+| ♟️ Total langkah dimainkan (semua game) | 184.824 |
 | 📖 Pembukaan berbeda yang muncul | 578 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 737× (45,3%)
-- `d4` — 504× (31%)
+- `e4` — 738× (45,3%)
+- `d4` — 504× (30,9%)
 - `Nf3` — 141× (8,7%)
 - `c4` — 137× (8,4%)
 - `Nc3` — 22× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.45 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 111 |
 | 14 Des 2026, 18.45 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation, Early Deviations | 149 |
 | 14 Des 2026, 18.45 WIB | 🤝 Seri | 🔌 API | Queen's Indian Defense: Spassky System | 215 |
 | 14 Des 2026, 18.45 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 88 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.43 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Charousek Variation | 108 |
 | 14 Des 2026, 18.42 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 64 |
 | 14 Des 2026, 18.43 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 114 |
-| 14 Des 2026, 18.42 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 267 |
 
 ## 🗂️ Cara data disimpan
 
