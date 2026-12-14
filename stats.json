@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:08:40.968Z",
- "games": 1183,
- "api": 1047,
- "finished": 1128,
+ "updated": "2026-12-14T09:08:57.993Z",
+ "games": 1184,
+ "api": 1048,
+ "finished": 1129,
  "abandoned": 55,
- "plies": 131977,
- "nodes": 8265,
+ "plies": 132073,
+ "nodes": 8272,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 530,
+  "0-1": 531,
   "1/2-1/2": 81,
   "1-0": 517
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 531,
   "Nf3": 101,
-  "d4": 359,
+  "d4": 360,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4297,25 +4297,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a716ippeoeo",
-   "d": "2026-12-14T08:05:20.888Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 117,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a3oja1dpjm7",
    "d": "2026-12-14T08:05:30.799Z",
@@ -7149,6 +7130,25 @@
      "inacc": 1,
      "excellent": 4
     },
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajwaok1h979",
+   "d": "2026-12-14T09:08:54.353Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
+    "rt": {},
     "acc": 0,
     "stars": 0,
     "pts": 0
