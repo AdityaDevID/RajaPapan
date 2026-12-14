@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:49:48.179Z",
- "games": 1821,
- "api": 1685,
- "finished": 1766,
+ "updated": "2026-12-14T12:49:52.592Z",
+ "games": 1822,
+ "api": 1686,
+ "finished": 1767,
  "abandoned": 55,
- "plies": 207742,
- "nodes": 12859,
+ "plies": 207851,
+ "nodes": 12866,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 824,
   "1/2-1/2": 116,
-  "1-0": 826
+  "1-0": 827
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 827,
   "Nf3": 157,
-  "d4": 565,
+  "d4": 566,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5684,25 +5684,6 @@
  },
  "recent": [
   {
-   "gid": "a24ik2xtuaul",
-   "d": "2026-12-14T11:58:13.734Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 167,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "augwzcjptu0",
    "d": "2026-12-14T11:58:30.129Z",
    "c": {
@@ -8527,6 +8508,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9xm64nmewx",
+   "d": "2026-12-14T12:49:44.423Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
