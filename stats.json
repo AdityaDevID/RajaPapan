@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:13:59.021Z",
- "games": 859,
- "api": 724,
- "finished": 805,
+ "updated": "2026-12-14T07:14:15.478Z",
+ "games": 860,
+ "api": 725,
+ "finished": 806,
  "abandoned": 54,
- "plies": 93237,
- "nodes": 5812,
+ "plies": 93417,
+ "nodes": 5818,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 380,
+  "0-1": 381,
   "1/2-1/2": 58,
   "1-0": 367
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 378,
   "Nf3": 77,
-  "d4": 258,
+  "d4": 259,
   "Nc3": 12,
   "g3": 5,
   "d3": 4,
@@ -1938,7 +1938,7 @@
    "none": 0
   },
   "D31|Queen's Gambit Declined: Janowski Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3406,25 +3406,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1j5l27qceb8",
-   "d": "2026-12-14T06:29:01.924Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1zxbl5cxcp1",
    "d": "2026-12-14T06:29:24.312Z",
@@ -6250,6 +6231,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amlgtd5kobv",
+   "d": "2026-12-14T07:14:11.458Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 180,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Janowski Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
