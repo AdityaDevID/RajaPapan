@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:16:49.510Z",
- "games": 671,
- "api": 536,
- "finished": 617,
+ "updated": "2026-12-14T06:17:02.613Z",
+ "games": 672,
+ "api": 537,
+ "finished": 618,
  "abandoned": 54,
- "plies": 73321,
- "nodes": 4328,
+ "plies": 73445,
+ "nodes": 4337,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 300,
+  "0-1": 301,
   "1/2-1/2": 53,
   "1-0": 264
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 289,
+  "e4": 290,
   "Nf3": 58,
   "d4": 201,
   "Nc3": 9,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2767,25 +2767,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "al242w9qyqp",
-   "d": "2026-12-14T05:35:53.335Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 54,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wl0axbgwb1",
    "d": "2026-12-14T05:35:55.333Z",
@@ -5611,6 +5592,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae900k4tpmc",
+   "d": "2026-12-14T06:16:38.966Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
