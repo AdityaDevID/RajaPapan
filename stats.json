@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:56:44.312Z",
- "games": 1662,
- "api": 1526,
- "finished": 1607,
+ "updated": "2026-12-14T11:57:05.945Z",
+ "games": 1663,
+ "api": 1527,
+ "finished": 1608,
  "abandoned": 55,
- "plies": 188728,
- "nodes": 11710,
+ "plies": 188830,
+ "nodes": 11718,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 754,
+  "0-1": 755,
   "1/2-1/2": 108,
   "1-0": 745
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 758,
   "Nf3": 143,
-  "d4": 513,
+  "d4": 514,
   "Nc3": 22,
   "g3": 15,
   "d3": 4,
@@ -5338,28 +5338,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D27|Queen's Gambit Accepted: Classical Defense, Main Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a29ciu73mfgv",
-   "d": "2026-12-14T11:10:30.550Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a23rqqzpaxu8",
    "d": "2026-12-14T11:11:48.732Z",
@@ -8185,6 +8175,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1e5mvaxu42f",
+   "d": "2026-12-14T11:57:02.070Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D27|Queen's Gambit Accepted: Classical Defense, Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
