@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:58:42.963Z",
- "games": 2649,
- "api": 2513,
- "finished": 2594,
+ "updated": "2026-12-14T17:59:15.757Z",
+ "games": 2650,
+ "api": 2514,
+ "finished": 2595,
  "abandoned": 55,
- "plies": 309810,
- "nodes": 18543,
+ "plies": 309883,
+ "nodes": 18552,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1200,
   "1/2-1/2": 188,
-  "1-0": 1206
+  "1-0": 1207
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1185,
-  "Nf3": 213,
+  "Nf3": 214,
   "d4": 848,
   "Nc3": 37,
   "g3": 32,
@@ -1299,7 +1299,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Herrstrom Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6890,25 +6890,6 @@
  },
  "recent": [
   {
-   "gid": "a1qj85izr36b",
-   "d": "2026-12-14T17:02:43.178Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2dunsbgrv0d",
    "d": "2026-12-14T17:03:17.799Z",
    "c": {
@@ -9733,6 +9714,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1w2ao8nslza",
+   "d": "2026-12-14T17:59:12.100Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Herrstrom Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
