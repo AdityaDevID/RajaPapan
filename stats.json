@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:13:18.454Z",
- "games": 857,
- "api": 722,
- "finished": 803,
+ "updated": "2026-12-14T07:13:55.201Z",
+ "games": 858,
+ "api": 723,
+ "finished": 804,
  "abandoned": 54,
- "plies": 93031,
- "nodes": 5796,
+ "plies": 93149,
+ "nodes": 5804,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 378,
+  "0-1": 379,
   "1/2-1/2": 58,
   "1-0": 367
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 377,
   "Nf3": 77,
-  "d4": 257,
+  "d4": 258,
   "Nc3": 12,
   "g3": 5,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 13,
+   "n": 14,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3406,25 +3406,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a131qobupa0j",
-   "d": "2026-12-14T06:28:08.215Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 146,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fqtnmd1u1u",
    "d": "2026-12-14T06:28:41.235Z",
@@ -6250,6 +6231,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ghzw7gat3b",
+   "d": "2026-12-14T07:13:51.209Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
