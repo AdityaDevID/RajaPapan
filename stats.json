@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:04:43.262Z",
- "games": 1173,
- "api": 1038,
- "finished": 1119,
+ "updated": "2026-12-14T09:04:49.263Z",
+ "games": 1174,
+ "api": 1039,
+ "finished": 1120,
  "abandoned": 54,
- "plies": 131053,
- "nodes": 8192,
+ "plies": 131126,
+ "nodes": 8198,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 527,
   "1/2-1/2": 81,
-  "1-0": 511
+  "1-0": 512
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 524,
+  "e4": 525,
   "Nf3": 101,
   "d4": 357,
   "Nc3": 15,
@@ -2136,7 +2136,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4279,25 +4279,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a21t607nntix",
-   "d": "2026-12-14T08:01:39.513Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 151,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a242azds62oj",
    "d": "2026-12-14T08:02:25.274Z",
@@ -7123,6 +7104,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c9ro10enxt",
+   "d": "2026-12-14T09:04:45.458Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
