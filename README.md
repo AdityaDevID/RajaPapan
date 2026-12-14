@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-736-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4852-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-737-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4861-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-321-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **736** |
-| 🔌 Di antaranya dari API publik | 601 |
-| ✅ Selesai | 682 |
+| 🎮 Total pertandingan | **737** |
+| 🔌 Di antaranya dari API publik | 602 |
+| ✅ Selesai | 683 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.852** |
-| ♟️ Total langkah dimainkan (semua game) | 79.920 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.861** |
+| ♟️ Total langkah dimainkan (semua game) | 80.043 |
 | 📖 Pembukaan berbeda yang muncul | 321 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 322× (43,8%)
-- `d4` — 219× (29,8%)
+- `e4` — 323× (43,8%)
+- `d4` — 219× (29,7%)
 - `c4` — 76× (10,3%)
 - `Nf3` — 66× (9%)
 - `f4` — 12× (1,6%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 123 |
 | 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: Modern Variation | 69 |
 | 14 Des 2026, 13.35 WIB | ⚫ Hitam menang | 🔌 API | Bishop's Opening: Berlin Defense | 52 |
 | 14 Des 2026, 13.35 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense | 151 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.34 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 95 |
 | 14 Des 2026, 13.33 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, Linksspringer Variation | 53 |
 | 14 Des 2026, 13.33 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 99 |
-| 14 Des 2026, 13.32 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Grünfeld Formation | 124 |
 
 ## 🗂️ Cara data disimpan
 

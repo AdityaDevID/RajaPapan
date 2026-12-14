@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:36:30.148Z",
- "games": 736,
- "api": 601,
- "finished": 682,
+ "updated": "2026-12-14T06:36:45.809Z",
+ "games": 737,
+ "api": 602,
+ "finished": 683,
  "abandoned": 54,
- "plies": 79920,
- "nodes": 4852,
+ "plies": 80043,
+ "nodes": 4861,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 329,
   "1/2-1/2": 55,
-  "1-0": 298
+  "1-0": 299
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 322,
+  "e4": 323,
   "Nf3": 66,
   "d4": 219,
   "Nc3": 9,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2983,25 +2983,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2dd148rr7is",
-   "d": "2026-12-14T05:53:05.362Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aoz0ac944mq",
    "d": "2026-12-14T05:53:17.076Z",
@@ -5827,6 +5808,25 @@
     "col": "",
     "fm": "d4",
     "op": "A60|Benoni Defense: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ec39bwuwis",
+   "d": "2026-12-14T06:36:40.422Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
