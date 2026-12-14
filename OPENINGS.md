@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.31 WIB · 448 pembukaan berbeda dari 1.102 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.32 WIB · 448 pembukaan berbeda dari 1.103 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -65,24 +65,24 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 56 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
 | 57 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
 | 58 | E04 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 59 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
-| 60 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 61 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 62 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
-| 63 | E61 | King's Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 64 | A06 | Nimzo-Larsen Attack: Classical Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 65 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 66 | A53 | Old Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 67 | D07 | Queen's Gambit Declined: Chigorin Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 68 | D02 | Queen's Pawn Game: London System, with e6 | **4** | 0 / 0 | 0 | 0 | 0 |
-| 69 | D02 | Queen's Pawn Game: Zukertort Variation | **4** | 0 / 1 | 0 | 0 | 1 |
-| 70 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
-| 71 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
-| 72 | B23 | Sicilian Defense: Closed | **4** | 1 / 0 | 0 | 0 | 1 |
-| 73 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 74 | B50 | Sicilian Defense: Modern Variations | **4** | 1 / 0 | 0 | 0 | 1 |
-| 75 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
-| 76 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 59 | E01 | Catalan Opening: Open Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 60 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
+| 61 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 62 | A27 | English Opening: King's English Variation, Three Knights System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 63 | C00 | French Defense: Knight Variation | **4** | 1 / 0 | 0 | 0 | 1 |
+| 64 | E61 | King's Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 65 | A06 | Nimzo-Larsen Attack: Classical Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 66 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 67 | A53 | Old Indian Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 68 | D07 | Queen's Gambit Declined: Chigorin Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 69 | D02 | Queen's Pawn Game: London System, with e6 | **4** | 0 / 0 | 0 | 0 | 0 |
+| 70 | D02 | Queen's Pawn Game: Zukertort Variation | **4** | 0 / 1 | 0 | 0 | 1 |
+| 71 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
+| 72 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
+| 73 | B23 | Sicilian Defense: Closed | **4** | 1 / 0 | 0 | 0 | 1 |
+| 74 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 75 | B50 | Sicilian Defense: Modern Variations | **4** | 1 / 0 | 0 | 0 | 1 |
+| 76 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 77 | A81 | Dutch Defense: Fianchetto Attack | **3** | 0 / 0 | 0 | 0 | 0 |
 | 78 | A15 | English Opening: Anglo-Indian Defense | **3** | 0 / 0 | 0 | 0 | 0 |
 | 79 | A15 | English Opening: Anglo-Indian Defense, King's Knight Variation | **3** | 0 / 0 | 0 | 0 | 0 |

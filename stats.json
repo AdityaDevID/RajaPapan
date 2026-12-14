@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:31:58.121Z",
- "games": 1102,
- "api": 967,
- "finished": 1048,
+ "updated": "2026-12-14T08:32:21.617Z",
+ "games": 1103,
+ "api": 968,
+ "finished": 1049,
  "abandoned": 54,
- "plies": 122020,
- "nodes": 7683,
+ "plies": 122231,
+ "nodes": 7687,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 501,
   "1/2-1/2": 74,
-  "1-0": 473
+  "1-0": 474
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 483,
   "Nf3": 98,
-  "d4": 340,
+  "d4": 341,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -1407,7 +1407,7 @@
    "none": 0
   },
   "E01|Catalan Opening: Open Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4126,25 +4126,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a176v2xv8le4",
-   "d": "2026-12-14T07:41:39.787Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 128,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|King's Knight Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hbkalvy9fo",
    "d": "2026-12-14T07:41:38.577Z",
@@ -6970,6 +6951,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Zurich Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a182y2yk9upz",
+   "d": "2026-12-14T08:32:17.698Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 211,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E01|Catalan Opening: Open Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
