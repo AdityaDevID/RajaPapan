@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:48:03.372Z",
- "games": 2619,
- "api": 2483,
- "finished": 2564,
+ "updated": "2026-12-14T17:49:39.776Z",
+ "games": 2620,
+ "api": 2484,
+ "finished": 2565,
  "abandoned": 55,
- "plies": 306178,
- "nodes": 18341,
+ "plies": 306302,
+ "nodes": 18350,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1182,
+  "0-1": 1183,
   "1/2-1/2": 188,
   "1-0": 1194
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1175,
   "Nf3": 208,
-  "d4": 838,
+  "d4": 839,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -6859,28 +6859,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Queen's Pawn Game: Chigorin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1qnvumjkbc9",
-   "d": "2026-12-14T16:52:29.043Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fthk78enk9",
    "d": "2026-12-14T16:52:48.651Z",
@@ -9706,6 +9696,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Dzindzi-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2aa4hel6twa",
+   "d": "2026-12-14T17:49:35.997Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Chigorin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
