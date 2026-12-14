@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:15:02.169Z",
- "games": 1343,
- "api": 1207,
- "finished": 1288,
+ "updated": "2026-12-14T10:15:38.648Z",
+ "games": 1344,
+ "api": 1208,
+ "finished": 1289,
  "abandoned": 55,
- "plies": 151218,
- "nodes": 9435,
+ "plies": 151283,
+ "nodes": 9443,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 600,
   "1/2-1/2": 91,
-  "1-0": 597
+  "1-0": 598
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 606,
   "Nf3": 113,
-  "d4": 411,
+  "d4": 412,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 15,
+   "n": 16,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -4766,25 +4766,6 @@
  },
  "recent": [
   {
-   "gid": "ahru5nj5b80",
-   "d": "2026-12-14T09:12:45.611Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B22|Sicilian Defense: Alapin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2azbi9orxjd",
    "d": "2026-12-14T09:13:32.029Z",
    "c": {
@@ -7609,6 +7590,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Polish Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3m19y6un2f",
+   "d": "2026-12-14T10:15:35.084Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
