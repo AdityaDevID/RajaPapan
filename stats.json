@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:13:32.433Z",
- "games": 1522,
- "api": 1386,
- "finished": 1467,
+ "updated": "2026-12-14T11:13:35.969Z",
+ "games": 1523,
+ "api": 1387,
+ "finished": 1468,
  "abandoned": 55,
- "plies": 172074,
- "nodes": 10734,
+ "plies": 172122,
+ "nodes": 10742,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 689,
+  "0-1": 690,
   "1/2-1/2": 96,
   "1-0": 682
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 695,
+  "e4": 696,
   "Nf3": 128,
   "d4": 466,
   "Nc3": 21,
@@ -210,7 +210,7 @@
    "none": 0
   },
   "C27|Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5117,25 +5117,6 @@
  },
  "recent": [
   {
-   "gid": "a1bnnrxqhpkt",
-   "d": "2026-12-14T10:27:51.875Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "C00|Rat Defense: Small Center Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1gvgiyp4rnx",
    "d": "2026-12-14T10:28:11.355Z",
    "c": {
@@ -7960,6 +7941,25 @@
     "col": "",
     "fm": "c4",
     "op": "D31|Queen's Gambit Declined: Alapin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25e94vtrc8v",
+   "d": "2026-12-14T11:13:09.829Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 48,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C27|Bishop's Opening: Boden-Kieseritzky Gambit, Lichtenhein Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
