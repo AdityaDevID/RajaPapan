@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:18:14.350Z",
- "games": 2705,
- "api": 2569,
- "finished": 2650,
+ "updated": "2026-12-14T18:18:21.149Z",
+ "games": 2706,
+ "api": 2570,
+ "finished": 2651,
  "abandoned": 55,
- "plies": 316437,
- "nodes": 18929,
+ "plies": 316601,
+ "nodes": 18937,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1217,
+  "0-1": 1218,
   "1/2-1/2": 192,
   "1-0": 1241
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1202,
   "Nf3": 221,
-  "d4": 871,
+  "d4": 872,
   "Nc3": 39,
   "g3": 32,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 43,
+   "n": 44,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6980,25 +6980,6 @@
  },
  "recent": [
   {
-   "gid": "ahjuid058fg",
-   "d": "2026-12-14T17:24:10.696Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aw4r8gg5t0p",
    "d": "2026-12-14T17:24:21.217Z",
    "c": {
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sa40cyps5h",
+   "d": "2026-12-14T18:18:12.855Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 164,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
