@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:22:48.401Z",
- "games": 372,
- "api": 238,
- "finished": 318,
+ "updated": "2026-12-14T00:28:26.890Z",
+ "games": 373,
+ "api": 239,
+ "finished": 319,
  "abandoned": 54,
- "plies": 40234,
- "nodes": 2292,
+ "plies": 40524,
+ "nodes": 2300,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 162,
+  "0-1": 163,
   "1/2-1/2": 40,
   "1-0": 116
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 157,
+  "e4": 158,
   "Nf3": 32,
   "d4": 110,
   "Nc3": 3,
@@ -1662,28 +1662,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B12|Caro-Kann Defense: Advance Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1c5zmbuvx3s",
-   "d": "2026-12-13T17:06:50.704Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 94,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Queen's Knight",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aau490bziz5",
    "d": "2026-12-13T17:09:32.398Z",
@@ -4522,6 +4512,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "addepxxa9b8",
+   "d": "2026-12-14T00:28:18.535Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 290,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense: Advance Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
