@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:02:04.124Z",
- "games": 818,
- "api": 683,
- "finished": 764,
+ "updated": "2026-12-14T07:02:12.656Z",
+ "games": 819,
+ "api": 684,
+ "finished": 765,
  "abandoned": 54,
- "plies": 88903,
- "nodes": 5500,
+ "plies": 88973,
+ "nodes": 5508,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 359,
+  "0-1": 360,
   "1/2-1/2": 58,
   "1-0": 347
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 357,
-  "Nf3": 74,
+  "Nf3": 75,
   "d4": 247,
   "Nc3": 11,
   "g3": 5,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 10,
+   "n": 11,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3298,25 +3298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "acll2s1k1hi",
-   "d": "2026-12-14T06:16:28.272Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 111,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Tübingen Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agt8cvdr6d9",
    "d": "2026-12-14T06:16:29.596Z",
@@ -6142,6 +6123,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c0gnn1z02c",
+   "d": "2026-12-14T07:01:46.798Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
