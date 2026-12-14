@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:59:23.130Z",
- "games": 1471,
- "api": 1335,
- "finished": 1416,
+ "updated": "2026-12-14T10:59:31.664Z",
+ "games": 1472,
+ "api": 1336,
+ "finished": 1417,
  "abandoned": 55,
- "plies": 166778,
- "nodes": 10377,
+ "plies": 166900,
+ "nodes": 10384,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 666,
+  "0-1": 667,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 665,
+  "e4": 666,
   "Nf3": 125,
   "d4": 453,
   "Nc3": 20,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5017,25 +5017,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ajn5vnaxajz",
-   "d": "2026-12-14T10:04:19.292Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a22okkx1pevm",
    "d": "2026-12-14T10:05:15.954Z",
@@ -7861,6 +7842,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "av4ik80n50j",
+   "d": "2026-12-14T10:59:28.374Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
