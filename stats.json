@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:43:41.821Z",
- "games": 1427,
- "api": 1291,
- "finished": 1372,
+ "updated": "2026-12-14T10:43:58.454Z",
+ "games": 1428,
+ "api": 1292,
+ "finished": 1373,
  "abandoned": 55,
- "plies": 161777,
- "nodes": 10047,
+ "plies": 161876,
+ "nodes": 10054,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 639,
   "1/2-1/2": 96,
-  "1-0": 637
+  "1-0": 638
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 643,
+  "e4": 644,
   "Nf3": 120,
   "d4": 440,
   "Nc3": 20,
@@ -2217,7 +2217,7 @@
    "none": 0
   },
   "C21|Center Game: Ross Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4918,25 +4918,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a25pd1dbtuh",
-   "d": "2026-12-14T09:46:29.062Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 178,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "auiduw4ao26",
    "d": "2026-12-14T09:47:15.003Z",
@@ -7762,6 +7743,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Elephant Gambit: Paulsen Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aj2ut5s0ejh",
+   "d": "2026-12-14T10:43:55.195Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C21|Center Game: Ross Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
