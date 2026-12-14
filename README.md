@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1910-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13475-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1911-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13482-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-634-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.910** |
-| 🔌 Di antaranya dari API publik | 1.774 |
-| ✅ Selesai | 1.855 |
+| 🎮 Total pertandingan | **1.911** |
+| 🔌 Di antaranya dari API publik | 1.775 |
+| ✅ Selesai | 1.856 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.475** |
-| ♟️ Total langkah dimainkan (semua game) | 218.456 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.482** |
+| ♟️ Total langkah dimainkan (semua game) | 218.558 |
 | 📖 Pembukaan berbeda yang muncul | 634 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 861× (45,1%)
+- `e4` — 862× (45,1%)
 - `d4` — 603× (31,6%)
 - `Nf3` — 161× (8,4%)
 - `c4` — 156× (8,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.20 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed, Traditional | 102 |
 | 14 Des 2026, 20.20 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Semi-Slav, Abrahams Variation | 80 |
 | 14 Des 2026, 20.20 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Labahn Attack | 77 |
 | 14 Des 2026, 20.20 WIB | ⚪ Putih menang | 🔌 API | Italian Game: Classical Variation, with d5 | 127 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.18 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 83 |
 | 14 Des 2026, 20.18 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Mieses Variation, Erben Gambit | 91 |
 | 14 Des 2026, 20.17 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 116 |
-| 14 Des 2026, 20.17 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Indian Defense, Queen's Indian Variation | 71 |
 
 ## 🗂️ Cara data disimpan
 

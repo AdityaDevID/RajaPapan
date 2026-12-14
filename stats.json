@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:20:44.764Z",
- "games": 1910,
- "api": 1774,
- "finished": 1855,
+ "updated": "2026-12-14T13:20:48.686Z",
+ "games": 1911,
+ "api": 1775,
+ "finished": 1856,
  "abandoned": 55,
- "plies": 218456,
- "nodes": 13475,
+ "plies": 218558,
+ "nodes": 13482,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 866,
+  "0-1": 867,
   "1/2-1/2": 123,
   "1-0": 866
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 861,
+  "e4": 862,
   "Nf3": 161,
   "d4": 603,
   "Nc3": 28,
@@ -192,7 +192,7 @@
    "none": 1
   },
   "B23|Sicilian Defense: Closed, Traditional": {
-   "n": 6,
+   "n": 7,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -5801,25 +5801,6 @@
  },
  "recent": [
   {
-   "gid": "a1hg7ul5jbpk",
-   "d": "2026-12-14T12:27:26.890Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Pseudo-Spanish Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a9i35z8mt6i",
    "d": "2026-12-14T12:27:59.775Z",
    "c": {
@@ -8644,6 +8625,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Semi-Slav, Abrahams Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ayp0z57l586",
+   "d": "2026-12-14T13:20:42.266Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Traditional",
     "rt": {},
     "acc": 0,
     "stars": 0,
