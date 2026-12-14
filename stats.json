@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:06:18.128Z",
- "games": 1863,
- "api": 1727,
- "finished": 1808,
+ "updated": "2026-12-14T13:06:22.300Z",
+ "games": 1864,
+ "api": 1728,
+ "finished": 1809,
  "abandoned": 55,
- "plies": 212681,
- "nodes": 13164,
+ "plies": 212854,
+ "nodes": 13171,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 844,
   "1/2-1/2": 120,
-  "1-0": 844
+  "1-0": 845
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 838,
   "Nf3": 159,
-  "d4": 586,
+  "d4": 587,
   "Nc3": 27,
   "g3": 17,
   "d3": 4,
@@ -3459,7 +3459,7 @@
    "none": 0
   },
   "A50|Queen's Indian Accelerated": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5701,25 +5701,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "adzk71531k7",
-   "d": "2026-12-14T12:12:05.164Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15q0gyetgtn",
    "d": "2026-12-14T12:12:26.924Z",
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ad3dkz6nlg",
+   "d": "2026-12-14T13:06:05.045Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 173,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Queen's Indian Accelerated",
     "rt": {},
     "acc": 0,
     "stars": 0,
