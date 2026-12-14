@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:29:55.166Z",
- "games": 714,
- "api": 579,
- "finished": 660,
+ "updated": "2026-12-14T06:30:04.204Z",
+ "games": 715,
+ "api": 580,
+ "finished": 661,
  "abandoned": 54,
- "plies": 77676,
- "nodes": 4671,
+ "plies": 77832,
+ "nodes": 4677,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 319,
+  "0-1": 320,
   "1/2-1/2": 55,
   "1-0": 286
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 311,
+  "e4": 312,
   "Nf3": 62,
   "d4": 213,
   "Nc3": 9,
@@ -840,7 +840,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Dragon": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2884,25 +2884,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1p5pha0zwo9",
-   "d": "2026-12-14T05:47:16.143Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2dq8pt2jdq3",
    "d": "2026-12-14T05:47:23.488Z",
@@ -5728,6 +5709,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ao3e3ht2uxi",
+   "d": "2026-12-14T06:30:00.526Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
     "rt": {},
     "acc": 0,
     "stars": 0,
