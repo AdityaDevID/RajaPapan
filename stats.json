@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:40:02.429Z",
- "games": 537,
- "api": 402,
- "finished": 483,
+ "updated": "2026-12-14T05:40:07.696Z",
+ "games": 538,
+ "api": 403,
+ "finished": 484,
  "abandoned": 54,
- "plies": 59955,
- "nodes": 3219,
+ "plies": 60023,
+ "nodes": 3226,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 242,
+  "0-1": 243,
   "1/2-1/2": 46,
   "1-0": 195
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 230,
+  "e4": 231,
   "Nf3": 50,
   "d4": 156,
   "Nc3": 4,
@@ -2177,28 +2177,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B01|Scandinavian Defense: Portuguese Gambit, Wuss Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "auasx9kr3a4",
-   "d": "2026-12-14T01:05:54.188Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2evxuc6a2op",
    "d": "2026-12-14T01:07:13.707Z",
@@ -5031,6 +5021,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xusigtvk26",
+   "d": "2026-12-14T05:39:58.571Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Portuguese Gambit, Wuss Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
