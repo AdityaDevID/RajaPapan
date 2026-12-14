@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:30:52.147Z",
- "games": 912,
- "api": 777,
- "finished": 858,
+ "updated": "2026-12-14T07:31:13.311Z",
+ "games": 913,
+ "api": 778,
+ "finished": 859,
  "abandoned": 54,
- "plies": 99665,
- "nodes": 6238,
+ "plies": 99736,
+ "nodes": 6248,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 407,
   "1/2-1/2": 59,
-  "1-0": 392
+  "1-0": 393
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 394,
+  "e4": 395,
   "Nf3": 81,
   "d4": 278,
   "Nc3": 14,
@@ -3547,28 +3547,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: Breyer Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2csihcfk1m",
-   "d": "2026-12-14T06:44:10.521Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|King's Knight Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "auakemmn62o",
    "d": "2026-12-14T06:44:25.019Z",
@@ -6394,6 +6384,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2gn7v9rcgeo",
+   "d": "2026-12-14T07:31:07.227Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Breyer Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
