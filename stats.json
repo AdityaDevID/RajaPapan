@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:53:35.321Z",
- "games": 997,
- "api": 862,
- "finished": 943,
+ "updated": "2026-12-14T07:53:49.705Z",
+ "games": 998,
+ "api": 863,
+ "finished": 944,
  "abandoned": 54,
- "plies": 109762,
- "nodes": 6880,
+ "plies": 109839,
+ "nodes": 6888,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 444,
   "1/2-1/2": 62,
-  "1-0": 437
+  "1-0": 438
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 436,
+  "e4": 437,
   "Nf3": 87,
   "d4": 306,
   "Nc3": 14,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3865,25 +3865,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a11hrfsywvcg",
-   "d": "2026-12-14T07:10:06.105Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C05|French Defense: Tarrasch Variation, Closed Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1s5q3f2v99v",
    "d": "2026-12-14T07:10:41.681Z",
@@ -6709,6 +6690,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|Scotch Game: Relfsson Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18i7trpqtlk",
+   "d": "2026-12-14T07:53:46.197Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
