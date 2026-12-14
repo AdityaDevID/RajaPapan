@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:49:19.786Z",
- "games": 1140,
- "api": 1005,
- "finished": 1086,
+ "updated": "2026-12-14T08:50:25.333Z",
+ "games": 1141,
+ "api": 1006,
+ "finished": 1087,
  "abandoned": 54,
- "plies": 126603,
- "nodes": 7959,
+ "plies": 126842,
+ "nodes": 7966,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 516,
-  "1/2-1/2": 77,
+  "1/2-1/2": 78,
   "1-0": 493
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 504,
+  "e4": 505,
   "Nf3": 100,
   "d4": 351,
   "Nc3": 15,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4216,25 +4216,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1g5ihxtjguv",
-   "d": "2026-12-14T07:52:20.124Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A53|Old Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "amkpeu4dfd1",
    "d": "2026-12-14T07:52:57.765Z",
@@ -7060,6 +7041,25 @@
     "col": "",
     "fm": "c4",
     "op": "A10|English Opening: Anglo-Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "az6y2f5lumn",
+   "d": "2026-12-14T08:50:21.445Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 239,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
