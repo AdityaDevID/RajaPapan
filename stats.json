@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:38:31.771Z",
- "games": 531,
- "api": 396,
- "finished": 477,
+ "updated": "2026-12-14T05:38:58.449Z",
+ "games": 532,
+ "api": 397,
+ "finished": 478,
  "abandoned": 54,
- "plies": 59348,
- "nodes": 3167,
+ "plies": 59415,
+ "nodes": 3176,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 237,
   "1/2-1/2": 46,
-  "1-0": 194
+  "1-0": 195
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 227,
+  "e4": 228,
   "Nf3": 49,
   "d4": 155,
   "Nc3": 4,
@@ -2132,28 +2132,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a11mec16zlth",
-   "d": "2026-12-14T00:49:31.685Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 221,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aa1fxybha8k",
    "d": "2026-12-14T00:51:26.726Z",
@@ -4986,6 +4976,25 @@
     "col": "",
     "fm": "e4",
     "op": "C24|Bishop's Opening: Vienna Hybrid",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g7y71sr7bs",
+   "d": "2026-12-14T05:38:54.647Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
