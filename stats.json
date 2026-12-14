@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:44:26.178Z",
- "games": 1623,
- "api": 1487,
- "finished": 1568,
+ "updated": "2026-12-14T11:44:34.130Z",
+ "games": 1624,
+ "api": 1488,
+ "finished": 1569,
  "abandoned": 55,
- "plies": 184126,
- "nodes": 11449,
+ "plies": 184185,
+ "nodes": 11459,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 743,
   "1/2-1/2": 103,
-  "1-0": 722
+  "1-0": 723
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 736,
-  "Nf3": 140,
+  "Nf3": 141,
   "d4": 501,
   "Nc3": 22,
   "g3": 14,
@@ -3936,7 +3936,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Black Mustang Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5269,25 +5269,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a254z77x4qpq",
-   "d": "2026-12-14T10:59:43.037Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 192,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Lion Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a288qn02uhiz",
    "d": "2026-12-14T11:00:18.083Z",
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aackv4n8ou7",
+   "d": "2026-12-14T11:44:30.366Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 59,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Black Mustang Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
