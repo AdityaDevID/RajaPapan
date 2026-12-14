@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:13:52.138Z",
- "games": 2077,
- "api": 1941,
- "finished": 2022,
+ "updated": "2026-12-14T14:14:02.586Z",
+ "games": 2078,
+ "api": 1942,
+ "finished": 2023,
  "abandoned": 55,
- "plies": 238793,
- "nodes": 14652,
+ "plies": 238990,
+ "nodes": 14657,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 948,
   "1/2-1/2": 135,
-  "1-0": 939
+  "1-0": 940
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 920,
+  "e4": 921,
   "Nf3": 172,
   "d4": 665,
   "Nc3": 32,
@@ -3774,7 +3774,7 @@
    "none": 0
   },
   "C41|Philidor Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6079,25 +6079,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ajhqyzpjc7e",
-   "d": "2026-12-14T13:24:24.965Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a132xljpg7ro",
    "d": "2026-12-14T13:25:23.446Z",
@@ -8923,6 +8904,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1dm9rxero4h",
+   "d": "2026-12-14T14:13:56.062Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 197,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
