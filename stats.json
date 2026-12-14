@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:47:21.471Z",
- "games": 1998,
- "api": 1862,
- "finished": 1943,
+ "updated": "2026-12-14T13:47:34.386Z",
+ "games": 1999,
+ "api": 1863,
+ "finished": 1944,
  "abandoned": 55,
- "plies": 229075,
- "nodes": 14108,
+ "plies": 229258,
+ "nodes": 14110,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 908,
   "1/2-1/2": 130,
-  "1-0": 905
+  "1-0": 906
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 889,
+  "e4": 890,
   "Nf3": 167,
   "d4": 638,
   "Nc3": 29,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 50,
+   "n": 51,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5945,25 +5945,6 @@
  },
  "recent": [
   {
-   "gid": "amq5ravefij",
-   "d": "2026-12-14T13:00:40.521Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 159,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E04|Catalan Opening: Open Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aibmwn7bmn5",
    "d": "2026-12-14T13:01:00.266Z",
    "c": {
@@ -8788,6 +8769,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Breyer Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1p4r371rkb4",
+   "d": "2026-12-14T13:47:29.988Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 183,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
