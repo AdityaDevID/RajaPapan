@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-509-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2978-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-510-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2986-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-214-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **509** |
-| 🔌 Di antaranya dari API publik | 374 |
-| ✅ Selesai | 455 |
+| 🎮 Total pertandingan | **510** |
+| 🔌 Di antaranya dari API publik | 375 |
+| ✅ Selesai | 456 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.978** |
-| ♟️ Total langkah dimainkan (semua game) | 57.409 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.986** |
+| ♟️ Total langkah dimainkan (semua game) | 57.503 |
 | 📖 Pembukaan berbeda yang muncul | 214 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 217× (42,6%)
-- `d4` — 148× (29,1%)
+- `e4` — 217× (42,5%)
+- `d4` — 149× (29,2%)
 - `c4` — 60× (11,8%)
 - `Nf3` — 49× (9,6%)
 - `f4` — 10× (2%)
@@ -114,13 +114,14 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 16 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 17 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 18 | A05 | King's Indian Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 19 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
-| 20 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 19 | D00 | Queen's Pawn Game | **5** | 2 / 0 | 0 | 0 | 1 |
+| 20 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.32 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 94 |
 | 14 Des 2026, 12.32 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Ragozin Defense | 183 |
 | 14 Des 2026, 12.33 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 43 |
 | 14 Des 2026, 12.32 WIB | ⚫ Hitam menang | 🔌 API | Bird Opening | 128 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.32 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Colle System | 96 |
 | 14 Des 2026, 12.31 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Normal Variation | 57 |
 | 14 Des 2026, 12.31 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 56 |
-| 14 Des 2026, 12.31 WIB | ⚪ Putih menang | 🔌 API | Semi-Slav Defense: Main Line | 53 |
 
 ## 🗂️ Cara data disimpan
 

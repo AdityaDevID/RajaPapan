@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:33:15.449Z",
- "games": 509,
- "api": 374,
- "finished": 455,
+ "updated": "2026-12-14T05:33:21.470Z",
+ "games": 510,
+ "api": 375,
+ "finished": 456,
  "abandoned": 54,
- "plies": 57409,
- "nodes": 2978,
+ "plies": 57503,
+ "nodes": 2986,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 226,
+  "0-1": 227,
   "1/2-1/2": 46,
   "1-0": 183
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 217,
   "Nf3": 49,
-  "d4": 148,
+  "d4": 149,
   "Nc3": 3,
   "g3": 4,
   "d3": 4,
@@ -585,7 +585,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 4,
+   "n": 5,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2017,25 +2017,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2e92rc3in43",
-   "d": "2026-12-13T23:46:05.087Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Wade Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ayvsioix5mx",
    "d": "2026-12-13T23:48:08.554Z",
@@ -4868,6 +4849,25 @@
     "col": "",
     "fm": "d4",
     "op": "D38|Queen's Gambit Declined: Ragozin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aypsfiz1gue",
+   "d": "2026-12-14T05:32:59.332Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
