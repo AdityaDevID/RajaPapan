@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:23:08.375Z",
- "games": 1921,
- "api": 1785,
- "finished": 1866,
+ "updated": "2026-12-14T13:23:23.982Z",
+ "games": 1922,
+ "api": 1786,
+ "finished": 1867,
  "abandoned": 55,
- "plies": 219881,
- "nodes": 13562,
+ "plies": 219997,
+ "nodes": 13567,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 870,
+  "0-1": 871,
   "1/2-1/2": 125,
   "1-0": 871
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 864,
+  "e4": 865,
   "Nf3": 161,
   "d4": 608,
   "Nc3": 29,
@@ -138,7 +138,7 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed": {
-   "n": 8,
+   "n": 9,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5819,25 +5819,6 @@
  },
  "recent": [
   {
-   "gid": "a1csyb8hiwx2",
-   "d": "2026-12-14T12:31:51.045Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 140,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aubrp3qudkf",
    "d": "2026-12-14T12:31:54.306Z",
    "c": {
@@ -8662,6 +8643,25 @@
     "col": "",
     "fm": "e4",
     "op": "B24|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7kfh4cj5qw",
+   "d": "2026-12-14T13:23:03.225Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,
