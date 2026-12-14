@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:43:36.209Z",
- "games": 551,
- "api": 416,
- "finished": 497,
+ "updated": "2026-12-14T05:43:49.828Z",
+ "games": 552,
+ "api": 417,
+ "finished": 498,
  "abandoned": 54,
- "plies": 61244,
- "nodes": 3339,
+ "plies": 61323,
+ "nodes": 3349,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 249,
   "1/2-1/2": 46,
-  "1-0": 202
+  "1-0": 203
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 238,
+  "e4": 239,
   "Nf3": 51,
   "d4": 160,
   "Nc3": 4,
@@ -2250,28 +2250,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Horwitz Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a8mqqzj3ci4",
-   "d": "2026-12-14T01:42:11.202Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "augk2hp5ulr",
    "d": "2026-12-14T01:44:23.028Z",
@@ -5104,6 +5094,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aknb1aslf5e",
+   "d": "2026-12-14T05:43:46.608Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Horwitz Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
