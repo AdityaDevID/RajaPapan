@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:08:05.854Z",
- "games": 2362,
- "api": 2226,
- "finished": 2307,
+ "updated": "2026-12-14T16:08:25.504Z",
+ "games": 2363,
+ "api": 2227,
+ "finished": 2308,
  "abandoned": 55,
- "plies": 274332,
- "nodes": 16635,
+ "plies": 274396,
+ "nodes": 16643,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1075,
+  "0-1": 1076,
   "1/2-1/2": 164,
   "1-0": 1068
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1058,
+  "e4": 1059,
   "Nf3": 188,
   "d4": 757,
   "Nc3": 34,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6476,25 +6476,6 @@
  },
  "recent": [
   {
-   "gid": "antr97p54hx",
-   "d": "2026-12-14T15:03:15.132Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 162,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "atyxmf0mdus",
    "d": "2026-12-14T15:03:21.539Z",
    "c": {
@@ -9319,6 +9300,25 @@
     "col": "",
     "fm": "d4",
     "op": "D01|Richter-Veresov Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amzhji9tex",
+   "d": "2026-12-14T16:08:20.366Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
