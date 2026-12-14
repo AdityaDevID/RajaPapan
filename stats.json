@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:56:52.174Z",
- "games": 2195,
- "api": 2059,
- "finished": 2140,
+ "updated": "2026-12-14T14:56:59.234Z",
+ "games": 2196,
+ "api": 2060,
+ "finished": 2141,
  "abandoned": 55,
- "plies": 253837,
- "nodes": 15496,
+ "plies": 254072,
+ "nodes": 15503,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 997,
   "1/2-1/2": 148,
-  "1-0": 995
+  "1-0": 996
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 972,
   "Nf3": 179,
-  "d4": 709,
+  "d4": 710,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -3189,7 +3189,7 @@
    "none": 0
   },
   "A50|Mexican Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6251,25 +6251,6 @@
  },
  "recent": [
   {
-   "gid": "a11j9r415z21",
-   "d": "2026-12-14T14:03:56.725Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1z63v7dbqvn",
    "d": "2026-12-14T14:03:45.659Z",
    "c": {
@@ -9094,6 +9075,25 @@
     "col": "",
     "fm": "e4",
     "op": "B28|Sicilian Defense: O'Kelly Variation, Wing Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13ekugcnfar",
+   "d": "2026-12-14T14:56:39.854Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 235,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Mexican Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

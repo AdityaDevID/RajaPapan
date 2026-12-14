@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2195-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15496-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2196-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15503-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-684-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.195** |
-| 🔌 Di antaranya dari API publik | 2.059 |
-| ✅ Selesai | 2.140 |
+| 🎮 Total pertandingan | **2.196** |
+| 🔌 Di antaranya dari API publik | 2.060 |
+| ✅ Selesai | 2.141 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.496** |
-| ♟️ Total langkah dimainkan (semua game) | 253.837 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.503** |
+| ♟️ Total langkah dimainkan (semua game) | 254.072 |
 | 📖 Pembukaan berbeda yang muncul | 684 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 972× (44,3%)
-- `d4` — 709× (32,3%)
+- `d4` — 710× (32,3%)
 - `Nf3` — 179× (8,2%)
 - `c4` — 178× (8,1%)
 - `Nc3` — 34× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.56 WIB | ⚪ Putih menang | 🔌 API | Mexican Defense | 235 |
 | 14 Des 2026, 21.56 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: O'Kelly Variation, Wing Gambit | 133 |
 | 14 Des 2026, 21.56 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 102 |
 | 14 Des 2026, 21.55 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense | 141 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.54 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation | 94 |
 | 14 Des 2026, 21.53 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 153 |
 | 14 Des 2026, 21.53 WIB | 🤝 Seri | 🔌 API | Indian Defense: Accelerated London System | 244 |
-| 14 Des 2026, 21.53 WIB | ⚫ Hitam menang | 🔌 API | Elephant Gambit | 168 |
 
 ## 🗂️ Cara data disimpan
 
