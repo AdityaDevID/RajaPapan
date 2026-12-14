@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:53:01.252Z",
- "games": 992,
- "api": 857,
- "finished": 938,
+ "updated": "2026-12-14T07:53:06.932Z",
+ "games": 993,
+ "api": 858,
+ "finished": 939,
  "abandoned": 54,
- "plies": 108988,
- "nodes": 6839,
+ "plies": 109140,
+ "nodes": 6848,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 441,
+  "0-1": 442,
   "1/2-1/2": 62,
   "1-0": 435
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 431,
+  "e4": 432,
   "Nf3": 87,
   "d4": 306,
   "Nc3": 14,
@@ -2136,7 +2136,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3838,25 +3838,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1v0pqbajw6w",
-   "d": "2026-12-14T07:09:17.378Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Gunsberg Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "azce246tbrb",
    "d": "2026-12-14T07:09:28.400Z",
@@ -6682,6 +6663,25 @@
     "col": "",
     "fm": "d4",
     "op": "D03|Queen's Pawn Game: Torre Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ayle8nj2rpq",
+   "d": "2026-12-14T07:53:03.503Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 152,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
