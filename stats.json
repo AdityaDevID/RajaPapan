@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:58:20.863Z",
- "games": 1671,
- "api": 1535,
- "finished": 1616,
+ "updated": "2026-12-14T11:58:26.833Z",
+ "games": 1672,
+ "api": 1536,
+ "finished": 1617,
  "abandoned": 55,
- "plies": 189584,
- "nodes": 11773,
+ "plies": 189751,
+ "nodes": 11775,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 761,
   "1/2-1/2": 108,
-  "1-0": 747
+  "1-0": 748
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 762,
+  "e4": 763,
   "Nf3": 143,
   "d4": 518,
   "Nc3": 22,
@@ -1074,7 +1074,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 48,
+   "n": 49,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5360,25 +5360,6 @@
  },
  "recent": [
   {
-   "gid": "a86d61h65f8",
-   "d": "2026-12-14T11:13:19.935Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 49,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "D31|Queen's Gambit Declined: Alapin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a25e94vtrc8v",
    "d": "2026-12-14T11:13:09.829Z",
    "c": {
@@ -8203,6 +8184,25 @@
     "col": "",
     "fm": "d4",
     "op": "D21|Queen's Gambit Accepted: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24ik2xtuaul",
+   "d": "2026-12-14T11:58:13.734Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 167,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
