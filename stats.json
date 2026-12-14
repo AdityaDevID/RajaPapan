@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:34:12.988Z",
- "games": 928,
- "api": 793,
- "finished": 874,
+ "updated": "2026-12-14T07:34:18.843Z",
+ "games": 929,
+ "api": 794,
+ "finished": 875,
  "abandoned": 54,
- "plies": 101776,
- "nodes": 6360,
+ "plies": 101833,
+ "nodes": 6367,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 414,
   "1/2-1/2": 59,
-  "1-0": 401
+  "1-0": 402
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 399,
+  "e4": 400,
   "Nf3": 83,
   "d4": 284,
   "Nc3": 14,
@@ -3619,28 +3619,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Van Geet Opening: Berlin Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "an1npipyi1t",
-   "d": "2026-12-14T06:49:53.397Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C02|French Defense: Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1bre9ht0fsu",
    "d": "2026-12-14T06:50:23.821Z",
@@ -6466,6 +6456,25 @@
     "col": "",
     "fm": "d4",
     "op": "D27|Queen's Gambit Accepted: Furman Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avbk0wwf946",
+   "d": "2026-12-14T07:34:15.339Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 57,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Van Geet Opening: Berlin Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
