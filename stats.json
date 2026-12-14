@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:41:29.684Z",
- "games": 951,
- "api": 816,
- "finished": 897,
+ "updated": "2026-12-14T07:41:42.722Z",
+ "games": 952,
+ "api": 817,
+ "finished": 898,
  "abandoned": 54,
- "plies": 104235,
- "nodes": 6529,
+ "plies": 104321,
+ "nodes": 6538,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 422,
+  "0-1": 423,
   "1/2-1/2": 59,
   "1-0": 416
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 411,
   "Nf3": 87,
-  "d4": 290,
+  "d4": 291,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3700,28 +3700,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Carlson Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aboh973bcyi",
-   "d": "2026-12-14T06:56:59.030Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ahfivlgqgte",
    "d": "2026-12-14T06:58:13.635Z",
@@ -6547,6 +6537,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Knights Variation, Alburt-Miles Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2bd5qu9936r",
+   "d": "2026-12-14T07:41:39.593Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "C00|French Defense: Carlson Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
