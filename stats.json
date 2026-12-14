@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:06:30.962Z",
- "games": 1327,
- "api": 1191,
- "finished": 1272,
+ "updated": "2026-12-14T10:06:35.929Z",
+ "games": 1328,
+ "api": 1192,
+ "finished": 1273,
  "abandoned": 55,
- "plies": 149131,
- "nodes": 9313,
+ "plies": 149176,
+ "nodes": 9320,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 595,
   "1/2-1/2": 87,
-  "1-0": 590
+  "1-0": 591
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 600,
   "Nf3": 110,
-  "d4": 405,
+  "d4": 406,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4721,25 +4721,6 @@
  },
  "recent": [
   {
-   "gid": "a9h0jo7vw0k",
-   "d": "2026-12-14T09:06:30.985Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D11|Slav Defense: Modern Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1yqouvjrdx1",
    "d": "2026-12-14T09:07:10.179Z",
    "c": {
@@ -7571,6 +7552,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1opognob91o",
+   "d": "2026-12-14T10:06:29.960Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 45,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
