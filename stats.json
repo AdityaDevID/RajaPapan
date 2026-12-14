@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:45:15.115Z",
- "games": 556,
- "api": 421,
- "finished": 502,
+ "updated": "2026-12-14T05:45:21.045Z",
+ "games": 557,
+ "api": 422,
+ "finished": 503,
  "abandoned": 54,
- "plies": 61925,
- "nodes": 3388,
+ "plies": 61988,
+ "nodes": 3394,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 251,
   "1/2-1/2": 46,
-  "1-0": 205
+  "1-0": 206
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 242,
+  "e4": 243,
   "Nf3": 51,
   "d4": 160,
   "Nc3": 4,
@@ -272,7 +272,7 @@
    "none": 0
   },
   "C44|Scotch Game": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -2298,25 +2298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1wa9na6t89c",
-   "d": "2026-12-14T02:01:03.764Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a21lmo10kqsk",
    "d": "2026-12-14T02:02:24.049Z",
@@ -5149,6 +5130,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a830t66zvug",
+   "d": "2026-12-14T05:45:15.203Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|Scotch Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
