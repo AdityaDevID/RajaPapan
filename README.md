@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2648-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18535-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2649-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18543-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-755-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.648** |
-| 🔌 Di antaranya dari API publik | 2.512 |
-| ✅ Selesai | 2.593 |
+| 🎮 Total pertandingan | **2.649** |
+| 🔌 Di antaranya dari API publik | 2.513 |
+| ✅ Selesai | 2.594 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.535** |
-| ♟️ Total langkah dimainkan (semua game) | 309.740 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.543** |
+| ♟️ Total langkah dimainkan (semua game) | 309.810 |
 | 📖 Pembukaan berbeda yang muncul | 755 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.184× (44,7%)
+- `e4` — 1.185× (44,7%)
 - `d4` — 848× (32%)
 - `c4` — 218× (8,2%)
 - `Nf3` — 213× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.58 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Woodchuck Variation | 70 |
 | 15 Des 2026, 00.58 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense | 121 |
 | 15 Des 2026, 00.57 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 55 |
 | 15 Des 2026, 00.56 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Colle System | 178 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.56 WIB | ⚫ Hitam menang | 🔌 API | Three Knights Opening | 82 |
 | 15 Des 2026, 00.56 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation | 288 |
 | 15 Des 2026, 00.55 WIB | ⚫ Hitam menang | 🔌 API | Slav Defense: Modern Line | 118 |
-| 15 Des 2026, 00.55 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Attack: Double Fianchetto | 126 |
 
 ## 🗂️ Cara data disimpan
 
