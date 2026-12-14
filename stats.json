@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:15:45.134Z",
- "games": 1062,
- "api": 927,
- "finished": 1008,
+ "updated": "2026-12-14T08:16:18.475Z",
+ "games": 1063,
+ "api": 928,
+ "finished": 1009,
  "abandoned": 54,
- "plies": 117522,
- "nodes": 7370,
+ "plies": 117619,
+ "nodes": 7375,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 483,
   "1/2-1/2": 68,
-  "1-0": 457
+  "1-0": 458
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 467,
+  "e4": 468,
   "Nf3": 93,
   "d4": 327,
   "Nc3": 15,
@@ -3774,7 +3774,7 @@
    "none": 0
   },
   "C41|Philidor Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4000,25 +4000,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2gn7v9rcgeo",
-   "d": "2026-12-14T07:31:07.227Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Breyer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1e2s0ejjqob",
    "d": "2026-12-14T07:30:53.261Z",
@@ -6844,6 +6825,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27bv59tailr",
+   "d": "2026-12-14T08:16:14.472Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
