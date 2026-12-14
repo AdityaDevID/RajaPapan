@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:19:23.529Z",
- "games": 1906,
- "api": 1770,
- "finished": 1851,
+ "updated": "2026-12-14T13:19:54.406Z",
+ "games": 1907,
+ "api": 1771,
+ "finished": 1852,
  "abandoned": 55,
- "plies": 218072,
- "nodes": 13447,
+ "plies": 218172,
+ "nodes": 13457,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 864,
+  "0-1": 865,
   "1/2-1/2": 123,
   "1-0": 864
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 859,
   "Nf3": 161,
-  "d4": 601,
+  "d4": 602,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -5770,28 +5770,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A45|Trompowsky Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a8hox2h9l0g",
-   "d": "2026-12-14T12:26:18.472Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 71,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack: Sicilian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1euacnewlgb",
    "d": "2026-12-14T12:26:47.675Z",
@@ -8617,6 +8607,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20zd6d1ztvi",
+   "d": "2026-12-14T13:19:50.034Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Trompowsky Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
