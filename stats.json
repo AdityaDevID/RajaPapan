@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:27:56.334Z",
- "games": 904,
- "api": 769,
- "finished": 850,
+ "updated": "2026-12-14T07:28:22.472Z",
+ "games": 905,
+ "api": 770,
+ "finished": 851,
  "abandoned": 54,
- "plies": 98704,
- "nodes": 6188,
+ "plies": 98747,
+ "nodes": 6196,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 402,
   "1/2-1/2": 59,
-  "1-0": 389
+  "1-0": 390
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 391,
   "Nf3": 81,
-  "d4": 274,
+  "d4": 275,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3520,28 +3520,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A54|Old Indian Defense: Tartakower-Indian": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a25kwvp8st2g",
-   "d": "2026-12-14T06:41:27.655Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 156,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aftbjlgmcms",
    "d": "2026-12-14T06:41:52.796Z",
@@ -6367,6 +6357,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Nimzo-Larsen Attack: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ya664iwbgy",
+   "d": "2026-12-14T07:28:18.939Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 43,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A54|Old Indian Defense: Tartakower-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
