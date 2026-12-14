@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:07:20.958Z",
- "games": 1180,
- "api": 1045,
- "finished": 1126,
+ "updated": "2026-12-14T09:08:16.229Z",
+ "games": 1181,
+ "api": 1046,
+ "finished": 1127,
  "abandoned": 54,
- "plies": 131677,
- "nodes": 8247,
+ "plies": 131787,
+ "nodes": 8253,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 528,
+  "0-1": 529,
   "1/2-1/2": 81,
   "1-0": 517
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 529,
   "Nf3": 101,
-  "d4": 358,
+  "d4": 359,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4297,25 +4297,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1jaamped49x",
-   "d": "2026-12-14T08:05:06.502Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 168,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2g0b9cddiyv",
    "d": "2026-12-14T08:05:11.904Z",
@@ -7141,6 +7122,25 @@
     "col": "",
     "fm": "e4",
     "op": "B45|Sicilian Defense: Taimanov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xhq70dircn",
+   "d": "2026-12-14T09:08:12.426Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
