@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:35:56.869Z",
- "games": 522,
- "api": 387,
- "finished": 468,
+ "updated": "2026-12-14T05:35:58.730Z",
+ "games": 523,
+ "api": 388,
+ "finished": 469,
  "abandoned": 54,
- "plies": 58662,
- "nodes": 3092,
+ "plies": 58707,
+ "nodes": 3100,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 234,
   "1/2-1/2": 46,
-  "1-0": 188
+  "1-0": 189
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 223,
   "Nf3": 49,
-  "d4": 152,
+  "d4": 153,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -2077,28 +2077,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D02|Queen's Pawn Game: London System, with e6": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "addepxxa9b8",
-   "d": "2026-12-14T00:28:18.535Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 290,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense: Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1cqydm87f7w",
    "d": "2026-12-14T00:30:08.309Z",
@@ -4931,6 +4921,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wl0axbgwb1",
+   "d": "2026-12-14T05:35:55.333Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 45,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System, with e6",
     "rt": {},
     "acc": 0,
     "stars": 0,
