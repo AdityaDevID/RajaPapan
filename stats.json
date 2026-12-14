@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:36:26.388Z",
- "games": 2429,
- "api": 2293,
- "finished": 2374,
+ "updated": "2026-12-14T16:36:33.301Z",
+ "games": 2430,
+ "api": 2294,
+ "finished": 2375,
  "abandoned": 55,
- "plies": 282473,
- "nodes": 17110,
+ "plies": 282608,
+ "nodes": 17115,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1101,
   "1/2-1/2": 170,
-  "1-0": 1103
+  "1-0": 1104
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1080,
   "Nf3": 196,
-  "d4": 782,
+  "d4": 783,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -6553,28 +6553,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D35|Queen's Gambit Declined: Exchange Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a17pst451bix",
-   "d": "2026-12-14T15:31:22.893Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A86|Dutch Defense: Fianchetto Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "at7ysa38zfy",
    "d": "2026-12-14T15:32:39.665Z",
@@ -9400,6 +9390,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xwf26b59qd",
+   "d": "2026-12-14T16:36:24.740Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D35|Queen's Gambit Declined: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
