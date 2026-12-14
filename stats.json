@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:36:10.133Z",
- "games": 1399,
- "api": 1263,
- "finished": 1344,
+ "updated": "2026-12-14T10:36:15.278Z",
+ "games": 1400,
+ "api": 1264,
+ "finished": 1345,
  "abandoned": 55,
- "plies": 158174,
- "nodes": 9832,
+ "plies": 158327,
+ "nodes": 9840,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 624,
   "1/2-1/2": 95,
-  "1-0": 625
+  "1-0": 626
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 628,
-  "Nf3": 119,
+  "Nf3": 120,
   "d4": 433,
   "Nc3": 18,
   "g3": 13,
@@ -1326,7 +1326,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4865,25 +4865,6 @@
  },
  "recent": [
   {
-   "gid": "a1bsdcr58vdq",
-   "d": "2026-12-14T09:36:42.081Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A16|English Opening: Anglo-Grünfeld Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "afdxeg93rr6",
    "d": "2026-12-14T09:37:10.862Z",
    "c": {
@@ -7708,6 +7689,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g1ar1acpo4",
+   "d": "2026-12-14T10:35:48.881Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,

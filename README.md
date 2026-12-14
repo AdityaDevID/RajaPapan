@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1399-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9832-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1400-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9840-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-530-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.399** |
-| 🔌 Di antaranya dari API publik | 1.263 |
-| ✅ Selesai | 1.344 |
+| 🎮 Total pertandingan | **1.400** |
+| 🔌 Di antaranya dari API publik | 1.264 |
+| ✅ Selesai | 1.345 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.832** |
-| ♟️ Total langkah dimainkan (semua game) | 158.174 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.840** |
+| ♟️ Total langkah dimainkan (semua game) | 158.327 |
 | 📖 Pembukaan berbeda yang muncul | 530 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,8 +79,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 628× (44,9%)
-- `d4` — 433× (31%)
-- `Nf3` — 119× (8,5%)
+- `d4` — 433× (30,9%)
+- `Nf3` — 120× (8,6%)
 - `c4` — 119× (8,5%)
 - `f4` — 20× (1,4%)
 - `Nc3` — 18× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.35 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 153 |
 | 14 Des 2026, 17.36 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening | 117 |
 | 14 Des 2026, 17.35 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 153 |
 | 14 Des 2026, 17.35 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Spike Variation | 150 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.34 WIB | ⚫ Hitam menang | 🔌 API | Réti Opening: Anglo-Slav Variation, Capablanca Variation | 138 |
 | 14 Des 2026, 17.33 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 94 |
 | 14 Des 2026, 17.33 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Spanish Variation, Double Spanish | 298 |
-| 14 Des 2026, 17.33 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 220 |
 
 ## 🗂️ Cara data disimpan
 
