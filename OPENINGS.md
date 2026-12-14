@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.56 WIB · 545 pembukaan berbeda dari 1.463 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.57 WIB · 545 pembukaan berbeda dari 1.464 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -42,14 +42,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 33 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
 | 34 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
 | 35 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A30 | English Opening: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 37 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 38 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 39 | E61 | King's Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 40 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 41 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 42 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 43 | B21 | Sicilian Defense: Smith-Morra Gambit | **7** | 1 / 0 | 0 | 0 | 1 |
+| 36 | B21 | Sicilian Defense: Smith-Morra Gambit | **8** | 1 / 0 | 0 | 0 | 1 |
+| 37 | A30 | English Opening: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 38 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 39 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 40 | E61 | King's Indian Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 41 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 42 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 43 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 44 | A02 | Bird Opening | **6** | 2 / 0 | 0 | 0 | 2 |
 | 45 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
 | 46 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |

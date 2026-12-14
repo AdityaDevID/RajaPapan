@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:56:44.717Z",
- "games": 1463,
- "api": 1327,
- "finished": 1408,
+ "updated": "2026-12-14T10:57:00.258Z",
+ "games": 1464,
+ "api": 1328,
+ "finished": 1409,
  "abandoned": 55,
- "plies": 165738,
- "nodes": 10325,
+ "plies": 165790,
+ "nodes": 10333,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 658,
+  "0-1": 659,
   "1/2-1/2": 96,
   "1-0": 654
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 659,
+  "e4": 660,
   "Nf3": 125,
   "d4": 451,
   "Nc3": 20,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5000,25 +5000,6 @@
  },
  "recent": [
   {
-   "gid": "a1lghi5civwr",
-   "d": "2026-12-14T10:00:42.970Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 180,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ax5eysp63c",
    "d": "2026-12-14T10:00:43.124Z",
    "c": {
@@ -7843,6 +7824,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1i57a0zo9au",
+   "d": "2026-12-14T10:56:56.432Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 52,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
