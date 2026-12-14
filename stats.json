@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:51:23.274Z",
- "games": 580,
- "api": 445,
- "finished": 526,
+ "updated": "2026-12-14T05:51:39.799Z",
+ "games": 581,
+ "api": 446,
+ "finished": 527,
  "abandoned": 54,
- "plies": 63843,
- "nodes": 3564,
+ "plies": 63922,
+ "nodes": 3574,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 261,
   "1/2-1/2": 46,
-  "1-0": 219
+  "1-0": 220
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 253,
   "Nf3": 51,
-  "d4": 170,
+  "d4": 171,
   "Nc3": 5,
   "g3": 4,
   "d3": 4,
@@ -2376,28 +2376,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2ce5dr04njm",
-   "d": "2026-12-14T02:54:28.685Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1gujcf4j9b7",
    "d": "2026-12-14T02:56:29.874Z",
@@ -5223,6 +5213,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Leonardis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wlo7hmrqrp",
+   "d": "2026-12-14T05:51:36.372Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
