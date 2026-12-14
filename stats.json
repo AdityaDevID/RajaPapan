@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:00:31.681Z",
- "games": 2491,
- "api": 2355,
- "finished": 2436,
+ "updated": "2026-12-14T17:00:35.992Z",
+ "games": 2492,
+ "api": 2356,
+ "finished": 2437,
  "abandoned": 55,
- "plies": 289736,
- "nodes": 17512,
+ "plies": 289858,
+ "nodes": 17520,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1125,
+  "0-1": 1126,
   "1/2-1/2": 175,
   "1-0": 1136
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1111,
   "Nf3": 200,
-  "d4": 798,
+  "d4": 799,
   "Nc3": 34,
   "g3": 30,
   "d3": 4,
@@ -6643,28 +6643,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D70|Neo-Grünfeld Defense: with g3": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ara2gdx7vx2",
-   "d": "2026-12-14T16:00:28.407Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 126,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B32|Sicilian Defense: Open",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1c9xjcq2zye",
    "d": "2026-12-14T16:01:06.545Z",
@@ -9490,6 +9480,25 @@
     "col": "",
     "fm": "d4",
     "op": "A54|Old Indian Defense: Two Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aht8zaseall",
+   "d": "2026-12-14T17:00:28.444Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D70|Neo-Grünfeld Defense: with g3",
     "rt": {},
     "acc": 0,
     "stars": 0,
