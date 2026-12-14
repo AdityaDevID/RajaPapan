@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:14:13.067Z",
- "games": 1890,
- "api": 1754,
- "finished": 1835,
+ "updated": "2026-12-14T13:14:23.698Z",
+ "games": 1891,
+ "api": 1755,
+ "finished": 1836,
  "abandoned": 55,
- "plies": 216067,
- "nodes": 13327,
+ "plies": 216139,
+ "nodes": 13332,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 861,
+  "0-1": 862,
   "1/2-1/2": 121,
   "1-0": 853
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 852,
+  "e4": 853,
   "Nf3": 159,
   "d4": 594,
   "Nc3": 28,
@@ -3882,7 +3882,7 @@
    "none": 0
   },
   "B21|Sicilian Defense: Morphy Gambit, Andreaschek Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5737,25 +5737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1cyawwj5w3",
-   "d": "2026-12-14T12:19:22.280Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Anderssen Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hhxvrib68s",
    "d": "2026-12-14T12:19:37.233Z",
@@ -8581,6 +8562,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adg57a7279l",
+   "d": "2026-12-14T13:14:19.883Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Morphy Gambit, Andreaschek Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
