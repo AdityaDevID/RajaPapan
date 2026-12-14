@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:59:47.306Z",
- "games": 1846,
- "api": 1710,
- "finished": 1791,
+ "updated": "2026-12-14T13:00:08.429Z",
+ "games": 1847,
+ "api": 1711,
+ "finished": 1792,
  "abandoned": 55,
- "plies": 210734,
- "nodes": 13044,
+ "plies": 210804,
+ "nodes": 13052,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 837,
+  "0-1": 838,
   "1/2-1/2": 119,
   "1-0": 835
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 832,
   "Nf3": 159,
-  "d4": 578,
+  "d4": 579,
   "Nc3": 26,
   "g3": 17,
   "d3": 4,
@@ -5043,7 +5043,7 @@
    "none": 0
   },
   "A45|Indian Defense: Tartakower Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5701,25 +5701,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "av17z7xbqme",
-   "d": "2026-12-14T12:05:27.136Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 256,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Anti-Torre",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aehr8jjamux",
    "d": "2026-12-14T12:06:00.337Z",
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a260gh0st7dh",
+   "d": "2026-12-14T13:00:03.083Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Tartakower Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
