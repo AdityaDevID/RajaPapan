@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:02:35.519Z",
- "games": 2658,
- "api": 2522,
- "finished": 2603,
+ "updated": "2026-12-14T18:02:52.224Z",
+ "games": 2659,
+ "api": 2523,
+ "finished": 2604,
  "abandoned": 55,
- "plies": 310705,
- "nodes": 18609,
+ "plies": 310930,
+ "nodes": 18617,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1204,
   "1/2-1/2": 188,
-  "1-0": 1211
+  "1-0": 1212
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1187,
+  "e4": 1188,
   "Nf3": 215,
   "d4": 851,
   "Nc3": 37,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "a13gx855g133",
-   "d": "2026-12-14T17:04:53.250Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 45,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|Scotch Game: Lolli Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "apqk9ba8uz7",
    "d": "2026-12-14T17:05:01.087Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ve1a3e6e6n",
+   "d": "2026-12-14T18:02:48.125Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 225,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
