@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2383-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16789-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2384-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16794-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-712-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.383** |
-| 🔌 Di antaranya dari API publik | 2.247 |
-| ✅ Selesai | 2.328 |
+| 🎮 Total pertandingan | **2.384** |
+| 🔌 Di antaranya dari API publik | 2.248 |
+| ✅ Selesai | 2.329 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.789** |
-| ♟️ Total langkah dimainkan (semua game) | 276.562 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.794** |
+| ♟️ Total langkah dimainkan (semua game) | 276.642 |
 | 📖 Pembukaan berbeda yang muncul | 712 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 1.066× (44,7%)
-- `d4` — 764× (32,1%)
+- `d4` — 765× (32,1%)
 - `c4` — 194× (8,1%)
 - `Nf3` — 191× (8%)
 - `Nc3` — 34× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.17 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Indian Defense | 80 |
 | 14 Des 2026, 23.16 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 87 |
 | 14 Des 2026, 23.16 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Gunsberg Variation | 132 |
 | 14 Des 2026, 23.16 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 116 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.15 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 101 |
 | 14 Des 2026, 23.14 WIB | ⚪ Putih menang | 🔌 API | Hungarian Opening | 59 |
 | 14 Des 2026, 23.14 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Fianchetto Attack | 79 |
-| 14 Des 2026, 23.14 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Stanley Variation, Three Knights Variation | 137 |
 
 ## 🗂️ Cara data disimpan
 
