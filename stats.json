@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:57:05.945Z",
- "games": 1663,
- "api": 1527,
- "finished": 1608,
+ "updated": "2026-12-14T11:57:13.278Z",
+ "games": 1664,
+ "api": 1528,
+ "finished": 1609,
  "abandoned": 55,
- "plies": 188830,
- "nodes": 11718,
+ "plies": 188930,
+ "nodes": 11725,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 755,
+  "0-1": 756,
   "1/2-1/2": 108,
   "1-0": 745
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 758,
+  "e4": 759,
   "Nf3": 143,
   "d4": 514,
   "Nc3": 22,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 38,
+   "n": 39,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5351,25 +5351,6 @@
  },
  "recent": [
   {
-   "gid": "a23rqqzpaxu8",
-   "d": "2026-12-14T11:11:48.732Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ub2mz8g927",
    "d": "2026-12-14T11:11:48.921Z",
    "c": {
@@ -8194,6 +8175,25 @@
     "col": "",
     "fm": "d4",
     "op": "D27|Queen's Gambit Accepted: Classical Defense, Main Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1u1sv0stfrh",
+   "d": "2026-12-14T11:57:09.735Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
