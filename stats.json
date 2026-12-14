@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:41:18.482Z",
- "games": 2593,
- "api": 2457,
- "finished": 2538,
+ "updated": "2026-12-14T17:41:26.989Z",
+ "games": 2594,
+ "api": 2458,
+ "finished": 2539,
  "abandoned": 55,
- "plies": 303496,
- "nodes": 18161,
+ "plies": 303583,
+ "nodes": 18167,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1168,
   "1/2-1/2": 187,
-  "1-0": 1183
+  "1-0": 1184
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1159,
+  "e4": 1160,
   "Nf3": 207,
   "d4": 831,
   "Nc3": 37,
@@ -6823,28 +6823,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C63|Ruy Lopez: Schliemann Defense, Schönemann Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1brsisz1v4b",
-   "d": "2026-12-14T16:40:01.472Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1fxrsl4t6qp",
    "d": "2026-12-14T16:40:49.678Z",
@@ -9670,6 +9660,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2e1jh8gxxc3",
+   "d": "2026-12-14T17:41:21.362Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C63|Ruy Lopez: Schliemann Defense, Schönemann Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
