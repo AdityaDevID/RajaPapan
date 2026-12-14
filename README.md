@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-508-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-509-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2978-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-214-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **508** |
-| 🔌 Di antaranya dari API publik | 373 |
-| ✅ Selesai | 454 |
+| 🎮 Total pertandingan | **509** |
+| 🔌 Di antaranya dari API publik | 374 |
+| ✅ Selesai | 455 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.978** |
-| ♟️ Total langkah dimainkan (semua game) | 57.226 |
+| ♟️ Total langkah dimainkan (semua game) | 57.409 |
 | 📖 Pembukaan berbeda yang muncul | 214 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 217× (42,7%)
-- `d4` — 147× (28,9%)
+- `e4` — 217× (42,6%)
+- `d4` — 148× (29,1%)
 - `c4` — 60× (11,8%)
 - `Nf3` — 49× (9,6%)
 - `f4` — 10× (2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.32 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Ragozin Defense | 183 |
 | 14 Des 2026, 12.33 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 43 |
 | 14 Des 2026, 12.32 WIB | ⚫ Hitam menang | 🔌 API | Bird Opening | 128 |
 | 14 Des 2026, 12.32 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Staunton Gambit, Alekhine Variation | 65 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.31 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Normal Variation | 57 |
 | 14 Des 2026, 12.31 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 56 |
 | 14 Des 2026, 12.31 WIB | ⚪ Putih menang | 🔌 API | Semi-Slav Defense: Main Line | 53 |
-| 14 Des 2026, 12.30 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 84 |
 
 ## 🗂️ Cara data disimpan
 
