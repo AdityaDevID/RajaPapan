@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:22:09.716Z",
- "games": 687,
- "api": 552,
- "finished": 633,
+ "updated": "2026-12-14T06:22:23.655Z",
+ "games": 688,
+ "api": 553,
+ "finished": 634,
  "abandoned": 54,
- "plies": 75012,
- "nodes": 4458,
+ "plies": 75055,
+ "nodes": 4466,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 304,
   "1/2-1/2": 54,
-  "1-0": 275
+  "1-0": 276
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 296,
+  "e4": 297,
   "Nf3": 59,
   "d4": 208,
   "Nc3": 9,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2830,25 +2830,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1xusigtvk26",
-   "d": "2026-12-14T05:39:58.571Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Portuguese Gambit, Wuss Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "afevmxjrtoc",
    "d": "2026-12-14T05:40:05.104Z",
@@ -5674,6 +5655,25 @@
     "col": "",
     "fm": "c4",
     "op": "A50|Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ej0dfgrwx3",
+   "d": "2026-12-14T06:22:20.014Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 43,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
