@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:42:00.402Z",
- "games": 2159,
- "api": 2023,
- "finished": 2104,
+ "updated": "2026-12-14T14:42:48.738Z",
+ "games": 2160,
+ "api": 2024,
+ "finished": 2105,
  "abandoned": 55,
- "plies": 248656,
- "nodes": 15234,
+ "plies": 248757,
+ "nodes": 15243,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 982,
   "1/2-1/2": 145,
-  "1-0": 977
+  "1-0": 978
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 960,
   "Nf3": 176,
-  "d4": 693,
+  "d4": 694,
   "Nc3": 34,
   "g3": 23,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 26,
+   "n": 27,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "a1ilsq4fi2wv",
-   "d": "2026-12-14T13:52:03.113Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense, Queen's Indian Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1t7z1fgucrn",
    "d": "2026-12-14T13:52:23.664Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: St. Patrick's Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qbjdjk4e23",
+   "d": "2026-12-14T14:42:42.754Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
