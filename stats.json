@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:01:17.261Z",
- "games": 1165,
- "api": 1030,
- "finished": 1111,
+ "updated": "2026-12-14T09:01:57.744Z",
+ "games": 1166,
+ "api": 1031,
+ "finished": 1112,
  "abandoned": 54,
- "plies": 129928,
- "nodes": 8129,
+ "plies": 130014,
+ "nodes": 8134,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 522,
+  "0-1": 523,
   "1/2-1/2": 81,
   "1-0": 508
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 519,
+  "e4": 520,
   "Nf3": 101,
   "d4": 355,
   "Nc3": 15,
@@ -3261,7 +3261,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Exchange Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4270,25 +4270,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ad8ggpheuun",
-   "d": "2026-12-14T07:57:58.930Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 61,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1g6hrvf7pkn",
    "d": "2026-12-14T07:58:11.082Z",
@@ -7114,6 +7095,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afxbt5hb2sf",
+   "d": "2026-12-14T09:01:53.308Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
