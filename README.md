@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2117-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14910-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2118-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14918-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-670-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.117** |
-| 🔌 Di antaranya dari API publik | 1.981 |
-| ✅ Selesai | 2.062 |
+| 🎮 Total pertandingan | **2.118** |
+| 🔌 Di antaranya dari API publik | 1.982 |
+| ✅ Selesai | 2.063 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.910** |
-| ♟️ Total langkah dimainkan (semua game) | 243.620 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.918** |
+| ♟️ Total langkah dimainkan (semua game) | 243.725 |
 | 📖 Pembukaan berbeda yang muncul | 670 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 941× (44,4%)
-- `d4` — 680× (32,1%)
+- `d4` — 681× (32,2%)
 - `Nf3` — 174× (8,2%)
 - `c4` — 174× (8,2%)
 - `Nc3` — 32× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.26 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 105 |
 | 14 Des 2026, 21.26 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 168 |
 | 14 Des 2026, 21.26 WIB | ⚫ Hitam menang | 🔌 API | Elephant Gambit | 124 |
 | 14 Des 2026, 21.26 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Chigorin Defense, Exchange Variation | 63 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.24 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 59 |
 | 14 Des 2026, 21.24 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 177 |
 | 14 Des 2026, 21.24 WIB | 🤝 Seri | 🔌 API | Old Indian Defense | 157 |
-| 14 Des 2026, 21.23 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: London System | 68 |
 
 ## 🗂️ Cara data disimpan
 
