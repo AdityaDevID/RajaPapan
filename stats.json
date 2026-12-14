@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:16:46.971Z",
- "games": 1201,
- "api": 1065,
- "finished": 1146,
+ "updated": "2026-12-14T09:17:27.819Z",
+ "games": 1202,
+ "api": 1066,
+ "finished": 1147,
  "abandoned": 55,
- "plies": 134120,
- "nodes": 8395,
+ "plies": 134252,
+ "nodes": 8403,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 540,
+  "0-1": 541,
   "1/2-1/2": 82,
   "1-0": 524
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 539,
+  "e4": 540,
   "Nf3": 102,
   "d4": 366,
   "Nc3": 16,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4351,25 +4351,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a4abig86u72",
-   "d": "2026-12-14T08:12:07.935Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A41|Queen's Pawn Game: Rossolimo Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a10dtnyq5kth",
    "d": "2026-12-14T08:12:42.833Z",
@@ -7202,6 +7183,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "acbza6jf069",
+   "d": "2026-12-14T09:17:24.082Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 132,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
