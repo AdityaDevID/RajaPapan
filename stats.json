@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:11:09.799Z",
- "games": 1191,
- "api": 1055,
- "finished": 1136,
+ "updated": "2026-12-14T09:11:57.725Z",
+ "games": 1192,
+ "api": 1056,
+ "finished": 1137,
  "abandoned": 55,
- "plies": 133122,
- "nodes": 8324,
+ "plies": 133208,
+ "nodes": 8332,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 534,
+  "0-1": 535,
   "1/2-1/2": 82,
   "1-0": 520
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 535,
+  "e4": 536,
   "Nf3": 101,
   "d4": 362,
   "Nc3": 15,
@@ -4312,28 +4312,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B21|Sicilian Defense: Smith-Morra Gambit Accepted": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a8jleckt3s6",
-   "d": "2026-12-14T08:08:09.949Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C42|Petrov's Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aeaqg5sq2ky",
    "d": "2026-12-14T08:09:38.687Z",
@@ -7166,6 +7156,25 @@
     "col": "",
     "fm": "e4",
     "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fv25errkzs",
+   "d": "2026-12-14T09:11:54.187Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
