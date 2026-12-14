@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:18:42.854Z",
- "games": 1206,
- "api": 1070,
- "finished": 1151,
+ "updated": "2026-12-14T09:19:36.229Z",
+ "games": 1207,
+ "api": 1071,
+ "finished": 1152,
  "abandoned": 55,
- "plies": 134650,
- "nodes": 8433,
+ "plies": 134734,
+ "nodes": 8440,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 543,
+  "0-1": 544,
   "1/2-1/2": 82,
   "1-0": 526
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 543,
+  "e4": 544,
   "Nf3": 102,
   "d4": 367,
   "Nc3": 16,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4351,25 +4351,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1gv8wa8z3h5",
-   "d": "2026-12-14T08:13:26.881Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 239,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1018xkjlp9b",
    "d": "2026-12-14T08:13:34.632Z",
@@ -7202,6 +7183,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axa07f71cfi",
+   "d": "2026-12-14T09:19:32.368Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

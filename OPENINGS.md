@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.18 WIB · 473 pembukaan berbeda dari 1.206 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.19 WIB · 473 pembukaan berbeda dari 1.207 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -31,12 +31,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 22 | B10 | Caro-Kann Defense | **8** | 0 / 0 | 0 | 0 | 0 |
 | 23 | A13 | English Opening: Agincourt Defense | **8** | 1 / 0 | 0 | 0 | 1 |
 | 24 | A05 | King's Indian Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 25 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 26 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **8** | 0 / 0 | 0 | 0 | 0 |
-| 27 | A50 | Slav Indian | **8** | 0 / 0 | 0 | 0 | 0 |
-| 28 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 29 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 30 | C40 | King's Knight Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 25 | C40 | King's Knight Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 26 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 27 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **8** | 0 / 0 | 0 | 0 | 0 |
+| 28 | A50 | Slav Indian | **8** | 0 / 0 | 0 | 0 | 0 |
+| 29 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 30 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 31 | B00 | Nimzowitsch Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 32 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 33 | D30 | Queen's Gambit Declined | **7** | 0 / 0 | 0 | 0 | 0 |
