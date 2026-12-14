@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:40:37.862Z",
- "games": 1414,
- "api": 1278,
- "finished": 1359,
+ "updated": "2026-12-14T10:40:51.119Z",
+ "games": 1415,
+ "api": 1279,
+ "finished": 1360,
  "abandoned": 55,
- "plies": 160358,
- "nodes": 9945,
+ "plies": 160422,
+ "nodes": 9951,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 631,
+  "0-1": 632,
   "1/2-1/2": 96,
   "1-0": 632
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 635,
+  "e4": 636,
   "Nf3": 120,
   "d4": 437,
   "Nc3": 20,
@@ -4314,7 +4314,7 @@
    "none": 0
   },
   "B21|Sicilian Defense: Smith-Morra Gambit Accepted": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4891,25 +4891,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a26d374xgki8",
-   "d": "2026-12-14T09:42:29.625Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e3",
-    "op": "A00|Van't Kruijs Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1cjbg0ehvs8",
    "d": "2026-12-14T09:42:34.377Z",
@@ -7735,6 +7716,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amerr9aa7v8",
+   "d": "2026-12-14T10:40:47.432Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
