@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:40:16.166Z",
- "games": 1119,
- "api": 984,
- "finished": 1065,
+ "updated": "2026-12-14T08:40:37.587Z",
+ "games": 1120,
+ "api": 985,
+ "finished": 1066,
  "abandoned": 54,
- "plies": 124154,
- "nodes": 7807,
+ "plies": 124219,
+ "nodes": 7816,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 508,
   "1/2-1/2": 76,
-  "1-0": 481
+  "1-0": 482
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 490,
+  "e4": 491,
   "Nf3": 100,
   "d4": 347,
   "Nc3": 15,
@@ -4168,28 +4168,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C20|King's Pawn Game: Clam Variation, King's Gambit Reversed": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a10tgyuu48tu",
-   "d": "2026-12-14T07:45:27.996Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 111,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15kfejnukcw",
    "d": "2026-12-14T07:45:35.895Z",
@@ -7015,6 +7005,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9aa7joqh0m",
+   "d": "2026-12-14T08:40:34.290Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Clam Variation, King's Gambit Reversed",
     "rt": {},
     "acc": 0,
     "stars": 0,
