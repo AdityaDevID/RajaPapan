@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:11:41.802Z",
- "games": 854,
- "api": 719,
- "finished": 800,
+ "updated": "2026-12-14T07:13:05.594Z",
+ "games": 855,
+ "api": 720,
+ "finished": 801,
  "abandoned": 54,
- "plies": 92723,
- "nodes": 5771,
+ "plies": 92789,
+ "nodes": 5781,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 375,
+  "0-1": 376,
   "1/2-1/2": 58,
   "1-0": 367
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 376,
+  "e4": 377,
   "Nf3": 76,
   "d4": 256,
   "Nc3": 12,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3406,25 +3406,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1lbux99mjoi",
-   "d": "2026-12-14T06:27:37.492Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 101,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1i320yczziq",
    "d": "2026-12-14T06:27:41.212Z",
@@ -6250,6 +6231,25 @@
     "col": "",
     "fm": "d4",
     "op": "A81|Dutch Defense: Fianchetto Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fqn1rkznv6",
+   "d": "2026-12-14T07:13:01.222Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
