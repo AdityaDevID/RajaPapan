@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:10:36.400Z",
- "games": 1880,
- "api": 1744,
- "finished": 1825,
+ "updated": "2026-12-14T13:11:10.478Z",
+ "games": 1881,
+ "api": 1745,
+ "finished": 1826,
  "abandoned": 55,
- "plies": 214785,
- "nodes": 13263,
+ "plies": 214886,
+ "nodes": 13271,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 853,
   "1/2-1/2": 120,
-  "1-0": 852
+  "1-0": 853
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 847,
+  "e4": 848,
   "Nf3": 159,
   "d4": 591,
   "Nc3": 28,
@@ -1875,7 +1875,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5711,25 +5711,6 @@
  },
  "recent": [
   {
-   "gid": "a24gxtzfbvql",
-   "d": "2026-12-14T12:16:56.702Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "apehr7nisws",
    "d": "2026-12-14T12:17:19.720Z",
    "c": {
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "askborrluwi",
+   "d": "2026-12-14T13:11:06.681Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
