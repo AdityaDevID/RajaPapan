@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:44:14.199Z",
- "games": 763,
- "api": 628,
- "finished": 709,
+ "updated": "2026-12-14T06:44:28.386Z",
+ "games": 764,
+ "api": 629,
+ "finished": 710,
  "abandoned": 54,
- "plies": 82811,
- "nodes": 5081,
+ "plies": 82916,
+ "nodes": 5084,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 339,
   "1/2-1/2": 55,
-  "1-0": 315
+  "1-0": 316
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 335,
+  "e4": 336,
   "Nf3": 69,
   "d4": 226,
   "Nc3": 10,
@@ -3052,28 +3052,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B40|Sicilian Defense: Pin Variation, Koch Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1o2ne8fdw2e",
-   "d": "2026-12-14T06:00:46.550Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "af21l9ws81g",
    "d": "2026-12-14T06:01:23.697Z",
@@ -5899,6 +5889,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|King's Knight Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "auakemmn62o",
+   "d": "2026-12-14T06:44:25.019Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: Pin Variation, Koch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
