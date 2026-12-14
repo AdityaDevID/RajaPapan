@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:33:38.464Z",
- "games": 423,
- "api": 289,
- "finished": 369,
+ "updated": "2026-12-14T02:34:51.844Z",
+ "games": 424,
+ "api": 290,
+ "finished": 370,
  "abandoned": 54,
- "plies": 46955,
+ "plies": 47036,
  "nodes": 2489,
  "accSum": 7199,
  "accN": 81,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 185,
   "1/2-1/2": 44,
-  "1-0": 140
+  "1-0": 141
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 183,
+  "e4": 184,
   "Nf3": 40,
   "d4": 120,
   "Nc3": 3,
@@ -1115,7 +1115,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1737,25 +1737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1q616klv4g7",
-   "d": "2026-12-13T19:47:29.476Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1c7cquf3hdk",
    "d": "2026-12-13T19:48:38.879Z",
@@ -4594,6 +4575,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rqgtlv667j",
+   "d": "2026-12-14T02:34:43.490Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
