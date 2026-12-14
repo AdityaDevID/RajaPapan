@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:35:43.851Z",
- "games": 1248,
- "api": 1112,
- "finished": 1193,
+ "updated": "2026-12-14T09:35:55.688Z",
+ "games": 1249,
+ "api": 1113,
+ "finished": 1194,
  "abandoned": 55,
- "plies": 139623,
- "nodes": 8740,
+ "plies": 139722,
+ "nodes": 8748,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 563,
   "1/2-1/2": 85,
-  "1-0": 545
+  "1-0": 546
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 563,
   "Nf3": 104,
-  "d4": 379,
+  "d4": 380,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -3648,7 +3648,7 @@
    "none": 0
   },
   "A47|Pseudo Queen's Indian Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4486,25 +4486,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1n33nwm7d1d",
-   "d": "2026-12-14T08:30:38.667Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ax4muemvhph",
    "d": "2026-12-14T08:31:12.699Z",
@@ -7337,6 +7318,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5ujdebejrq",
+   "d": "2026-12-14T09:35:52.315Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A47|Pseudo Queen's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

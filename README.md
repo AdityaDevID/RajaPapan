@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1248-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8740-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1249-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-8748-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-488-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.248** |
-| 🔌 Di antaranya dari API publik | 1.112 |
-| ✅ Selesai | 1.193 |
+| 🎮 Total pertandingan | **1.249** |
+| 🔌 Di antaranya dari API publik | 1.113 |
+| ✅ Selesai | 1.194 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.740** |
-| ♟️ Total langkah dimainkan (semua game) | 139.623 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **8.748** |
+| ♟️ Total langkah dimainkan (semua game) | 139.722 |
 | 📖 Pembukaan berbeda yang muncul | 488 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 563× (45,1%)
-- `d4` — 379× (30,4%)
+- `d4` — 380× (30,4%)
 - `c4` — 112× (9%)
 - `Nf3` — 104× (8,3%)
 - `f4` — 19× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.35 WIB | ⚪ Putih menang | 🔌 API | Pseudo Queen's Indian Defense | 99 |
 | 14 Des 2026, 16.35 WIB | 🤝 Seri | 🔌 API | Queen's Pawn Game: Barry Attack | 250 |
 | 14 Des 2026, 16.34 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 96 |
 | 14 Des 2026, 16.34 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: French Variation | 87 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.32 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation | 139 |
 | 14 Des 2026, 16.31 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Larsen Attack | 75 |
 | 14 Des 2026, 16.31 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Benima Defense | 101 |
-| 14 Des 2026, 16.30 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Hyperaccelerated Pterodactyl, Exchange Variation | 167 |
 
 ## 🗂️ Cara data disimpan
 
