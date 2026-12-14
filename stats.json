@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:59:02.840Z",
- "games": 2029,
- "api": 1893,
- "finished": 1974,
+ "updated": "2026-12-14T13:59:06.460Z",
+ "games": 2030,
+ "api": 1894,
+ "finished": 1975,
  "abandoned": 55,
- "plies": 233034,
- "nodes": 14321,
+ "plies": 233237,
+ "nodes": 14329,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 921,
   "1/2-1/2": 132,
-  "1-0": 921
+  "1-0": 922
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 903,
   "Nf3": 170,
-  "d4": 646,
+  "d4": 647,
   "Nc3": 30,
   "g3": 18,
   "d3": 4,
@@ -3360,7 +3360,7 @@
    "none": 0
   },
   "A81|Dutch Defense: Fianchetto Attack": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6007,25 +6007,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2dqqh2no0ed",
-   "d": "2026-12-14T13:10:28.112Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "askborrluwi",
    "d": "2026-12-14T13:11:06.681Z",
@@ -8851,6 +8832,25 @@
     "col": "",
     "fm": "e4",
     "op": "B33|Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apy4pjlh6g3",
+   "d": "2026-12-14T13:59:01.358Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 203,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A81|Dutch Defense: Fianchetto Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
