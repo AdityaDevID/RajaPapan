@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:07:57.287Z",
- "games": 1502,
- "api": 1366,
- "finished": 1447,
+ "updated": "2026-12-14T11:08:10.721Z",
+ "games": 1503,
+ "api": 1367,
+ "finished": 1448,
  "abandoned": 55,
- "plies": 170325,
- "nodes": 10598,
+ "plies": 170462,
+ "nodes": 10605,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 682,
   "1/2-1/2": 96,
-  "1-0": 669
+  "1-0": 670
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 684,
+  "e4": 685,
   "Nf3": 126,
   "d4": 461,
   "Nc3": 21,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5090,25 +5090,6 @@
  },
  "recent": [
   {
-   "gid": "au8jlbmv4qd",
-   "d": "2026-12-14T10:20:56.279Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a25jvq5nluv0",
    "d": "2026-12-14T10:21:26.846Z",
    "c": {
@@ -7933,6 +7914,25 @@
     "col": "",
     "fm": "d4",
     "op": "D32|Tarrasch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22rqdqhgdf7",
+   "d": "2026-12-14T11:08:06.299Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
