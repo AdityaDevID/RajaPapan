@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:25:34.586Z",
- "games": 698,
- "api": 563,
- "finished": 644,
+ "updated": "2026-12-14T06:25:41.780Z",
+ "games": 699,
+ "api": 564,
+ "finished": 645,
  "abandoned": 54,
- "plies": 76129,
- "nodes": 4546,
+ "plies": 76270,
+ "nodes": 4555,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 310,
   "1/2-1/2": 55,
-  "1-0": 279
+  "1-0": 280
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 303,
   "Nf3": 60,
-  "d4": 209,
+  "d4": 210,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2839,25 +2839,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aq8yv3xm2mv",
-   "d": "2026-12-14T05:43:23.126Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Slav Indian: Kudischewitsch Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ns8g6a0hgs",
    "d": "2026-12-14T05:43:27.827Z",
@@ -5683,6 +5664,25 @@
     "col": "",
     "fm": "d4",
     "op": "D06|Queen's Gambit Declined: Marshall Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2fqpcdqroo4",
+   "d": "2026-12-14T06:25:38.196Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
