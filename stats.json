@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:47:09.159Z",
- "games": 404,
- "api": 270,
- "finished": 350,
+ "updated": "2026-12-14T01:50:11.557Z",
+ "games": 405,
+ "api": 271,
+ "finished": 351,
  "abandoned": 54,
- "plies": 44633,
- "nodes": 2410,
+ "plies": 44814,
+ "nodes": 2420,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 176,
   "1/2-1/2": 44,
-  "1-0": 130
+  "1-0": 131
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 173,
-  "Nf3": 36,
+  "Nf3": 37,
   "d4": 118,
   "Nc3": 3,
   "g3": 3,
@@ -1698,28 +1698,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A06|Nimzo-Larsen Attack: Classical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "asnjkk5h7k",
-   "d": "2026-12-13T18:49:19.917Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 186,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ugthcx6zz2",
    "d": "2026-12-13T18:51:42.714Z",
@@ -4558,6 +4548,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14jt4kzrzyw",
+   "d": "2026-12-14T01:50:03.585Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 181,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
