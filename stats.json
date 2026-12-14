@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:25:32.641Z",
- "games": 2263,
- "api": 2127,
- "finished": 2208,
+ "updated": "2026-12-14T15:25:41.858Z",
+ "games": 2264,
+ "api": 2128,
+ "finished": 2209,
  "abandoned": 55,
- "plies": 262310,
- "nodes": 15950,
+ "plies": 262431,
+ "nodes": 15953,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1027,
   "1/2-1/2": 153,
-  "1-0": 1028
+  "1-0": 1029
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1006,
+  "e4": 1007,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -6346,28 +6346,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B32|Sicilian Defense: Kalashnikov Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1612q6ghaei",
-   "d": "2026-12-14T14:26:07.048Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 180,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7mqbkfyqz4",
    "d": "2026-12-14T14:26:21.245Z",
@@ -9193,6 +9183,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Declined Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1a8opd38ugp",
+   "d": "2026-12-14T15:25:31.540Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B32|Sicilian Defense: Kalashnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
