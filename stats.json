@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:58:15.944Z",
- "games": 1306,
- "api": 1170,
- "finished": 1251,
+ "updated": "2026-12-14T09:58:49.504Z",
+ "games": 1307,
+ "api": 1171,
+ "finished": 1252,
  "abandoned": 55,
- "plies": 146296,
- "nodes": 9177,
+ "plies": 146405,
+ "nodes": 9186,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 586,
   "1/2-1/2": 86,
-  "1-0": 579
+  "1-0": 580
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 590,
+  "e4": 591,
   "Nf3": 108,
   "d4": 397,
   "Nc3": 17,
@@ -4681,28 +4681,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B02|Alekhine Defense: Brooklyn Variation, Everglades Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "al3ft183ezw",
-   "d": "2026-12-14T08:57:29.540Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1yk1qkilt6w",
    "d": "2026-12-14T08:57:35.851Z",
@@ -7535,6 +7525,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Anderssen Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13ul2ehy92h",
+   "d": "2026-12-14T09:58:46.127Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Brooklyn Variation, Everglades Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
