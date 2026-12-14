@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:48:21.082Z",
- "games": 570,
- "api": 435,
- "finished": 516,
+ "updated": "2026-12-14T05:48:43.214Z",
+ "games": 571,
+ "api": 436,
+ "finished": 517,
  "abandoned": 54,
- "plies": 63140,
- "nodes": 3481,
+ "plies": 63193,
+ "nodes": 3490,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 256,
   "1/2-1/2": 46,
-  "1-0": 214
+  "1-0": 215
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 249,
+  "e4": 250,
   "Nf3": 51,
   "d4": 166,
   "Nc3": 5,
@@ -2331,28 +2331,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C40|Gunderam Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a247t3ruhvuw",
-   "d": "2026-12-14T02:31:13.520Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a52losyql1k",
    "d": "2026-12-14T02:32:32.270Z",
@@ -5185,6 +5175,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae3ol6k25mm",
+   "d": "2026-12-14T05:48:39.278Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Gunderam Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
