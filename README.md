@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1622-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11439-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1623-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11449-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-575-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 18.43 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 18.44 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.622** |
-| 🔌 Di antaranya dari API publik | 1.486 |
-| ✅ Selesai | 1.567 |
+| 🎮 Total pertandingan | **1.623** |
+| 🔌 Di antaranya dari API publik | 1.487 |
+| ✅ Selesai | 1.568 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.439** |
-| ♟️ Total langkah dimainkan (semua game) | 183.947 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.449** |
+| ♟️ Total langkah dimainkan (semua game) | 184.126 |
 | 📖 Pembukaan berbeda yang muncul | 575 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 736× (45,4%)
-- `d4` — 500× (30,8%)
+- `e4` — 736× (45,3%)
+- `d4` — 501× (30,9%)
 - `Nf3` — 140× (8,6%)
 - `c4` — 137× (8,4%)
 - `Nc3` — 22× (1,4%)
@@ -104,10 +104,10 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 6 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
 | 7 | A20 | English Opening: King's English Variation | **22** | 2 / 0 | 0 | 0 | 1 |
 | 8 | C00 | French Defense: Normal Variation | **21** | 0 / 0 | 0 | 0 | 0 |
-| 9 | A06 | Zukertort Opening | **20** | 1 / 0 | 0 | 0 | 1 |
-| 10 | A45 | Indian Defense | **19** | 2 / 0 | 0 | 0 | 1 |
-| 11 | E10 | Indian Defense: Anti-Nimzo-Indian | **19** | 0 / 0 | 0 | 0 | 0 |
-| 12 | A40 | Queen's Pawn Game: Modern Defense | **19** | 0 / 0 | 0 | 0 | 0 |
+| 9 | A40 | Queen's Pawn Game: Modern Defense | **20** | 0 / 0 | 0 | 0 | 0 |
+| 10 | A06 | Zukertort Opening | **20** | 1 / 0 | 0 | 0 | 1 |
+| 11 | A45 | Indian Defense | **19** | 2 / 0 | 0 | 0 | 1 |
+| 12 | E10 | Indian Defense: Anti-Nimzo-Indian | **19** | 0 / 0 | 0 | 0 | 0 |
 | 13 | A40 | Queen's Pawn Game | **18** | 0 / 0 | 0 | 0 | 0 |
 | 14 | A45 | Indian Defense: Accelerated London System | **17** | 0 / 0 | 0 | 0 | 0 |
 | 15 | A40 | Horwitz Defense | **16** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.44 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 179 |
 | 14 Des 2026, 18.43 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Declined: Charousek Variation | 108 |
 | 14 Des 2026, 18.42 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 64 |
 | 14 Des 2026, 18.43 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 114 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.42 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 91 |
 | 14 Des 2026, 18.42 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense | 122 |
 | 14 Des 2026, 18.41 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 147 |
-| 14 Des 2026, 18.41 WIB | ⚪ Putih menang | 🔌 API | Modern Defense | 117 |
 
 ## 🗂️ Cara data disimpan
 

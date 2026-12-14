@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:43:51.913Z",
- "games": 1622,
- "api": 1486,
- "finished": 1567,
+ "updated": "2026-12-14T11:44:26.178Z",
+ "games": 1623,
+ "api": 1487,
+ "finished": 1568,
  "abandoned": 55,
- "plies": 183947,
- "nodes": 11439,
+ "plies": 184126,
+ "nodes": 11449,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 743,
   "1/2-1/2": 103,
-  "1-0": 721
+  "1-0": 722
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 736,
   "Nf3": 140,
-  "d4": 500,
+  "d4": 501,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 19,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5270,25 +5270,6 @@
  },
  "recent": [
   {
-   "gid": "a1zwurj53qch",
-   "d": "2026-12-14T10:59:41.090Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C26|Vienna Game: Falkbeer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a254z77x4qpq",
    "d": "2026-12-14T10:59:43.037Z",
    "c": {
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Charousek Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1biytnnfdex",
+   "d": "2026-12-14T11:44:22.196Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 179,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
