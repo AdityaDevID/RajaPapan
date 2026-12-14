@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:27:53.587Z",
- "games": 1568,
- "api": 1432,
- "finished": 1513,
+ "updated": "2026-12-14T11:28:01.960Z",
+ "games": 1569,
+ "api": 1433,
+ "finished": 1514,
  "abandoned": 55,
- "plies": 177396,
- "nodes": 11048,
+ "plies": 177482,
+ "nodes": 11055,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 715,
+  "0-1": 716,
   "1/2-1/2": 98,
   "1-0": 700
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 716,
   "Nf3": 134,
-  "d4": 478,
+  "d4": 479,
   "Nc3": 22,
   "g3": 14,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5180,25 +5180,6 @@
  },
  "recent": [
   {
-   "gid": "a1eobgefdv60",
-   "d": "2026-12-14T10:41:18.759Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|Rat Defense: Small Center Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1hr1sbx948j",
    "d": "2026-12-14T10:41:21.871Z",
    "c": {
@@ -8023,6 +8004,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Queenside Fianchetto Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yhd2eqwb7c",
+   "d": "2026-12-14T11:27:53.923Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
