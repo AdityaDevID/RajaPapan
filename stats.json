@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:51:35.655Z",
- "games": 383,
- "api": 249,
- "finished": 329,
+ "updated": "2026-12-14T00:54:41.926Z",
+ "games": 384,
+ "api": 250,
+ "finished": 330,
  "abandoned": 54,
- "plies": 41841,
- "nodes": 2344,
+ "plies": 42005,
+ "nodes": 2348,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 167,
+  "0-1": 168,
   "1/2-1/2": 41,
   "1-0": 121
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 163,
   "Nf3": 33,
-  "d4": 112,
+  "d4": 113,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1286,7 +1286,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1683,25 +1683,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a11gqnh6wlh4",
-   "d": "2026-12-13T17:40:16.175Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2boz0ccqgj8",
    "d": "2026-12-13T17:42:13.628Z",
@@ -4540,6 +4521,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|King's Pawn Game: Damiano Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ofhuzv3og0",
+   "d": "2026-12-14T00:54:34.109Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 164,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
