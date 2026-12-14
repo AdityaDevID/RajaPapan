@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.32 WIB · 527 pembukaan berbeda dari 1.389 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.33 WIB · 527 pembukaan berbeda dari 1.390 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -26,9 +26,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 17 | A40 | Horwitz Defense | **13** | 0 / 0 | 0 | 0 | 0 |
 | 18 | B00 | Nimzowitsch Defense: Mikenas Variation | **12** | 0 / 0 | 0 | 0 | 0 |
 | 19 | B01 | Scandinavian Defense: Kiel Variation | **11** | 0 / 0 | 0 | 0 | 0 |
-| 20 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |
-| 21 | A50 | Slav Indian | **10** | 0 / 0 | 0 | 0 | 0 |
-| 22 | A05 | Zukertort Opening | **10** | 0 / 0 | 0 | 0 | 0 |
+| 20 | A05 | Zukertort Opening | **11** | 0 / 0 | 0 | 0 | 0 |
+| 21 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **10** | 1 / 0 | 0 | 0 | 0 |
+| 22 | A50 | Slav Indian | **10** | 0 / 0 | 0 | 0 | 0 |
 | 23 | B10 | Caro-Kann Defense | **9** | 0 / 0 | 0 | 0 | 0 |
 | 24 | A13 | English Opening: Agincourt Defense | **9** | 1 / 0 | 0 | 0 | 1 |
 | 25 | C40 | King's Knight Opening | **9** | 0 / 0 | 0 | 0 | 0 |
