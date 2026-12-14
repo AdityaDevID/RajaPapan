@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:32:54.738Z",
- "games": 1954,
- "api": 1818,
- "finished": 1899,
+ "updated": "2026-12-14T13:33:16.701Z",
+ "games": 1955,
+ "api": 1819,
+ "finished": 1900,
  "abandoned": 55,
- "plies": 223965,
- "nodes": 13784,
+ "plies": 224026,
+ "nodes": 13789,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 887,
   "1/2-1/2": 127,
-  "1-0": 885
+  "1-0": 886
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 876,
+  "e4": 877,
   "Nf3": 166,
   "d4": 619,
   "Nc3": 29,
@@ -2865,7 +2865,7 @@
    "none": 0
   },
   "B40|Sicilian Defense: Drazic Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5864,25 +5864,6 @@
  },
  "recent": [
   {
-   "gid": "auxdv4fbtny",
-   "d": "2026-12-14T12:42:18.607Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 60,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Modern Transfer",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "anr9tjinerr",
    "d": "2026-12-14T12:44:11.715Z",
    "c": {
@@ -8707,6 +8688,25 @@
     "col": "",
     "fm": "d4",
     "op": "D32|Tarrasch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18g38gzp0rv",
+   "d": "2026-12-14T13:33:12.899Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: Drazic Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
