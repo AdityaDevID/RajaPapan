@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-918-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6282-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-919-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6289-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-387-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **918** |
-| 🔌 Di antaranya dari API publik | 783 |
-| ✅ Selesai | 864 |
+| 🎮 Total pertandingan | **919** |
+| 🔌 Di antaranya dari API publik | 784 |
+| ✅ Selesai | 865 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.282** |
-| ♟️ Total langkah dimainkan (semua game) | 100.626 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.289** |
+| ♟️ Total langkah dimainkan (semua game) | 100.814 |
 | 📖 Pembukaan berbeda yang muncul | 387 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 397× (43,2%)
-- `d4` — 280× (30,5%)
+- `d4` — 281× (30,6%)
 - `c4` — 92× (10%)
 - `Nf3` — 82× (8,9%)
 - `f4` — 15× (1,6%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.32 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 188 |
 | 14 Des 2026, 14.32 WIB | ⚪ Putih menang | 🔌 API | Alekhine Defense | 267 |
 | 14 Des 2026, 14.31 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 173 |
 | 14 Des 2026, 14.31 WIB | ⚪ Putih menang | 🔌 API | Semi-Slav Defense: Meran Variation, Sozin Variation | 83 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.30 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 92 |
 | 14 Des 2026, 14.30 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 144 |
 | 14 Des 2026, 14.29 WIB | ⚪ Putih menang | 🔌 API | Ruy Lopez: Morphy Defense, Møller Variation | 73 |
-| 14 Des 2026, 14.29 WIB | ⚫ Hitam menang | 🔌 API | Center Game: Berger Variation | 124 |
 
 ## 🗂️ Cara data disimpan
 

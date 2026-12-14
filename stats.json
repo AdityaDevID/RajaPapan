@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:32:17.437Z",
- "games": 918,
- "api": 783,
- "finished": 864,
+ "updated": "2026-12-14T07:32:24.242Z",
+ "games": 919,
+ "api": 784,
+ "finished": 865,
  "abandoned": 54,
- "plies": 100626,
- "nodes": 6282,
+ "plies": 100814,
+ "nodes": 6289,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 408,
+  "0-1": 409,
   "1/2-1/2": 59,
   "1-0": 397
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 397,
   "Nf3": 82,
-  "d4": 280,
+  "d4": 281,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -507,7 +507,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Zukertort Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 1,
    "user": 0,
@@ -3578,25 +3578,6 @@
  },
  "recent": [
   {
-   "gid": "a235xhqkc8bq",
-   "d": "2026-12-14T06:46:12.600Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 275,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E24|Nimzo-Indian Defense: Sämisch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "adpxu1ndy0w",
    "d": "2026-12-14T06:46:25.515Z",
    "c": {
@@ -6421,6 +6402,25 @@
     "col": "",
     "fm": "e4",
     "op": "B03|Alekhine Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13sxtc1avvm",
+   "d": "2026-12-14T07:32:20.679Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 188,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Zukertort Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
