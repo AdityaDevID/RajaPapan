@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:20:49.335Z",
- "games": 473,
- "api": 338,
- "finished": 419,
+ "updated": "2026-12-14T05:25:18.032Z",
+ "games": 474,
+ "api": 339,
+ "finished": 420,
  "abandoned": 54,
- "plies": 54078,
- "nodes": 2654,
+ "plies": 54130,
+ "nodes": 2664,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 209,
+  "0-1": 210,
   "1/2-1/2": 45,
   "1-0": 165
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 207,
+  "e4": 208,
   "Nf3": 44,
   "d4": 133,
   "Nc3": 3,
@@ -1815,28 +1815,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C20|King's Pawn Game": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a10ix0bglsxn",
-   "d": "2026-12-13T21:51:15.388Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D30|Queen's Gambit Declined",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26colrxaoqf",
    "d": "2026-12-13T21:56:23.737Z",
@@ -4669,6 +4659,25 @@
     "col": "",
     "fm": "c4",
     "op": "A35|English Opening: Symmetrical Variation, Four Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qcnwbhhikb",
+   "d": "2026-12-14T05:25:14.015Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 52,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
