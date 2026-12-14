@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:40:12.848Z",
- "games": 1413,
- "api": 1277,
- "finished": 1358,
+ "updated": "2026-12-14T10:40:37.862Z",
+ "games": 1414,
+ "api": 1278,
+ "finished": 1359,
  "abandoned": 55,
- "plies": 160212,
- "nodes": 9936,
+ "plies": 160358,
+ "nodes": 9945,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 630,
+  "0-1": 631,
   "1/2-1/2": 96,
   "1-0": 632
  },
@@ -73,7 +73,7 @@
   "e4": 635,
   "Nf3": 120,
   "d4": 437,
-  "Nc3": 19,
+  "Nc3": 20,
   "g3": 13,
   "d3": 4,
   "f4": 20,
@@ -3306,7 +3306,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Reversed Nimzowitsch": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4891,25 +4891,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1t0jldm1fu0",
-   "d": "2026-12-14T09:42:01.290Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C66|Ruy Lopez: Berlin Defense, Improved Steinitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a26d374xgki8",
    "d": "2026-12-14T09:42:29.625Z",
@@ -7735,6 +7716,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: French Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aex42yqfmgd",
+   "d": "2026-12-14T10:40:33.702Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 146,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Reversed Nimzowitsch",
     "rt": {},
     "acc": 0,
     "stars": 0,
