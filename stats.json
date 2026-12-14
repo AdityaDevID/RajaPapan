@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:30:34.910Z",
- "games": 1237,
- "api": 1101,
- "finished": 1182,
+ "updated": "2026-12-14T09:30:42.553Z",
+ "games": 1238,
+ "api": 1102,
+ "finished": 1183,
  "abandoned": 55,
- "plies": 138349,
- "nodes": 8660,
+ "plies": 138471,
+ "nodes": 8669,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 559,
+  "0-1": 560,
   "1/2-1/2": 84,
   "1-0": 539
  },
@@ -82,7 +82,7 @@
   "b4": 7,
   "c3": 1,
   "h4": 3,
-  "g4": 4,
+  "g4": 5,
   "h3": 1,
   "a4": 1,
   "f3": 2,
@@ -4447,28 +4447,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Grob Opening: Grob Gambit, Richter-Grob Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1fo3zwmtf5k",
-   "d": "2026-12-14T08:25:50.170Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 265,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A54|Old Indian Defense: Two Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a17km8zldyoj",
    "d": "2026-12-14T08:26:13.797Z",
@@ -7301,6 +7291,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: MacLeod Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d68daivsqm",
+   "d": "2026-12-14T09:30:37.591Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g4",
+    "op": "A00|Grob Opening: Grob Gambit, Richter-Grob Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
