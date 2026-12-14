@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:26:17.085Z",
- "games": 702,
- "api": 567,
- "finished": 648,
+ "updated": "2026-12-14T06:26:33.974Z",
+ "games": 703,
+ "api": 568,
+ "finished": 649,
  "abandoned": 54,
- "plies": 76553,
- "nodes": 4582,
+ "plies": 76603,
+ "nodes": 4589,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 312,
+  "0-1": 313,
   "1/2-1/2": 55,
   "1-0": 281
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 304,
+  "e4": 305,
   "Nf3": 62,
   "d4": 210,
   "Nc3": 9,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2848,25 +2848,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a4jes808f4q",
-   "d": "2026-12-14T05:44:37.974Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C01|French Defense: Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "akwgnhym84h",
    "d": "2026-12-14T05:45:04.288Z",
@@ -5692,6 +5673,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27e978sjuj9",
+   "d": "2026-12-14T06:26:30.595Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 50,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,

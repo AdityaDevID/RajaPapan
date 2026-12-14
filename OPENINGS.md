@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.26 WIB · 306 pembukaan berbeda dari 702 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.26 WIB · 306 pembukaan berbeda dari 703 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -16,9 +16,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 7 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
 | 8 | D00 | Queen's Pawn Game | **10** | 2 / 0 | 0 | 0 | 1 |
 | 9 | A06 | Zukertort Opening | **10** | 1 / 0 | 0 | 0 | 1 |
-| 10 | B01 | Scandinavian Defense: Kiel Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 11 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
-| 12 | C20 | King's Pawn Game | **8** | 0 / 0 | 0 | 0 | 0 |
+| 10 | C20 | King's Pawn Game | **9** | 0 / 0 | 0 | 0 | 0 |
+| 11 | B01 | Scandinavian Defense: Kiel Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 12 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
 | 13 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 14 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 15 | A45 | Indian Defense | **7** | 2 / 0 | 0 | 0 | 1 |
