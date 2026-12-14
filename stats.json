@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:59:29.606Z",
- "games": 2205,
- "api": 2069,
- "finished": 2150,
+ "updated": "2026-12-14T14:59:36.682Z",
+ "games": 2206,
+ "api": 2070,
+ "finished": 2151,
  "abandoned": 55,
- "plies": 255205,
- "nodes": 15570,
+ "plies": 255271,
+ "nodes": 15580,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1003,
+  "0-1": 1004,
   "1/2-1/2": 148,
   "1-0": 999
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 977,
   "Nf3": 179,
-  "d4": 712,
+  "d4": 713,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -6256,28 +6256,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A45|Indian Defense: Lazard Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2elzifjp1kz",
-   "d": "2026-12-14T14:06:55.575Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "arcy0jk4i8p",
    "d": "2026-12-14T14:07:19.441Z",
@@ -9103,6 +9093,25 @@
     "col": "",
     "fm": "e4",
     "op": "C23|Bishop's Opening: Boi Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoeqdbb6ufq",
+   "d": "2026-12-14T14:59:28.887Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Lazard Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
