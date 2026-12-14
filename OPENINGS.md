@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.55 WIB · 508 pembukaan berbeda dari 1.296 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.55 WIB · 508 pembukaan berbeda dari 1.297 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -31,13 +31,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 22 | B10 | Caro-Kann Defense | **9** | 0 / 0 | 0 | 0 | 0 |
 | 23 | A13 | English Opening: Agincourt Defense | **9** | 1 / 0 | 0 | 0 | 1 |
 | 24 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 25 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 26 | A05 | King's Indian Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 27 | C40 | King's Knight Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 28 | B00 | Nimzowitsch Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 29 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **8** | 0 / 0 | 0 | 0 | 0 |
-| 30 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 31 | A50 | Slav Indian | **8** | 0 / 0 | 0 | 0 | 0 |
+| 25 | A50 | Slav Indian | **9** | 0 / 0 | 0 | 0 | 0 |
+| 26 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 27 | A05 | King's Indian Attack | **8** | 0 / 0 | 0 | 0 | 0 |
+| 28 | C40 | King's Knight Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 29 | B00 | Nimzowitsch Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 30 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **8** | 0 / 0 | 0 | 0 | 0 |
+| 31 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
 | 32 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 33 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 34 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
