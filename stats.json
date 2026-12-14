@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:14:36.450Z",
- "games": 1722,
- "api": 1586,
- "finished": 1667,
+ "updated": "2026-12-14T12:14:40.631Z",
+ "games": 1723,
+ "api": 1587,
+ "finished": 1668,
  "abandoned": 55,
- "plies": 195668,
- "nodes": 12145,
+ "plies": 195788,
+ "nodes": 12149,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 787,
+  "0-1": 788,
   "1/2-1/2": 109,
   "1-0": 771
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 783,
   "Nf3": 146,
-  "d4": 533,
+  "d4": 534,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 33,
+   "n": 34,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5513,25 +5513,6 @@
  },
  "recent": [
   {
-   "gid": "akxwmtq6ajw",
-   "d": "2026-12-14T11:29:31.055Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "apjxnrqzz2v",
    "d": "2026-12-14T11:29:48.736Z",
    "c": {
@@ -8356,6 +8337,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anq44lt51ax",
+   "d": "2026-12-14T12:14:33.869Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 120,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
