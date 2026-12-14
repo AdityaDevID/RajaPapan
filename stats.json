@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:34:00.756Z",
- "games": 1587,
- "api": 1451,
- "finished": 1532,
+ "updated": "2026-12-14T11:34:16.513Z",
+ "games": 1588,
+ "api": 1452,
+ "finished": 1533,
  "abandoned": 55,
- "plies": 179609,
- "nodes": 11195,
+ "plies": 179858,
+ "nodes": 11204,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 728,
-  "1/2-1/2": 99,
+  "1/2-1/2": 100,
   "1-0": 705
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 722,
-  "Nf3": 135,
+  "Nf3": 136,
   "d4": 488,
   "Nc3": 22,
   "g3": 14,
@@ -642,7 +642,7 @@
    "none": 1
   },
   "A13|English Opening: Agincourt Defense": {
-   "n": 12,
+   "n": 13,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5225,25 +5225,6 @@
  },
  "recent": [
   {
-   "gid": "a8gd9v49m05",
-   "d": "2026-12-14T10:46:54.920Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Slav Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "apmqst75xa8",
    "d": "2026-12-14T10:47:20.250Z",
    "c": {
@@ -8068,6 +8049,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1toteeeaec",
+   "d": "2026-12-14T11:34:12.851Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 249,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A13|English Opening: Agincourt Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
