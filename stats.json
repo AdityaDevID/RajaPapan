@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:18:13.794Z",
- "games": 2388,
- "api": 2252,
- "finished": 2333,
+ "updated": "2026-12-14T16:18:27.253Z",
+ "games": 2389,
+ "api": 2253,
+ "finished": 2334,
  "abandoned": 55,
- "plies": 277091,
- "nodes": 16822,
+ "plies": 277266,
+ "nodes": 16830,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1084,
-  "1/2-1/2": 164,
+  "1/2-1/2": 165,
   "1-0": 1085
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1069,
   "Nf3": 192,
-  "d4": 765,
+  "d4": 766,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -6499,28 +6499,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B08|Pirc Defense: Classical Variation, Quiet System, Czech Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1r43trywd5f",
-   "d": "2026-12-14T15:15:08.339Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "akdhyi0spo4",
    "d": "2026-12-14T15:15:38.193Z",
@@ -9346,6 +9336,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dx8yvfrx4y",
+   "d": "2026-12-14T16:18:22.556Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 175,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "B08|Pirc Defense: Classical Variation, Quiet System, Czech Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
