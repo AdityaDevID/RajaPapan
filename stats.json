@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:06:47.715Z",
- "games": 833,
- "api": 698,
- "finished": 779,
+ "updated": "2026-12-14T07:07:16.012Z",
+ "games": 834,
+ "api": 699,
+ "finished": 780,
  "abandoned": 54,
- "plies": 90418,
- "nodes": 5618,
+ "plies": 90550,
+ "nodes": 5626,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 365,
+  "0-1": 366,
   "1/2-1/2": 58,
   "1-0": 356
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 364,
+  "e4": 365,
   "Nf3": 75,
   "d4": 252,
   "Nc3": 12,
@@ -3349,28 +3349,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B23|Sicilian Defense: Closed, Chameleon Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a202mom1p7n4",
-   "d": "2026-12-14T06:21:25.806Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 192,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2an6te4iexn",
    "d": "2026-12-14T06:21:37.868Z",
@@ -6196,6 +6186,25 @@
     "col": "",
     "fm": "e4",
     "op": "B28|Sicilian Defense: O'Kelly Variation, Maróczy Bind",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aglek8mwq9w",
+   "d": "2026-12-14T07:07:11.936Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 132,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Chameleon Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
