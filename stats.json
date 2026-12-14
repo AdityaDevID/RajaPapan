@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:54:04.775Z",
- "games": 2326,
- "api": 2190,
- "finished": 2271,
+ "updated": "2026-12-14T15:54:09.035Z",
+ "games": 2327,
+ "api": 2191,
+ "finished": 2272,
  "abandoned": 55,
- "plies": 269529,
- "nodes": 16392,
+ "plies": 269663,
+ "nodes": 16400,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1060,
+  "0-1": 1061,
   "1/2-1/2": 159,
   "1-0": 1052
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1042,
+  "e4": 1043,
   "Nf3": 187,
   "d4": 743,
   "Nc3": 34,
@@ -1353,7 +1353,7 @@
    "none": 0
   },
   "B02|Alekhine Defense: Normal Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6431,25 +6431,6 @@
  },
  "recent": [
   {
-   "gid": "alkjs2nrtrv",
-   "d": "2026-12-14T14:48:42.483Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "akroumi6of0",
    "d": "2026-12-14T14:48:53.007Z",
    "c": {
@@ -9274,6 +9255,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rd2l3nzqev",
+   "d": "2026-12-14T15:54:04.573Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 134,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
