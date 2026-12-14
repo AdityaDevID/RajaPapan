@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:00:00.163Z",
- "games": 2208,
- "api": 2072,
- "finished": 2153,
+ "updated": "2026-12-14T15:01:24.658Z",
+ "games": 2209,
+ "api": 2073,
+ "finished": 2154,
  "abandoned": 55,
- "plies": 255569,
- "nodes": 15595,
+ "plies": 255612,
+ "nodes": 15603,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1004,
   "1/2-1/2": 149,
-  "1-0": 1000
+  "1-0": 1001
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 978,
+  "e4": 979,
   "Nf3": 179,
   "d4": 713,
   "Nc3": 34,
@@ -2487,7 +2487,7 @@
    "none": 0
   },
   "C00|Rat Defense: Small Center Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6278,25 +6278,6 @@
  },
  "recent": [
   {
-   "gid": "algumv7g4ap",
-   "d": "2026-12-14T14:07:30.913Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D70|Neo-Grünfeld Defense: with Nf3",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a249qczqasfs",
    "d": "2026-12-14T14:07:39.015Z",
    "c": {
@@ -9121,6 +9102,25 @@
     "col": "",
     "fm": "e4",
     "op": "B28|Sicilian Defense: O'Kelly Variation, Normal System, Zagorovsky Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "abpi053xtmp",
+   "d": "2026-12-14T15:01:12.373Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 43,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|Rat Defense: Small Center Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
