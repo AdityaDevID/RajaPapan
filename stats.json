@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:21:47.917Z",
- "games": 1213,
- "api": 1077,
- "finished": 1158,
+ "updated": "2026-12-14T09:22:39.952Z",
+ "games": 1214,
+ "api": 1078,
+ "finished": 1159,
  "abandoned": 55,
- "plies": 135642,
- "nodes": 8485,
+ "plies": 135764,
+ "nodes": 8494,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 546,
+  "0-1": 547,
   "1/2-1/2": 84,
   "1-0": 528
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 547,
+  "e4": 548,
   "Nf3": 102,
   "d4": 369,
   "Nc3": 16,
@@ -1884,7 +1884,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Declined Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4369,25 +4369,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a17vb1tmq1cl",
-   "d": "2026-12-14T08:16:00.322Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Morphy Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ehpuvxcco5",
    "d": "2026-12-14T08:16:37.492Z",
@@ -7220,6 +7201,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11nt47jvhpt",
+   "d": "2026-12-14T09:22:36.571Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Declined Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
