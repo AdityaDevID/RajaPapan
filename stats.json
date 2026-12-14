@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:58:07.062Z",
- "games": 1015,
- "api": 880,
- "finished": 961,
+ "updated": "2026-12-14T07:58:14.636Z",
+ "games": 1016,
+ "api": 881,
+ "finished": 962,
  "abandoned": 54,
- "plies": 111889,
- "nodes": 7016,
+ "plies": 111950,
+ "nodes": 7024,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 455,
   "1/2-1/2": 63,
-  "1-0": 443
+  "1-0": 444
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 447,
   "Nf3": 89,
-  "d4": 310,
+  "d4": 311,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1o5jwrhdfci",
-   "d": "2026-12-14T07:17:10.948Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 128,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C02|French Defense: Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ufwvsasqfy",
    "d": "2026-12-14T07:18:00.209Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ad8ggpheuun",
+   "d": "2026-12-14T07:57:58.930Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
