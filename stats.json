@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:06:03.877Z",
- "games": 410,
- "api": 276,
- "finished": 356,
+ "updated": "2026-12-14T02:07:31.009Z",
+ "games": 411,
+ "api": 277,
+ "finished": 357,
  "abandoned": 54,
- "plies": 45379,
- "nodes": 2438,
+ "plies": 45469,
+ "nodes": 2441,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 178,
+  "0-1": 179,
   "1/2-1/2": 44,
   "1-0": 134
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 48,
+  "c4": 49,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1707,28 +1707,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A58|Benko Gambit Accepted: Fully Accepted Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a233q14panr6",
-   "d": "2026-12-13T19:02:53.105Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25ls0qg49zt",
    "d": "2026-12-13T19:05:44.382Z",
@@ -4567,6 +4557,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10bbzh8zp0z",
+   "d": "2026-12-14T02:07:22.685Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 90,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A58|Benko Gambit Accepted: Fully Accepted Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
