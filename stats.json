@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:38:23.600Z",
- "games": 942,
- "api": 807,
- "finished": 888,
+ "updated": "2026-12-14T07:38:38.958Z",
+ "games": 943,
+ "api": 808,
+ "finished": 889,
  "abandoned": 54,
- "plies": 103150,
- "nodes": 6463,
+ "plies": 103215,
+ "nodes": 6471,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 418,
   "1/2-1/2": 59,
-  "1-0": 411
+  "1-0": 412
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 405,
+  "e4": 406,
   "Nf3": 86,
   "d4": 289,
   "Nc3": 14,
@@ -3673,28 +3673,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B02|Alekhine Defense: Spielmann Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "akhxwxs852n",
-   "d": "2026-12-14T06:55:00.582Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 262,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "azqai4imydb",
    "d": "2026-12-14T06:55:26.820Z",
@@ -6520,6 +6510,25 @@
     "col": "",
     "fm": "d4",
     "op": "A53|Old Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21b3nilzkt6",
+   "d": "2026-12-14T07:38:35.258Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B02|Alekhine Defense: Spielmann Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
