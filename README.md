@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1969-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13881-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1970-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13890-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-645-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.969** |
-| 🔌 Di antaranya dari API publik | 1.833 |
-| ✅ Selesai | 1.914 |
+| 🎮 Total pertandingan | **1.970** |
+| 🔌 Di antaranya dari API publik | 1.834 |
+| ✅ Selesai | 1.915 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.881** |
-| ♟️ Total langkah dimainkan (semua game) | 225.830 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.890** |
+| ♟️ Total langkah dimainkan (semua game) | 225.897 |
 | 📖 Pembukaan berbeda yang muncul | 645 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,7 +81,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `e4` — 883× (44,8%)
 - `d4` — 625× (31,7%)
 - `Nf3` — 166× (8,4%)
-- `c4` — 163× (8,3%)
+- `c4` — 164× (8,3%)
 - `Nc3` — 29× (1,5%)
 - `f4` — 25× (1,3%)
 - `b3` — 18× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.38 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation, Normal Variation | 67 |
 | 14 Des 2026, 20.38 WIB | ⚪ Putih menang | 🔌 API | Bogo-Indian Defense: Grünfeld Variation | 85 |
 | 14 Des 2026, 20.37 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Closed | 85 |
 | 14 Des 2026, 20.37 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: O'Kelly Variation, Normal System | 73 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.35 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit: Paulsen Countergambit | 159 |
 | 14 Des 2026, 20.35 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense | 99 |
 | 14 Des 2026, 20.35 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 142 |
-| 14 Des 2026, 20.35 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: London System | 141 |
 
 ## 🗂️ Cara data disimpan
 

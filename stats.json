@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:38:20.929Z",
- "games": 1969,
- "api": 1833,
- "finished": 1914,
+ "updated": "2026-12-14T13:38:27.910Z",
+ "games": 1970,
+ "api": 1834,
+ "finished": 1915,
  "abandoned": 55,
- "plies": 225830,
- "nodes": 13881,
+ "plies": 225897,
+ "nodes": 13890,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 893,
   "1/2-1/2": 127,
-  "1-0": 894
+  "1-0": 895
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 25,
-  "c4": 163,
+  "c4": 164,
   "Nh3": 1,
   "b4": 8,
   "c3": 2,
@@ -1983,7 +1983,7 @@
    "none": 0
   },
   "A34|English Opening: Symmetrical Variation, Normal Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5900,25 +5900,6 @@
  },
  "recent": [
   {
-   "gid": "aexvz2bxqoo",
-   "d": "2026-12-14T12:49:20.968Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Mengarini's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1c80r8ir1u1",
    "d": "2026-12-14T12:49:44.715Z",
    "c": {
@@ -8743,6 +8724,25 @@
     "col": "",
     "fm": "c4",
     "op": "E11|Bogo-Indian Defense: Grünfeld Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axwi8cdbd9",
+   "d": "2026-12-14T13:38:16.128Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A34|English Opening: Symmetrical Variation, Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
