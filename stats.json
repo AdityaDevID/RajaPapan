@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:01:21.763Z",
- "games": 2038,
- "api": 1902,
- "finished": 1983,
+ "updated": "2026-12-14T14:01:33.624Z",
+ "games": 2039,
+ "api": 1903,
+ "finished": 1984,
  "abandoned": 55,
- "plies": 234150,
- "nodes": 14391,
+ "plies": 234212,
+ "nodes": 14398,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 926,
+  "0-1": 927,
   "1/2-1/2": 133,
   "1-0": 924
  },
@@ -73,7 +73,7 @@
   "e4": 904,
   "Nf3": 170,
   "d4": 651,
-  "Nc3": 30,
+  "Nc3": 31,
   "g3": 19,
   "d3": 4,
   "f4": 28,
@@ -6022,28 +6022,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Hulsemann Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "asz60mnhu0j",
-   "d": "2026-12-14T13:13:38.682Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aty2y2vrli",
    "d": "2026-12-14T13:14:09.085Z",
@@ -8869,6 +8859,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Slav Indian: Kudischewitsch Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1dlob8siszp",
+   "d": "2026-12-14T14:01:27.966Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Hulsemann Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
