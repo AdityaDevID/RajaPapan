@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.40 WIB · 533 pembukaan berbeda dari 1.415 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.40 WIB · 533 pembukaan berbeda dari 1.416 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -35,13 +35,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 26 | A05 | King's Indian Attack | **9** | 0 / 0 | 0 | 0 | 0 |
 | 27 | C40 | King's Knight Opening | **9** | 0 / 0 | 0 | 0 | 0 |
 | 28 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 29 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 30 | B00 | Nimzowitsch Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 31 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 33 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 34 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 35 | A43 | Benoni Defense: French Benoni | **7** | 0 / 0 | 0 | 0 | 0 |
+| 29 | A43 | Benoni Defense: French Benoni | **8** | 0 / 0 | 0 | 0 | 0 |
+| 30 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 31 | B00 | Nimzowitsch Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 32 | D30 | Queen's Gambit Declined | **8** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
+| 34 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 35 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 36 | A30 | English Opening: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 37 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
 | 38 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
