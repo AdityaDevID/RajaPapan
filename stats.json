@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:50:31.189Z",
- "games": 2622,
- "api": 2486,
- "finished": 2567,
+ "updated": "2026-12-14T17:50:53.595Z",
+ "games": 2623,
+ "api": 2487,
+ "finished": 2568,
  "abandoned": 55,
- "plies": 306541,
- "nodes": 18367,
+ "plies": 306684,
+ "nodes": 18375,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1184,
   "1/2-1/2": 188,
-  "1-0": 1195
+  "1-0": 1196
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1175,
-  "Nf3": 208,
+  "Nf3": 209,
   "d4": 840,
   "Nc3": 37,
   "g3": 31,
@@ -156,7 +156,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Anti-Torre": {
-   "n": 9,
+   "n": 10,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6872,25 +6872,6 @@
  },
  "recent": [
   {
-   "gid": "a17vj4zbkd46",
-   "d": "2026-12-14T16:53:26.657Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a28nv21tpuxd",
    "d": "2026-12-14T16:54:00.716Z",
    "c": {
@@ -9715,6 +9696,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a23zmocbhjih",
+   "d": "2026-12-14T17:50:49.492Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 143,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Anti-Torre",
     "rt": {},
     "acc": 0,
     "stars": 0,
