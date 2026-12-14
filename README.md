@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1871-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13207-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1872-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13213-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-624-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.871** |
-| 🔌 Di antaranya dari API publik | 1.735 |
-| ✅ Selesai | 1.816 |
+| 🎮 Total pertandingan | **1.872** |
+| 🔌 Di antaranya dari API publik | 1.736 |
+| ✅ Selesai | 1.817 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.207** |
-| ♟️ Total langkah dimainkan (semua game) | 213.789 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.213** |
+| ♟️ Total langkah dimainkan (semua game) | 213.925 |
 | 📖 Pembukaan berbeda yang muncul | 624 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 842× (45%)
+- `e4` — 843× (45%)
 - `d4` — 588× (31,4%)
 - `Nf3` — 159× (8,5%)
 - `c4` — 154× (8,2%)
@@ -115,12 +115,13 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 17 | B10 | Caro-Kann Defense | **16** | 0 / 0 | 0 | 0 | 0 |
 | 18 | B00 | Nimzowitsch Defense: Mikenas Variation | **16** | 0 / 0 | 0 | 0 | 0 |
 | 19 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
-| 20 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
+| 20 | A43 | Benoni Defense: French Benoni | **15** | 0 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.08 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: French Benoni | 136 |
 | 14 Des 2026, 20.08 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 88 |
 | 14 Des 2026, 20.07 WIB | ⚪ Putih menang | 🔌 API | Queen's Indian Defense, with e3 | 119 |
 | 14 Des 2026, 20.07 WIB | ⚫ Hitam menang | 🔌 API | Italian Game: Two Knights Defense | 182 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.06 WIB | ⚪ Putih menang | 🔌 API | Center Game: Normal Variation | 203 |
 | 14 Des 2026, 20.06 WIB | ⚪ Putih menang | 🔌 API | Queen's Indian Accelerated | 173 |
 | 14 Des 2026, 20.06 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense | 135 |
-| 14 Des 2026, 20.06 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 54 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:08:22.447Z",
- "games": 1871,
- "api": 1735,
- "finished": 1816,
+ "updated": "2026-12-14T13:08:29.637Z",
+ "games": 1872,
+ "api": 1736,
+ "finished": 1817,
  "abandoned": 55,
- "plies": 213789,
- "nodes": 13207,
+ "plies": 213925,
+ "nodes": 13213,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 848,
+  "0-1": 849,
   "1/2-1/2": 120,
   "1-0": 848
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 842,
+  "e4": 843,
   "Nf3": 159,
   "d4": 588,
   "Nc3": 27,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5711,25 +5711,6 @@
  },
  "recent": [
   {
-   "gid": "a222hrt6eznl",
-   "d": "2026-12-14T12:14:32.799Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 165,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "anq44lt51ax",
    "d": "2026-12-14T12:14:33.869Z",
    "c": {
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21wixq4g99z",
+   "d": "2026-12-14T13:08:15.057Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
