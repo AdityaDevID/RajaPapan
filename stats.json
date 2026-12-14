@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:05:24.260Z",
- "games": 1034,
- "api": 899,
- "finished": 980,
+ "updated": "2026-12-14T08:05:35.172Z",
+ "games": 1035,
+ "api": 900,
+ "finished": 981,
  "abandoned": 54,
- "plies": 114092,
- "nodes": 7166,
+ "plies": 114174,
+ "nodes": 7168,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 466,
+  "0-1": 467,
   "1/2-1/2": 65,
   "1-0": 449
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 456,
   "Nf3": 91,
-  "d4": 317,
+  "d4": 318,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3955,25 +3955,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2erjgoqbnef",
-   "d": "2026-12-14T07:22:31.192Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 183,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "E04|Catalan Opening: Open Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a29xg3weduiq",
    "d": "2026-12-14T07:22:38.786Z",
@@ -6799,6 +6780,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3oja1dpjm7",
+   "d": "2026-12-14T08:05:30.799Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 82,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
