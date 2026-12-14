@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:58:45.322Z",
- "games": 2028,
- "api": 1892,
- "finished": 1973,
+ "updated": "2026-12-14T13:59:02.840Z",
+ "games": 2029,
+ "api": 1893,
+ "finished": 1974,
  "abandoned": 55,
- "plies": 232825,
- "nodes": 14316,
+ "plies": 233034,
+ "nodes": 14321,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 921,
   "1/2-1/2": 132,
-  "1-0": 920
+  "1-0": 921
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 902,
+  "e4": 903,
   "Nf3": 170,
   "d4": 646,
   "Nc3": 30,
@@ -5995,28 +5995,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B33|Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ahhij0glvz0",
-   "d": "2026-12-14T13:10:22.675Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A54|Old Indian Defense: Ukrainian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2dqqh2no0ed",
    "d": "2026-12-14T13:10:28.112Z",
@@ -8842,6 +8832,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a72hsynty6d",
+   "d": "2026-12-14T13:58:58.669Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 209,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B33|Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
