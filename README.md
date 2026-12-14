@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2357-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16603-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2358-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16608-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-709-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.357** |
-| 🔌 Di antaranya dari API publik | 2.221 |
-| ✅ Selesai | 2.302 |
+| 🎮 Total pertandingan | **2.358** |
+| 🔌 Di antaranya dari API publik | 2.222 |
+| ✅ Selesai | 2.303 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.603** |
-| ♟️ Total langkah dimainkan (semua game) | 273.713 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.608** |
+| ♟️ Total langkah dimainkan (semua game) | 273.800 |
 | 📖 Pembukaan berbeda yang muncul | 709 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.056× (44,8%)
+- `e4` — 1.057× (44,8%)
 - `d4` — 754× (32%)
 - `c4` — 193× (8,2%)
 - `Nf3` — 188× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.06 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 87 |
 | 14 Des 2026, 23.06 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: Rubinstein System | 85 |
 | 14 Des 2026, 23.05 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 205 |
 | 14 Des 2026, 23.05 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Spike Variation | 150 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.03 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Closed | 121 |
 | 14 Des 2026, 23.03 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Marshall Defense | 63 |
 | 14 Des 2026, 23.03 WIB | ⚫ Hitam menang | 🔌 API | Rapport-Jobava System | 84 |
-| 14 Des 2026, 23.03 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Löwenthal Variation | 259 |
 
 ## 🗂️ Cara data disimpan
 
