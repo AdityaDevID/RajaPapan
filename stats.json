@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:48:51.455Z",
- "games": 1441,
- "api": 1305,
- "finished": 1386,
+ "updated": "2026-12-14T10:49:04.575Z",
+ "games": 1442,
+ "api": 1306,
+ "finished": 1387,
  "abandoned": 55,
- "plies": 163269,
- "nodes": 10154,
+ "plies": 163531,
+ "nodes": 10161,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 645,
+  "0-1": 646,
   "1/2-1/2": 96,
   "1-0": 645
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 651,
   "Nf3": 121,
-  "d4": 443,
+  "d4": 444,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -4951,28 +4951,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D48|Semi-Slav Defense: Meran Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a453nfqh45k",
-   "d": "2026-12-14T09:53:33.121Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wdvhao1q15",
    "d": "2026-12-14T09:54:11.737Z",
@@ -7798,6 +7788,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "av9474e6he",
+   "d": "2026-12-14T10:49:00.478Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 262,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D48|Semi-Slav Defense: Meran Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
