@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:07:14.463Z",
- "games": 1867,
- "api": 1731,
- "finished": 1812,
+ "updated": "2026-12-14T13:07:18.619Z",
+ "games": 1868,
+ "api": 1732,
+ "finished": 1813,
  "abandoned": 55,
- "plies": 213278,
- "nodes": 13187,
+ "plies": 213400,
+ "nodes": 13193,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 845,
+  "0-1": 846,
   "1/2-1/2": 120,
   "1-0": 847
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 840,
   "Nf3": 159,
-  "d4": 587,
+  "d4": 588,
   "Nc3": 27,
   "g3": 17,
   "d3": 4,
@@ -5698,28 +5698,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D80|Grünfeld Defense: Lutikov Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ac58yrl0n50",
-   "d": "2026-12-14T12:13:36.240Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 83,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A06|Zukertort Opening: Reversed Mexican Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ab94azrmycj",
    "d": "2026-12-14T12:13:43.258Z",
@@ -8545,6 +8535,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|Rat Defense: Small Center Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12ta09jg280",
+   "d": "2026-12-14T13:07:11.558Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D80|Grünfeld Defense: Lutikov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
