@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:37:25.469Z",
- "games": 743,
- "api": 608,
- "finished": 689,
+ "updated": "2026-12-14T06:38:03.899Z",
+ "games": 744,
+ "api": 609,
+ "finished": 690,
  "abandoned": 54,
- "plies": 80737,
- "nodes": 4916,
+ "plies": 80811,
+ "nodes": 4923,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 331,
+  "0-1": 332,
   "1/2-1/2": 55,
   "1-0": 303
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 323,
+  "e4": 324,
   "Nf3": 69,
   "d4": 221,
   "Nc3": 9,
@@ -2694,7 +2694,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Woodchuck Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2992,25 +2992,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2epgkbl0esm",
-   "d": "2026-12-14T05:56:14.142Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 138,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "B27|Pterodactyl Defense: Sicilian, Benoni Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a22hueyykt6v",
    "d": "2026-12-14T05:56:12.006Z",
@@ -5836,6 +5817,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aatpyzpa3n7",
+   "d": "2026-12-14T06:38:00.035Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
