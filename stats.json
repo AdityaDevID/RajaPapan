@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:34:23.340Z",
- "games": 518,
- "api": 383,
- "finished": 464,
+ "updated": "2026-12-14T05:34:48.949Z",
+ "games": 519,
+ "api": 384,
+ "finished": 465,
  "abandoned": 54,
- "plies": 58370,
- "nodes": 3058,
+ "plies": 58438,
+ "nodes": 3067,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 230,
+  "0-1": 231,
   "1/2-1/2": 46,
   "1-0": 188
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 222,
   "Nf3": 49,
-  "d4": 149,
+  "d4": 150,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -2059,28 +2059,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E60|Indian Defense: Anti-Grünfeld, Basman-Williams Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "amcadt3xg06",
-   "d": "2026-12-14T00:08:06.319Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D30|Queen's Gambit Declined",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqin08bm7tf",
    "d": "2026-12-14T00:12:02.740Z",
@@ -4913,6 +4903,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Scotch Variation, Belgrade Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cm5u3rmaed",
+   "d": "2026-12-14T05:34:45.353Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E60|Indian Defense: Anti-Grünfeld, Basman-Williams Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
