@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:13:28.295Z",
- "games": 391,
- "api": 257,
- "finished": 337,
+ "updated": "2026-12-14T01:15:07.451Z",
+ "games": 392,
+ "api": 258,
+ "finished": 338,
  "abandoned": 54,
- "plies": 43051,
+ "plies": 43142,
  "nodes": 2384,
  "accSum": 7199,
  "accN": 81,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 170,
   "1/2-1/2": 43,
-  "1-0": 124
+  "1-0": 125
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 165,
+  "e4": 166,
   "Nf3": 36,
   "d4": 114,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 27,
+   "n": 28,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1692,25 +1692,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a4qgpf0tmwr",
-   "d": "2026-12-13T18:11:50.330Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a8ubnt55dpo",
    "d": "2026-12-13T18:12:45.094Z",
@@ -4549,6 +4530,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Ross Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2cj3zyt1e03",
+   "d": "2026-12-14T01:14:55.786Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
