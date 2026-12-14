@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2017-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14258-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2018-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14265-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-655-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 20.53 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 20.54 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.017** |
-| 🔌 Di antaranya dari API publik | 1.881 |
-| ✅ Selesai | 1.962 |
+| 🎮 Total pertandingan | **2.018** |
+| 🔌 Di antaranya dari API publik | 1.882 |
+| ✅ Selesai | 1.963 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.258** |
-| ♟️ Total langkah dimainkan (semua game) | 231.544 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.265** |
+| ♟️ Total langkah dimainkan (semua game) | 231.609 |
 | 📖 Pembukaan berbeda yang muncul | 655 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 894× (44,3%)
+- `e4` — 895× (44,4%)
 - `d4` — 643× (31,9%)
 - `Nf3` — 170× (8,4%)
 - `c4` — 170× (8,4%)
@@ -102,10 +102,10 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 4 | C20 | King's Pawn Game | **33** | 0 / 0 | 0 | 0 | 0 |
 | 5 | D00 | Queen's Pawn Game | **31** | 2 / 0 | 0 | 0 | 1 |
 | 6 | A40 | Queen's Pawn Game: Modern Defense | **31** | 0 / 0 | 0 | 0 | 0 |
-| 7 | A45 | Indian Defense | **25** | 2 / 0 | 0 | 0 | 1 |
-| 8 | A40 | Queen's Pawn Game | **25** | 0 / 0 | 0 | 0 | 0 |
-| 9 | A20 | English Opening: King's English Variation | **24** | 2 / 0 | 0 | 0 | 1 |
-| 10 | C00 | French Defense: Normal Variation | **24** | 0 / 0 | 0 | 0 | 0 |
+| 7 | C00 | French Defense: Normal Variation | **25** | 0 / 0 | 0 | 0 | 0 |
+| 8 | A45 | Indian Defense | **25** | 2 / 0 | 0 | 0 | 1 |
+| 9 | A40 | Queen's Pawn Game | **25** | 0 / 0 | 0 | 0 | 0 |
+| 10 | A20 | English Opening: King's English Variation | **24** | 2 / 0 | 0 | 0 | 1 |
 | 11 | E10 | Indian Defense: Anti-Nimzo-Indian | **24** | 0 / 0 | 0 | 0 | 0 |
 | 12 | A06 | Zukertort Opening | **24** | 1 / 0 | 0 | 0 | 1 |
 | 13 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.54 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 65 |
 | 14 Des 2026, 20.53 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 88 |
 | 14 Des 2026, 20.53 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Falkbeer Variation | 117 |
 | 14 Des 2026, 20.52 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 84 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.52 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Scheveningen Variation, Tal Variation | 59 |
 | 14 Des 2026, 20.52 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, Queen's Indian Formation | 116 |
 | 14 Des 2026, 20.50 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Accelerated Dragon, Maróczy Bind | 116 |
-| 14 Des 2026, 20.50 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Banzai-Leong Gambit | 68 |
 
 ## 🗂️ Cara data disimpan
 

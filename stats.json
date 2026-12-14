@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:53:51.179Z",
- "games": 2017,
- "api": 1881,
- "finished": 1962,
+ "updated": "2026-12-14T13:54:45.361Z",
+ "games": 2018,
+ "api": 1882,
+ "finished": 1963,
  "abandoned": 55,
- "plies": 231544,
- "nodes": 14258,
+ "plies": 231609,
+ "nodes": 14265,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 917,
   "1/2-1/2": 132,
-  "1-0": 913
+  "1-0": 914
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 894,
+  "e4": 895,
   "Nf3": 170,
   "d4": 643,
   "Nc3": 30,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 24,
+   "n": 25,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5990,25 +5990,6 @@
  },
  "recent": [
   {
-   "gid": "a12ta09jg280",
-   "d": "2026-12-14T13:07:11.558Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D80|Grünfeld Defense: Lutikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vxvwo925up",
    "d": "2026-12-14T13:07:18.878Z",
    "c": {
@@ -8833,6 +8814,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9tzl57hw9s",
+   "d": "2026-12-14T13:54:41.604Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
