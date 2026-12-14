@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.23 WIB · 714 pembukaan berbeda dari 2.401 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.23 WIB · 714 pembukaan berbeda dari 2.402 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -54,20 +54,20 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 45 | A48 | Queen's Pawn Game: Barry Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 46 | B23 | Sicilian Defense: Closed | **10** | 1 / 0 | 0 | 0 | 1 |
 | 47 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
-| 48 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 49 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
-| 50 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 51 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
-| 52 | A53 | Old Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 53 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 54 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
-| 55 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
-| 56 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 57 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
-| 58 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 59 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 60 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 61 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A46 | Indian Defense: Knights Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 49 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 50 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
+| 51 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 52 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
+| 53 | A53 | Old Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 54 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 55 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
+| 56 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
+| 57 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 58 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
+| 59 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 60 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 61 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 62 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 63 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 64 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
