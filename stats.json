@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:16:53.410Z",
- "games": 2535,
- "api": 2399,
- "finished": 2480,
+ "updated": "2026-12-14T17:17:41.477Z",
+ "games": 2536,
+ "api": 2400,
+ "finished": 2481,
  "abandoned": 55,
- "plies": 295349,
- "nodes": 17791,
+ "plies": 295518,
+ "nodes": 17796,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1144,
   "1/2-1/2": 182,
-  "1-0": 1154
+  "1-0": 1155
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1133,
   "Nf3": 200,
-  "d4": 814,
+  "d4": 815,
   "Nc3": 35,
   "g3": 30,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 37,
+   "n": 38,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6746,25 +6746,6 @@
  },
  "recent": [
   {
-   "gid": "a1sv3nn5jp9s",
-   "d": "2026-12-14T16:17:54.915Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Modern Transfer",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ard27gb7w9a",
    "d": "2026-12-14T16:17:54.758Z",
    "c": {
@@ -9589,6 +9570,25 @@
     "col": "",
     "fm": "c4",
     "op": "A35|English Opening: Symmetrical Variation, Two Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12y1eyej9rr",
+   "d": "2026-12-14T17:17:37.043Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 169,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
