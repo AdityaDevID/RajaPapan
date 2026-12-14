@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:50:38.772Z",
- "games": 2005,
- "api": 1869,
- "finished": 1950,
+ "updated": "2026-12-14T13:50:45.023Z",
+ "games": 2006,
+ "api": 1870,
+ "finished": 1951,
  "abandoned": 55,
- "plies": 230187,
- "nodes": 14162,
+ "plies": 230330,
+ "nodes": 14166,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 912,
   "1/2-1/2": 131,
-  "1-0": 907
+  "1-0": 908
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 890,
   "Nf3": 168,
-  "d4": 640,
+  "d4": 641,
   "Nc3": 29,
   "g3": 18,
   "d3": 4,
@@ -2748,7 +2748,7 @@
    "none": 0
   },
   "A49|Indian Defense: Przepiorka Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5954,25 +5954,6 @@
  },
  "recent": [
   {
-   "gid": "a1ejbja37apo",
-   "d": "2026-12-14T13:03:51.627Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "abjanquy0js",
    "d": "2026-12-14T12:59:39.100Z",
    "c": {
@@ -8797,6 +8778,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c64s4zo2gg",
+   "d": "2026-12-14T13:50:40.591Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 143,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A49|Indian Defense: Przepiorka Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
