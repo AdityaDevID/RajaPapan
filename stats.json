@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:48:02.854Z",
- "games": 2174,
- "api": 2038,
- "finished": 2119,
+ "updated": "2026-12-14T14:48:20.166Z",
+ "games": 2175,
+ "api": 2039,
+ "finished": 2120,
  "abandoned": 55,
- "plies": 250768,
- "nodes": 15337,
+ "plies": 250855,
+ "nodes": 15345,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 988,
   "1/2-1/2": 146,
-  "1-0": 985
+  "1-0": 986
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 964,
-  "Nf3": 176,
+  "Nf3": 177,
   "d4": 703,
   "Nc3": 34,
   "g3": 23,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 27,
+   "n": 28,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6215,25 +6215,6 @@
  },
  "recent": [
   {
-   "gid": "a1rjzj8t1iu5",
-   "d": "2026-12-14T13:57:32.469Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C47|Four Knights Game: Scotch Variation, Oxford Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "atlt8amwq0e",
    "d": "2026-12-14T13:57:40.741Z",
    "c": {
@@ -9058,6 +9039,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12la1yxx6of",
+   "d": "2026-12-14T14:48:15.807Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
