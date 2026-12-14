@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 18.14 WIB · 560 pembukaan berbeda dari 1.526 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 18.15 WIB · 560 pembukaan berbeda dari 1.527 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -18,8 +18,8 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 9 | A45 | Indian Defense | **18** | 2 / 0 | 0 | 0 | 1 |
 | 10 | C00 | French Defense: Normal Variation | **17** | 0 / 0 | 0 | 0 | 0 |
 | 11 | E10 | Indian Defense: Anti-Nimzo-Indian | **17** | 0 / 0 | 0 | 0 | 0 |
-| 12 | A40 | Queen's Pawn Game: Modern Defense | **17** | 0 / 0 | 0 | 0 | 0 |
-| 13 | A40 | Queen's Pawn Game | **16** | 0 / 0 | 0 | 0 | 0 |
+| 12 | A40 | Queen's Pawn Game | **17** | 0 / 0 | 0 | 0 | 0 |
+| 13 | A40 | Queen's Pawn Game: Modern Defense | **17** | 0 / 0 | 0 | 0 | 0 |
 | 14 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
 | 15 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
 | 16 | A45 | Indian Defense: Accelerated London System | **15** | 0 / 0 | 0 | 0 | 0 |

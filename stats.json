@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:14:42.933Z",
- "games": 1526,
- "api": 1390,
- "finished": 1471,
+ "updated": "2026-12-14T11:15:13.909Z",
+ "games": 1527,
+ "api": 1391,
+ "finished": 1472,
  "abandoned": 55,
- "plies": 172566,
- "nodes": 10767,
+ "plies": 172674,
+ "nodes": 10775,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 691,
+  "0-1": 692,
   "1/2-1/2": 96,
   "1-0": 684
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 697,
   "Nf3": 129,
-  "d4": 466,
+  "d4": 467,
   "Nc3": 21,
   "g3": 14,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5135,25 +5135,6 @@
  },
  "recent": [
   {
-   "gid": "ac1jy0lcxf0",
-   "d": "2026-12-14T10:29:02.910Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 45,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C60|Ruy Lopez",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a278i1a531d3",
    "d": "2026-12-14T10:29:15.772Z",
    "c": {
@@ -7978,6 +7959,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A35|English Opening: Symmetrical Variation, Four Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12mfib3f8zv",
+   "d": "2026-12-14T11:15:09.527Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
