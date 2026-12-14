@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:12:00.461Z",
- "games": 1051,
- "api": 916,
- "finished": 997,
+ "updated": "2026-12-14T08:12:11.665Z",
+ "games": 1052,
+ "api": 917,
+ "finished": 998,
  "abandoned": 54,
- "plies": 115888,
- "nodes": 7287,
+ "plies": 116049,
+ "nodes": 7297,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 479,
   "1/2-1/2": 66,
-  "1-0": 452
+  "1-0": 453
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 464,
-  "Nf3": 92,
+  "Nf3": 93,
   "d4": 323,
   "Nc3": 14,
   "g3": 6,
@@ -3979,28 +3979,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A41|Queen's Pawn Game: Rossolimo Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1muflgshpd3",
-   "d": "2026-12-14T07:27:43.222Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 78,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1o68q9fmxif",
    "d": "2026-12-14T07:27:49.427Z",
@@ -6826,6 +6816,25 @@
     "col": "",
     "fm": "d4",
     "op": "A84|Dutch Defense: Bellon Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4abig86u72",
+   "d": "2026-12-14T08:12:07.935Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 161,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A41|Queen's Pawn Game: Rossolimo Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
