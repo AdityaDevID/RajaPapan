@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:42:52.210Z",
- "games": 1618,
- "api": 1482,
- "finished": 1563,
+ "updated": "2026-12-14T11:43:00.372Z",
+ "games": 1619,
+ "api": 1483,
+ "finished": 1564,
  "abandoned": 55,
- "plies": 183394,
- "nodes": 11408,
+ "plies": 183661,
+ "nodes": 11418,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 740,
   "1/2-1/2": 103,
-  "1-0": 720
+  "1-0": 721
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 735,
-  "Nf3": 139,
+  "Nf3": 140,
   "d4": 498,
   "Nc3": 22,
   "g3": 14,
@@ -1272,7 +1272,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5270,25 +5270,6 @@
  },
  "recent": [
   {
-   "gid": "a1316wa0f1va",
-   "d": "2026-12-14T10:58:44.491Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 134,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A54|Old Indian Defense: Ukrainian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aatfzq89vad",
    "d": "2026-12-14T10:59:00.925Z",
    "c": {
@@ -8113,6 +8094,25 @@
     "col": "",
     "fm": "c4",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18xrjbzce1c",
+   "d": "2026-12-14T11:42:56.388Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 267,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
