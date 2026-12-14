@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:20:45.234Z",
- "games": 2547,
- "api": 2411,
- "finished": 2492,
+ "updated": "2026-12-14T17:20:51.294Z",
+ "games": 2548,
+ "api": 2412,
+ "finished": 2493,
  "abandoned": 55,
- "plies": 297209,
- "nodes": 17874,
+ "plies": 297288,
+ "nodes": 17878,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1147,
   "1/2-1/2": 183,
-  "1-0": 1162
+  "1-0": 1163
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1138,
   "Nf3": 201,
-  "d4": 819,
+  "d4": 820,
   "Nc3": 35,
   "g3": 30,
   "d3": 4,
@@ -1947,7 +1947,7 @@
    "none": 0
   },
   "A53|Old Indian Defense": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "a1wrflcr26s6",
-   "d": "2026-12-14T16:22:08.055Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A55|Old Indian Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1zrgwi7jbrf",
    "d": "2026-12-14T16:22:54.018Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "d4",
     "op": "E61|King's Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vi3wcqn4nr",
+   "d": "2026-12-14T17:20:39.716Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A53|Old Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
