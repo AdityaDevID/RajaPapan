@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:02:18.151Z",
- "games": 820,
- "api": 685,
- "finished": 766,
+ "updated": "2026-12-14T07:02:55.896Z",
+ "games": 821,
+ "api": 686,
+ "finished": 767,
  "abandoned": 54,
- "plies": 89088,
- "nodes": 5515,
+ "plies": 89144,
+ "nodes": 5521,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 360,
+  "0-1": 361,
   "1/2-1/2": 58,
   "1-0": 348
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 358,
   "Nf3": 75,
-  "d4": 247,
+  "d4": 248,
   "Nc3": 11,
   "g3": 5,
   "d3": 4,
@@ -1857,7 +1857,7 @@
    "none": 0
   },
   "A40|Kangaroo Defense: Keres Defense, Transpositional Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3298,25 +3298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1o3yvidj17y",
-   "d": "2026-12-14T06:16:46.074Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 39,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae900k4tpmc",
    "d": "2026-12-14T06:16:38.966Z",
@@ -6142,6 +6123,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1s46oypip8",
+   "d": "2026-12-14T07:02:52.215Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
