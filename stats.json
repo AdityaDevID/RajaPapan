@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:00:50.088Z",
- "games": 614,
- "api": 479,
- "finished": 560,
+ "updated": "2026-12-14T06:01:27.032Z",
+ "games": 615,
+ "api": 480,
+ "finished": 561,
  "abandoned": 54,
- "plies": 67281,
- "nodes": 3856,
+ "plies": 67374,
+ "nodes": 3864,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 276,
   "1/2-1/2": 48,
-  "1-0": 236
+  "1-0": 237
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 266,
   "Nf3": 54,
-  "d4": 183,
+  "d4": 184,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -2502,28 +2502,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "E60|Indian Defense: West Indian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a66drd0neje",
-   "d": "2026-12-14T04:55:43.645Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1jr4x7rpxa8",
    "d": "2026-12-14T05:00:13.781Z",
@@ -5349,6 +5339,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af21l9ws81g",
+   "d": "2026-12-14T06:01:23.697Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 93,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E60|Indian Defense: West Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
