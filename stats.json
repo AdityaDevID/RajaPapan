@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:13:14.499Z",
- "games": 1717,
- "api": 1581,
- "finished": 1662,
+ "updated": "2026-12-14T12:13:39.963Z",
+ "games": 1718,
+ "api": 1582,
+ "finished": 1663,
  "abandoned": 55,
- "plies": 195052,
- "nodes": 12106,
+ "plies": 195135,
+ "nodes": 12115,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 786,
   "1/2-1/2": 109,
-  "1-0": 767
+  "1-0": 768
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 782,
   "Nf3": 146,
   "d4": 530,
-  "Nc3": 24,
+  "Nc3": 25,
   "g3": 17,
   "d3": 4,
   "f4": 23,
@@ -4323,7 +4323,7 @@
    "none": 0
   },
   "A06|Zukertort Opening: Reversed Mexican Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5494,25 +5494,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "af3y0eap5kb",
-   "d": "2026-12-14T11:27:49.550Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Queenside Fianchetto Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1yhd2eqwb7c",
    "d": "2026-12-14T11:27:53.923Z",
@@ -8338,6 +8319,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ac58yrl0n50",
+   "d": "2026-12-14T12:13:36.240Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A06|Zukertort Opening: Reversed Mexican Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
