@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:58:17.940Z",
- "games": 1017,
- "api": 882,
- "finished": 963,
+ "updated": "2026-12-14T07:58:42.274Z",
+ "games": 1018,
+ "api": 883,
+ "finished": 964,
  "abandoned": 54,
- "plies": 112185,
- "nodes": 7031,
+ "plies": 112299,
+ "nodes": 7037,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 455,
+  "0-1": 456,
   "1/2-1/2": 64,
   "1-0": 444
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 448,
   "Nf3": 89,
-  "d4": 311,
+  "d4": 312,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -2442,7 +2442,7 @@
    "none": 0
   },
   "D11|Slav Defense: Quiet Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1jodpbbswan",
-   "d": "2026-12-14T07:18:03.440Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 174,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1okorc8biaj",
    "d": "2026-12-14T07:18:08.142Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9xpdlr9zwk",
+   "d": "2026-12-14T07:58:38.635Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D11|Slav Defense: Quiet Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
