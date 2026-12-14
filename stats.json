@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:25:03.080Z",
- "games": 1084,
- "api": 949,
- "finished": 1030,
+ "updated": "2026-12-14T08:25:12.590Z",
+ "games": 1085,
+ "api": 950,
+ "finished": 1031,
  "abandoned": 54,
- "plies": 119860,
- "nodes": 7544,
+ "plies": 119921,
+ "nodes": 7552,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 492,
   "1/2-1/2": 71,
-  "1-0": 467
+  "1-0": 468
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 476,
+  "e4": 477,
   "Nf3": 96,
   "d4": 333,
   "Nc3": 15,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4081,25 +4081,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1c8d0monect",
-   "d": "2026-12-14T07:35:41.925Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A47|Pseudo Queen's Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acjwoccfc29",
    "d": "2026-12-14T07:36:30.282Z",
@@ -6925,6 +6906,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Mieses-Kotrč Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a156m4mmy5o1",
+   "d": "2026-12-14T08:25:09.042Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
