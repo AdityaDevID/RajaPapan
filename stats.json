@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:16:05.832Z",
- "games": 1729,
- "api": 1593,
- "finished": 1674,
+ "updated": "2026-12-14T12:16:38.590Z",
+ "games": 1730,
+ "api": 1594,
+ "finished": 1675,
  "abandoned": 55,
- "plies": 196502,
- "nodes": 12189,
+ "plies": 196625,
+ "nodes": 12190,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 790,
   "1/2-1/2": 109,
-  "1-0": 775
+  "1-0": 776
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 785,
+  "e4": 786,
   "Nf3": 146,
   "d4": 536,
   "Nc3": 25,
@@ -129,7 +129,7 @@
    "none": 0
   },
   "C45|Scotch Game: Romanishin Variation": {
-   "n": 7,
+   "n": 8,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5522,25 +5522,6 @@
  },
  "recent": [
   {
-   "gid": "a2gb0zrds681",
-   "d": "2026-12-14T11:31:55.699Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1nnk7c4b0ha",
    "d": "2026-12-14T11:32:17.695Z",
    "c": {
@@ -8365,6 +8346,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4uqtnk0cwq",
+   "d": "2026-12-14T12:16:30.365Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C45|Scotch Game: Romanishin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
