@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:19:14.836Z",
- "games": 1905,
- "api": 1769,
- "finished": 1850,
+ "updated": "2026-12-14T13:19:23.529Z",
+ "games": 1906,
+ "api": 1770,
+ "finished": 1851,
  "abandoned": 55,
- "plies": 218005,
- "nodes": 13439,
+ "plies": 218072,
+ "nodes": 13447,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 864,
   "1/2-1/2": 123,
-  "1-0": 863
+  "1-0": 864
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 858,
+  "e4": 859,
   "Nf3": 161,
   "d4": 601,
   "Nc3": 28,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 47,
+   "n": 48,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5774,25 +5774,6 @@
  },
  "recent": [
   {
-   "gid": "aw606esq02j",
-   "d": "2026-12-14T12:25:31.224Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 238,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a8hox2h9l0g",
    "d": "2026-12-14T12:26:18.472Z",
    "c": {
@@ -8617,6 +8598,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Queen's Indian Accelerated",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ab7gtz12dg",
+   "d": "2026-12-14T13:19:18.648Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
