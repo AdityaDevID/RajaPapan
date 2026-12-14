@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:16:30.548Z",
- "games": 2699,
- "api": 2563,
- "finished": 2644,
+ "updated": "2026-12-14T18:16:42.051Z",
+ "games": 2700,
+ "api": 2564,
+ "finished": 2645,
  "abandoned": 55,
- "plies": 315792,
- "nodes": 18888,
+ "plies": 315897,
+ "nodes": 18896,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1216,
   "1/2-1/2": 192,
-  "1-0": 1236
+  "1-0": 1237
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1197,
+  "e4": 1198,
   "Nf3": 221,
   "d4": 871,
   "Nc3": 38,
@@ -6949,28 +6949,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Scandinavian Variation, Exchange Variation, Marshall Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2b1k5e3vl0d",
-   "d": "2026-12-14T17:21:42.479Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: El Columpio Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a21fhyauvbx",
    "d": "2026-12-14T17:22:20.705Z",
@@ -9796,6 +9786,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A07|King's Indian Attack: Double Fianchetto",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "au9kdjds78q",
+   "d": "2026-12-14T18:16:37.849Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Exchange Variation, Marshall Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
