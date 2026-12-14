@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T04:40:46.860Z",
- "games": 459,
- "api": 324,
- "finished": 405,
+ "updated": "2026-12-14T04:44:43.158Z",
+ "games": 460,
+ "api": 325,
+ "finished": 406,
  "abandoned": 54,
- "plies": 52180,
+ "plies": 52392,
  "nodes": 2610,
  "accSum": 7283,
  "accN": 82,
@@ -14,7 +14,7 @@
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 203,
+  "0-1": 204,
   "1/2-1/2": 45,
   "1-0": 157
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 202,
   "Nf3": 44,
-  "d4": 128,
+  "d4": 129,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 20,
+   "n": 21,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1800,25 +1800,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a28qixg6nz1l",
-   "d": "2026-12-13T21:17:19.584Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1aj6qarkq39",
    "d": "2026-12-13T21:20:08.125Z",
@@ -4664,6 +4645,25 @@
     "col": "",
     "fm": "d4",
     "op": "E00|Indian Defense: Devin Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b24bmh5rr1",
+   "d": "2026-12-14T04:44:34.253Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 212,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
