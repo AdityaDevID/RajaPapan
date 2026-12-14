@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:21:15.648Z",
- "games": 2098,
- "api": 1962,
- "finished": 2043,
+ "updated": "2026-12-14T14:21:35.804Z",
+ "games": 2099,
+ "api": 1963,
+ "finished": 2044,
  "abandoned": 55,
- "plies": 241515,
- "nodes": 14785,
+ "plies": 241672,
+ "nodes": 14791,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 957,
-  "1/2-1/2": 138,
+  "1/2-1/2": 139,
   "1-0": 948
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 931,
+  "e4": 932,
   "Nf3": 174,
   "d4": 672,
   "Nc3": 32,
@@ -2937,7 +2937,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense, Three Pawn Attack": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6116,25 +6116,6 @@
  },
  "recent": [
   {
-   "gid": "axbn11u300e",
-   "d": "2026-12-14T13:31:34.846Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A34|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2evsocdqszf",
    "d": "2026-12-14T13:31:55.659Z",
    "c": {
@@ -8959,6 +8940,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Elephant Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17470x47jl2",
+   "d": "2026-12-14T14:21:27.881Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 157,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2098-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14785-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2099-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14791-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-669-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.098** |
-| 🔌 Di antaranya dari API publik | 1.962 |
-| ✅ Selesai | 2.043 |
+| 🎮 Total pertandingan | **2.099** |
+| 🔌 Di antaranya dari API publik | 1.963 |
+| ✅ Selesai | 2.044 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.785** |
-| ♟️ Total langkah dimainkan (semua game) | 241.515 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.791** |
+| ♟️ Total langkah dimainkan (semua game) | 241.672 |
 | 📖 Pembukaan berbeda yang muncul | 669 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 931× (44,4%)
+- `e4` — 932× (44,4%)
 - `d4` — 672× (32%)
 - `Nf3` — 174× (8,3%)
 - `c4` — 174× (8,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.21 WIB | 🤝 Seri | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 157 |
 | 14 Des 2026, 21.20 WIB | ⚫ Hitam menang | 🔌 API | Elephant Gambit | 76 |
 | 14 Des 2026, 21.20 WIB | 🤝 Seri | 🔌 API | Queen's Gambit Declined | 219 |
 | 14 Des 2026, 21.20 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Modern Variation, Gipslis Variation | 91 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.19 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 108 |
 | 14 Des 2026, 21.18 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Modern Variation | 49 |
 | 14 Des 2026, 21.18 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation | 244 |
-| 14 Des 2026, 21.18 WIB | 🤝 Seri | 🔌 API | Queen's Pawn Game: Barry Attack | 224 |
 
 ## 🗂️ Cara data disimpan
 
