@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1676-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11800-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1677-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11810-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-585-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.676** |
-| 🔌 Di antaranya dari API publik | 1.540 |
-| ✅ Selesai | 1.621 |
+| 🎮 Total pertandingan | **1.677** |
+| 🔌 Di antaranya dari API publik | 1.541 |
+| ✅ Selesai | 1.622 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.800** |
-| ♟️ Total langkah dimainkan (semua game) | 190.277 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.810** |
+| ♟️ Total langkah dimainkan (semua game) | 190.418 |
 | 📖 Pembukaan berbeda yang muncul | 585 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -82,7 +82,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `d4` — 518× (30,9%)
 - `Nf3` — 144× (8,6%)
 - `c4` — 137× (8,2%)
-- `Nc3` — 23× (1,4%)
+- `Nc3` — 24× (1,4%)
 - `f4` — 22× (1,3%)
 - `g3` — 15× (0,9%)
 - `b3` — 14× (0,8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.00 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening: Laroche Gambit | 141 |
 | 14 Des 2026, 19.00 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Reversed Mexican Defense | 166 |
 | 14 Des 2026, 18.59 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 140 |
 | 14 Des 2026, 18.58 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 65 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.58 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Declined Variation | 125 |
 | 14 Des 2026, 18.58 WIB | ⚫ Hitam menang | 🔌 API | King's Gambit Declined: Falkbeer Countergambit, Nimzowitsch-Marshall Countergambit | 84 |
 | 14 Des 2026, 18.57 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 53 |
-| 14 Des 2026, 18.57 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 76 |
 
 ## 🗂️ Cara data disimpan
 

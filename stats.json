@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:00:28.748Z",
- "games": 1676,
- "api": 1540,
- "finished": 1621,
+ "updated": "2026-12-14T12:00:38.079Z",
+ "games": 1677,
+ "api": 1541,
+ "finished": 1622,
  "abandoned": 55,
- "plies": 190277,
- "nodes": 11800,
+ "plies": 190418,
+ "nodes": 11810,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 763,
   "1/2-1/2": 108,
-  "1-0": 750
+  "1-0": 751
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 765,
   "Nf3": 144,
   "d4": 518,
-  "Nc3": 23,
+  "Nc3": 24,
   "g3": 15,
   "d3": 4,
   "f4": 22,
@@ -2703,7 +2703,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Laroche Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5359,25 +5359,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a12mfib3f8zv",
-   "d": "2026-12-14T11:15:09.527Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "awittlmbktl",
    "d": "2026-12-14T11:15:30.183Z",
@@ -8203,6 +8184,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A06|Zukertort Opening: Reversed Mexican Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9cej76p7nb",
+   "d": "2026-12-14T12:00:31.204Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Laroche Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
