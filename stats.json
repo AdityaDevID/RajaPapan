@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:34:51.844Z",
- "games": 424,
- "api": 290,
- "finished": 370,
+ "updated": "2026-12-14T02:37:11.487Z",
+ "games": 425,
+ "api": 291,
+ "finished": 371,
  "abandoned": 54,
- "plies": 47036,
+ "plies": 47172,
  "nodes": 2489,
  "accSum": 7199,
  "accN": 81,
@@ -14,7 +14,7 @@
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 185,
+  "0-1": 186,
   "1/2-1/2": 44,
   "1-0": 141
  },
@@ -77,7 +77,7 @@
   "g3": 3,
   "d3": 4,
   "f4": 9,
-  "c4": 51,
+  "c4": 52,
   "Nh3": 1,
   "b4": 2,
   "c3": 1,
@@ -1574,7 +1574,7 @@
    "none": 0
   },
   "A17|English Opening: Anglo-Indian Defense, Queen's Indian Formation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1737,25 +1737,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1c7cquf3hdk",
-   "d": "2026-12-13T19:48:38.879Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 66,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ahqmpg4e07p",
    "d": "2026-12-13T19:50:15.019Z",
@@ -4594,6 +4575,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1z9an2e1t0v",
+   "d": "2026-12-14T02:37:02.621Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Formation",
     "rt": {},
     "acc": 0,
     "stars": 0,
