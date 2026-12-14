@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:11:17.007Z",
- "games": 1336,
- "api": 1200,
- "finished": 1281,
+ "updated": "2026-12-14T10:12:18.638Z",
+ "games": 1337,
+ "api": 1201,
+ "finished": 1282,
  "abandoned": 55,
- "plies": 150157,
- "nodes": 9386,
+ "plies": 150232,
+ "nodes": 9389,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 599,
   "1/2-1/2": 89,
-  "1-0": 593
+  "1-0": 594
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 603,
+  "e4": 604,
   "Nf3": 112,
   "d4": 409,
   "Nc3": 17,
@@ -2136,7 +2136,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4756,25 +4756,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1hebovpcgq5",
-   "d": "2026-12-14T09:09:55.330Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a29hpvcssllr",
    "d": "2026-12-14T09:10:10.761Z",
@@ -7600,6 +7581,25 @@
     "col": "",
     "fm": "e4",
     "op": "C24|Bishop's Opening: Ponziani Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a430m78xtub",
+   "d": "2026-12-14T10:12:03.864Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
