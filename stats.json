@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:00:01.098Z",
- "games": 813,
- "api": 678,
- "finished": 759,
+ "updated": "2026-12-14T07:00:49.190Z",
+ "games": 814,
+ "api": 679,
+ "finished": 760,
  "abandoned": 54,
- "plies": 88448,
- "nodes": 5454,
+ "plies": 88539,
+ "nodes": 5464,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 344
+  "1-0": 345
  },
  "out": {
   "user": 2,
@@ -79,7 +79,7 @@
   "f4": 13,
   "c4": 82,
   "Nh3": 1,
-  "b4": 6,
+  "b4": 7,
   "c3": 1,
   "h4": 3,
   "g4": 4,
@@ -3268,28 +3268,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A06|Zukertort Opening: Santasiere's Folly": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2cb56gnk7rt",
-   "d": "2026-12-14T06:14:26.335Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2g5zez3i8pw",
    "d": "2026-12-14T06:14:52.368Z",
@@ -6115,6 +6105,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense: Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1a4trplps4e",
+   "d": "2026-12-14T07:00:45.869Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b4",
+    "op": "A06|Zukertort Opening: Santasiere's Folly",
     "rt": {},
     "acc": 0,
     "stars": 0,
