@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:22:06.725Z",
- "games": 884,
- "api": 749,
- "finished": 830,
+ "updated": "2026-12-14T07:22:35.912Z",
+ "games": 885,
+ "api": 750,
+ "finished": 831,
  "abandoned": 54,
- "plies": 96406,
- "nodes": 6022,
+ "plies": 96589,
+ "nodes": 6031,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 394,
   "1/2-1/2": 59,
-  "1-0": 377
+  "1-0": 378
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 385,
-  "Nf3": 78,
+  "Nf3": 79,
   "d4": 267,
   "Nc3": 14,
   "g3": 5,
@@ -1218,7 +1218,7 @@
    "none": 0
   },
   "E04|Catalan Opening: Open Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3442,25 +3442,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2ap0tftupge",
-   "d": "2026-12-14T06:35:43.558Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 52,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C24|Bishop's Opening: Berlin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "au501bapnir",
    "d": "2026-12-14T06:36:26.396Z",
@@ -6286,6 +6267,25 @@
     "col": "",
     "fm": "f4",
     "op": "A02|Bird Opening: Hobbs Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2erjgoqbnef",
+   "d": "2026-12-14T07:22:31.192Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 183,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "E04|Catalan Opening: Open Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
