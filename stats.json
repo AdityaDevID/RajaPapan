@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:46:18.347Z",
- "games": 769,
- "api": 634,
- "finished": 715,
+ "updated": "2026-12-14T06:46:28.775Z",
+ "games": 770,
+ "api": 635,
+ "finished": 716,
  "abandoned": 54,
- "plies": 83608,
- "nodes": 5121,
+ "plies": 83883,
+ "nodes": 5129,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 342,
   "1/2-1/2": 55,
-  "1-0": 318
+  "1-0": 319
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 336,
   "Nf3": 69,
-  "d4": 231,
+  "d4": 232,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -2505,7 +2505,7 @@
    "none": 0
   },
   "E60|Indian Defense: West Indian Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3073,25 +3073,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2d0gnozxw5v",
-   "d": "2026-12-14T06:02:37.726Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 264,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "agcpn6rnb6d",
    "d": "2026-12-14T06:02:51.492Z",
@@ -5917,6 +5898,25 @@
     "col": "",
     "fm": "d4",
     "op": "E24|Nimzo-Indian Defense: Sämisch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "adpxu1ndy0w",
+   "d": "2026-12-14T06:46:25.515Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 275,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E60|Indian Defense: West Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
