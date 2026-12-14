@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:33:17.022Z",
- "games": 2577,
- "api": 2441,
- "finished": 2522,
+ "updated": "2026-12-14T17:34:23.914Z",
+ "games": 2578,
+ "api": 2442,
+ "finished": 2523,
  "abandoned": 55,
- "plies": 301078,
- "nodes": 18071,
+ "plies": 301254,
+ "nodes": 18080,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1160,
+  "0-1": 1161,
   "1/2-1/2": 186,
   "1-0": 1176
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1151,
   "Nf3": 207,
-  "d4": 824,
+  "d4": 825,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -5043,7 +5043,7 @@
    "none": 0
   },
   "A45|Indian Defense: Tartakower Attack": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6799,25 +6799,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1vzig1f06q9",
-   "d": "2026-12-14T16:35:46.135Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Polish Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1py98fwy3lh",
    "d": "2026-12-14T16:36:22.142Z",
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ac97eotp95t",
+   "d": "2026-12-14T17:34:18.563Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 176,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Tartakower Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
