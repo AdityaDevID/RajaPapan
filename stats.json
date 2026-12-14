@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:14:34.897Z",
- "games": 2236,
- "api": 2100,
- "finished": 2181,
+ "updated": "2026-12-14T15:14:40.415Z",
+ "games": 2237,
+ "api": 2101,
+ "finished": 2182,
  "abandoned": 55,
- "plies": 258693,
- "nodes": 15787,
+ "plies": 258847,
+ "nodes": 15793,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1015,
+  "0-1": 1016,
   "1/2-1/2": 150,
   "1-0": 1016
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 993,
   "Nf3": 180,
-  "d4": 722,
+  "d4": 723,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -1434,7 +1434,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6314,25 +6314,6 @@
  },
  "recent": [
   {
-   "gid": "a1axt1ttdjpi",
-   "d": "2026-12-14T14:17:18.559Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Center Game: Kieseritzky Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a19mpngfzah0",
    "d": "2026-12-14T14:17:54.443Z",
    "c": {
@@ -9157,6 +9138,25 @@
     "col": "",
     "fm": "d4",
     "op": "D31|Queen's Gambit Declined: Charousek Variation, Miladinovic Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1men6isaku5",
+   "d": "2026-12-14T15:14:25.212Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 154,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
