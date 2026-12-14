@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-983-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6772-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-984-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6779-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-414-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **983** |
-| 🔌 Di antaranya dari API publik | 848 |
-| ✅ Selesai | 929 |
+| 🎮 Total pertandingan | **984** |
+| 🔌 Di antaranya dari API publik | 849 |
+| ✅ Selesai | 930 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.772** |
-| ♟️ Total langkah dimainkan (semua game) | 107.820 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.779** |
+| ♟️ Total langkah dimainkan (semua game) | 107.992 |
 | 📖 Pembukaan berbeda yang muncul | 414 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,8 +80,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 - `e4` — 429× (43,6%)
 - `d4` — 301× (30,6%)
-- `c4` — 93× (9,5%)
-- `Nf3` — 87× (8,9%)
+- `c4` — 94× (9,6%)
+- `Nf3` — 87× (8,8%)
 - `f4` — 18× (1,8%)
 - `Nc3` — 14× (1,4%)
 - `b4` — 7× (0,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.50 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation, Three Knights System | 172 |
 | 14 Des 2026, 14.49 WIB | ⚪ Putih menang | 🔌 API | French Defense: Paulsen Variation | 65 |
 | 14 Des 2026, 14.49 WIB | ⚪ Putih menang | 🔌 API | King's Gambit Declined: Queen's Knight Defense | 67 |
 | 14 Des 2026, 14.49 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: French Benoni | 184 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.48 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 75 |
 | 14 Des 2026, 14.47 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 79 |
 | 14 Des 2026, 14.46 WIB | 🤝 Seri | 🔌 API | Nimzowitsch Defense: Neo-Mongoloid Defense | 137 |
-| 14 Des 2026, 14.46 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense: Marshall Variation | 184 |
 
 ## 🗂️ Cara data disimpan
 
