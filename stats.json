@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:35:46.743Z",
- "games": 1396,
- "api": 1260,
- "finished": 1341,
+ "updated": "2026-12-14T10:35:53.512Z",
+ "games": 1397,
+ "api": 1261,
+ "finished": 1342,
  "abandoned": 55,
- "plies": 157754,
- "nodes": 9804,
+ "plies": 157904,
+ "nodes": 9814,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 623,
+  "0-1": 624,
   "1/2-1/2": 95,
   "1-0": 623
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 627,
+  "e4": 628,
   "Nf3": 118,
   "d4": 433,
   "Nc3": 17,
@@ -4852,28 +4852,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: Spike Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1tjytrc3aau",
-   "d": "2026-12-14T09:34:21.810Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 96,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "augfllvx7uf",
    "d": "2026-12-14T09:35:40.336Z",
@@ -7699,6 +7689,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoev6da8cb6",
+   "d": "2026-12-14T10:35:48.659Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Spike Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
