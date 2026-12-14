@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:13:45.844Z",
- "games": 2690,
- "api": 2554,
- "finished": 2635,
+ "updated": "2026-12-14T18:13:58.105Z",
+ "games": 2691,
+ "api": 2555,
+ "finished": 2636,
  "abandoned": 55,
- "plies": 314690,
- "nodes": 18821,
+ "plies": 314892,
+ "nodes": 18828,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1214,
-  "1/2-1/2": 190,
+  "1/2-1/2": 191,
   "1-0": 1231
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1196,
   "Nf3": 220,
-  "d4": 865,
+  "d4": 866,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 29,
+   "n": 30,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6935,25 +6935,6 @@
  },
  "recent": [
   {
-   "gid": "a1ukv88zzba2",
-   "d": "2026-12-14T17:18:53.085Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A16|English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2ehvp41dfnn",
    "d": "2026-12-14T17:19:22.750Z",
    "c": {
@@ -9778,6 +9759,25 @@
     "col": "",
     "fm": "e4",
     "op": "C79|Ruy Lopez: Morphy Defense, Steinitz Deferred",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aey8s8w2tma",
+   "d": "2026-12-14T18:13:54.183Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 202,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
