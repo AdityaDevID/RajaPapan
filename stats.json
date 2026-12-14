@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:18:35.438Z",
- "games": 1067,
- "api": 932,
- "finished": 1013,
+ "updated": "2026-12-14T08:19:25.473Z",
+ "games": 1068,
+ "api": 933,
+ "finished": 1014,
  "abandoned": 54,
- "plies": 118082,
- "nodes": 7406,
+ "plies": 118273,
+ "nodes": 7417,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 484,
-  "1/2-1/2": 69,
+  "1/2-1/2": 70,
   "1-0": 460
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 470,
-  "Nf3": 93,
+  "Nf3": 94,
   "d4": 328,
   "Nc3": 15,
   "g3": 7,
@@ -4015,28 +4015,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Slav Invitation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ap86qw4pc7d",
-   "d": "2026-12-14T07:32:14.119Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 267,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B03|Alekhine Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a13sxtc1avvm",
    "d": "2026-12-14T07:32:20.679Z",
@@ -6862,6 +6852,25 @@
     "col": "",
     "fm": "d4",
     "op": "E61|King's Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1imcl73pmiz",
+   "d": "2026-12-14T08:19:22.303Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Slav Invitation",
     "rt": {},
     "acc": 0,
     "stars": 0,
