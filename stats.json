@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:53:20.668Z",
- "games": 588,
- "api": 453,
- "finished": 534,
+ "updated": "2026-12-14T05:53:45.932Z",
+ "games": 589,
+ "api": 454,
+ "finished": 535,
  "abandoned": 54,
- "plies": 64472,
- "nodes": 3635,
+ "plies": 64659,
+ "nodes": 3642,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 264,
   "1/2-1/2": 46,
-  "1-0": 224
+  "1-0": 225
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 254,
+  "e4": 255,
   "Nf3": 53,
   "d4": 173,
   "Nc3": 5,
@@ -2394,28 +2394,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ikemo1li84",
-   "d": "2026-12-14T03:17:16.100Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a293xiqkegun",
    "d": "2026-12-14T03:19:25.498Z",
@@ -5241,6 +5231,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1rbba2zfcwp",
+   "d": "2026-12-14T05:53:42.398Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 187,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
