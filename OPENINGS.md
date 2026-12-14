@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.40 WIB · 325 pembukaan berbeda dari 754 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.41 WIB · 325 pembukaan berbeda dari 755 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -14,8 +14,8 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 5 | E10 | Indian Defense: Anti-Nimzo-Indian | **14** | 0 / 0 | 0 | 0 | 0 |
 | 6 | A20 | English Opening: King's English Variation | **13** | 2 / 0 | 0 | 0 | 1 |
 | 7 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
-| 8 | C20 | King's Pawn Game | **10** | 0 / 0 | 0 | 0 | 0 |
-| 9 | D00 | Queen's Pawn Game | **10** | 2 / 0 | 0 | 0 | 1 |
+| 8 | D00 | Queen's Pawn Game | **11** | 2 / 0 | 0 | 0 | 1 |
+| 9 | C20 | King's Pawn Game | **10** | 0 / 0 | 0 | 0 | 0 |
 | 10 | A06 | Zukertort Opening | **10** | 1 / 0 | 0 | 0 | 1 |
 | 11 | B01 | Scandinavian Defense: Kiel Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 12 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |

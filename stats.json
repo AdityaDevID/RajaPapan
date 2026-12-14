@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:40:43.400Z",
- "games": 754,
- "api": 619,
- "finished": 700,
+ "updated": "2026-12-14T06:41:31.398Z",
+ "games": 755,
+ "api": 620,
+ "finished": 701,
  "abandoned": 54,
- "plies": 81912,
- "nodes": 5007,
+ "plies": 82068,
+ "nodes": 5014,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 337,
+  "0-1": 338,
   "1/2-1/2": 55,
   "1-0": 308
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 329,
   "Nf3": 69,
-  "d4": 223,
+  "d4": 224,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 10,
+   "n": 11,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3019,25 +3019,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ssfxk0bhfp",
-   "d": "2026-12-14T05:58:11.318Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 52,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ftg5buamfy",
    "d": "2026-12-14T05:58:42.869Z",
@@ -5863,6 +5844,25 @@
     "col": "",
     "fm": "d4",
     "op": "E70|King's Indian Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25kwvp8st2g",
+   "d": "2026-12-14T06:41:27.655Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
