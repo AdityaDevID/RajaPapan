@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:02:48.458Z",
- "games": 2040,
- "api": 1904,
- "finished": 1985,
+ "updated": "2026-12-14T14:03:31.381Z",
+ "games": 2041,
+ "api": 1905,
+ "finished": 1986,
  "abandoned": 55,
- "plies": 234312,
- "nodes": 14405,
+ "plies": 234478,
+ "nodes": 14410,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 928,
+  "0-1": 929,
   "1/2-1/2": 133,
   "1-0": 924
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 905,
   "Nf3": 170,
-  "d4": 651,
+  "d4": 652,
   "Nc3": 31,
   "g3": 19,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 38,
+   "n": 39,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6035,25 +6035,6 @@
  },
  "recent": [
   {
-   "gid": "adg57a7279l",
-   "d": "2026-12-14T13:14:19.883Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Morphy Gambit, Andreaschek Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a95jriyuxe7",
    "d": "2026-12-14T13:14:20.996Z",
    "c": {
@@ -8878,6 +8859,25 @@
     "col": "",
     "fm": "e4",
     "op": "C21|Center Game: Ross Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aclkfvdpwye",
+   "d": "2026-12-14T14:03:25.820Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 166,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
