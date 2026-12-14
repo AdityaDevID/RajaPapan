@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:24:21.000Z",
- "games": 1558,
- "api": 1422,
- "finished": 1503,
+ "updated": "2026-12-14T11:24:48.424Z",
+ "games": 1559,
+ "api": 1423,
+ "finished": 1504,
  "abandoned": 55,
- "plies": 176139,
- "nodes": 10972,
+ "plies": 176198,
+ "nodes": 10982,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 712,
   "1/2-1/2": 97,
-  "1-0": 694
+  "1-0": 695
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 713,
-  "Nf3": 132,
+  "Nf3": 133,
   "d4": 475,
   "Nc3": 22,
   "g3": 14,
@@ -5167,28 +5167,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A04|Zukertort Opening: Kingside Fianchetto": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1wm52e4cgpo",
-   "d": "2026-12-14T10:39:28.845Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Mexican Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ac2and62knz",
    "d": "2026-12-14T10:39:17.532Z",
@@ -8014,6 +8004,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Anti-Torre",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2d3wic0g06o",
+   "d": "2026-12-14T11:24:45.071Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 59,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Kingside Fianchetto",
     "rt": {},
     "acc": 0,
     "stars": 0,
