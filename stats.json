@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:41:56.830Z",
- "games": 1981,
- "api": 1845,
- "finished": 1926,
+ "updated": "2026-12-14T13:42:33.260Z",
+ "games": 1982,
+ "api": 1846,
+ "finished": 1927,
  "abandoned": 55,
- "plies": 227063,
- "nodes": 13968,
+ "plies": 227176,
+ "nodes": 13976,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 899,
   "1/2-1/2": 128,
-  "1-0": 899
+  "1-0": 900
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 887,
   "Nf3": 166,
-  "d4": 630,
+  "d4": 631,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5918,25 +5918,6 @@
  },
  "recent": [
   {
-   "gid": "a218j15y2unh",
-   "d": "2026-12-14T12:54:12.214Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1pmyy6jywnz",
    "d": "2026-12-14T12:54:28.862Z",
    "c": {
@@ -8761,6 +8742,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Mengarini's Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "av23mnchmti",
+   "d": "2026-12-14T13:42:29.525Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
