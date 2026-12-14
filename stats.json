@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:39:58.467Z",
- "games": 947,
- "api": 812,
- "finished": 893,
+ "updated": "2026-12-14T07:40:17.538Z",
+ "games": 948,
+ "api": 813,
+ "finished": 894,
  "abandoned": 54,
- "plies": 103596,
- "nodes": 6495,
+ "plies": 103720,
+ "nodes": 6505,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 419,
+  "0-1": 420,
   "1/2-1/2": 59,
   "1-0": 415
  },
@@ -87,7 +87,7 @@
   "a4": 1,
   "f3": 2,
   "a3": 1,
-  "e3": 2,
+  "e3": 3,
   "b3": 4,
   "Na3": 3
  },
@@ -2091,7 +2091,7 @@
    "none": 0
   },
   "A00|Van't Kruijs Opening": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3694,25 +3694,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27gkgohikqj",
-   "d": "2026-12-14T06:56:22.345Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1regsci8qih",
    "d": "2026-12-14T06:56:31.881Z",
@@ -6538,6 +6519,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Knight Variation, Franco-Hiva Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20jt1qwdi03",
+   "d": "2026-12-14T07:39:22.605Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
