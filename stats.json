@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:49:42.133Z",
- "games": 778,
- "api": 643,
- "finished": 724,
+ "updated": "2026-12-14T06:49:56.952Z",
+ "games": 779,
+ "api": 644,
+ "finished": 725,
  "abandoned": 54,
- "plies": 84695,
- "nodes": 5182,
+ "plies": 84825,
+ "nodes": 5189,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 346,
+  "0-1": 347,
   "1/2-1/2": 56,
   "1-0": 322
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 340,
+  "e4": 341,
   "Nf3": 70,
   "d4": 234,
   "Nc3": 10,
@@ -2568,7 +2568,7 @@
    "none": 0
   },
   "C02|French Defense: Advance Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3100,25 +3100,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2begsafgc1o",
-   "d": "2026-12-14T06:05:14.354Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Na3",
-    "op": "A00|Sodium Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1l8uuw8avto",
    "d": "2026-12-14T06:04:54.663Z",
@@ -5944,6 +5925,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "an1npipyi1t",
+   "d": "2026-12-14T06:49:53.397Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C02|French Defense: Advance Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
