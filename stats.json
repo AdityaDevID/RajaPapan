@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:55:26.439Z",
- "games": 1295,
- "api": 1159,
- "finished": 1240,
+ "updated": "2026-12-14T09:55:29.364Z",
+ "games": 1296,
+ "api": 1160,
+ "finished": 1241,
  "abandoned": 55,
- "plies": 145241,
- "nodes": 9090,
+ "plies": 145337,
+ "nodes": 9098,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 578,
+  "0-1": 579,
   "1/2-1/2": 86,
   "1-0": 576
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 588,
-  "Nf3": 107,
+  "Nf3": 108,
   "d4": 391,
   "Nc3": 16,
   "g3": 13,
@@ -4530,7 +4530,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4666,25 +4666,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1ax1is84m3b",
-   "d": "2026-12-14T08:52:20.276Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 208,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a27rqkdkqofg",
    "d": "2026-12-14T08:52:27.854Z",
@@ -7517,6 +7498,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense: Hanham Variation, Delmar Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1wh45v3yn6a",
+   "d": "2026-12-14T09:55:25.322Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
     "rt": {},
     "acc": 0,
     "stars": 0,
