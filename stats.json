@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:27:30.880Z",
- "games": 2269,
- "api": 2133,
- "finished": 2214,
+ "updated": "2026-12-14T15:28:16.283Z",
+ "games": 2270,
+ "api": 2134,
+ "finished": 2215,
  "abandoned": 55,
- "plies": 262797,
- "nodes": 15990,
+ "plies": 262875,
+ "nodes": 15996,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1030,
+  "0-1": 1031,
   "1/2-1/2": 153,
   "1-0": 1031
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1010,
   "Nf3": 183,
-  "d4": 729,
+  "d4": 730,
   "Nc3": 34,
   "g3": 26,
   "d3": 4,
@@ -6355,28 +6355,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D21|Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a26q0mwy9dja",
-   "d": "2026-12-14T14:27:01.423Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C03|French Defense: Tarrasch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aag1zl0h675",
    "d": "2026-12-14T14:27:52.287Z",
@@ -9202,6 +9192,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12umu7pydjp",
+   "d": "2026-12-14T15:28:10.800Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D21|Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
