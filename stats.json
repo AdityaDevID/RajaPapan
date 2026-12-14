@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:08:54.441Z",
- "games": 470,
- "api": 335,
- "finished": 416,
+ "updated": "2026-12-14T05:10:01.279Z",
+ "games": 471,
+ "api": 336,
+ "finished": 417,
  "abandoned": 54,
- "plies": 53734,
- "nodes": 2640,
+ "plies": 53797,
+ "nodes": 2651,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 208,
   "1/2-1/2": 45,
-  "1-0": 163
+  "1-0": 164
  },
  "out": {
   "user": 2,
@@ -79,7 +79,7 @@
   "f4": 9,
   "c4": 58,
   "Nh3": 1,
-  "b4": 2,
+  "b4": 3,
   "c3": 1,
   "h4": 2,
   "g4": 1,
@@ -1806,34 +1806,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Polish Opening": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "g6fmqk5tmxmdbb3c",
-   "d": "2026-12-13T21:46:10.675Z",
-   "c": {
-    "api": 0,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "bot",
-    "lv": "60",
-    "col": "w",
-    "fm": "Nf3",
-    "op": "A46|Queen's Pawn Game: Veresov Attack, Classical Defense",
-    "rt": {
-     "book": 4,
-     "best": 16,
-     "good": 3,
-     "excellent": 3,
-     "mistake": 2
-    },
-    "acc": 92,
-    "stars": 5,
-    "pts": 277
-   }
-  },
   {
    "gid": "ajdq391rhwe",
    "d": "2026-12-13T21:46:36.151Z",
@@ -4666,6 +4650,25 @@
     "col": "",
     "fm": "c4",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a13hpxa90c9m",
+   "d": "2026-12-14T05:09:54.621Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b4",
+    "op": "A00|Polish Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
