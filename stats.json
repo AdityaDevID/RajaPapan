@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:21:41.595Z",
- "games": 685,
- "api": 550,
- "finished": 631,
+ "updated": "2026-12-14T06:22:04.216Z",
+ "games": 686,
+ "api": 551,
+ "finished": 632,
  "abandoned": 54,
- "plies": 74864,
- "nodes": 4441,
+ "plies": 74943,
+ "nodes": 4449,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 304,
   "1/2-1/2": 54,
-  "1-0": 273
+  "1-0": 274
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 295,
+  "e4": 296,
   "Nf3": 59,
   "d4": 208,
   "Nc3": 9,
@@ -2694,7 +2694,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Woodchuck Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2830,25 +2830,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1rply2q2fez",
-   "d": "2026-12-14T05:39:37.342Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 114,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a23pleetw2j0",
    "d": "2026-12-14T05:39:58.006Z",
@@ -5674,6 +5655,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ejocgnqn8k",
+   "d": "2026-12-14T06:22:00.558Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
