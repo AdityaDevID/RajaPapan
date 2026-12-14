@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:12:59.771Z",
- "games": 2232,
- "api": 2096,
- "finished": 2177,
+ "updated": "2026-12-14T15:13:55.993Z",
+ "games": 2233,
+ "api": 2097,
+ "finished": 2178,
  "abandoned": 55,
- "plies": 258015,
- "nodes": 15761,
+ "plies": 258214,
+ "nodes": 15768,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1014,
   "1/2-1/2": 149,
-  "1-0": 1014
+  "1-0": 1015
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 992,
   "Nf3": 180,
-  "d4": 719,
+  "d4": 720,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -2343,7 +2343,7 @@
    "none": 0
   },
   "D04|Queen's Pawn Game: Colle System, Anti-Colle": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6305,25 +6305,6 @@
  },
  "recent": [
   {
-   "gid": "a2106b1zvuvk",
-   "d": "2026-12-14T14:16:46.659Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 165,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Tayler Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "al8to214ahn",
    "d": "2026-12-14T14:16:51.662Z",
    "c": {
@@ -9148,6 +9129,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense: Standard Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1lplen93viz",
+   "d": "2026-12-14T15:13:51.490Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 199,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D04|Queen's Pawn Game: Colle System, Anti-Colle",
     "rt": {},
     "acc": 0,
     "stars": 0,
