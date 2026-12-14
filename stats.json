@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:19:02.723Z",
- "games": 1904,
- "api": 1768,
- "finished": 1849,
+ "updated": "2026-12-14T13:19:14.836Z",
+ "games": 1905,
+ "api": 1769,
+ "finished": 1850,
  "abandoned": 55,
- "plies": 217890,
- "nodes": 13431,
+ "plies": 218005,
+ "nodes": 13439,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 864,
   "1/2-1/2": 123,
-  "1-0": 862
+  "1-0": 863
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 858,
   "Nf3": 161,
-  "d4": 600,
+  "d4": 601,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -3459,7 +3459,7 @@
    "none": 0
   },
   "A50|Queen's Indian Accelerated": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5773,25 +5773,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1og18gfgb58",
-   "d": "2026-12-14T12:25:26.286Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 178,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Polish Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aw606esq02j",
    "d": "2026-12-14T12:25:31.224Z",
@@ -8617,6 +8598,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Zukertort Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g5gl0xysfa",
+   "d": "2026-12-14T13:19:05.190Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Queen's Indian Accelerated",
     "rt": {},
     "acc": 0,
     "stars": 0,
