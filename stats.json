@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:08:27.468Z",
- "games": 2673,
- "api": 2537,
- "finished": 2618,
+ "updated": "2026-12-14T18:08:50.328Z",
+ "games": 2674,
+ "api": 2538,
+ "finished": 2619,
  "abandoned": 55,
- "plies": 312831,
- "nodes": 18707,
+ "plies": 312926,
+ "nodes": 18714,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1208,
   "1/2-1/2": 190,
-  "1-0": 1220
+  "1-0": 1221
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1191,
   "Nf3": 219,
-  "d4": 858,
+  "d4": 859,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -1497,7 +1497,7 @@
    "none": 0
   },
   "A50|Indian Defense: Normal Variation": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6908,25 +6908,6 @@
  },
  "recent": [
   {
-   "gid": "asi2u6nfyn1",
-   "d": "2026-12-14T17:10:58.601Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 189,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Max Lange Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a20y9uxjoyd1",
    "d": "2026-12-14T17:12:35.946Z",
    "c": {
@@ -9751,6 +9732,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Slav Indian: Kudischewitsch Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1teopeusr2k",
+   "d": "2026-12-14T18:08:44.764Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 95,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

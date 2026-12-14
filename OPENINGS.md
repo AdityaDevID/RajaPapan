@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.08 WIB · 757 pembukaan berbeda dari 2.673 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.08 WIB · 757 pembukaan berbeda dari 2.674 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -61,11 +61,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 52 | A03 | Bird Opening: Dutch Variation | **10** | 4 / 0 | 0 | 0 | 3 |
 | 53 | A28 | English Opening: King's English Variation, Four Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
 | 54 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 55 | D02 | Queen's Pawn Game: Anti-Torre | **10** | 1 / 0 | 0 | 1 | 0 |
-| 56 | B20 | Sicilian Defense: Myers Attack, with a4 | **10** | 0 / 0 | 0 | 0 | 0 |
-| 57 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
-| 58 | C00 | French Defense | **9** | 1 / 0 | 0 | 0 | 0 |
-| 59 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 55 | A50 | Indian Defense: Normal Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 56 | D02 | Queen's Pawn Game: Anti-Torre | **10** | 1 / 0 | 0 | 1 | 0 |
+| 57 | B20 | Sicilian Defense: Myers Attack, with a4 | **10** | 0 / 0 | 0 | 0 | 0 |
+| 58 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
+| 59 | C00 | French Defense | **9** | 1 / 0 | 0 | 0 | 0 |
 | 60 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 61 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
 | 62 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
