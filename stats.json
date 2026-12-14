@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:32:28.151Z",
- "games": 504,
- "api": 369,
- "finished": 450,
+ "updated": "2026-12-14T05:32:33.608Z",
+ "games": 505,
+ "api": 370,
+ "finished": 451,
  "abandoned": 54,
- "plies": 56936,
- "nodes": 2937,
+ "plies": 56990,
+ "nodes": 2947,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 224,
+  "0-1": 225,
   "1/2-1/2": 46,
   "1-0": 180
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 217,
-  "Nf3": 48,
+  "Nf3": 49,
   "d4": 145,
   "Nc3": 3,
   "g3": 4,
@@ -1296,7 +1296,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Herrstrom Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1999,25 +1999,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "auradso3o60",
-   "d": "2026-12-13T23:29:07.100Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 128,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A22|English Opening: King's English Variation, Bellon Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1z2pkfx0mlh",
    "d": "2026-12-13T23:30:58.185Z",
@@ -4850,6 +4831,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hi65no2uh1",
+   "d": "2026-12-14T05:32:17.531Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 54,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Herrstrom Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
