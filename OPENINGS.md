@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.32 WIB · 314 pembukaan berbeda dari 724 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.33 WIB · 314 pembukaan berbeda dari 725 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -31,19 +31,19 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 22 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 23 | B10 | Caro-Kann Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 24 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 25 | B00 | Nimzowitsch Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 26 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
-| 27 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 28 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 29 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 30 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **5** | 1 / 0 | 0 | 0 | 1 |
-| 31 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 33 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
-| 34 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 35 | A40 | Horwitz Defense | **4** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 37 | A45 | Indian Defense: Accelerated London System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 25 | A45 | Indian Defense: Accelerated London System | **5** | 0 / 0 | 0 | 0 | 0 |
+| 26 | B00 | Nimzowitsch Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 27 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
+| 28 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
+| 29 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 30 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 31 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **5** | 1 / 0 | 0 | 0 | 1 |
+| 32 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 34 | A03 | Bird Opening: Dutch Variation | **4** | 4 / 0 | 0 | 0 | 3 |
+| 35 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 36 | A40 | Horwitz Defense | **4** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
 | 38 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 39 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
 | 40 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |

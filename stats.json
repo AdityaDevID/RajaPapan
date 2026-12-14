@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:32:46.329Z",
- "games": 724,
- "api": 589,
- "finished": 670,
+ "updated": "2026-12-14T06:33:28.507Z",
+ "games": 725,
+ "api": 590,
+ "finished": 671,
  "abandoned": 54,
- "plies": 78874,
- "nodes": 4752,
+ "plies": 78995,
+ "nodes": 4761,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 323,
   "1/2-1/2": 55,
-  "1-0": 292
+  "1-0": 293
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 316,
   "Nf3": 64,
-  "d4": 215,
+  "d4": 216,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2920,25 +2920,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ausfsajgtaz",
-   "d": "2026-12-14T05:49:44.530Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C42|Petrov's Defense: Three Knights Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1y1yo7r49q6",
    "d": "2026-12-14T05:49:49.611Z",
@@ -5764,6 +5745,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "athdau5f8vi",
+   "d": "2026-12-14T06:33:25.238Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
