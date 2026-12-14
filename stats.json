@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:53:11.372Z",
- "games": 994,
- "api": 859,
- "finished": 940,
+ "updated": "2026-12-14T07:53:15.477Z",
+ "games": 995,
+ "api": 860,
+ "finished": 941,
  "abandoned": 54,
- "plies": 109236,
- "nodes": 6858,
+ "plies": 109379,
+ "nodes": 6865,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 443,
   "1/2-1/2": 62,
-  "1-0": 435
+  "1-0": 436
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 433,
+  "e4": 434,
   "Nf3": 87,
   "d4": 306,
   "Nc3": 14,
@@ -3844,28 +3844,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense: Nimzowitsch Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ac5l1ca1zsq",
-   "d": "2026-12-14T07:09:50.134Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 57,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a24kjtougoo3",
    "d": "2026-12-14T07:09:52.544Z",
@@ -6691,6 +6681,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Labahn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25q5edqpiv5",
+   "d": "2026-12-14T07:53:04.860Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 143,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Nimzowitsch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
