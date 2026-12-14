@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:35:27.469Z",
- "games": 521,
- "api": 386,
- "finished": 467,
+ "updated": "2026-12-14T05:35:56.869Z",
+ "games": 522,
+ "api": 387,
+ "finished": 468,
  "abandoned": 54,
- "plies": 58608,
- "nodes": 3082,
+ "plies": 58662,
+ "nodes": 3092,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 233,
+  "0-1": 234,
   "1/2-1/2": 46,
   "1-0": 188
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 223,
   "Nf3": 49,
-  "d4": 151,
+  "d4": 152,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -549,7 +549,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 2,
+   "n": 3,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2080,25 +2080,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1mlmtg5spcp",
-   "d": "2026-12-14T00:22:39.086Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "addepxxa9b8",
    "d": "2026-12-14T00:28:18.535Z",
@@ -4931,6 +4912,25 @@
     "col": "",
     "fm": "d4",
     "op": "B27|Pterodactyl Defense: Sicilian, Anhanguera",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "al242w9qyqp",
+   "d": "2026-12-14T05:35:53.335Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 54,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

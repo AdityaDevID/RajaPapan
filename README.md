@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-521-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3082-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-522-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3092-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-221-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **521** |
-| 🔌 Di antaranya dari API publik | 386 |
-| ✅ Selesai | 467 |
+| 🎮 Total pertandingan | **522** |
+| 🔌 Di antaranya dari API publik | 387 |
+| ✅ Selesai | 468 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.082** |
-| ♟️ Total langkah dimainkan (semua game) | 58.608 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.092** |
+| ♟️ Total langkah dimainkan (semua game) | 58.662 |
 | 📖 Pembukaan berbeda yang muncul | 221 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 223× (42,8%)
-- `d4` — 151× (29%)
+- `e4` — 223× (42,7%)
+- `d4` — 152× (29,1%)
 - `c4` — 62× (11,9%)
 - `Nf3` — 49× (9,4%)
 - `f4` — 10× (1,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.35 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 54 |
 | 14 Des 2026, 12.35 WIB | ⚫ Hitam menang | 🔌 API | Pterodactyl Defense: Sicilian, Anhanguera | 100 |
 | 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 70 |
 | 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Anti-Grünfeld, Basman-Williams Attack | 68 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.34 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening: Twyble Attack | 105 |
 | 14 Des 2026, 12.34 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Paulsen Variation | 100 |
 | 14 Des 2026, 12.33 WIB | ⚪ Putih menang | 🔌 API | English Opening: Agincourt Defense | 85 |
-| 14 Des 2026, 12.33 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 37 |
 
 ## 🗂️ Cara data disimpan
 
