@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:34:20.620Z",
- "games": 1778,
- "api": 1642,
- "finished": 1723,
+ "updated": "2026-12-14T12:35:29.387Z",
+ "games": 1779,
+ "api": 1643,
+ "finished": 1724,
  "abandoned": 55,
- "plies": 202606,
- "nodes": 12532,
+ "plies": 202695,
+ "nodes": 12543,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 806,
   "1/2-1/2": 113,
-  "1-0": 804
+  "1-0": 805
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 808,
-  "Nf3": 150,
+  "Nf3": 151,
   "d4": 554,
   "Nc3": 25,
   "g3": 17,
@@ -2982,7 +2982,7 @@
    "none": 0
   },
   "A04|Zukertort Opening": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5620,25 +5620,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a148h6bcgfw0",
-   "d": "2026-12-14T11:45:30.836Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 111,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a27cfycsf4r1",
    "d": "2026-12-14T11:45:55.085Z",
@@ -8464,6 +8445,25 @@
     "col": "",
     "fm": "e4",
     "op": "C04|French Defense: Tarrasch Variation, Guimard Defense, Main Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ad68w68n3f4",
+   "d": "2026-12-14T12:35:25.859Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
