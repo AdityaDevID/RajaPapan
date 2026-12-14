@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.20 WIB · 304 pembukaan berbeda dari 682 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.20 WIB · 304 pembukaan berbeda dari 683 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -27,12 +27,12 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 18 | A05 | Zukertort Opening | **7** | 0 / 0 | 0 | 0 | 0 |
 | 19 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
 | 20 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 21 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 22 | B10 | Caro-Kann Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 23 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 24 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
-| 25 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 26 | A40 | Queen's Pawn Game: Modern Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 21 | A40 | Queen's Pawn Game: Modern Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 22 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 23 | B10 | Caro-Kann Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 24 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 25 | D02 | Queen's Pawn Game: Anti-Torre | **5** | 1 / 0 | 0 | 1 | 0 |
+| 26 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
 | 27 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 28 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 29 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
