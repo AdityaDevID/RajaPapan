@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1357-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9536-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1358-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9545-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-523-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.357** |
-| 🔌 Di antaranya dari API publik | 1.221 |
-| ✅ Selesai | 1.302 |
+| 🎮 Total pertandingan | **1.358** |
+| 🔌 Di antaranya dari API publik | 1.222 |
+| ✅ Selesai | 1.303 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.536** |
-| ♟️ Total langkah dimainkan (semua game) | 153.001 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.545** |
+| ♟️ Total langkah dimainkan (semua game) | 153.242 |
 | 📖 Pembukaan berbeda yang muncul | 523 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -81,7 +81,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `e4` — 611× (45%)
 - `d4` — 419× (30,9%)
 - `c4` — 115× (8,5%)
-- `Nf3` — 113× (8,3%)
+- `Nf3` — 114× (8,4%)
 - `f4` — 20× (1,5%)
 - `Nc3` — 17× (1,3%)
 - `g3` — 13× (1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.23 WIB | 🤝 Seri | 🔌 API | English Opening: Symmetrical Variation | 241 |
 | 14 Des 2026, 17.23 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 275 |
 | 14 Des 2026, 17.23 WIB | ⚫ Hitam menang | 🔌 API | Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit | 130 |
 | 14 Des 2026, 17.22 WIB | ⚫ Hitam menang | 🔌 API | Borg Defense: Borg Gambit | 150 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.20 WIB | ⚪ Putih menang | 🔌 API | Horwitz Defense | 69 |
 | 14 Des 2026, 17.19 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense: Fianchetto Variation | 104 |
 | 14 Des 2026, 17.19 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 69 |
-| 14 Des 2026, 17.18 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense | 118 |
 
 ## 🗂️ Cara data disimpan
 

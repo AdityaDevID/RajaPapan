@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 17.23 WIB · 523 pembukaan berbeda dari 1.357 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 17.23 WIB · 523 pembukaan berbeda dari 1.358 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -41,14 +41,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 32 | A48 | Queen's Pawn Game: Barry Attack | **8** | 0 / 0 | 0 | 0 | 0 |
 | 33 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
 | 34 | B20 | Sicilian Defense: Keres Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 35 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
-| 36 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 37 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 38 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 39 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 40 | A43 | Benoni Defense: French Benoni | **6** | 0 / 0 | 0 | 0 | 0 |
-| 41 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
-| 42 | A30 | English Opening: Symmetrical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 35 | A30 | English Opening: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 36 | A00 | Hungarian Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 37 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 38 | B00 | Nimzowitsch Defense: Woodchuck Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 39 | D02 | Queen's Pawn Game: Symmetrical Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 40 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 41 | A43 | Benoni Defense: French Benoni | **6** | 0 / 0 | 0 | 0 | 0 |
+| 42 | A03 | Bird Opening: Dutch Variation | **6** | 4 / 0 | 0 | 0 | 3 |
 | 43 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 44 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
 | 45 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |

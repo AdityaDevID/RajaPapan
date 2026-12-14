@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:23:25.399Z",
- "games": 1357,
- "api": 1221,
- "finished": 1302,
+ "updated": "2026-12-14T10:23:31.418Z",
+ "games": 1358,
+ "api": 1222,
+ "finished": 1303,
  "abandoned": 55,
- "plies": 153001,
- "nodes": 9536,
+ "plies": 153242,
+ "nodes": 9545,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 607,
-  "1/2-1/2": 92,
+  "1/2-1/2": 93,
   "1-0": 603
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 611,
-  "Nf3": 113,
+  "Nf3": 114,
   "d4": 419,
   "Nc3": 17,
   "g3": 13,
@@ -2721,7 +2721,7 @@
    "none": 0
   },
   "A30|English Opening: Symmetrical Variation": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4801,25 +4801,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1wl3yfzkg61",
-   "d": "2026-12-14T09:19:27.687Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a275oljf75b8",
    "d": "2026-12-14T09:19:49.943Z",
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vjj7t1bbl3",
+   "d": "2026-12-14T10:23:27.664Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 241,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A30|English Opening: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
