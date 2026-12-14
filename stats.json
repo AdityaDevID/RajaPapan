@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:23:51.221Z",
- "games": 2106,
- "api": 1970,
- "finished": 2051,
+ "updated": "2026-12-14T14:23:57.763Z",
+ "games": 2107,
+ "api": 1971,
+ "finished": 2052,
  "abandoned": 55,
- "plies": 242432,
- "nodes": 14841,
+ "plies": 242498,
+ "nodes": 14848,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 960,
+  "0-1": 961,
   "1/2-1/2": 139,
   "1-0": 952
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 937,
   "Nf3": 174,
-  "d4": 673,
+  "d4": 674,
   "Nc3": 32,
   "g3": 21,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 36,
+   "n": 37,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "a2e9uoaxqhmy",
-   "d": "2026-12-14T13:33:59.739Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 165,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2gcxaw0ljn8",
    "d": "2026-12-14T13:34:48.869Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|King's Knight Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fv7dg1gca7",
+   "d": "2026-12-14T14:23:46.043Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
