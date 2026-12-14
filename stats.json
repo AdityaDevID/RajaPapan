@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:34:20.209Z",
- "games": 517,
- "api": 382,
- "finished": 463,
+ "updated": "2026-12-14T05:34:23.340Z",
+ "games": 518,
+ "api": 383,
+ "finished": 464,
  "abandoned": 54,
- "plies": 58136,
- "nodes": 3049,
+ "plies": 58370,
+ "nodes": 3058,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 229,
+  "0-1": 230,
   "1/2-1/2": 46,
   "1-0": 188
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 221,
+  "e4": 222,
   "Nf3": 49,
   "d4": 149,
   "Nc3": 4,
@@ -2050,28 +2050,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C47|Four Knights Game: Scotch Variation, Belgrade Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "apqcdz1u2ux",
-   "d": "2026-12-14T00:06:56.121Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 158,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "amcadt3xg06",
    "d": "2026-12-14T00:08:06.319Z",
@@ -4904,6 +4894,25 @@
     "col": "",
     "fm": "c4",
     "op": "A21|English Opening: King's English Variation, Kramnik-Shirov Counterattack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1d141im35dk",
+   "d": "2026-12-14T05:34:15.937Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 234,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Scotch Variation, Belgrade Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
