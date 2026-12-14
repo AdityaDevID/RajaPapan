@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:34:28.228Z",
- "games": 1106,
- "api": 971,
- "finished": 1052,
+ "updated": "2026-12-14T08:34:50.221Z",
+ "games": 1107,
+ "api": 972,
+ "finished": 1053,
  "abandoned": 54,
- "plies": 122587,
- "nodes": 7711,
+ "plies": 122801,
+ "nodes": 7719,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 502,
+  "0-1": 503,
   "1/2-1/2": 74,
   "1-0": 476
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 483,
+  "e4": 484,
   "Nf3": 98,
   "d4": 343,
   "Nc3": 15,
@@ -3666,7 +3666,7 @@
    "none": 0
   },
   "C21|Center Game Accepted": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4135,25 +4135,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ar08coxxrhv",
-   "d": "2026-12-14T07:41:57.299Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avlg9ax8gps",
    "d": "2026-12-14T07:42:17.521Z",
@@ -6979,6 +6960,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "armnzy20jhj",
+   "d": "2026-12-14T08:34:45.864Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 214,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C21|Center Game Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
