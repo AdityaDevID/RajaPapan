@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:10:08.569Z",
- "games": 1710,
- "api": 1574,
- "finished": 1655,
+ "updated": "2026-12-14T12:10:29.703Z",
+ "games": 1711,
+ "api": 1575,
+ "finished": 1656,
  "abandoned": 55,
- "plies": 194178,
- "nodes": 12065,
+ "plies": 194252,
+ "nodes": 12076,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 781,
+  "0-1": 782,
   "1/2-1/2": 109,
   "1-0": 765
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 777,
   "Nf3": 146,
-  "d4": 529,
+  "d4": 530,
   "Nc3": 24,
   "g3": 16,
   "d3": 4,
@@ -5473,28 +5473,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Australian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a5xnp5xoxqm",
-   "d": "2026-12-14T11:25:00.422Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a39yhpg63rj",
    "d": "2026-12-14T11:25:04.885Z",
@@ -8320,6 +8310,25 @@
     "col": "",
     "fm": "c4",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anl50uplvy7",
+   "d": "2026-12-14T12:10:25.663Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Australian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
