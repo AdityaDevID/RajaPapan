@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:57:44.132Z",
- "games": 1012,
- "api": 877,
- "finished": 958,
+ "updated": "2026-12-14T07:57:52.584Z",
+ "games": 1013,
+ "api": 878,
+ "finished": 959,
  "abandoned": 54,
- "plies": 111659,
- "nodes": 6995,
+ "plies": 111764,
+ "nodes": 7003,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 454,
   "1/2-1/2": 63,
-  "1-0": 441
+  "1-0": 442
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 446,
-  "Nf3": 88,
+  "Nf3": 89,
   "d4": 309,
   "Nc3": 14,
   "g3": 6,
@@ -2658,7 +2658,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Dutch Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1sqrcvpztiv",
-   "d": "2026-12-14T07:15:27.226Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Great Snake Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ace540dvaa1",
    "d": "2026-12-14T07:15:30.052Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "d4",
     "op": "E40|Nimzo-Indian Defense: Rubinstein System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axswwncpxon",
+   "d": "2026-12-14T07:57:49.037Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Dutch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
