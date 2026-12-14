@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:57:37.499Z",
- "games": 1303,
- "api": 1167,
- "finished": 1248,
+ "updated": "2026-12-14T09:57:48.965Z",
+ "games": 1304,
+ "api": 1168,
+ "finished": 1249,
  "abandoned": 55,
- "plies": 146038,
- "nodes": 9154,
+ "plies": 146160,
+ "nodes": 9161,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 583,
+  "0-1": 584,
   "1/2-1/2": 86,
   "1-0": 579
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 588,
   "Nf3": 108,
-  "d4": 396,
+  "d4": 397,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4672,28 +4672,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D31|Queen's Gambit Declined: Queen's Knight Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "azoewa0q9do",
-   "d": "2026-12-14T08:56:24.616Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 158,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|King's Knight Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a137wbtrpmkz",
    "d": "2026-12-14T08:57:18.073Z",
@@ -7526,6 +7516,25 @@
     "col": "",
     "fm": "d4",
     "op": "E00|Catalan Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a224f6v141a4",
+   "d": "2026-12-14T09:57:45.366Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Queen's Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
