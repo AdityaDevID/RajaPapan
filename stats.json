@@ -1,19 +1,19 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:08:19.927Z",
- "games": 1182,
+ "updated": "2026-12-14T09:08:40.968Z",
+ "games": 1183,
  "api": 1047,
  "finished": 1128,
- "abandoned": 54,
- "plies": 131883,
- "nodes": 8259,
+ "abandoned": 55,
+ "plies": 131977,
+ "nodes": 8265,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
-  "*": 54,
+  "*": 55,
   "0-1": 530,
   "1/2-1/2": 81,
   "1-0": 517
@@ -22,10 +22,10 @@
   "user": 2,
   "draw": 4,
   "bot": 76,
-  "none": 53
+  "none": 54
  },
  "colors": {
-  "w": 125,
+  "w": 126,
   "b": 10
  },
  "levels": {
@@ -44,11 +44,11 @@
    "none": 2
   },
   "60": {
-   "n": 84,
+   "n": 85,
    "user": 2,
    "draw": 0,
    "bot": 53,
-   "none": 29
+   "none": 30
   },
   "250": {
    "n": 15,
@@ -59,18 +59,18 @@
   }
  },
  "ratings": {
-  "book": 352,
-  "best": 1449,
-  "excellent": 269,
-  "good": 293,
-  "inacc": 175,
-  "mistake": 121,
+  "book": 357,
+  "best": 1483,
+  "excellent": 273,
+  "good": 295,
+  "inacc": 176,
+  "mistake": 122,
   "blunder": 61,
   "great": 64,
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 530,
+  "e4": 531,
   "Nf3": 101,
   "d4": 359,
   "Nc3": 15,
@@ -2055,13 +2055,13 @@
    "none": 0
   },
   "C47|Four Knights Game: Scotch Variation, Belgrade Gambit": {
-   "n": 1,
-   "w": 0,
+   "n": 2,
+   "w": 1,
    "b": 0,
    "user": 0,
    "draw": 0,
    "bot": 0,
-   "none": 0
+   "none": 1
   },
   "E60|Indian Defense: Anti-Grünfeld, Basman-Williams Attack": {
    "n": 1,
@@ -4297,25 +4297,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a17p5k380ef3",
-   "d": "2026-12-14T08:05:12.427Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Black Mustang Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a716ippeoeo",
    "d": "2026-12-14T08:05:20.888Z",
@@ -7142,6 +7123,32 @@
     "fm": "e4",
     "op": "C25|Vienna Game: Max Lange Defense",
     "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "2quefdftmxn1mgp7",
+   "d": "2026-12-14T09:08:37.312Z",
+   "c": {
+    "api": 0,
+    "f": 0,
+    "p": 94,
+    "r": "*",
+    "o": "none",
+    "lv": "60",
+    "col": "w",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Scotch Variation, Belgrade Gambit",
+    "rt": {
+     "book": 5,
+     "best": 34,
+     "mistake": 1,
+     "good": 2,
+     "inacc": 1,
+     "excellent": 4
+    },
     "acc": 0,
     "stars": 0,
     "pts": 0
