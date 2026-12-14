@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:31:10.922Z",
- "games": 1948,
- "api": 1812,
- "finished": 1893,
+ "updated": "2026-12-14T13:31:38.741Z",
+ "games": 1949,
+ "api": 1813,
+ "finished": 1894,
  "abandoned": 55,
- "plies": 222943,
- "nodes": 13740,
+ "plies": 223043,
+ "nodes": 13749,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 885,
+  "0-1": 886,
   "1/2-1/2": 125,
   "1-0": 883
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 876,
-  "Nf3": 163,
+  "Nf3": 164,
   "d4": 618,
   "Nc3": 29,
   "g3": 17,
@@ -5842,28 +5842,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A34|English Opening: Symmetrical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ag4n5ljv6gu",
-   "d": "2026-12-14T12:41:40.305Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "akazza0n8dh",
    "d": "2026-12-14T12:41:47.901Z",
@@ -8689,6 +8679,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "axbn11u300e",
+   "d": "2026-12-14T13:31:34.846Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A34|English Opening: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
