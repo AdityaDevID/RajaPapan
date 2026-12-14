@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:42:17.281Z",
- "games": 2596,
- "api": 2460,
- "finished": 2541,
+ "updated": "2026-12-14T17:42:29.540Z",
+ "games": 2597,
+ "api": 2461,
+ "finished": 2542,
  "abandoned": 55,
- "plies": 303981,
- "nodes": 18183,
+ "plies": 304139,
+ "nodes": 18191,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1168,
+  "0-1": 1169,
   "1/2-1/2": 188,
   "1-0": 1185
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1161,
+  "e4": 1162,
   "Nf3": 207,
   "d4": 831,
   "Nc3": 37,
@@ -3027,7 +3027,7 @@
    "none": 0
   },
   "B06|Modern Defense": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6845,25 +6845,6 @@
  },
  "recent": [
   {
-   "gid": "awfzw8b42jc",
-   "d": "2026-12-14T16:42:36.484Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D32|Queen's Gambit Declined: Tarrasch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "abpjq0zklvv",
    "d": "2026-12-14T16:43:56.173Z",
    "c": {
@@ -9688,6 +9669,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14y9expomh3",
+   "d": "2026-12-14T17:42:24.747Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 158,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
