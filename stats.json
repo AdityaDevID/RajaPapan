@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:59:01.205Z",
- "games": 1674,
- "api": 1538,
- "finished": 1619,
+ "updated": "2026-12-14T12:00:01.491Z",
+ "games": 1675,
+ "api": 1539,
+ "finished": 1620,
  "abandoned": 55,
- "plies": 189971,
- "nodes": 11785,
+ "plies": 190111,
+ "nodes": 11793,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 761,
+  "0-1": 762,
   "1/2-1/2": 108,
   "1-0": 750
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 765,
-  "Nf3": 143,
+  "Nf3": 144,
   "d4": 518,
   "Nc3": 22,
   "g3": 15,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 20,
+   "n": 21,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5360,25 +5360,6 @@
  },
  "recent": [
   {
-   "gid": "ao12q0ega1v",
-   "d": "2026-12-14T11:13:34.696Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 268,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a25n6t0pa6f5",
    "d": "2026-12-14T11:14:39.212Z",
    "c": {
@@ -8203,6 +8184,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27ucc7kee0j",
+   "d": "2026-12-14T11:59:57.952Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 140,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
