@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.56 WIB · 755 pembukaan berbeda dari 2.640 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.56 WIB · 755 pembukaan berbeda dari 2.641 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -58,11 +58,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 49 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **11** | 1 / 0 | 0 | 0 | 0 |
 | 50 | A03 | Bird Opening: Dutch Variation | **10** | 4 / 0 | 0 | 0 | 3 |
 | 51 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **10** | 0 / 0 | 0 | 0 | 0 |
-| 52 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 53 | D02 | Queen's Pawn Game: Anti-Torre | **10** | 1 / 0 | 0 | 1 | 0 |
-| 54 | B20 | Sicilian Defense: Myers Attack, with a4 | **10** | 0 / 0 | 0 | 0 | 0 |
-| 55 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
-| 56 | A28 | English Opening: King's English Variation, Four Knights Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A28 | English Opening: King's English Variation, Four Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 53 | A46 | Indian Defense: Knights Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 54 | D02 | Queen's Pawn Game: Anti-Torre | **10** | 1 / 0 | 0 | 1 | 0 |
+| 55 | B20 | Sicilian Defense: Myers Attack, with a4 | **10** | 0 / 0 | 0 | 0 | 0 |
+| 56 | A02 | Bird Opening | **9** | 2 / 0 | 0 | 0 | 2 |
 | 57 | C00 | French Defense | **9** | 1 / 0 | 0 | 0 | 0 |
 | 58 | A50 | Indian Defense: Normal Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 59 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **9** | 0 / 0 | 0 | 0 | 0 |
