@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:03:38.955Z",
- "games": 2501,
- "api": 2365,
- "finished": 2446,
+ "updated": "2026-12-14T17:03:46.745Z",
+ "games": 2502,
+ "api": 2366,
+ "finished": 2447,
  "abandoned": 55,
- "plies": 290752,
- "nodes": 17583,
+ "plies": 290868,
+ "nodes": 17590,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1129,
+  "0-1": 1130,
   "1/2-1/2": 175,
   "1-0": 1142
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1117,
+  "e4": 1118,
   "Nf3": 200,
   "d4": 801,
   "Nc3": 34,
@@ -840,7 +840,7 @@
    "none": 0
   },
   "B27|Sicilian Defense: Hyperaccelerated Dragon": {
-   "n": 8,
+   "n": 9,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6674,25 +6674,6 @@
  },
  "recent": [
   {
-   "gid": "a209f6y0bqxv",
-   "d": "2026-12-14T16:04:18.942Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Elephant Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a14b1cqm1n4i",
    "d": "2026-12-14T16:04:50.146Z",
    "c": {
@@ -9517,6 +9498,25 @@
     "col": "",
     "fm": "e4",
     "op": "B02|Alekhine Defense: The Squirrel",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c2f4qcyarc",
+   "d": "2026-12-14T17:03:42.746Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B27|Sicilian Defense: Hyperaccelerated Dragon",
     "rt": {},
     "acc": 0,
     "stars": 0,
