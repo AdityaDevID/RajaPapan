@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:57:02.326Z",
- "games": 1008,
- "api": 873,
- "finished": 954,
+ "updated": "2026-12-14T07:57:06.956Z",
+ "games": 1009,
+ "api": 874,
+ "finished": 955,
  "abandoned": 54,
- "plies": 111165,
- "nodes": 6965,
+ "plies": 111245,
+ "nodes": 6973,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 450,
+  "0-1": 451,
   "1/2-1/2": 63,
   "1-0": 441
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 444,
+  "e4": 445,
   "Nf3": 88,
   "d4": 307,
   "Nc3": 14,
@@ -138,7 +138,7 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3893,25 +3893,6 @@
  },
  "recent": [
   {
-   "gid": "a1naomquv02k",
-   "d": "2026-12-14T07:13:50.374Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "amlgtd5kobv",
    "d": "2026-12-14T07:14:11.458Z",
    "c": {
@@ -6736,6 +6717,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Morphy Gambit, Andreaschek Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a218fnmmdcr0",
+   "d": "2026-12-14T07:57:02.261Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,
