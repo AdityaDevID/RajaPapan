@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:53:31.748Z",
- "games": 996,
- "api": 861,
- "finished": 942,
+ "updated": "2026-12-14T07:53:35.321Z",
+ "games": 997,
+ "api": 862,
+ "finished": 943,
  "abandoned": 54,
- "plies": 109670,
- "nodes": 6874,
+ "plies": 109762,
+ "nodes": 6880,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 443,
+  "0-1": 444,
   "1/2-1/2": 62,
   "1-0": 437
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 435,
+  "e4": 436,
   "Nf3": 87,
   "d4": 306,
   "Nc3": 14,
@@ -3853,28 +3853,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C44|Scotch Game: Relfsson Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aqrbpxzk16x",
-   "d": "2026-12-14T07:09:57.345Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 27,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a11hrfsywvcg",
    "d": "2026-12-14T07:10:06.105Z",
@@ -6700,6 +6690,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1uwb36vrbwf",
+   "d": "2026-12-14T07:53:31.463Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|Scotch Game: Relfsson Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
