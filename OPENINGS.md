@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.21 WIB · 304 pembukaan berbeda dari 684 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.21 WIB · 304 pembukaan berbeda dari 685 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -23,11 +23,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 14 | A45 | Indian Defense | **7** | 2 / 0 | 0 | 0 | 1 |
 | 15 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 16 | C20 | King's Pawn Game | **7** | 0 / 0 | 0 | 0 | 0 |
-| 17 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 18 | A05 | Zukertort Opening | **7** | 0 / 0 | 0 | 0 | 0 |
-| 19 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 20 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 21 | A40 | Queen's Pawn Game: Modern Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 17 | A40 | Queen's Pawn Game: Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 18 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 19 | A05 | Zukertort Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 20 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 21 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 22 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
 | 23 | B10 | Caro-Kann Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 24 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |

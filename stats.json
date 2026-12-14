@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:21:39.706Z",
- "games": 684,
- "api": 549,
- "finished": 630,
+ "updated": "2026-12-14T06:21:41.595Z",
+ "games": 685,
+ "api": 550,
+ "finished": 631,
  "abandoned": 54,
- "plies": 74813,
- "nodes": 4433,
+ "plies": 74864,
+ "nodes": 4441,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 304,
   "1/2-1/2": 54,
-  "1-0": 272
+  "1-0": 273
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 295,
   "Nf3": 59,
-  "d4": 207,
+  "d4": 208,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2830,25 +2830,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "am01wfn2kxd",
-   "d": "2026-12-14T05:39:13.686Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 154,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Zaire Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1rply2q2fez",
    "d": "2026-12-14T05:39:37.342Z",
@@ -5674,6 +5655,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2an6te4iexn",
+   "d": "2026-12-14T06:21:37.868Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
