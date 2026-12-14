@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:05:33.215Z",
- "games": 1697,
- "api": 1561,
- "finished": 1642,
+ "updated": "2026-12-14T12:06:07.664Z",
+ "games": 1698,
+ "api": 1562,
+ "finished": 1643,
  "abandoned": 55,
- "plies": 192715,
- "nodes": 11960,
+ "plies": 192793,
+ "nodes": 11970,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 773,
+  "0-1": 774,
   "1/2-1/2": 109,
   "1-0": 760
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 771,
+  "e4": 772,
   "Nf3": 146,
   "d4": 527,
   "Nc3": 24,
@@ -5455,28 +5455,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Chigorin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a23jnbzuaq58",
-   "d": "2026-12-14T11:21:15.809Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aufrhra232k",
    "d": "2026-12-14T11:21:34.409Z",
@@ -8302,6 +8292,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "D02|Queen's Pawn Game: Anti-Torre",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aehr8jjamux",
+   "d": "2026-12-14T12:06:00.337Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Chigorin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
