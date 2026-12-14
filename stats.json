@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:15:14.827Z",
- "games": 862,
- "api": 727,
- "finished": 808,
+ "updated": "2026-12-14T07:15:30.635Z",
+ "games": 863,
+ "api": 728,
+ "finished": 809,
  "abandoned": 54,
- "plies": 93708,
- "nodes": 5836,
+ "plies": 93800,
+ "nodes": 5846,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 382,
+  "0-1": 383,
   "1/2-1/2": 58,
   "1-0": 368
  },
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 13,
-  "c4": 87,
+  "c4": 88,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -1452,7 +1452,7 @@
    "none": 0
   },
   "A10|English Opening: Great Snake Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3406,25 +3406,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a9emlme2p18",
-   "d": "2026-12-14T06:29:39.953Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Game: Omaha Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2f80cs4tbi5",
    "d": "2026-12-14T06:29:52.070Z",
@@ -6250,6 +6231,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sqrcvpztiv",
+   "d": "2026-12-14T07:15:27.226Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 92,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A10|English Opening: Great Snake Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
