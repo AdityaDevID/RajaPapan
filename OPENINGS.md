@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.19 WIB · 741 pembukaan berbeda dari 2.542 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.19 WIB · 741 pembukaan berbeda dari 2.543 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -38,10 +38,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 29 | A05 | Zukertort Opening | **16** | 0 / 0 | 0 | 0 | 0 |
 | 30 | A30 | English Opening: Symmetrical Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 31 | C40 | King's Knight Opening | **15** | 0 / 0 | 0 | 0 | 0 |
-| 32 | A00 | Hungarian Opening | **14** | 1 / 0 | 0 | 0 | 1 |
-| 33 | B06 | Modern Defense | **14** | 0 / 0 | 0 | 0 | 0 |
-| 34 | B01 | Scandinavian Defense: Kiel Variation | **14** | 0 / 0 | 0 | 0 | 0 |
-| 35 | C40 | Elephant Gambit | **13** | 0 / 0 | 0 | 0 | 0 |
+| 32 | C40 | Elephant Gambit | **14** | 0 / 0 | 0 | 0 | 0 |
+| 33 | A00 | Hungarian Opening | **14** | 1 / 0 | 0 | 0 | 1 |
+| 34 | B06 | Modern Defense | **14** | 0 / 0 | 0 | 0 | 0 |
+| 35 | B01 | Scandinavian Defense: Kiel Variation | **14** | 0 / 0 | 0 | 0 | 0 |
 | 36 | C00 | French Defense: St. George Defense, Three Pawn Attack | **13** | 0 / 0 | 0 | 0 | 0 |
 | 37 | A00 | Van't Kruijs Opening | **13** | 0 / 0 | 0 | 0 | 0 |
 | 38 | A15 | English Opening: Anglo-Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
