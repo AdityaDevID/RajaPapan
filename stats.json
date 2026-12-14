@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:19:30.949Z",
- "games": 1350,
- "api": 1214,
- "finished": 1295,
+ "updated": "2026-12-14T10:20:14.361Z",
+ "games": 1351,
+ "api": 1215,
+ "finished": 1296,
  "abandoned": 55,
- "plies": 151946,
- "nodes": 9486,
+ "plies": 152015,
+ "nodes": 9493,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 603,
   "1/2-1/2": 92,
-  "1-0": 600
+  "1-0": 601
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 607,
   "Nf3": 113,
-  "d4": 416,
+  "d4": 417,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4783,25 +4783,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1q5dumxz61n",
-   "d": "2026-12-14T09:16:28.334Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 140,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "acbza6jf069",
    "d": "2026-12-14T09:17:24.082Z",
@@ -7627,6 +7608,25 @@
     "col": "",
     "fm": "d4",
     "op": "E60|King's Indian Defense: Fianchetto Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arrlvytk6ng",
+   "d": "2026-12-14T10:20:06.945Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
