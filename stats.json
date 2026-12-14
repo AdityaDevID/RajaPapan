@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:48:42.649Z",
- "games": 2456,
- "api": 2320,
- "finished": 2401,
+ "updated": "2026-12-14T16:49:08.776Z",
+ "games": 2457,
+ "api": 2321,
+ "finished": 2402,
  "abandoned": 55,
- "plies": 285561,
- "nodes": 17291,
+ "plies": 285661,
+ "nodes": 17297,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1111,
+  "0-1": 1112,
   "1/2-1/2": 172,
   "1-0": 1118
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1094,
+  "e4": 1095,
   "Nf3": 197,
   "d4": 788,
   "Nc3": 34,
@@ -4629,7 +4629,7 @@
    "none": 0
   },
   "B06|Modern Defense: Standard Line": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6610,25 +6610,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "acd9yk3pwil",
-   "d": "2026-12-14T15:42:38.444Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ayb0bo0mrkc",
    "d": "2026-12-14T15:43:46.110Z",
@@ -9454,6 +9435,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10icecnhb90",
+   "d": "2026-12-14T16:49:04.494Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B06|Modern Defense: Standard Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
