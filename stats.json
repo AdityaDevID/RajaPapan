@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:49:16.217Z",
- "games": 572,
- "api": 437,
- "finished": 518,
+ "updated": "2026-12-14T05:49:18.954Z",
+ "games": 573,
+ "api": 438,
+ "finished": 519,
  "abandoned": 54,
- "plies": 63306,
- "nodes": 3500,
+ "plies": 63351,
+ "nodes": 3508,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 256,
   "1/2-1/2": 46,
-  "1-0": 216
+  "1-0": 217
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 250,
   "Nf3": 51,
-  "d4": 167,
+  "d4": 168,
   "Nc3": 5,
   "g3": 4,
   "d3": 4,
@@ -1523,7 +1523,7 @@
    "none": 0
   },
   "E61|King's Indian Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2352,25 +2352,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2eqefedj99a",
-   "d": "2026-12-14T02:33:28.337Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|Queen's Pawn Game: Barry Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1rqgtlv667j",
    "d": "2026-12-14T02:34:43.490Z",
@@ -5203,6 +5184,25 @@
     "col": "",
     "fm": "d4",
     "op": "D04|Queen's Pawn Game: Colle System, Anti-Colle",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3rr13i6cps",
+   "d": "2026-12-14T05:49:11.446Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 45,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E61|King's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

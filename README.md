@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-572-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3500-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-573-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3508-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-251-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **572** |
-| 🔌 Di antaranya dari API publik | 437 |
-| ✅ Selesai | 518 |
+| 🎮 Total pertandingan | **573** |
+| 🔌 Di antaranya dari API publik | 438 |
+| ✅ Selesai | 519 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.500** |
-| ♟️ Total langkah dimainkan (semua game) | 63.306 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.508** |
+| ♟️ Total langkah dimainkan (semua game) | 63.351 |
 | 📖 Pembukaan berbeda yang muncul | 251 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 250× (43,7%)
-- `d4` — 167× (29,2%)
+- `e4` — 250× (43,6%)
+- `d4` — 168× (29,3%)
 - `c4` — 64× (11,2%)
 - `Nf3` — 51× (8,9%)
 - `f4` — 10× (1,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.49 WIB | ⚪ Putih menang | 🔌 API | King's Indian Defense | 45 |
 | 14 Des 2026, 12.49 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Colle System, Anti-Colle | 113 |
 | 14 Des 2026, 12.48 WIB | ⚪ Putih menang | 🔌 API | Gunderam Defense | 53 |
 | 14 Des 2026, 12.48 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order | 75 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.47 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Omaha Gambit | 67 |
 | 14 Des 2026, 12.47 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Knight Variation | 110 |
 | 14 Des 2026, 12.46 WIB | ⚫ Hitam menang | 🔌 API | Scotch Game: Steinitz Variation | 90 |
-| 14 Des 2026, 12.46 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 51 |
 
 ## 🗂️ Cara data disimpan
 
