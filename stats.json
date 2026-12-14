@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:18:46.707Z",
- "games": 2539,
- "api": 2403,
- "finished": 2484,
+ "updated": "2026-12-14T17:18:52.795Z",
+ "games": 2540,
+ "api": 2404,
+ "finished": 2485,
  "abandoned": 55,
- "plies": 296066,
- "nodes": 17819,
+ "plies": 296358,
+ "nodes": 17827,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1144,
+  "0-1": 1145,
   "1/2-1/2": 183,
   "1-0": 1157
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1135,
   "Nf3": 200,
-  "d4": 816,
+  "d4": 817,
   "Nc3": 35,
   "g3": 30,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 27,
+   "n": 28,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6755,25 +6755,6 @@
  },
  "recent": [
   {
-   "gid": "a1ssxgj1v4k4",
-   "d": "2026-12-14T16:18:50.039Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 156,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Tayler Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a13orshi9pku",
    "d": "2026-12-14T16:20:08.814Z",
    "c": {
@@ -9598,6 +9579,25 @@
     "col": "",
     "fm": "e4",
     "op": "C23|Bishop's Opening: Lewis Countergambit, Walker Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anhd1aq41eb",
+   "d": "2026-12-14T17:18:44.286Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 292,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
