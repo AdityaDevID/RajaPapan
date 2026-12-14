@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:56:34.909Z",
- "games": 598,
- "api": 463,
- "finished": 544,
+ "updated": "2026-12-14T05:56:54.151Z",
+ "games": 599,
+ "api": 464,
+ "finished": 545,
  "abandoned": 54,
- "plies": 65668,
- "nodes": 3725,
+ "plies": 65738,
+ "nodes": 3736,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 268,
+  "0-1": 269,
   "1/2-1/2": 46,
   "1-0": 230
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 258,
   "Nf3": 53,
-  "d4": 177,
+  "d4": 178,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -2448,28 +2448,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Englund Gambit: Soller Gambit Deferred": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1jogsapisr6",
-   "d": "2026-12-14T04:04:42.917Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D03|Queen's Pawn Game: Torre Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "asiphrrxgl3",
    "d": "2026-12-14T04:08:55.636Z",
@@ -5295,6 +5285,25 @@
     "col": "",
     "fm": "d4",
     "op": "D11|Slav Defense: Quiet Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aap2gefk3n4",
+   "d": "2026-12-14T05:56:48.398Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Englund Gambit: Soller Gambit Deferred",
     "rt": {},
     "acc": 0,
     "stars": 0,
