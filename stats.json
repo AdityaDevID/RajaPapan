@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:14:06.401Z",
- "games": 2079,
- "api": 1943,
- "finished": 2024,
+ "updated": "2026-12-14T14:15:12.922Z",
+ "games": 2080,
+ "api": 1944,
+ "finished": 2025,
  "abandoned": 55,
- "plies": 239079,
- "nodes": 14664,
+ "plies": 239179,
+ "nodes": 14671,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 948,
+  "0-1": 949,
   "1/2-1/2": 135,
   "1-0": 941
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 921,
   "Nf3": 172,
-  "d4": 666,
+  "d4": 667,
   "Nc3": 32,
   "g3": 20,
   "d3": 4,
@@ -1434,7 +1434,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6080,25 +6080,6 @@
  },
  "recent": [
   {
-   "gid": "a1dbffhky119",
-   "d": "2026-12-14T13:25:49.057Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 82,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Knight Opening: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a29lumtl7l43",
    "d": "2026-12-14T13:26:31.939Z",
    "c": {
@@ -8923,6 +8904,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afuc0ub8ql0",
+   "d": "2026-12-14T14:15:07.261Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
