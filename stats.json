@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:25:38.690Z",
- "games": 1223,
- "api": 1087,
- "finished": 1168,
+ "updated": "2026-12-14T09:25:42.310Z",
+ "games": 1224,
+ "api": 1088,
+ "finished": 1169,
  "abandoned": 55,
- "plies": 136775,
- "nodes": 8554,
+ "plies": 136824,
+ "nodes": 8556,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 553,
   "1/2-1/2": 84,
-  "1-0": 531
+  "1-0": 532
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 552,
   "Nf3": 103,
-  "d4": 372,
+  "d4": 373,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -1263,7 +1263,7 @@
    "none": 0
   },
   "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4424,25 +4424,6 @@
  },
  "recent": [
   {
-   "gid": "at5zi7lrkx1",
-   "d": "2026-12-14T08:21:22.177Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a7ieschhehm",
    "d": "2026-12-14T08:21:23.715Z",
    "c": {
@@ -7274,6 +7255,25 @@
     "col": "",
     "fm": "d4",
     "op": "E14|Queen's Indian Defense, with e3",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a15xwe9tjjd5",
+   "d": "2026-12-14T09:25:31.473Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 49,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E40|Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

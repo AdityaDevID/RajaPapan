@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 16.25 WIB · 481 pembukaan berbeda dari 1.223 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 16.25 WIB · 481 pembukaan berbeda dari 1.224 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -28,11 +28,11 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 19 | A05 | Zukertort Opening | **10** | 0 / 0 | 0 | 0 | 0 |
 | 20 | A13 | English Opening: Agincourt Defense | **9** | 1 / 0 | 0 | 0 | 1 |
 | 21 | A40 | Horwitz Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 22 | B00 | Nimzowitsch Defense: Mikenas Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 23 | B10 | Caro-Kann Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 24 | A05 | King's Indian Attack | **8** | 0 / 0 | 0 | 0 | 0 |
-| 25 | C40 | King's Knight Opening | **8** | 0 / 0 | 0 | 0 | 0 |
-| 26 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 22 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 23 | B00 | Nimzowitsch Defense: Mikenas Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 24 | B10 | Caro-Kann Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 25 | A05 | King's Indian Attack | **8** | 0 / 0 | 0 | 0 | 0 |
+| 26 | C40 | King's Knight Opening | **8** | 0 / 0 | 0 | 0 | 0 |
 | 27 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **8** | 0 / 0 | 0 | 0 | 0 |
 | 28 | A50 | Slav Indian | **8** | 0 / 0 | 0 | 0 | 0 |
 | 29 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
