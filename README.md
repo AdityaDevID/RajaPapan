@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1287-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9022-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1288-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9031-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-504-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.287** |
-| 🔌 Di antaranya dari API publik | 1.151 |
-| ✅ Selesai | 1.232 |
+| 🎮 Total pertandingan | **1.288** |
+| 🔌 Di antaranya dari API publik | 1.152 |
+| ✅ Selesai | 1.233 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.022** |
-| ♟️ Total langkah dimainkan (semua game) | 144.145 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.031** |
+| ♟️ Total langkah dimainkan (semua game) | 144.200 |
 | 📖 Pembukaan berbeda yang muncul | 504 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -84,7 +84,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `Nf3` — 106× (8,2%)
 - `f4` — 19× (1,5%)
 - `Nc3` — 16× (1,2%)
-- `g3` — 12× (0,9%)
+- `g3` — 13× (1%)
 - `b3` — 11× (0,9%)
 - `b4` — 7× (0,5%)
 - `e3` — 6× (0,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.53 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Paulsen Variation | 55 |
 | 14 Des 2026, 16.53 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 100 |
 | 14 Des 2026, 16.52 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Anderssen Defense | 94 |
 | 14 Des 2026, 16.51 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 89 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.49 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening: Dutch Defense | 122 |
 | 14 Des 2026, 16.49 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Falkbeer Variation | 71 |
 | 14 Des 2026, 16.47 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 112 |
-| 14 Des 2026, 16.46 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 178 |
 
 ## 🗂️ Cara data disimpan
 
