@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:26:38.281Z",
- "games": 1091,
- "api": 956,
- "finished": 1037,
+ "updated": "2026-12-14T08:26:49.833Z",
+ "games": 1092,
+ "api": 957,
+ "finished": 1038,
  "abandoned": 54,
- "plies": 120834,
- "nodes": 7597,
+ "plies": 120900,
+ "nodes": 7606,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 497,
+  "0-1": 498,
   "1/2-1/2": 72,
   "1-0": 468
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 479,
-  "Nf3": 97,
+  "Nf3": 98,
   "d4": 334,
   "Nc3": 15,
   "g3": 10,
@@ -1272,7 +1272,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4100,25 +4100,6 @@
  },
  "recent": [
   {
-   "gid": "a28opxeuqgdp",
-   "d": "2026-12-14T07:36:51.107Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A53|Old Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a21b3nilzkt6",
    "d": "2026-12-14T07:38:35.258Z",
    "c": {
@@ -6943,6 +6924,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1it684ba4kf",
+   "d": "2026-12-14T08:26:46.554Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
