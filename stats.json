@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:04:12.734Z",
- "games": 626,
- "api": 491,
- "finished": 572,
+ "updated": "2026-12-14T06:04:34.819Z",
+ "games": 627,
+ "api": 492,
+ "finished": 573,
  "abandoned": 54,
- "plies": 68741,
- "nodes": 3945,
+ "plies": 68805,
+ "nodes": 3953,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 280,
+  "0-1": 281,
   "1/2-1/2": 49,
   "1-0": 243
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 271,
+  "e4": 272,
   "Nf3": 55,
   "d4": 189,
   "Nc3": 6,
@@ -2565,28 +2565,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C02|French Defense: Advance Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "akahwthos88",
-   "d": "2026-12-14T05:25:47.999Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2806vfo7lsi",
    "d": "2026-12-14T05:25:12.561Z",
@@ -5412,6 +5402,25 @@
     "col": "",
     "fm": "e4",
     "op": "B32|Sicilian Defense: Open",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8xpux5h0fh",
+   "d": "2026-12-14T06:04:30.972Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C02|French Defense: Advance Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
