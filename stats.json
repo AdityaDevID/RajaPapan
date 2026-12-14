@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:48:09.195Z",
- "games": 1638,
- "api": 1502,
- "finished": 1583,
+ "updated": "2026-12-14T11:49:49.072Z",
+ "games": 1639,
+ "api": 1503,
+ "finished": 1584,
  "abandoned": 55,
- "plies": 185708,
- "nodes": 11547,
+ "plies": 185773,
+ "nodes": 11554,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 748,
   "1/2-1/2": 105,
-  "1-0": 730
+  "1-0": 731
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 744,
+  "e4": 745,
   "Nf3": 141,
   "d4": 506,
   "Nc3": 22,
@@ -3117,7 +3117,7 @@
    "none": 0
   },
   "C40|Elephant Gambit": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5305,25 +5305,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ajqjvlo5pif",
-   "d": "2026-12-14T11:04:25.517Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1rk5geu059a",
    "d": "2026-12-14T11:05:00.573Z",
@@ -8149,6 +8130,25 @@
     "col": "",
     "fm": "e4",
     "op": "C32|King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit Accepted",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18qd6uzwmys",
+   "d": "2026-12-14T11:49:45.295Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Elephant Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
