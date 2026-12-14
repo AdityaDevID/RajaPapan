@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1130-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7888-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1131-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7894-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-458-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 15.44 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 15.45 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.130** |
-| 🔌 Di antaranya dari API publik | 995 |
-| ✅ Selesai | 1.076 |
+| 🎮 Total pertandingan | **1.131** |
+| 🔌 Di antaranya dari API publik | 996 |
+| ✅ Selesai | 1.077 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.888** |
-| ♟️ Total langkah dimainkan (semua game) | 125.450 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.894** |
+| ♟️ Total langkah dimainkan (semua game) | 125.614 |
 | 📖 Pembukaan berbeda yang muncul | 458 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 499× (44,2%)
-- `d4` — 349× (30,9%)
+- `e4` — 499× (44,1%)
+- `d4` — 350× (30,9%)
 - `Nf3` — 100× (8,8%)
 - `c4` — 98× (8,7%)
 - `f4` — 19× (1,7%)
@@ -110,10 +110,10 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 | A40 | Queen's Pawn Game | **13** | 0 / 0 | 0 | 0 | 0 |
 | 13 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
 | 14 | C00 | French Defense: Normal Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 15 | A40 | Queen's Pawn Game: Modern Defense | **10** | 0 / 0 | 0 | 0 | 0 |
-| 16 | B01 | Scandinavian Defense: Kiel Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 17 | A05 | Zukertort Opening | **10** | 0 / 0 | 0 | 0 | 0 |
-| 18 | A45 | Indian Defense: Accelerated London System | **9** | 0 / 0 | 0 | 0 | 0 |
+| 15 | A45 | Indian Defense: Accelerated London System | **10** | 0 / 0 | 0 | 0 | 0 |
+| 16 | A40 | Queen's Pawn Game: Modern Defense | **10** | 0 / 0 | 0 | 0 | 0 |
+| 17 | B01 | Scandinavian Defense: Kiel Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 18 | A05 | Zukertort Opening | **10** | 0 / 0 | 0 | 0 | 0 |
 | 19 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
 | 20 | B10 | Caro-Kann Defense | **8** | 0 / 0 | 0 | 0 | 0 |
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.45 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 164 |
 | 14 Des 2026, 15.44 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Hillbilly Attack | 241 |
 | 14 Des 2026, 15.44 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 85 |
 | 14 Des 2026, 15.43 WIB | ⚪ Putih menang | 🔌 API | Pterodactyl Defense: Sicilian, Rhamphorhynchus | 61 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 15.41 WIB | ⚪ Putih menang | 🔌 API | Center Game: Hall Variation | 137 |
 | 14 Des 2026, 15.41 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 35 |
 | 14 Des 2026, 15.41 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Gurgenidze System | 163 |
-| 14 Des 2026, 15.40 WIB | 🤝 Seri | 🔌 API | Nimzowitsch Defense: Wheeler Gambit | 205 |
 
 ## 🗂️ Cara data disimpan
 

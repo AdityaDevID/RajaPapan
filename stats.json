@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:44:50.668Z",
- "games": 1130,
- "api": 995,
- "finished": 1076,
+ "updated": "2026-12-14T08:45:40.512Z",
+ "games": 1131,
+ "api": 996,
+ "finished": 1077,
  "abandoned": 54,
- "plies": 125450,
- "nodes": 7888,
+ "plies": 125614,
+ "nodes": 7894,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 509,
+  "0-1": 510,
   "1/2-1/2": 77,
   "1-0": 490
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 499,
   "Nf3": 100,
-  "d4": 349,
+  "d4": 350,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4216,25 +4216,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1qxg5hfdo8t",
-   "d": "2026-12-14T07:49:27.926Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A43|Benoni Defense: French Benoni",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a22g912cdovk",
    "d": "2026-12-14T07:49:32.182Z",
@@ -7060,6 +7041,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Hillbilly Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1fl8kfssy7m",
+   "d": "2026-12-14T08:45:36.753Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 164,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
