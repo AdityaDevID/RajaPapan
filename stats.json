@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:41:22.290Z",
- "games": 1419,
- "api": 1283,
- "finished": 1364,
+ "updated": "2026-12-14T10:41:25.317Z",
+ "games": 1420,
+ "api": 1284,
+ "finished": 1365,
  "abandoned": 55,
- "plies": 160816,
- "nodes": 9978,
+ "plies": 160879,
+ "nodes": 9989,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 634,
   "1/2-1/2": 96,
-  "1-0": 634
+  "1-0": 635
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 639,
   "Nf3": 120,
-  "d4": 438,
+  "d4": 439,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -2712,7 +2712,7 @@
    "none": 0
   },
   "A40|English Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4900,25 +4900,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "anvrqvfz6wx",
-   "d": "2026-12-14T09:43:57.419Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 183,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C50|Italian Game: Hungarian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aggnxvi4t7j",
    "d": "2026-12-14T09:44:31.565Z",
@@ -7744,6 +7725,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|Rat Defense: Small Center Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hr1sbx948j",
+   "d": "2026-12-14T10:41:21.871Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|English Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
