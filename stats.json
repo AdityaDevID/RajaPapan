@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:14:11.549Z",
- "games": 413,
- "api": 279,
- "finished": 359,
+ "updated": "2026-12-14T02:14:59.387Z",
+ "games": 414,
+ "api": 280,
+ "finished": 360,
  "abandoned": 54,
- "plies": 45848,
- "nodes": 2452,
+ "plies": 45899,
+ "nodes": 2457,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 180,
   "1/2-1/2": 44,
-  "1-0": 135
+  "1-0": 136
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 178,
+  "e4": 179,
   "Nf3": 38,
   "d4": 118,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 31,
+   "n": 32,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1728,25 +1728,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1erhzr8ke7w",
-   "d": "2026-12-13T19:10:37.930Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 245,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ahydyfhw0t",
    "d": "2026-12-13T19:18:02.162Z",
@@ -4585,6 +4566,25 @@
     "col": "",
     "fm": "c4",
     "op": "A35|English Opening: Symmetrical Variation, Four Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3yarvoaac9",
+   "d": "2026-12-14T02:14:50.573Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 51,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
