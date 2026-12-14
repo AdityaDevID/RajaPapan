@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:27:20.705Z",
- "games": 1370,
- "api": 1234,
- "finished": 1315,
+ "updated": "2026-12-14T10:27:26.452Z",
+ "games": 1371,
+ "api": 1235,
+ "finished": 1316,
  "abandoned": 55,
- "plies": 154831,
- "nodes": 9627,
+ "plies": 154942,
+ "nodes": 9635,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 613,
   "1/2-1/2": 94,
-  "1-0": 608
+  "1-0": 609
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 13,
   "d3": 4,
   "f4": 20,
-  "c4": 115,
+  "c4": 116,
   "Nh3": 1,
   "b4": 7,
   "c3": 1,
@@ -579,7 +579,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 19,
+   "n": 20,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -4811,25 +4811,6 @@
  },
  "recent": [
   {
-   "gid": "a15ewj939gjt",
-   "d": "2026-12-14T09:24:07.651Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A09|Réti Opening: Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ay4io7e33o2",
    "d": "2026-12-14T09:25:32.189Z",
    "c": {
@@ -7654,6 +7635,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: St. George Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18vo0q4ptzg",
+   "d": "2026-12-14T10:27:23.036Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
