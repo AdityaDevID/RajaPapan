@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:59:19.904Z",
- "games": 809,
- "api": 674,
- "finished": 755,
+ "updated": "2026-12-14T06:59:32.729Z",
+ "games": 810,
+ "api": 675,
+ "finished": 756,
  "abandoned": 54,
- "plies": 88016,
- "nodes": 5419,
+ "plies": 88189,
+ "nodes": 5428,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 357,
   "1/2-1/2": 58,
-  "1-0": 340
+  "1-0": 341
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 354,
   "Nf3": 74,
   "d4": 244,
-  "Nc3": 10,
+  "Nc3": 11,
   "g3": 5,
   "d3": 4,
   "f4": 13,
@@ -3232,28 +3232,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D00|Queen's Pawn Game: Chigorin Variation, Alburt Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a15rftxez4d9",
-   "d": "2026-12-14T06:13:58.349Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Mengarini's Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a726wfeqmw",
    "d": "2026-12-14T06:13:58.689Z",
@@ -6079,6 +6069,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hzie9b3c1x",
+   "d": "2026-12-14T06:59:29.370Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 173,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "D00|Queen's Pawn Game: Chigorin Variation, Alburt Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
