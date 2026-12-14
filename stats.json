@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:56:48.644Z",
- "games": 1301,
- "api": 1165,
- "finished": 1246,
+ "updated": "2026-12-14T09:57:31.764Z",
+ "games": 1302,
+ "api": 1166,
+ "finished": 1247,
  "abandoned": 55,
- "plies": 145829,
- "nodes": 9136,
+ "plies": 145893,
+ "nodes": 9146,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 582,
+  "0-1": 583,
   "1/2-1/2": 86,
   "1-0": 578
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 6,
-  "b3": 11,
+  "b3": 12,
   "Na3": 3
  },
  "openings": {
@@ -2388,7 +2388,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Modern Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4675,25 +4675,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a18wcrplcdfa",
-   "d": "2026-12-14T08:53:43.452Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A30|English Opening: Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a19ujm7i59bt",
    "d": "2026-12-14T08:54:45.722Z",
@@ -7526,6 +7507,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27s5cm59c0l",
+   "d": "2026-12-14T09:57:28.404Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 64,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
