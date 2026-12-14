@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:56:10.280Z",
- "games": 1299,
- "api": 1163,
- "finished": 1244,
+ "updated": "2026-12-14T09:56:15.425Z",
+ "games": 1300,
+ "api": 1164,
+ "finished": 1245,
  "abandoned": 55,
- "plies": 145660,
- "nodes": 9122,
+ "plies": 145715,
+ "nodes": 9129,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 581,
   "1/2-1/2": 86,
-  "1-0": 577
+  "1-0": 578
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 588,
   "Nf3": 108,
-  "d4": 393,
+  "d4": 394,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -1497,7 +1497,7 @@
    "none": 0
   },
   "A50|Indian Defense: Normal Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4676,25 +4676,6 @@
  },
  "recent": [
   {
-   "gid": "a1n3ctc9g4yq",
-   "d": "2026-12-14T08:53:17.098Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 209,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1rypu9sow3g",
    "d": "2026-12-14T08:53:23.134Z",
    "c": {
@@ -7526,6 +7507,25 @@
     "col": "",
     "fm": "d4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17vkt0fsaqx",
+   "d": "2026-12-14T09:56:11.843Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Indian Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
