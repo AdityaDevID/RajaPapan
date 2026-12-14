@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:30:01.113Z",
- "games": 1767,
- "api": 1631,
- "finished": 1712,
+ "updated": "2026-12-14T12:31:10.561Z",
+ "games": 1768,
+ "api": 1632,
+ "finished": 1713,
  "abandoned": 55,
- "plies": 201355,
- "nodes": 12452,
+ "plies": 201425,
+ "nodes": 12459,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 800,
+  "0-1": 801,
   "1/2-1/2": 111,
   "1-0": 801
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 803,
   "Nf3": 148,
-  "d4": 550,
+  "d4": 551,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -4269,7 +4269,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Anglo-Slav Opening": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5602,25 +5602,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27ci3onwuck",
-   "d": "2026-12-14T11:42:48.522Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A11|English Opening: Caro-Kann Defensive System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18xrjbzce1c",
    "d": "2026-12-14T11:42:56.388Z",
@@ -8446,6 +8427,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Clam Variation, Radisch Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agxsg6dea5l",
+   "d": "2026-12-14T12:30:45.378Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Anglo-Slav Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
