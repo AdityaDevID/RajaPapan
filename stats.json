@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:42:57.667Z",
- "games": 1422,
- "api": 1286,
- "finished": 1367,
+ "updated": "2026-12-14T10:43:03.316Z",
+ "games": 1423,
+ "api": 1287,
+ "finished": 1368,
  "abandoned": 55,
- "plies": 161167,
- "nodes": 10005,
+ "plies": 161225,
+ "nodes": 10013,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 636,
+  "0-1": 637,
   "1/2-1/2": 96,
   "1-0": 635
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 640,
+  "e4": 641,
   "Nf3": 120,
   "d4": 440,
   "Nc3": 20,
@@ -3126,7 +3126,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Myers Attack, with a4": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4909,25 +4909,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1lramkur4d",
-   "d": "2026-12-14T09:45:30.082Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1vd6niwep2f",
    "d": "2026-12-14T09:45:37.873Z",
@@ -7753,6 +7734,25 @@
     "col": "",
     "fm": "d4",
     "op": "D06|Queen's Gambit Declined: Austrian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24sgtffb40h",
+   "d": "2026-12-14T10:42:56.837Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Myers Attack, with a4",
     "rt": {},
     "acc": 0,
     "stars": 0,
