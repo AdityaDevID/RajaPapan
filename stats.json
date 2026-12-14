@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:14:29.517Z",
- "games": 664,
- "api": 529,
- "finished": 610,
+ "updated": "2026-12-14T06:15:08.076Z",
+ "games": 665,
+ "api": 530,
+ "finished": 611,
  "abandoned": 54,
- "plies": 72506,
- "nodes": 4270,
+ "plies": 72631,
+ "nodes": 4278,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 298,
   "1/2-1/2": 52,
-  "1-0": 260
+  "1-0": 261
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 286,
+  "e4": 287,
   "Nf3": 58,
   "d4": 199,
   "Nc3": 8,
@@ -2728,28 +2728,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C47|Four Knights Game: Scotch Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aiuziu19k7r",
-   "d": "2026-12-14T05:34:05.808Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Twyble Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a28qt5ltmqz5",
    "d": "2026-12-14T05:34:11.839Z",
@@ -5575,6 +5565,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g5zez3i8pw",
+   "d": "2026-12-14T06:14:52.368Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 125,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Scotch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
