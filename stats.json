@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T01:15:07.451Z",
- "games": 392,
- "api": 258,
- "finished": 338,
+ "updated": "2026-12-14T01:16:55.141Z",
+ "games": 393,
+ "api": 259,
+ "finished": 339,
  "abandoned": 54,
- "plies": 43142,
+ "plies": 43244,
  "nodes": 2384,
  "accSum": 7199,
  "accN": 81,
@@ -14,7 +14,7 @@
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 170,
+  "0-1": 171,
   "1/2-1/2": 43,
   "1-0": 125
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 166,
+  "e4": 167,
   "Nf3": 36,
   "d4": 114,
   "Nc3": 3,
@@ -323,7 +323,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 10,
+   "n": 11,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -1692,25 +1692,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a8ubnt55dpo",
-   "d": "2026-12-13T18:12:45.094Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aswxbqy6w0",
    "d": "2026-12-13T18:15:17.801Z",
@@ -4549,6 +4530,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aw0io5h8gky",
+   "d": "2026-12-14T01:16:45.453Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
     "rt": {},
     "acc": 0,
     "stars": 0,
