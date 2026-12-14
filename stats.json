@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:30:03.438Z",
- "games": 2569,
- "api": 2433,
- "finished": 2514,
+ "updated": "2026-12-14T17:30:31.849Z",
+ "games": 2570,
+ "api": 2434,
+ "finished": 2515,
  "abandoned": 55,
- "plies": 300186,
- "nodes": 18016,
+ "plies": 300260,
+ "nodes": 18022,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1156,
+  "0-1": 1157,
   "1/2-1/2": 186,
   "1-0": 1172
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1148,
+  "e4": 1149,
   "Nf3": 205,
   "d4": 824,
   "Nc3": 36,
@@ -3072,7 +3072,7 @@
    "none": 0
   },
   "C47|Four Knights Game": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6800,25 +6800,6 @@
  },
  "recent": [
   {
-   "gid": "a22ski4j85kf",
-   "d": "2026-12-14T16:32:23.416Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 289,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "andvjvqcf36",
    "d": "2026-12-14T16:32:36.938Z",
    "c": {
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, Hammer Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3b27pl03gy",
+   "d": "2026-12-14T17:29:03.569Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
