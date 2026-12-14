@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1371-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9635-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1372-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9641-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-524-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.371** |
-| 🔌 Di antaranya dari API publik | 1.235 |
-| ✅ Selesai | 1.316 |
+| 🎮 Total pertandingan | **1.372** |
+| 🔌 Di antaranya dari API publik | 1.236 |
+| ✅ Selesai | 1.317 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.635** |
-| ♟️ Total langkah dimainkan (semua game) | 154.942 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.641** |
+| ♟️ Total langkah dimainkan (semua game) | 155.058 |
 | 📖 Pembukaan berbeda yang muncul | 524 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 618× (45,1%)
-- `d4` — 422× (30,8%)
+- `e4` — 618× (45%)
+- `d4` — 423× (30,8%)
 - `Nf3` — 116× (8,5%)
 - `c4` — 116× (8,5%)
 - `f4` — 20× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.27 WIB | ⚫ Hitam menang | 🔌 API | London System | 116 |
 | 14 Des 2026, 17.27 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 111 |
 | 14 Des 2026, 17.27 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: St. George Defense | 197 |
 | 14 Des 2026, 17.26 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Krause Variation | 120 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.25 WIB | 🤝 Seri | 🔌 API | Vienna Game: Mengarini Variation | 260 |
 | 14 Des 2026, 17.25 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 104 |
 | 14 Des 2026, 17.25 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 159 |
-| 14 Des 2026, 17.25 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense: Labahn Attack | 62 |
 
 ## 🗂️ Cara data disimpan
 

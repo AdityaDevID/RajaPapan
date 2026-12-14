@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:27:26.452Z",
- "games": 1371,
- "api": 1235,
- "finished": 1316,
+ "updated": "2026-12-14T10:27:31.919Z",
+ "games": 1372,
+ "api": 1236,
+ "finished": 1317,
  "abandoned": 55,
- "plies": 154942,
- "nodes": 9635,
+ "plies": 155058,
+ "nodes": 9641,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 613,
+  "0-1": 614,
   "1/2-1/2": 94,
   "1-0": 609
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 618,
   "Nf3": 116,
-  "d4": 422,
+  "d4": 423,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -4359,7 +4359,7 @@
    "none": 0
   },
   "A48|London System": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4810,25 +4810,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ay4io7e33o2",
-   "d": "2026-12-14T09:25:32.189Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 163,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "adbw8ygs1vt",
    "d": "2026-12-14T09:25:35.141Z",
@@ -7654,6 +7635,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ai6k2ris6cr",
+   "d": "2026-12-14T10:27:10.439Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
