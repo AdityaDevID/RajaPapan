@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:20:06.252Z",
- "games": 2250,
- "api": 2114,
- "finished": 2195,
+ "updated": "2026-12-14T15:21:05.702Z",
+ "games": 2251,
+ "api": 2115,
+ "finished": 2196,
  "abandoned": 55,
- "plies": 260653,
- "nodes": 15869,
+ "plies": 260810,
+ "nodes": 15877,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1021,
   "1/2-1/2": 152,
-  "1-0": 1022
+  "1-0": 1023
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 998,
-  "Nf3": 182,
+  "Nf3": 183,
   "d4": 726,
   "Nc3": 34,
   "g3": 25,
@@ -6328,28 +6328,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D41|Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ad1ghftsfoe",
-   "d": "2026-12-14T14:21:48.058Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2b1trqpdm4x",
    "d": "2026-12-14T14:22:31.100Z",
@@ -9175,6 +9165,25 @@
     "col": "",
     "fm": "c4",
     "op": "A58|Benko Gambit Accepted: Fully Accepted Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af58124kr5y",
+   "d": "2026-12-14T15:20:57.358Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 157,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D41|Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
