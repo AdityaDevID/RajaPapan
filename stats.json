@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:26:35.460Z",
- "games": 2116,
- "api": 1980,
- "finished": 2061,
+ "updated": "2026-12-14T14:26:46.895Z",
+ "games": 2117,
+ "api": 1981,
+ "finished": 2062,
  "abandoned": 55,
- "plies": 243452,
- "nodes": 14901,
+ "plies": 243620,
+ "nodes": 14910,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 965,
+  "0-1": 966,
   "1/2-1/2": 141,
   "1-0": 955
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 940,
+  "e4": 941,
   "Nf3": 174,
   "d4": 680,
   "Nc3": 32,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6125,25 +6125,6 @@
  },
  "recent": [
   {
-   "gid": "a22xfb0xsi1k",
-   "d": "2026-12-14T13:37:42.061Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 73,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B28|Sicilian Defense: O'Kelly Variation, Normal System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a16ev2xo7120",
    "d": "2026-12-14T13:37:58.004Z",
    "c": {
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Elephant Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yhwtx6ar34",
+   "d": "2026-12-14T14:26:14.144Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 168,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
