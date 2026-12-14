@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:48:02.311Z",
- "games": 1637,
- "api": 1501,
- "finished": 1582,
+ "updated": "2026-12-14T11:48:09.195Z",
+ "games": 1638,
+ "api": 1502,
+ "finished": 1583,
  "abandoned": 55,
- "plies": 185643,
- "nodes": 11542,
+ "plies": 185708,
+ "nodes": 11547,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 748,
   "1/2-1/2": 105,
-  "1-0": 729
+  "1-0": 730
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 743,
+  "e4": 744,
   "Nf3": 141,
   "d4": 506,
   "Nc3": 22,
@@ -5293,28 +5293,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C32|King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit Accepted": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "agxbxzl1v8k",
-   "d": "2026-12-14T11:04:23.681Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 155,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajqjvlo5pif",
    "d": "2026-12-14T11:04:25.517Z",
@@ -8140,6 +8130,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a5mnsidgbhd",
+   "d": "2026-12-14T11:48:05.293Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C32|King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
