@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:50:07.318Z",
- "games": 1640,
- "api": 1504,
- "finished": 1585,
+ "updated": "2026-12-14T11:50:23.733Z",
+ "games": 1641,
+ "api": 1505,
+ "finished": 1586,
  "abandoned": 55,
- "plies": 185893,
- "nodes": 11562,
+ "plies": 186050,
+ "nodes": 11568,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 749,
   "1/2-1/2": 105,
-  "1-0": 731
+  "1-0": 732
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 745,
+  "e4": 746,
   "Nf3": 141,
   "d4": 507,
   "Nc3": 22,
@@ -3414,7 +3414,7 @@
    "none": 0
   },
   "C23|Bishop's Opening: Boi Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5305,25 +5305,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2djerrqph93",
-   "d": "2026-12-14T11:05:04.691Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A56|Benoni Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a12asxfo562v",
    "d": "2026-12-14T11:05:11.394Z",
@@ -8149,6 +8130,25 @@
     "col": "",
     "fm": "d4",
     "op": "A80|Dutch Defense: Hopton Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3bwgda9zpq",
+   "d": "2026-12-14T11:50:20.009Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 157,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening: Boi Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

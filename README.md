@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1640-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11562-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1641-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11568-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-579-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.640** |
-| 🔌 Di antaranya dari API publik | 1.504 |
-| ✅ Selesai | 1.585 |
+| 🎮 Total pertandingan | **1.641** |
+| 🔌 Di antaranya dari API publik | 1.505 |
+| ✅ Selesai | 1.586 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.562** |
-| ♟️ Total langkah dimainkan (semua game) | 185.893 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.568** |
+| ♟️ Total langkah dimainkan (semua game) | 186.050 |
 | 📖 Pembukaan berbeda yang muncul | 579 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 745× (45,4%)
+- `e4` — 746× (45,5%)
 - `d4` — 507× (30,9%)
 - `Nf3` — 141× (8,6%)
-- `c4` — 137× (8,4%)
+- `c4` — 137× (8,3%)
 - `Nc3` — 22× (1,3%)
 - `f4` — 22× (1,3%)
 - `g3` — 14× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.50 WIB | ⚪ Putih menang | 🔌 API | Bishop's Opening: Boi Variation | 157 |
 | 14 Des 2026, 18.50 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Hopton Attack | 120 |
 | 14 Des 2026, 18.49 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit | 65 |
 | 14 Des 2026, 18.48 WIB | ⚪ Putih menang | 🔌 API | King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit Accepted | 65 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.47 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Taimanov Variation | 75 |
 | 14 Des 2026, 18.47 WIB | ⚪ Putih menang | 🔌 API | Old Indian Defense | 81 |
 | 14 Des 2026, 18.46 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Accepted: Normal Variation | 53 |
-| 14 Des 2026, 18.46 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Alapin Variation | 87 |
 
 ## 🗂️ Cara data disimpan
 
