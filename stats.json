@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:51:39.799Z",
- "games": 581,
- "api": 446,
- "finished": 527,
+ "updated": "2026-12-14T05:52:20.057Z",
+ "games": 582,
+ "api": 447,
+ "finished": 528,
  "abandoned": 54,
- "plies": 63922,
- "nodes": 3574,
+ "plies": 64000,
+ "nodes": 3584,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 261,
+  "0-1": 262,
   "1/2-1/2": 46,
   "1-0": 220
  },
@@ -77,7 +77,7 @@
   "g3": 4,
   "d3": 4,
   "f4": 10,
-  "c4": 66,
+  "c4": 67,
   "Nh3": 1,
   "b4": 5,
   "c3": 1,
@@ -578,7 +578,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 11,
+   "n": 12,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2388,25 +2388,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1gujcf4j9b7",
-   "d": "2026-12-14T02:56:29.874Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a28wyofzua1z",
    "d": "2026-12-14T03:02:10.752Z",
@@ -5232,6 +5213,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1uzuaape4sj",
+   "d": "2026-12-14T05:52:16.268Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

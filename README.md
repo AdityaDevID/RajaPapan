@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-581-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3574-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-582-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3584-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-255-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 12.51 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 12.52 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **581** |
-| 🔌 Di antaranya dari API publik | 446 |
-| ✅ Selesai | 527 |
+| 🎮 Total pertandingan | **582** |
+| 🔌 Di antaranya dari API publik | 447 |
+| ✅ Selesai | 528 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.574** |
-| ♟️ Total langkah dimainkan (semua game) | 63.922 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.584** |
+| ♟️ Total langkah dimainkan (semua game) | 64.000 |
 | 📖 Pembukaan berbeda yang muncul | 255 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 - `e4` — 253× (43,5%)
 - `d4` — 171× (29,4%)
-- `c4` — 66× (11,4%)
+- `c4` — 67× (11,5%)
 - `Nf3` — 51× (8,8%)
 - `f4` — 10× (1,7%)
 - `Nc3` — 5× (0,9%)
@@ -100,9 +100,9 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 2 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
 | 3 | D02 | Queen's Pawn Game: London System | **23** | 0 / 0 | 0 | 0 | 0 |
 | 4 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **15** | 0 / 0 | 0 | 0 | 0 |
-| 5 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
-| 6 | E10 | Indian Defense: Anti-Nimzo-Indian | **12** | 0 / 0 | 0 | 0 | 0 |
-| 7 | A20 | English Opening: King's English Variation | **11** | 2 / 0 | 0 | 0 | 1 |
+| 5 | A20 | English Opening: King's English Variation | **12** | 2 / 0 | 0 | 0 | 1 |
+| 6 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **12** | 3 / 0 | 0 | 0 | 2 |
+| 7 | E10 | Indian Defense: Anti-Nimzo-Indian | **12** | 0 / 0 | 0 | 0 | 0 |
 | 8 | B01 | Scandinavian Defense: Kiel Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 9 | B30 | Sicilian Defense: Closed, Anti-Sveshnikov Variation | **9** | 1 / 0 | 0 | 0 | 0 |
 | 10 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **8** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.52 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation | 78 |
 | 14 Des 2026, 12.51 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 79 |
 | 14 Des 2026, 12.51 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Leonardis Variation | 72 |
 | 14 Des 2026, 12.50 WIB | ⚫ Hitam menang | 🔌 API | King's Gambit Accepted: Bishop's Gambit, Bledow Variation | 66 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.49 WIB | ⚫ Hitam menang | 🔌 API | Petrov's Defense: Three Knights Game | 116 |
 | 14 Des 2026, 12.49 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Scandinavian Defense | 68 |
 | 14 Des 2026, 12.49 WIB | ⚪ Putih menang | 🔌 API | King's Indian Defense | 45 |
-| 14 Des 2026, 12.49 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Colle System, Anti-Colle | 113 |
 
 ## 🗂️ Cara data disimpan
 
