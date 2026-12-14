@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:48:11.903Z",
- "games": 569,
- "api": 434,
- "finished": 515,
+ "updated": "2026-12-14T05:48:21.082Z",
+ "games": 570,
+ "api": 435,
+ "finished": 516,
  "abandoned": 54,
- "plies": 63065,
- "nodes": 3474,
+ "plies": 63140,
+ "nodes": 3481,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 256,
   "1/2-1/2": 46,
-  "1-0": 213
+  "1-0": 214
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 248,
+  "e4": 249,
   "Nf3": 51,
   "d4": 166,
   "Nc3": 5,
@@ -2322,28 +2322,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B50|Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1b0zn2nskub",
-   "d": "2026-12-14T02:29:41.322Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 69,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a247t3ruhvuw",
    "d": "2026-12-14T02:31:13.520Z",
@@ -5176,6 +5166,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ogpumw264d",
+   "d": "2026-12-14T05:48:17.661Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B50|Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order",
     "rt": {},
     "acc": 0,
     "stars": 0,
