@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:19:54.534Z",
- "games": 873,
- "api": 738,
- "finished": 819,
+ "updated": "2026-12-14T07:20:04.540Z",
+ "games": 874,
+ "api": 739,
+ "finished": 820,
  "abandoned": 54,
- "plies": 94891,
- "nodes": 5930,
+ "plies": 94939,
+ "nodes": 5938,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 390,
+  "0-1": 391,
   "1/2-1/2": 58,
   "1-0": 371
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 383,
   "Nf3": 78,
-  "d4": 261,
+  "d4": 262,
   "Nc3": 13,
   "g3": 5,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3424,25 +3424,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1pnjcsdfdy4",
-   "d": "2026-12-14T06:32:40.814Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 141,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A20|English Opening: King's English Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "athdau5f8vi",
    "d": "2026-12-14T06:33:25.238Z",
@@ -6268,6 +6249,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "av0wnb9ibuz",
+   "d": "2026-12-14T07:19:59.597Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 48,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
