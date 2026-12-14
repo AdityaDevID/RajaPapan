@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:14:22.141Z",
- "games": 662,
- "api": 527,
- "finished": 608,
+ "updated": "2026-12-14T06:14:24.550Z",
+ "games": 663,
+ "api": 528,
+ "finished": 609,
  "abandoned": 54,
- "plies": 72350,
- "nodes": 4254,
+ "plies": 72413,
+ "nodes": 4264,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 298,
   "1/2-1/2": 52,
-  "1-0": 258
+  "1-0": 259
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 11,
-  "c4": 70,
+  "c4": 71,
   "Nh3": 1,
   "b4": 6,
   "c3": 1,
@@ -2719,28 +2719,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A30|English Opening: Symmetrical Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a23vn9578ud7",
-   "d": "2026-12-14T05:33:56.251Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avzyk0i2j45",
    "d": "2026-12-14T05:34:02.286Z",
@@ -5566,6 +5556,25 @@
     "col": "",
     "fm": "c4",
     "op": "A40|English Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajav9l93zm5",
+   "d": "2026-12-14T06:14:21.427Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A30|English Opening: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
