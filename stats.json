@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:48:18.373Z",
- "games": 1815,
- "api": 1679,
- "finished": 1760,
+ "updated": "2026-12-14T12:48:24.490Z",
+ "games": 1816,
+ "api": 1680,
+ "finished": 1761,
  "abandoned": 55,
- "plies": 206979,
- "nodes": 12816,
+ "plies": 207116,
+ "nodes": 12824,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 823,
   "1/2-1/2": 116,
-  "1-0": 821
+  "1-0": 822
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 823,
   "Nf3": 156,
-  "d4": 564,
+  "d4": 565,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5675,25 +5675,6 @@
  },
  "recent": [
   {
-   "gid": "a27wkrllfnif",
-   "d": "2026-12-14T11:57:31.020Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a17cjygqhij5",
    "d": "2026-12-14T11:57:32.857Z",
    "c": {
@@ -8518,6 +8499,25 @@
     "col": "",
     "fm": "c4",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1af2r1ozqdz",
+   "d": "2026-12-14T12:48:14.651Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
