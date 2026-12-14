@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:16:29.142Z",
- "games": 2082,
- "api": 1946,
- "finished": 2027,
+ "updated": "2026-12-14T14:16:53.280Z",
+ "games": 2083,
+ "api": 1947,
+ "finished": 2028,
  "abandoned": 55,
- "plies": 239371,
- "nodes": 14685,
+ "plies": 239536,
+ "nodes": 14690,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 951,
   "1/2-1/2": 135,
-  "1-0": 941
+  "1-0": 942
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 923,
+  "e4": 924,
   "Nf3": 172,
   "d4": 667,
   "Nc3": 32,
@@ -1839,7 +1839,7 @@
    "none": 0
   },
   "C44|King's Pawn Game: Tayler Opening": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6098,25 +6098,6 @@
  },
  "recent": [
   {
-   "gid": "attmgfsp3s",
-   "d": "2026-12-14T13:26:35.747Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Myers Attack, with a4",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "arkm9ci6gqo",
    "d": "2026-12-14T13:26:40.192Z",
    "c": {
@@ -8941,6 +8922,25 @@
     "col": "",
     "fm": "e4",
     "op": "C27|Vienna Game: Frankenstein-Dracula Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2106b1zvuvk",
+   "d": "2026-12-14T14:16:46.659Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 165,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C44|King's Pawn Game: Tayler Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

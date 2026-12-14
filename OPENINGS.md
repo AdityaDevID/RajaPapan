@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.16 WIB · 667 pembukaan berbeda dari 2.082 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.16 WIB · 667 pembukaan berbeda dari 2.083 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -58,19 +58,19 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 49 | A00 | Hungarian Opening | **8** | 1 / 0 | 0 | 0 | 1 |
 | 50 | A46 | Indian Defense: Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 51 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 52 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 53 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **8** | 0 / 0 | 0 | 0 | 0 |
-| 54 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 55 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 56 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
-| 57 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 58 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 59 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
-| 60 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 61 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 62 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
-| 63 | C44 | King's Knight Opening: Normal Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 64 | C44 | King's Pawn Game: Tayler Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 52 | C44 | King's Pawn Game: Tayler Opening | **8** | 0 / 0 | 0 | 0 | 0 |
+| 53 | B06 | Modern Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 54 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **8** | 0 / 0 | 0 | 0 | 0 |
+| 55 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 56 | A53 | Old Indian Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 57 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
+| 58 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 59 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 60 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
+| 61 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 62 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 63 | C40 | Elephant Gambit | **7** | 0 / 0 | 0 | 0 | 0 |
+| 64 | C44 | King's Knight Opening: Normal Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 65 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 66 | B20 | Sicilian Defense: Myers Attack, with a4 | **7** | 0 / 0 | 0 | 0 | 0 |
 | 67 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
