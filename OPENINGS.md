@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.08 WIB · 757 pembukaan berbeda dari 2.671 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.08 WIB · 757 pembukaan berbeda dari 2.672 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -75,14 +75,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 66 | D02 | Queen's Pawn Game: Zukertort Variation | **9** | 0 / 1 | 0 | 0 | 1 |
 | 67 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
 | 68 | B50 | Sicilian Defense | **9** | 1 / 0 | 0 | 0 | 1 |
-| 69 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
-| 70 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 71 | C00 | French Defense: St. George Defense | **8** | 0 / 0 | 0 | 0 | 0 |
-| 72 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 73 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
-| 74 | D05 | Queen's Pawn Game: Colle System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 75 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 76 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
+| 69 | B23 | Sicilian Defense: Closed, Traditional | **9** | 3 / 0 | 0 | 0 | 3 |
+| 70 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **9** | 1 / 0 | 0 | 0 | 1 |
+| 71 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 72 | C00 | French Defense: St. George Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 73 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 74 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
+| 75 | D05 | Queen's Pawn Game: Colle System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 76 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 77 | D11 | Slav Defense: Modern Line | **8** | 0 / 0 | 0 | 0 | 0 |
 | 78 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
 | 79 | A06 | Zukertort Opening: Tennison Gambit | **8** | 1 / 1 | 0 | 0 | 1 |

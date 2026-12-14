@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:08:11.709Z",
- "games": 2671,
- "api": 2535,
- "finished": 2616,
+ "updated": "2026-12-14T18:08:20.288Z",
+ "games": 2672,
+ "api": 2536,
+ "finished": 2617,
  "abandoned": 55,
- "plies": 312368,
- "nodes": 18696,
+ "plies": 312621,
+ "nodes": 18703,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1208,
   "1/2-1/2": 189,
-  "1-0": 1219
+  "1-0": 1220
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1190,
+  "e4": 1191,
   "Nf3": 219,
   "d4": 857,
   "Nc3": 37,
@@ -192,7 +192,7 @@
    "none": 1
   },
   "B23|Sicilian Defense: Closed, Traditional": {
-   "n": 8,
+   "n": 9,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -6908,25 +6908,6 @@
  },
  "recent": [
   {
-   "gid": "a1q6qt1yb93b",
-   "d": "2026-12-14T17:10:01.337Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 272,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Keres Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aiothui2asq",
    "d": "2026-12-14T17:10:27.844Z",
    "c": {
@@ -9751,6 +9732,25 @@
     "col": "",
     "fm": "d4",
     "op": "E43|Nimzo-Indian Defense: St. Petersburg Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1o4iiibe8ay",
+   "d": "2026-12-14T18:08:06.473Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 253,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Traditional",
     "rt": {},
     "acc": 0,
     "stars": 0,
