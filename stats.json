@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:11:59.748Z",
- "games": 1514,
- "api": 1378,
- "finished": 1459,
+ "updated": "2026-12-14T11:12:03.620Z",
+ "games": 1515,
+ "api": 1379,
+ "finished": 1460,
  "abandoned": 55,
- "plies": 171384,
- "nodes": 10672,
+ "plies": 171497,
+ "nodes": 10679,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 687,
   "1/2-1/2": 96,
-  "1-0": 676
+  "1-0": 677
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 691,
   "Nf3": 126,
-  "d4": 465,
+  "d4": 466,
   "Nc3": 21,
   "g3": 13,
   "d3": 4,
@@ -4827,7 +4827,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5098,25 +5098,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a12gkvkbtp9p",
-   "d": "2026-12-14T10:25:18.423Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 260,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C26|Vienna Game: Mengarini Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aqobm30roo9",
    "d": "2026-12-14T10:25:36.605Z",
@@ -7942,6 +7923,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ub2mz8g927",
+   "d": "2026-12-14T11:11:48.921Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
