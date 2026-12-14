@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:25:39.827Z",
- "games": 1756,
- "api": 1620,
- "finished": 1701,
+ "updated": "2026-12-14T12:26:22.006Z",
+ "games": 1757,
+ "api": 1621,
+ "finished": 1702,
  "abandoned": 55,
- "plies": 200020,
- "nodes": 12369,
+ "plies": 200091,
+ "nodes": 12378,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 798,
   "1/2-1/2": 110,
-  "1-0": 793
+  "1-0": 794
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 797,
-  "Nf3": 147,
+  "Nf3": 148,
   "d4": 548,
   "Nc3": 25,
   "g3": 17,
@@ -5554,28 +5554,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A07|King's Indian Attack: Sicilian Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ayddvspwe20",
-   "d": "2026-12-14T11:39:56.000Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 216,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a158gr4vjrbz",
    "d": "2026-12-14T11:40:20.612Z",
@@ -8401,6 +8391,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8hox2h9l0g",
+   "d": "2026-12-14T12:26:18.472Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack: Sicilian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
