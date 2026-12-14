@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:13:23.097Z",
- "games": 1056,
- "api": 921,
- "finished": 1002,
+ "updated": "2026-12-14T08:13:30.314Z",
+ "games": 1057,
+ "api": 922,
+ "finished": 1003,
  "abandoned": 54,
- "plies": 116491,
- "nodes": 7327,
+ "plies": 116730,
+ "nodes": 7337,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 481,
   "1/2-1/2": 66,
-  "1-0": 455
+  "1-0": 456
  },
  "out": {
   "user": 2,
@@ -74,7 +74,7 @@
   "Nf3": 93,
   "d4": 325,
   "Nc3": 14,
-  "g3": 6,
+  "g3": 7,
   "d3": 4,
   "f4": 19,
   "c4": 95,
@@ -822,7 +822,7 @@
    "none": 0
   },
   "A00|Hungarian Opening": {
-   "n": 5,
+   "n": 6,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3992,25 +3992,6 @@
  },
  "recent": [
   {
-   "gid": "au447uh9rnk",
-   "d": "2026-12-14T07:29:18.482Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Blackburne Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1g4a5dza35f",
    "d": "2026-12-14T07:29:18.818Z",
    "c": {
@@ -6835,6 +6816,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gv8wa8z3h5",
+   "d": "2026-12-14T08:13:26.881Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 239,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
