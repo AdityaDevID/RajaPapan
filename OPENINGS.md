@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.57 WIB · 656 pembukaan berbeda dari 2.025 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.57 WIB · 656 pembukaan berbeda dari 2.026 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -78,23 +78,23 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 69 | C00 | French Defense | **6** | 1 / 0 | 0 | 0 | 0 |
 | 70 | C10 | French Defense: Paulsen Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 71 | C00 | French Defense: Queen's Knight | **6** | 0 / 0 | 0 | 0 | 0 |
-| 72 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 73 | A48 | London System | **6** | 0 / 0 | 0 | 0 | 0 |
-| 74 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 75 | A01 | Nimzo-Larsen Attack: Modern Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 76 | B00 | Nimzowitsch Defense: Declined Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 77 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
-| 78 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
-| 79 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 80 | D02 | Queen's Pawn Game: London System, with e6 | **6** | 0 / 0 | 0 | 0 | 0 |
-| 81 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
-| 82 | C26 | Vienna Game: Falkbeer Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 83 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 84 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 85 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 86 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 87 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **5** | 0 / 0 | 0 | 0 | 0 |
-| 88 | C00 | French Defense: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 72 | C00 | French Defense: St. George Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 73 | A50 | Indian Defense: Normal Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 74 | A48 | London System | **6** | 0 / 0 | 0 | 0 | 0 |
+| 75 | A06 | Nimzo-Larsen Attack: Classical Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 76 | A01 | Nimzo-Larsen Attack: Modern Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 77 | B00 | Nimzowitsch Defense: Declined Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 78 | B00 | Pirc Defense | **6** | 1 / 0 | 0 | 0 | 0 |
+| 79 | D21 | Queen's Gambit Accepted: Normal Variation | **6** | 0 / 1 | 0 | 0 | 0 |
+| 80 | D07 | Queen's Gambit Declined: Chigorin Defense | **6** | 0 / 0 | 0 | 0 | 0 |
+| 81 | D02 | Queen's Pawn Game: London System, with e6 | **6** | 0 / 0 | 0 | 0 | 0 |
+| 82 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **6** | 0 / 0 | 0 | 0 | 0 |
+| 83 | C26 | Vienna Game: Falkbeer Variation | **6** | 0 / 0 | 0 | 0 | 0 |
+| 84 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 85 | B02 | Alekhine Defense: Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 86 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 87 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 88 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **5** | 0 / 0 | 0 | 0 | 0 |
 | 89 | A50 | Mexican Defense: Horsefly Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 90 | D38 | Queen's Gambit Declined: Ragozin Defense | **5** | 0 / 0 | 0 | 0 | 0 |
 | 91 | A50 | Queen's Indian Accelerated | **5** | 0 / 0 | 0 | 0 | 0 |
