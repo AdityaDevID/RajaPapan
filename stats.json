@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:01:33.624Z",
- "games": 2039,
- "api": 1903,
- "finished": 1984,
+ "updated": "2026-12-14T14:02:48.458Z",
+ "games": 2040,
+ "api": 1904,
+ "finished": 1985,
  "abandoned": 55,
- "plies": 234212,
- "nodes": 14398,
+ "plies": 234312,
+ "nodes": 14405,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 927,
+  "0-1": 928,
   "1/2-1/2": 133,
   "1-0": 924
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 904,
+  "e4": 905,
   "Nf3": 170,
   "d4": 651,
   "Nc3": 31,
@@ -2217,7 +2217,7 @@
    "none": 0
   },
   "C21|Center Game: Ross Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6035,25 +6035,6 @@
  },
  "recent": [
   {
-   "gid": "aty2y2vrli",
-   "d": "2026-12-14T13:14:09.085Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 136,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Tayler Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "adg57a7279l",
    "d": "2026-12-14T13:14:19.883Z",
    "c": {
@@ -8878,6 +8859,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Hulsemann Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "anabl9834as",
+   "d": "2026-12-14T14:02:40.252Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C21|Center Game: Ross Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
