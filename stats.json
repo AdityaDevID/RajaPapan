@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:17:50.046Z",
- "games": 1204,
- "api": 1068,
- "finished": 1149,
+ "updated": "2026-12-14T09:18:02.631Z",
+ "games": 1205,
+ "api": 1069,
+ "finished": 1150,
  "abandoned": 55,
- "plies": 134429,
- "nodes": 8419,
+ "plies": 134520,
+ "nodes": 8425,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 542,
   "1/2-1/2": 82,
-  "1-0": 525
+  "1-0": 526
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 542,
+  "e4": 543,
   "Nf3": 102,
   "d4": 366,
   "Nc3": 16,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4351,25 +4351,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1mcqzfq9hxa",
-   "d": "2026-12-14T08:13:03.230Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 141,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1s0tsdwnsq3",
    "d": "2026-12-14T08:13:16.299Z",
@@ -7202,6 +7183,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1c1ghpz3p4y",
+   "d": "2026-12-14T09:17:59.087Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
