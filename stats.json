@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:08:52.612Z",
- "games": 1330,
- "api": 1194,
- "finished": 1275,
+ "updated": "2026-12-14T10:09:04.755Z",
+ "games": 1331,
+ "api": 1195,
+ "finished": 1276,
  "abandoned": 55,
- "plies": 149426,
- "nodes": 9336,
+ "plies": 149510,
+ "nodes": 9346,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 596,
+  "0-1": 597,
   "1/2-1/2": 88,
   "1-0": 591
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 600,
-  "Nf3": 110,
+  "Nf3": 111,
   "d4": 408,
   "Nc3": 17,
   "g3": 13,
@@ -2658,7 +2658,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Dutch Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4729,25 +4729,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1xhq70dircn",
-   "d": "2026-12-14T09:08:12.426Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aeomhzztj3",
    "d": "2026-12-14T09:08:12.646Z",
@@ -7580,6 +7561,25 @@
     "col": "",
     "fm": "d4",
     "op": "D08|Queen's Gambit Declined: Albin Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2c4ewwax8nn",
+   "d": "2026-12-14T10:08:58.789Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Dutch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
