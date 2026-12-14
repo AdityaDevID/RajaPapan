@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:48:40.693Z",
- "games": 775,
- "api": 640,
- "finished": 721,
+ "updated": "2026-12-14T06:48:59.948Z",
+ "games": 776,
+ "api": 641,
+ "finished": 722,
  "abandoned": 54,
- "plies": 84378,
- "nodes": 5164,
+ "plies": 84458,
+ "nodes": 5169,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 344,
+  "0-1": 345,
   "1/2-1/2": 55,
   "1-0": 322
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 339,
-  "Nf3": 69,
+  "Nf3": 70,
   "d4": 233,
   "Nc3": 10,
   "g3": 5,
@@ -1272,7 +1272,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3100,25 +3100,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1gonp28tl18",
-   "d": "2026-12-14T06:04:09.280Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 79,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B32|Sicilian Defense: Open",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a8xpux5h0fh",
    "d": "2026-12-14T06:04:30.972Z",
@@ -5944,6 +5925,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Brandics Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kunqdhe0yr",
+   "d": "2026-12-14T06:48:41.963Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
