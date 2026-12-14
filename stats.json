@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:26:28.889Z",
- "games": 1227,
- "api": 1091,
- "finished": 1172,
+ "updated": "2026-12-14T09:26:34.543Z",
+ "games": 1228,
+ "api": 1092,
+ "finished": 1173,
  "abandoned": 55,
- "plies": 137245,
- "nodes": 8581,
+ "plies": 137367,
+ "nodes": 8589,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 555,
+  "0-1": 556,
   "1/2-1/2": 84,
   "1-0": 533
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 552,
+  "e4": 553,
   "Nf3": 104,
   "d4": 374,
   "Nc3": 16,
@@ -4429,28 +4429,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C23|Bishop's Opening: Anderssen Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a29o06f4bxfc",
-   "d": "2026-12-14T08:21:55.486Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A41|Rat Defense: English Rat",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a25vv7ooyl66",
    "d": "2026-12-14T08:22:01.316Z",
@@ -7283,6 +7273,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ty0l18j59",
+   "d": "2026-12-14T09:26:30.605Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening: Anderssen Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
