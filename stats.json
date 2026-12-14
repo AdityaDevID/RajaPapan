@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:29:36.478Z",
- "games": 712,
- "api": 577,
- "finished": 658,
+ "updated": "2026-12-14T06:29:43.896Z",
+ "games": 713,
+ "api": 578,
+ "finished": 659,
  "abandoned": 54,
- "plies": 77488,
- "nodes": 4655,
+ "plies": 77604,
+ "nodes": 4662,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 317,
+  "0-1": 318,
   "1/2-1/2": 55,
   "1-0": 286
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 310,
+  "e4": 311,
   "Nf3": 62,
   "d4": 212,
   "Nc3": 9,
@@ -2307,7 +2307,7 @@
    "none": 0
   },
   "C25|Vienna Game: Omaha Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2884,25 +2884,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a283cm95qjf4",
-   "d": "2026-12-14T05:46:46.669Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Slav Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a3jm8qwquol",
    "d": "2026-12-14T05:46:46.571Z",
@@ -5728,6 +5709,25 @@
     "col": "",
     "fm": "e4",
     "op": "B40|Sicilian Defense: Drazic Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9emlme2p18",
+   "d": "2026-12-14T06:29:39.953Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Omaha Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
