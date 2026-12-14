@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:06:27.998Z",
- "games": 2664,
- "api": 2528,
- "finished": 2609,
+ "updated": "2026-12-14T18:06:58.569Z",
+ "games": 2665,
+ "api": 2529,
+ "finished": 2610,
  "abandoned": 55,
- "plies": 311567,
- "nodes": 18655,
+ "plies": 311668,
+ "nodes": 18662,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1206,
   "1/2-1/2": 188,
-  "1-0": 1215
+  "1-0": 1216
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1188,
-  "Nf3": 216,
+  "Nf3": 217,
   "d4": 855,
   "Nc3": 37,
   "g3": 32,
@@ -2415,7 +2415,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense, King's Knight Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "ad631sasfuq",
-   "d": "2026-12-14T17:06:53.653Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A83|Dutch Defense: Staunton Gambit, Lasker Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1kctmb22hgr",
    "d": "2026-12-14T17:07:23.646Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "d4",
     "op": "D10|Slav Defense: Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aprhsomaair",
+   "d": "2026-12-14T18:06:54.458Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
