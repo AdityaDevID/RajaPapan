@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1544-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10891-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1545-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10895-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-564-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.544** |
-| 🔌 Di antaranya dari API publik | 1.408 |
-| ✅ Selesai | 1.489 |
+| 🎮 Total pertandingan | **1.545** |
+| 🔌 Di antaranya dari API publik | 1.409 |
+| ✅ Selesai | 1.490 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.891** |
-| ♟️ Total langkah dimainkan (semua game) | 174.658 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.895** |
+| ♟️ Total langkah dimainkan (semua game) | 174.780 |
 | 📖 Pembukaan berbeda yang muncul | 564 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 707× (45,8%)
+- `e4` — 708× (45,8%)
 - `d4` — 470× (30,4%)
 - `c4` — 131× (8,5%)
-- `Nf3` — 129× (8,4%)
+- `Nf3` — 129× (8,3%)
 - `Nc3` — 22× (1,4%)
 - `f4` — 21× (1,4%)
 - `g3` — 14× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.20 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Berlin Gambit | 122 |
 | 14 Des 2026, 18.20 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 98 |
 | 14 Des 2026, 18.18 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation, Normal Variation | 110 |
 | 14 Des 2026, 18.18 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Open | 225 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.18 WIB | ⚪ Putih menang | 🔌 API | King's Knight Opening: Normal Variation | 115 |
 | 14 Des 2026, 18.17 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense | 113 |
 | 14 Des 2026, 18.17 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Morphy Gambit | 130 |
-| 14 Des 2026, 18.17 WIB | ⚫ Hitam menang | 🔌 API | Van Geet Opening: Liebig Gambit | 136 |
 
 ## 🗂️ Cara data disimpan
 

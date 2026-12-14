@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:20:15.963Z",
- "games": 1544,
- "api": 1408,
- "finished": 1489,
+ "updated": "2026-12-14T11:20:34.496Z",
+ "games": 1545,
+ "api": 1409,
+ "finished": 1490,
  "abandoned": 55,
- "plies": 174658,
- "nodes": 10891,
+ "plies": 174780,
+ "nodes": 10895,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 703,
+  "0-1": 704,
   "1/2-1/2": 97,
   "1-0": 689
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 707,
+  "e4": 708,
   "Nf3": 129,
   "d4": 470,
   "Nc3": 22,
@@ -3621,7 +3621,7 @@
    "none": 0
   },
   "B00|Van Geet Opening: Berlin Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5170,25 +5170,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a18lbqjucaw6",
-   "d": "2026-12-14T10:35:36.726Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C46|Three Knights Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a23r4lqxbxoh",
    "d": "2026-12-14T10:35:37.765Z",
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8fyyby5t16",
+   "d": "2026-12-14T11:20:30.628Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Van Geet Opening: Berlin Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
