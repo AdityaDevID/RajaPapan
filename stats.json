@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:53:58.687Z",
- "games": 2633,
- "api": 2497,
- "finished": 2578,
+ "updated": "2026-12-14T17:54:06.974Z",
+ "games": 2634,
+ "api": 2498,
+ "finished": 2579,
  "abandoned": 55,
- "plies": 307919,
- "nodes": 18445,
+ "plies": 308004,
+ "nodes": 18453,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1189,
   "1/2-1/2": 188,
-  "1-0": 1201
+  "1-0": 1202
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1179,
-  "Nf3": 209,
+  "Nf3": 210,
   "d4": 845,
   "Nc3": 37,
   "g3": 32,
@@ -1173,7 +1173,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Queenside Fianchetto Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6881,25 +6881,6 @@
  },
  "recent": [
   {
-   "gid": "a1suifl6pdof",
-   "d": "2026-12-14T16:56:39.137Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E70|King's Indian Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a887onqlxnd",
    "d": "2026-12-14T16:57:14.941Z",
    "c": {
@@ -9724,6 +9705,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajv98oywjfb",
+   "d": "2026-12-14T17:53:58.480Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A04|Zukertort Opening: Queenside Fianchetto Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
