@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:30:57.079Z",
- "games": 2278,
- "api": 2142,
- "finished": 2223,
+ "updated": "2026-12-14T15:31:28.914Z",
+ "games": 2279,
+ "api": 2143,
+ "finished": 2224,
  "abandoned": 55,
- "plies": 263861,
- "nodes": 16056,
+ "plies": 263976,
+ "nodes": 16063,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1035,
   "1/2-1/2": 155,
-  "1-0": 1033
+  "1-0": 1034
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1016,
+  "e4": 1017,
   "Nf3": 183,
   "d4": 731,
   "Nc3": 34,
@@ -1020,7 +1020,7 @@
    "none": 1
   },
   "B21|Sicilian Defense: Smith-Morra Gambit": {
-   "n": 14,
+   "n": 15,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "a24wmpy52i3w",
-   "d": "2026-12-14T14:30:11.802Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Kluever Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "agekeapeb1",
    "d": "2026-12-14T14:31:57.425Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "alhjcarc2cd",
+   "d": "2026-12-14T15:31:22.995Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
