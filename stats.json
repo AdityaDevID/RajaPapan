@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:14:27.708Z",
- "games": 1721,
- "api": 1585,
- "finished": 1666,
+ "updated": "2026-12-14T12:14:36.450Z",
+ "games": 1722,
+ "api": 1586,
+ "finished": 1667,
  "abandoned": 55,
- "plies": 195503,
- "nodes": 12138,
+ "plies": 195668,
+ "nodes": 12145,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 787,
   "1/2-1/2": 109,
-  "1-0": 770
+  "1-0": 771
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 782,
+  "e4": 783,
   "Nf3": 146,
   "d4": 533,
   "Nc3": 25,
@@ -5500,28 +5500,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B21|Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a912mwrqt7o",
-   "d": "2026-12-14T11:29:24.484Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B23|Sicilian Defense: Closed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "akxwmtq6ajw",
    "d": "2026-12-14T11:29:31.055Z",
@@ -8347,6 +8337,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Spielmann-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a222hrt6eznl",
+   "d": "2026-12-14T12:14:32.799Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 165,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation",
     "rt": {},
     "acc": 0,
     "stars": 0,
