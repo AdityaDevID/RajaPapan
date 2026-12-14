@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:46:39.789Z",
- "games": 2612,
- "api": 2476,
- "finished": 2557,
+ "updated": "2026-12-14T17:46:46.714Z",
+ "games": 2613,
+ "api": 2477,
+ "finished": 2558,
  "abandoned": 55,
- "plies": 305595,
- "nodes": 18295,
+ "plies": 305663,
+ "nodes": 18303,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1178,
+  "0-1": 1179,
   "1/2-1/2": 188,
   "1-0": 1191
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1170,
+  "e4": 1171,
   "Nf3": 208,
   "d4": 837,
   "Nc3": 37,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 16,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "ae327d3nqtw",
-   "d": "2026-12-14T16:50:59.638Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 188,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B32|Sicilian Defense: Open",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a17asah0u9do",
    "d": "2026-12-14T16:51:13.855Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Tartakower Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29za2objjto",
+   "d": "2026-12-14T17:46:36.393Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
