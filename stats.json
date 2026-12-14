@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:32:48.098Z",
- "games": 2131,
- "api": 1995,
- "finished": 2076,
+ "updated": "2026-12-14T14:33:03.459Z",
+ "games": 2132,
+ "api": 1996,
+ "finished": 2077,
  "abandoned": 55,
- "plies": 245105,
- "nodes": 15014,
+ "plies": 245161,
+ "nodes": 15022,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 971,
+  "0-1": 972,
   "1/2-1/2": 142,
   "1-0": 963
  },
@@ -74,7 +74,7 @@
   "Nf3": 174,
   "d4": 683,
   "Nc3": 33,
-  "g3": 22,
+  "g3": 23,
   "d3": 4,
   "f4": 28,
   "c4": 174,
@@ -822,7 +822,7 @@
    "none": 0
   },
   "A00|Hungarian Opening": {
-   "n": 10,
+   "n": 11,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6161,25 +6161,6 @@
  },
  "recent": [
   {
-   "gid": "av23mnchmti",
-   "d": "2026-12-14T13:42:29.525Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vahr9jwggu",
    "d": "2026-12-14T13:42:44.518Z",
    "c": {
@@ -9004,6 +8985,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10q0vmmh66y",
+   "d": "2026-12-14T14:32:59.663Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 56,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
