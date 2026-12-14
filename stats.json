@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:10:27.207Z",
- "games": 1879,
- "api": 1743,
- "finished": 1824,
+ "updated": "2026-12-14T13:10:36.400Z",
+ "games": 1880,
+ "api": 1744,
+ "finished": 1825,
  "abandoned": 55,
- "plies": 214707,
- "nodes": 13258,
+ "plies": 214785,
+ "nodes": 13263,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 852,
+  "0-1": 853,
   "1/2-1/2": 120,
   "1-0": 852
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 846,
+  "e4": 847,
   "Nf3": 159,
   "d4": 591,
   "Nc3": 28,
@@ -5484,7 +5484,7 @@
    "none": 0
   },
   "C47|Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5710,25 +5710,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a4uqtnk0cwq",
-   "d": "2026-12-14T12:16:30.365Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C45|Scotch Game: Romanishin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a24gxtzfbvql",
    "d": "2026-12-14T12:16:56.702Z",
@@ -8554,6 +8535,25 @@
     "col": "",
     "fm": "d4",
     "op": "A54|Old Indian Defense: Ukrainian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dqqh2no0ed",
+   "d": "2026-12-14T13:10:28.112Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 78,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

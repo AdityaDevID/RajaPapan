@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1879-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13258-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1880-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-13263-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-624-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.879** |
-| 🔌 Di antaranya dari API publik | 1.743 |
-| ✅ Selesai | 1.824 |
+| 🎮 Total pertandingan | **1.880** |
+| 🔌 Di antaranya dari API publik | 1.744 |
+| ✅ Selesai | 1.825 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.258** |
-| ♟️ Total langkah dimainkan (semua game) | 214.707 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **13.263** |
+| ♟️ Total langkah dimainkan (semua game) | 214.785 |
 | 📖 Pembukaan berbeda yang muncul | 624 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 846× (45%)
-- `d4` — 591× (31,5%)
+- `e4` — 847× (45,1%)
+- `d4` — 591× (31,4%)
 - `Nf3` — 159× (8,5%)
 - `c4` — 154× (8,2%)
 - `Nc3` — 28× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.10 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Scotch Variation, Krause Gambit, Leonhardt Defense | 78 |
 | 14 Des 2026, 20.10 WIB | ⚫ Hitam menang | 🔌 API | Old Indian Defense: Ukrainian Variation | 116 |
 | 14 Des 2026, 20.09 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 85 |
 | 14 Des 2026, 20.09 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined | 69 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.08 WIB | ⚫ Hitam menang | 🔌 API | Yusupov-Rubinstein System | 102 |
 | 14 Des 2026, 20.08 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: French Benoni | 136 |
 | 14 Des 2026, 20.08 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 88 |
-| 14 Des 2026, 20.07 WIB | ⚪ Putih menang | 🔌 API | Queen's Indian Defense, with e3 | 119 |
 
 ## 🗂️ Cara data disimpan
 
