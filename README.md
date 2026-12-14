@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2299-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16200-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2300-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16208-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-697-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.299** |
-| 🔌 Di antaranya dari API publik | 2.163 |
-| ✅ Selesai | 2.244 |
+| 🎮 Total pertandingan | **2.300** |
+| 🔌 Di antaranya dari API publik | 2.164 |
+| ✅ Selesai | 2.245 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.200** |
-| ♟️ Total langkah dimainkan (semua game) | 266.316 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.208** |
+| ♟️ Total langkah dimainkan (semua game) | 266.382 |
 | 📖 Pembukaan berbeda yang muncul | 697 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.027× (44,7%)
+- `e4` — 1.028× (44,7%)
 - `d4` — 736× (32%)
 - `c4` — 188× (8,2%)
 - `Nf3` — 185× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.39 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Myers Attack, with a4 | 66 |
 | 14 Des 2026, 22.38 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 139 |
 | 14 Des 2026, 22.38 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Normal Variation | 102 |
 | 14 Des 2026, 22.38 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 135 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.37 WIB | ⚪ Putih menang | 🔌 API | Petrov's Defense: Damiano Variation | 45 |
 | 14 Des 2026, 22.36 WIB | 🤝 Seri | 🔌 API | Horwitz Defense | 241 |
 | 14 Des 2026, 22.36 WIB | ⚪ Putih menang | 🔌 API | Slav Defense | 67 |
-| 14 Des 2026, 22.36 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 154 |
 
 ## 🗂️ Cara data disimpan
 

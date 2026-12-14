@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:39:06.147Z",
- "games": 2299,
- "api": 2163,
- "finished": 2244,
+ "updated": "2026-12-14T15:39:46.146Z",
+ "games": 2300,
+ "api": 2164,
+ "finished": 2245,
  "abandoned": 55,
- "plies": 266316,
- "nodes": 16200,
+ "plies": 266382,
+ "nodes": 16208,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1045,
+  "0-1": 1046,
   "1/2-1/2": 156,
   "1-0": 1043
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1027,
+  "e4": 1028,
   "Nf3": 185,
   "d4": 736,
   "Nc3": 34,
@@ -3126,7 +3126,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Myers Attack, with a4": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "anox0wb030d",
-   "d": "2026-12-14T14:37:36.304Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A83|Dutch Defense: Staunton Gambit, Chigorin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "asq5acw3ixn",
    "d": "2026-12-14T14:38:10.064Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ap2w5soho4i",
+   "d": "2026-12-14T15:39:41.913Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Myers Attack, with a4",
     "rt": {},
     "acc": 0,
     "stars": 0,
