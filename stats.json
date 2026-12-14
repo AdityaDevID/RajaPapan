@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:06:36.543Z",
- "games": 2358,
- "api": 2222,
- "finished": 2303,
+ "updated": "2026-12-14T16:07:26.443Z",
+ "games": 2359,
+ "api": 2223,
+ "finished": 2304,
  "abandoned": 55,
- "plies": 273800,
- "nodes": 16608,
+ "plies": 273879,
+ "nodes": 16616,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1075,
   "1/2-1/2": 163,
-  "1-0": 1065
+  "1-0": 1066
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1057,
+  "e4": 1058,
   "Nf3": 188,
   "d4": 754,
   "Nc3": 34,
@@ -498,7 +498,7 @@
    "none": 0
   },
   "C00|French Defense: Knight Variation": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6476,25 +6476,6 @@
  },
  "recent": [
   {
-   "gid": "abpi053xtmp",
-   "d": "2026-12-14T15:01:12.373Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 43,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|Rat Defense: Small Center Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1p1sf5pys85",
    "d": "2026-12-14T15:01:23.562Z",
    "c": {
@@ -9319,6 +9300,25 @@
     "col": "",
     "fm": "e4",
     "op": "C40|Elephant Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "au7082p9iqj",
+   "d": "2026-12-14T16:07:21.504Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
