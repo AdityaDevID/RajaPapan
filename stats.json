@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:21:33.924Z",
- "games": 2253,
- "api": 2117,
- "finished": 2198,
+ "updated": "2026-12-14T15:22:24.438Z",
+ "games": 2254,
+ "api": 2118,
+ "finished": 2199,
  "abandoned": 55,
- "plies": 261071,
- "nodes": 15887,
+ "plies": 261148,
+ "nodes": 15890,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1022,
   "1/2-1/2": 152,
-  "1-0": 1024
+  "1-0": 1025
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 999,
   "Nf3": 183,
-  "d4": 727,
+  "d4": 728,
   "Nc3": 34,
   "g3": 25,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6341,25 +6341,6 @@
  },
  "recent": [
   {
-   "gid": "a1s7lcqsfcha",
-   "d": "2026-12-14T14:23:17.867Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B15|Caro-Kann Defense: Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2058b5lddgr",
    "d": "2026-12-14T14:23:20.522Z",
    "c": {
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|King's Pawn Game: Tayler Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a8s3o3qmlh4",
+   "d": "2026-12-14T15:22:08.422Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
