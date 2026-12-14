@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:39:16.424Z",
- "games": 534,
- "api": 399,
- "finished": 480,
+ "updated": "2026-12-14T05:39:36.208Z",
+ "games": 535,
+ "api": 400,
+ "finished": 481,
  "abandoned": 54,
- "plies": 59563,
- "nodes": 3192,
+ "plies": 59717,
+ "nodes": 3203,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 239,
+  "0-1": 240,
   "1/2-1/2": 46,
   "1-0": 195
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 229,
   "Nf3": 50,
-  "d4": 155,
+  "d4": 156,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -2159,28 +2159,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Zaire Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a22agz098snk",
-   "d": "2026-12-14T00:57:45.414Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 172,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1szicosv1ev",
    "d": "2026-12-14T00:58:48.722Z",
@@ -5013,6 +5003,25 @@
     "col": "",
     "fm": "e4",
     "op": "C47|Four Knights Game: Gunsberg Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "am01wfn2kxd",
+   "d": "2026-12-14T05:39:13.686Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 154,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Zaire Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
