@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:23:31.418Z",
- "games": 1358,
- "api": 1222,
- "finished": 1303,
+ "updated": "2026-12-14T10:23:49.977Z",
+ "games": 1359,
+ "api": 1223,
+ "finished": 1304,
  "abandoned": 55,
- "plies": 153242,
- "nodes": 9545,
+ "plies": 153379,
+ "nodes": 9552,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 607,
   "1/2-1/2": 93,
-  "1-0": 603
+  "1-0": 604
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 611,
   "Nf3": 114,
-  "d4": 419,
+  "d4": 420,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -3171,7 +3171,7 @@
    "none": 0
   },
   "E00|Catalan Opening": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4801,25 +4801,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a275oljf75b8",
-   "d": "2026-12-14T09:19:49.943Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 236,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C02|French Defense: Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aiy51rrppfv",
    "d": "2026-12-14T09:20:22.851Z",
@@ -7645,6 +7626,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dpf5axzbvg",
+   "d": "2026-12-14T10:23:35.541Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E00|Catalan Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
