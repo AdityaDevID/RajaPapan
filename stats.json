@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:22:25.003Z",
- "games": 2551,
- "api": 2415,
- "finished": 2496,
+ "updated": "2026-12-14T17:23:00.911Z",
+ "games": 2552,
+ "api": 2416,
+ "finished": 2497,
  "abandoned": 55,
- "plies": 297601,
- "nodes": 17898,
+ "plies": 297731,
+ "nodes": 17906,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1148,
+  "0-1": 1149,
   "1/2-1/2": 184,
   "1-0": 1164
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1139,
-  "Nf3": 203,
+  "Nf3": 204,
   "d4": 820,
   "Nc3": 35,
   "g3": 30,
@@ -5736,7 +5736,7 @@
    "none": 0
   },
   "A07|King's Indian Attack, with e6": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6772,25 +6772,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "alx78cgacxu",
-   "d": "2026-12-14T16:23:51.172Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 54,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2evn510dox4",
    "d": "2026-12-14T16:24:20.960Z",
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A04|Zukertort Opening: Sicilian Invitation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2g6s17ltxww",
+   "d": "2026-12-14T17:22:56.958Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A07|King's Indian Attack, with e6",
     "rt": {},
     "acc": 0,
     "stars": 0,
