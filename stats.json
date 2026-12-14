@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:38:29.947Z",
- "games": 1254,
- "api": 1118,
- "finished": 1199,
+ "updated": "2026-12-14T09:39:25.920Z",
+ "games": 1255,
+ "api": 1119,
+ "finished": 1200,
  "abandoned": 55,
- "plies": 140397,
- "nodes": 8785,
+ "plies": 140523,
+ "nodes": 8794,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 563,
+  "0-1": 564,
   "1/2-1/2": 85,
   "1-0": 551
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 566,
+  "e4": 567,
   "Nf3": 104,
   "d4": 381,
   "Nc3": 16,
@@ -3387,7 +3387,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Accelerated Panov Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4513,25 +4513,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a7kxtvzjr9z",
-   "d": "2026-12-14T08:34:13.338Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E11|Bogo-Indian Defense: Retreat Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a110nqhuhf04",
    "d": "2026-12-14T08:34:24.961Z",
@@ -7364,6 +7345,25 @@
     "col": "",
     "fm": "d4",
     "op": "D82|Grünfeld Defense: Brinckmann Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26q3uv56rzd",
+   "d": "2026-12-14T09:39:22.416Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 126,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
