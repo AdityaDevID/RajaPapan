@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:01:13.073Z",
- "games": 816,
- "api": 681,
- "finished": 762,
+ "updated": "2026-12-14T07:01:34.432Z",
+ "games": 817,
+ "api": 682,
+ "finished": 763,
  "abandoned": 54,
- "plies": 88683,
- "nodes": 5481,
+ "plies": 88746,
+ "nodes": 5491,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 359,
   "1/2-1/2": 58,
-  "1-0": 345
+  "1-0": 346
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 357,
   "Nf3": 74,
-  "d4": 245,
+  "d4": 246,
   "Nc3": 11,
   "g3": 5,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3298,25 +3298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27w6kcbvbph",
-   "d": "2026-12-14T06:15:51.246Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 185,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A49|Indian Defense: Przepiorka Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a6nlzwz48s6",
    "d": "2026-12-14T06:16:09.082Z",
@@ -6142,6 +6123,25 @@
     "col": "",
     "fm": "e4",
     "op": "B43|Sicilian Defense: Kan Variation, Wing Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1tcefyq1pnq",
+   "d": "2026-12-14T07:01:30.977Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
