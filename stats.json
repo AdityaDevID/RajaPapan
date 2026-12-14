@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:35:13.033Z",
- "games": 734,
- "api": 599,
- "finished": 680,
+ "updated": "2026-12-14T06:35:47.296Z",
+ "games": 735,
+ "api": 600,
+ "finished": 681,
  "abandoned": 54,
- "plies": 79799,
- "nodes": 4835,
+ "plies": 79851,
+ "nodes": 4845,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 328,
+  "0-1": 329,
   "1/2-1/2": 55,
   "1-0": 297
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 321,
+  "e4": 322,
   "Nf3": 66,
   "d4": 218,
   "Nc3": 9,
@@ -2962,28 +2962,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C24|Bishop's Opening: Berlin Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "agy4hlx711",
-   "d": "2026-12-14T05:52:56.764Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 45,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D10|Slav Defense: Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "al4vymzyxea",
    "d": "2026-12-14T05:53:03.427Z",
@@ -5809,6 +5799,25 @@
     "col": "",
     "fm": "d4",
     "op": "A56|Benoni Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ap0tftupge",
+   "d": "2026-12-14T06:35:43.558Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 52,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C24|Bishop's Opening: Berlin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
