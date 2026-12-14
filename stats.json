@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:45:56.348Z",
- "games": 561,
- "api": 426,
- "finished": 507,
+ "updated": "2026-12-14T05:46:46.070Z",
+ "games": 562,
+ "api": 427,
+ "finished": 508,
  "abandoned": 54,
- "plies": 62380,
- "nodes": 3423,
+ "plies": 62460,
+ "nodes": 3432,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 251,
+  "0-1": 252,
   "1/2-1/2": 46,
   "1-0": 210
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 244,
   "Nf3": 51,
-  "d4": 162,
+  "d4": 163,
   "Nc3": 5,
   "g3": 4,
   "d3": 4,
@@ -587,7 +587,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 6,
+   "n": 7,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2298,25 +2298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a8mozg3nmnv",
-   "d": "2026-12-14T02:10:30.532Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 177,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ad9904a05wq",
    "d": "2026-12-14T02:14:01.368Z",
@@ -5149,6 +5130,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ap1chlqp5w8",
+   "d": "2026-12-14T05:46:42.469Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
