@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:33:42.767Z",
- "games": 727,
- "api": 592,
- "finished": 673,
+ "updated": "2026-12-14T06:33:58.985Z",
+ "games": 728,
+ "api": 593,
+ "finished": 674,
  "abandoned": 54,
- "plies": 79191,
- "nodes": 4779,
+ "plies": 79290,
+ "nodes": 4788,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 325,
   "1/2-1/2": 55,
-  "1-0": 293
+  "1-0": 294
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 317,
   "Nf3": 65,
-  "d4": 216,
+  "d4": 217,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2929,25 +2929,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a27i87qml5qm",
-   "d": "2026-12-14T05:50:55.656Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 47,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A11|English Opening: Caro-Kann Defensive System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ad9z5n99adp",
    "d": "2026-12-14T05:50:57.974Z",
@@ -5773,6 +5754,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A15|English Opening: Anglo-Indian Defense, Grünfeld Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gzi6c0wsj0",
+   "d": "2026-12-14T06:33:40.965Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
