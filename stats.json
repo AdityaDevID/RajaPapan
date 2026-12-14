@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:37:16.471Z",
- "games": 742,
- "api": 607,
- "finished": 688,
+ "updated": "2026-12-14T06:37:25.469Z",
+ "games": 743,
+ "api": 608,
+ "finished": 689,
  "abandoned": 54,
- "plies": 80668,
- "nodes": 4906,
+ "plies": 80737,
+ "nodes": 4916,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 331,
   "1/2-1/2": 55,
-  "1-0": 302
+  "1-0": 303
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 5,
   "d3": 4,
   "f4": 12,
-  "c4": 76,
+  "c4": 77,
   "Nh3": 1,
   "b4": 6,
   "c3": 1,
@@ -2721,7 +2721,7 @@
    "none": 0
   },
   "A30|English Opening: Symmetrical Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2992,25 +2992,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1c7qx2aprwz",
-   "d": "2026-12-14T05:55:13.528Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 233,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2epgkbl0esm",
    "d": "2026-12-14T05:56:14.142Z",
@@ -5836,6 +5817,25 @@
     "col": "",
     "fm": "d4",
     "op": "D30|Queen's Gambit Declined",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7pn9vtzf54",
+   "d": "2026-12-14T06:37:22.009Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A30|English Opening: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
