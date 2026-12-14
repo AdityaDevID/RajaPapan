@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:28:48.241Z",
- "games": 2411,
- "api": 2275,
- "finished": 2356,
+ "updated": "2026-12-14T16:29:26.617Z",
+ "games": 2412,
+ "api": 2276,
+ "finished": 2357,
  "abandoned": 55,
- "plies": 279925,
- "nodes": 16975,
+ "plies": 280178,
+ "nodes": 16986,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1096,
-  "1/2-1/2": 166,
+  "1/2-1/2": 167,
   "1-0": 1094
  },
  "out": {
@@ -84,7 +84,7 @@
   "h4": 4,
   "g4": 6,
   "h3": 3,
-  "a4": 1,
+  "a4": 2,
   "f3": 2,
   "a3": 2,
   "e3": 11,
@@ -948,7 +948,7 @@
    "none": 0
   },
   "A00|Ware Opening": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6530,25 +6530,6 @@
  },
  "recent": [
   {
-   "gid": "arutx3p0aen",
-   "d": "2026-12-14T15:25:19.006Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 126,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C86|Ruy Lopez: Closed, Worrall Attack, Castling Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vz2pzo8jil",
    "d": "2026-12-14T15:25:26.279Z",
    "c": {
@@ -9373,6 +9354,25 @@
     "col": "",
     "fm": "c4",
     "op": "A84|Dutch Defense: Krause Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6jks7v9vrg",
+   "d": "2026-12-14T16:29:19.281Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 253,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "a4",
+    "op": "A00|Ware Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
