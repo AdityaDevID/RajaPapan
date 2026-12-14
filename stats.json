@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:18:28.284Z",
- "games": 2707,
- "api": 2571,
- "finished": 2652,
+ "updated": "2026-12-14T18:18:40.095Z",
+ "games": 2708,
+ "api": 2572,
+ "finished": 2653,
  "abandoned": 55,
- "plies": 316660,
- "nodes": 18944,
+ "plies": 316721,
+ "nodes": 18950,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1218,
   "1/2-1/2": 192,
-  "1-0": 1242
+  "1-0": 1243
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1203,
+  "e4": 1204,
   "Nf3": 221,
   "d4": 872,
   "Nc3": 39,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 62,
+   "n": 63,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6980,25 +6980,6 @@
  },
  "recent": [
   {
-   "gid": "a29yhh1nk0ti",
-   "d": "2026-12-14T17:24:28.954Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Myers Attack, with a4",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2p7aoncr2a",
    "d": "2026-12-14T17:24:34.488Z",
    "c": {
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1y0tgsv2hkt",
+   "d": "2026-12-14T18:18:19.491Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
