@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-13T23:57:35.698Z",
- "games": 364,
- "api": 230,
- "finished": 310,
+ "updated": "2026-12-14T00:00:27.461Z",
+ "games": 365,
+ "api": 231,
+ "finished": 311,
  "abandoned": 54,
- "plies": 39121,
- "nodes": 2264,
+ "plies": 39308,
+ "nodes": 2270,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 159,
   "1/2-1/2": 40,
-  "1-0": 111
+  "1-0": 112
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 154,
-  "Nf3": 31,
+  "Nf3": 32,
   "d4": 107,
   "Nc3": 3,
   "g3": 3,
@@ -1322,7 +1322,7 @@
    "none": 0
   },
   "A05|King's Indian Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1656,25 +1656,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2akosz85b2h",
-   "d": "2026-12-13T16:53:41.212Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 256,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "atowfxw97w4",
    "d": "2026-12-13T16:55:11.972Z",
@@ -4513,6 +4494,25 @@
     "col": "",
     "fm": "c4",
     "op": "A59|Benko Gambit Accepted: Yugoslav",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ai5pia706z7",
+   "d": "2026-12-14T00:00:19.096Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 187,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|King's Indian Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
