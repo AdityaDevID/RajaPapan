@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:45:47.735Z",
- "games": 972,
- "api": 837,
- "finished": 918,
+ "updated": "2026-12-14T07:46:06.256Z",
+ "games": 973,
+ "api": 838,
+ "finished": 919,
  "abandoned": 54,
- "plies": 106504,
- "nodes": 6694,
+ "plies": 106603,
+ "nodes": 6700,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 434,
   "1/2-1/2": 60,
-  "1-0": 424
+  "1-0": 425
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 420,
   "Nf3": 87,
-  "d4": 299,
+  "d4": 300,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 27,
+   "n": 28,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3784,25 +3784,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "axp257d7t10",
-   "d": "2026-12-14T07:03:07.577Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B20|Sicilian Defense: Myers Attack, with a4",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18bhr3baqnr",
    "d": "2026-12-14T07:03:07.293Z",
@@ -6628,6 +6609,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afin1mwz4ku",
+   "d": "2026-12-14T07:46:01.801Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 99,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
