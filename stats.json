@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:54:18.578Z",
- "games": 1000,
- "api": 865,
- "finished": 946,
+ "updated": "2026-12-14T07:54:38.130Z",
+ "games": 1001,
+ "api": 866,
+ "finished": 947,
  "abandoned": 54,
- "plies": 110078,
- "nodes": 6903,
+ "plies": 110152,
+ "nodes": 6910,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 445,
+  "0-1": 446,
   "1/2-1/2": 62,
   "1-0": 439
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 438,
+  "e4": 439,
   "Nf3": 87,
   "d4": 306,
   "Nc3": 14,
@@ -2496,7 +2496,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3874,25 +3874,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1yldsv50qe3",
-   "d": "2026-12-14T07:11:12.666Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 268,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ai1knmg9ms9",
    "d": "2026-12-14T07:11:23.770Z",
@@ -6718,6 +6699,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ax4alnc0irt",
+   "d": "2026-12-14T07:54:34.632Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
