@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:41:58.117Z",
- "games": 2595,
- "api": 2459,
- "finished": 2540,
+ "updated": "2026-12-14T17:42:17.281Z",
+ "games": 2596,
+ "api": 2460,
+ "finished": 2541,
  "abandoned": 55,
- "plies": 303816,
- "nodes": 18174,
+ "plies": 303981,
+ "nodes": 18183,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1168,
   "1/2-1/2": 188,
-  "1-0": 1184
+  "1-0": 1185
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 31,
   "d3": 4,
   "f4": 32,
-  "c4": 213,
+  "c4": 214,
   "Nh3": 3,
   "b4": 8,
   "c3": 2,
@@ -2172,7 +2172,7 @@
    "none": 0
   },
   "A15|English Opening: Anglo-Indian Defense": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6845,25 +6845,6 @@
  },
  "recent": [
   {
-   "gid": "a26movzywk98",
-   "d": "2026-12-14T16:42:04.133Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Zilbermints Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "awfzw8b42jc",
    "d": "2026-12-14T16:42:36.484Z",
    "c": {
@@ -9688,6 +9669,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Vehre Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16ld4neom1c",
+   "d": "2026-12-14T17:42:12.467Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 165,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
