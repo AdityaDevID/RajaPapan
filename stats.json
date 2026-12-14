@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:00:42.456Z",
- "games": 1678,
- "api": 1542,
- "finished": 1623,
+ "updated": "2026-12-14T12:00:48.619Z",
+ "games": 1679,
+ "api": 1543,
+ "finished": 1624,
  "abandoned": 55,
- "plies": 190533,
- "nodes": 11817,
+ "plies": 190609,
+ "nodes": 11823,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 763,
+  "0-1": 764,
   "1/2-1/2": 108,
   "1-0": 752
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 765,
   "Nf3": 144,
-  "d4": 518,
+  "d4": 519,
   "Nc3": 24,
   "g3": 15,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5369,25 +5369,6 @@
  },
  "recent": [
   {
-   "gid": "a1ygfzpk6msy",
-   "d": "2026-12-14T11:15:36.952Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ndt4t9u2hs",
    "d": "2026-12-14T11:15:44.415Z",
    "c": {
@@ -8212,6 +8193,25 @@
     "col": "",
     "fm": "c4",
     "op": "A22|English Opening: King's English Variation, Two Knights Variation, Reversed Dragon",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2gdiyi6cno0",
+   "d": "2026-12-14T12:00:37.705Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
