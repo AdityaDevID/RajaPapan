@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:30:22.447Z",
- "games": 716,
- "api": 581,
- "finished": 662,
+ "updated": "2026-12-14T06:30:47.026Z",
+ "games": 717,
+ "api": 582,
+ "finished": 663,
  "abandoned": 54,
- "plies": 78131,
- "nodes": 4683,
+ "plies": 78181,
+ "nodes": 4694,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 320,
+  "0-1": 321,
   "1/2-1/2": 55,
   "1-0": 287
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 312,
   "Nf3": 63,
-  "d4": 213,
+  "d4": 214,
   "Nc3": 9,
   "g3": 5,
   "d3": 4,
@@ -2881,28 +2881,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Polish Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "apad5krr6kb",
-   "d": "2026-12-14T05:47:53.135Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a287hkrlle4p",
    "d": "2026-12-14T05:48:00.045Z",
@@ -5728,6 +5718,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Nimzo-Larsen Attack: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ayxiz9b5muf",
+   "d": "2026-12-14T06:30:43.009Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 50,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Polish Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
