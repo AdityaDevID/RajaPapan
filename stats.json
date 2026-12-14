@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:43:54.699Z",
- "games": 964,
- "api": 829,
- "finished": 910,
+ "updated": "2026-12-14T07:44:14.977Z",
+ "games": 965,
+ "api": 830,
+ "finished": 911,
  "abandoned": 54,
- "plies": 105667,
- "nodes": 6633,
+ "plies": 105737,
+ "nodes": 6640,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 429,
+  "0-1": 430,
   "1/2-1/2": 60,
   "1-0": 421
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 415,
   "Nf3": 87,
-  "d4": 296,
+  "d4": 297,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 14,
+   "n": 15,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -3767,25 +3767,6 @@
  },
  "recent": [
   {
-   "gid": "awre6ecbdpz",
-   "d": "2026-12-14T07:00:53.568Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 58,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "D11|Slav Defense: Modern Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a153kofa3qxy",
    "d": "2026-12-14T07:01:09.586Z",
    "c": {
@@ -6610,6 +6591,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System, with e6",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2bv43iahyok",
+   "d": "2026-12-14T07:44:10.845Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
