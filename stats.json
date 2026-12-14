@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:16:18.475Z",
- "games": 1063,
- "api": 928,
- "finished": 1009,
+ "updated": "2026-12-14T08:16:23.854Z",
+ "games": 1064,
+ "api": 929,
+ "finished": 1010,
  "abandoned": 54,
- "plies": 117619,
- "nodes": 7375,
+ "plies": 117742,
+ "nodes": 7381,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 483,
-  "1/2-1/2": 68,
+  "1/2-1/2": 69,
   "1-0": 458
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 468,
+  "e4": 469,
   "Nf3": 93,
   "d4": 327,
   "Nc3": 15,
@@ -3997,28 +3997,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C41|Philidor Defense: Morphy Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1e2s0ejjqob",
-   "d": "2026-12-14T07:30:53.261Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Anti-Torre",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ac5oz0j3gs",
    "d": "2026-12-14T07:31:14.862Z",
@@ -6844,6 +6834,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17vb1tmq1cl",
+   "d": "2026-12-14T08:16:00.322Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Morphy Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
