@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.24 WIB · 670 pembukaan berbeda dari 2.110 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.24 WIB · 670 pembukaan berbeda dari 2.111 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -31,8 +31,8 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 22 | A05 | Zukertort Opening | **16** | 0 / 0 | 0 | 0 | 0 |
 | 23 | A43 | Benoni Defense: French Benoni | **15** | 0 / 0 | 0 | 0 | 0 |
 | 24 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
-| 25 | B21 | Sicilian Defense: Smith-Morra Gambit | **14** | 1 / 0 | 0 | 0 | 1 |
-| 26 | A50 | Slav Indian | **14** | 0 / 0 | 0 | 0 | 0 |
+| 25 | A50 | Slav Indian | **15** | 0 / 0 | 0 | 0 | 0 |
+| 26 | B21 | Sicilian Defense: Smith-Morra Gambit | **14** | 1 / 0 | 0 | 0 | 1 |
 | 27 | D02 | Queen's Pawn Game: Symmetrical Variation | **13** | 0 / 0 | 0 | 0 | 0 |
 | 28 | C40 | King's Knight Opening | **12** | 0 / 0 | 0 | 0 | 0 |
 | 29 | D30 | Queen's Gambit Declined | **12** | 0 / 0 | 0 | 0 | 0 |
