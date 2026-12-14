@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:02:15.882Z",
- "games": 1853,
- "api": 1717,
- "finished": 1798,
+ "updated": "2026-12-14T13:02:22.022Z",
+ "games": 1854,
+ "api": 1718,
+ "finished": 1799,
  "abandoned": 55,
- "plies": 211458,
- "nodes": 13093,
+ "plies": 211611,
+ "nodes": 13103,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 840,
   "1/2-1/2": 119,
-  "1-0": 839
+  "1-0": 840
  },
  "out": {
   "user": 2,
@@ -79,7 +79,7 @@
   "f4": 24,
   "c4": 152,
   "Nh3": 1,
-  "b4": 7,
+  "b4": 8,
   "c3": 2,
   "h4": 4,
   "g4": 5,
@@ -786,7 +786,7 @@
    "none": 0
   },
   "A00|Polish Opening: Outflank Variation": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "aynvcxms8kd",
-   "d": "2026-12-14T12:08:17.609Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 128,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aszl43xicsa",
    "d": "2026-12-14T12:08:52.411Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "d4",
     "op": "D05|Queen's Pawn Game: Colle System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a254vtaltay7",
+   "d": "2026-12-14T13:02:14.667Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b4",
+    "op": "A00|Polish Opening: Outflank Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
