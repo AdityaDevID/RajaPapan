@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:20:36.488Z",
- "games": 1072,
- "api": 937,
- "finished": 1018,
+ "updated": "2026-12-14T08:21:02.540Z",
+ "games": 1073,
+ "api": 938,
+ "finished": 1019,
  "abandoned": 54,
- "plies": 118737,
- "nodes": 7447,
+ "plies": 118855,
+ "nodes": 7457,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 484,
+  "0-1": 485,
   "1/2-1/2": 70,
   "1-0": 464
  },
@@ -74,7 +74,7 @@
   "Nf3": 95,
   "d4": 329,
   "Nc3": 15,
-  "g3": 7,
+  "g3": 8,
   "d3": 4,
   "f4": 19,
   "c4": 96,
@@ -4042,28 +4042,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Hungarian Opening: Reversed Norwegian Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1brm9hous8m",
-   "d": "2026-12-14T07:32:39.494Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 227,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15dqdarvtj6",
    "d": "2026-12-14T07:33:05.357Z",
@@ -6889,6 +6879,25 @@
     "col": "",
     "fm": "e4",
     "op": "C62|Ruy Lopez: Steinitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1se5brw79h8",
+   "d": "2026-12-14T08:20:59.042Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Hungarian Opening: Reversed Norwegian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
