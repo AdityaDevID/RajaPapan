@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:10:54.109Z",
- "games": 2228,
- "api": 2092,
- "finished": 2173,
+ "updated": "2026-12-14T15:11:54.771Z",
+ "games": 2229,
+ "api": 2093,
+ "finished": 2174,
  "abandoned": 55,
- "plies": 257647,
- "nodes": 15739,
+ "plies": 257748,
+ "nodes": 15741,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1012,
   "1/2-1/2": 149,
-  "1-0": 1012
+  "1-0": 1013
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 989,
   "Nf3": 180,
-  "d4": 718,
+  "d4": 719,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -1308,7 +1308,7 @@
    "none": 0
   },
   "D38|Queen's Gambit Declined: Ragozin Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6305,25 +6305,6 @@
  },
  "recent": [
   {
-   "gid": "a1fv26kml0cd",
-   "d": "2026-12-14T14:14:02.623Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "afuc0ub8ql0",
    "d": "2026-12-14T14:15:07.261Z",
    "c": {
@@ -9148,6 +9129,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arppx2u7vse",
+   "d": "2026-12-14T15:11:50.173Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 101,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
