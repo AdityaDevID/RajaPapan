@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.24 WIB · 305 pembukaan berbeda dari 696 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.25 WIB · 305 pembukaan berbeda dari 697 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -51,36 +51,36 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 42 | E04 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
 | 43 | E01 | Catalan Opening: Open Defense | **3** | 0 / 0 | 0 | 0 | 0 |
 | 44 | A80 | Dutch Defense | **3** | 2 / 0 | 0 | 0 | 2 |
-| 45 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 46 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 47 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 48 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
-| 49 | C00 | French Defense: Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
-| 50 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
-| 51 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 52 | A40 | Horwitz Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 53 | A45 | Indian Defense: Accelerated London System | **3** | 0 / 0 | 0 | 0 | 0 |
-| 54 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
-| 55 | A00 | Kádas Opening | **3** | 2 / 0 | 0 | 0 | 2 |
-| 56 | C20 | King's Pawn Game: Leonardis Variation | **3** | 1 / 0 | 0 | 0 | 0 |
-| 57 | C44 | King's Pawn Game: Tayler Opening | **3** | 0 / 0 | 0 | 0 | 0 |
-| 58 | C40 | Latvian Gambit Accepted: Bilguer Variation | **3** | 1 / 0 | 0 | 0 | 0 |
-| 59 | A00 | Polish Opening | **3** | 0 / 0 | 0 | 0 | 0 |
-| 60 | D30 | Queen's Gambit Declined | **3** | 0 / 0 | 0 | 0 | 0 |
-| 61 | D07 | Queen's Gambit Declined: Chigorin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 62 | D38 | Queen's Gambit Declined: Ragozin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
-| 63 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
-| 64 | B50 | Sicilian Defense: Modern Variations | **3** | 1 / 0 | 0 | 0 | 1 |
-| 65 | B21 | Sicilian Defense: Smith-Morra Gambit | **3** | 1 / 0 | 0 | 0 | 1 |
-| 66 | A50 | Slav Indian | **3** | 0 / 0 | 0 | 0 | 0 |
-| 67 | A00 | Van Geet Opening | **3** | 1 / 0 | 0 | 0 | 1 |
-| 68 | A04 | Zukertort Opening: Herrstrom Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
-| 69 | A43 | Benoni Defense: French Benoni | **2** | 0 / 0 | 0 | 0 | 0 |
-| 70 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
-| 71 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
-| 72 | B12 | Caro-Kann Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 73 | A46 | Döry Defense | **2** | 0 / 0 | 0 | 0 | 0 |
-| 74 | A13 | English Opening: Agincourt Defense | **2** | 1 / 0 | 0 | 0 | 1 |
+| 45 | A13 | English Opening: Agincourt Defense | **3** | 1 / 0 | 0 | 0 | 1 |
+| 46 | A11 | English Opening: Caro-Kann Defensive System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 47 | A27 | English Opening: King's English Variation, Three Knights System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 48 | A35 | English Opening: Symmetrical Variation, Four Knights Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 49 | C00 | French Defense: Knight Variation | **3** | 1 / 0 | 0 | 0 | 1 |
+| 50 | C00 | French Defense: Normal Variation | **3** | 0 / 0 | 0 | 0 | 0 |
+| 51 | C00 | French Defense: Queen's Knight | **3** | 0 / 0 | 0 | 0 | 0 |
+| 52 | A00 | Grob Opening | **3** | 1 / 0 | 0 | 0 | 1 |
+| 53 | A40 | Horwitz Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 54 | A45 | Indian Defense: Accelerated London System | **3** | 0 / 0 | 0 | 0 | 0 |
+| 55 | C55 | Italian Game: Two Knights Defense | **3** | 3 / 0 | 0 | 0 | 1 |
+| 56 | A00 | Kádas Opening | **3** | 2 / 0 | 0 | 0 | 2 |
+| 57 | C20 | King's Pawn Game: Leonardis Variation | **3** | 1 / 0 | 0 | 0 | 0 |
+| 58 | C44 | King's Pawn Game: Tayler Opening | **3** | 0 / 0 | 0 | 0 | 0 |
+| 59 | C40 | Latvian Gambit Accepted: Bilguer Variation | **3** | 1 / 0 | 0 | 0 | 0 |
+| 60 | A00 | Polish Opening | **3** | 0 / 0 | 0 | 0 | 0 |
+| 61 | D30 | Queen's Gambit Declined | **3** | 0 / 0 | 0 | 0 | 0 |
+| 62 | D07 | Queen's Gambit Declined: Chigorin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 63 | D38 | Queen's Gambit Declined: Ragozin Defense | **3** | 0 / 0 | 0 | 0 | 0 |
+| 64 | B20 | Sicilian Defense | **3** | 3 / 0 | 0 | 0 | 2 |
+| 65 | B50 | Sicilian Defense: Modern Variations | **3** | 1 / 0 | 0 | 0 | 1 |
+| 66 | B21 | Sicilian Defense: Smith-Morra Gambit | **3** | 1 / 0 | 0 | 0 | 1 |
+| 67 | A50 | Slav Indian | **3** | 0 / 0 | 0 | 0 | 0 |
+| 68 | A00 | Van Geet Opening | **3** | 1 / 0 | 0 | 0 | 1 |
+| 69 | A04 | Zukertort Opening: Herrstrom Gambit | **3** | 0 / 0 | 0 | 0 | 0 |
+| 70 | A43 | Benoni Defense: French Benoni | **2** | 0 / 0 | 0 | 0 | 0 |
+| 71 | A02 | Bird Opening: Lasker Gambit | **2** | 2 / 0 | 0 | 0 | 1 |
+| 72 | D00 | Blackmar-Diemer Gambit: Blackmar Gambit | **2** | 2 / 0 | 0 | 0 | 2 |
+| 73 | B12 | Caro-Kann Defense | **2** | 0 / 0 | 0 | 0 | 0 |
+| 74 | A46 | Döry Defense | **2** | 0 / 0 | 0 | 0 | 0 |
 | 75 | A10 | English Opening: Anglo-Dutch Defense | **2** | 0 / 0 | 0 | 0 | 0 |
 | 76 | A15 | English Opening: Anglo-Indian Defense | **2** | 0 / 0 | 0 | 0 | 0 |
 | 77 | A17 | English Opening: Anglo-Indian Defense, Queen's Indian Formation | **2** | 0 / 0 | 0 | 0 | 0 |
