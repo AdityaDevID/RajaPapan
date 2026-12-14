@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:24:38.704Z",
- "games": 890,
- "api": 755,
- "finished": 836,
+ "updated": "2026-12-14T07:24:42.080Z",
+ "games": 891,
+ "api": 756,
+ "finished": 837,
  "abandoned": 54,
- "plies": 97054,
- "nodes": 6073,
+ "plies": 97137,
+ "nodes": 6082,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 396,
   "1/2-1/2": 59,
-  "1-0": 381
+  "1-0": 382
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 387,
   "Nf3": 79,
-  "d4": 268,
+  "d4": 269,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -3457,28 +3457,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A50|Queen's Indian Accelerated": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a7yn85wtnqh",
-   "d": "2026-12-14T06:36:56.485Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ah7sc3wb4z2",
    "d": "2026-12-14T06:36:58.308Z",
@@ -6304,6 +6294,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Valencian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a24ccqp71ah7",
+   "d": "2026-12-14T07:24:35.424Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Queen's Indian Accelerated",
     "rt": {},
     "acc": 0,
     "stars": 0,
