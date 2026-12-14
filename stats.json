@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T03:17:25.447Z",
- "games": 439,
- "api": 304,
- "finished": 385,
+ "updated": "2026-12-14T03:19:37.240Z",
+ "games": 440,
+ "api": 305,
+ "finished": 386,
  "abandoned": 54,
- "plies": 49112,
- "nodes": 2542,
+ "plies": 49235,
+ "nodes": 2548,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 194,
   "1/2-1/2": 44,
-  "1-0": 147
+  "1-0": 148
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 191,
+  "e4": 192,
   "Nf3": 40,
   "d4": 125,
   "Nc3": 3,
@@ -1770,28 +1770,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B13|Caro-Kann Defense: Panov Attack, Modern Defense, Mieses Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aq8k74sq8yp",
-   "d": "2026-12-13T20:29:50.774Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 68,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D02|Queen's Pawn Game: Anti-Torre",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1fe3giui3bg",
    "d": "2026-12-13T20:33:27.697Z",
@@ -4637,6 +4627,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|Queen's Pawn Game: Barry Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a293xiqkegun",
+   "d": "2026-12-14T03:19:25.498Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 123,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B13|Caro-Kann Defense: Panov Attack, Modern Defense, Mieses Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
