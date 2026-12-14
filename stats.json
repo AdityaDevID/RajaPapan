@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:37:09.323Z",
- "games": 529,
- "api": 394,
- "finished": 475,
+ "updated": "2026-12-14T05:38:19.840Z",
+ "games": 530,
+ "api": 395,
+ "finished": 476,
  "abandoned": 54,
- "plies": 59189,
- "nodes": 3151,
+ "plies": 59272,
+ "nodes": 3159,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 236,
   "1/2-1/2": 46,
-  "1-0": 193
+  "1-0": 194
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 226,
   "Nf3": 49,
-  "d4": 154,
+  "d4": 155,
   "Nc3": 4,
   "g3": 4,
   "d3": 4,
@@ -2114,28 +2114,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Horwitz Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a14ihiktk1g4",
-   "d": "2026-12-14T00:42:53.673Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a283it1vuip4",
    "d": "2026-12-14T00:45:15.537Z",
@@ -4968,6 +4958,25 @@
     "col": "",
     "fm": "c4",
     "op": "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1u5jltpf4u3",
+   "d": "2026-12-14T05:38:15.528Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
