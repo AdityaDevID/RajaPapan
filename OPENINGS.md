@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.18 WIB · 668 pembukaan berbeda dari 2.088 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.18 WIB · 668 pembukaan berbeda dari 2.089 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -44,13 +44,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 35 | A15 | English Opening: Anglo-Indian Defense | **10** | 0 / 0 | 0 | 0 | 0 |
 | 36 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
 | 37 | C20 | King's Pawn Game: Mengarini's Opening | **10** | 0 / 0 | 0 | 0 | 0 |
-| 38 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 39 | A00 | Van't Kruijs Opening | **10** | 0 / 0 | 0 | 0 | 0 |
-| 40 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 41 | B06 | Modern Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 42 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 43 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 44 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 38 | A48 | Queen's Pawn Game: Barry Attack | **10** | 0 / 0 | 0 | 0 | 0 |
+| 39 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 40 | A00 | Van't Kruijs Opening | **10** | 0 / 0 | 0 | 0 | 0 |
+| 41 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
+| 42 | B06 | Modern Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 43 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 44 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
 | 45 | B23 | Sicilian Defense: Closed | **9** | 1 / 0 | 0 | 0 | 1 |
 | 46 | A02 | Bird Opening | **8** | 2 / 0 | 0 | 0 | 2 |
 | 47 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |

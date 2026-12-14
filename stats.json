@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:18:04.558Z",
- "games": 2088,
- "api": 1952,
- "finished": 2033,
+ "updated": "2026-12-14T14:18:25.421Z",
+ "games": 2089,
+ "api": 1953,
+ "finished": 2034,
  "abandoned": 55,
- "plies": 240209,
+ "plies": 240433,
  "nodes": 14730,
  "accSum": 7283,
  "accN": 82,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 953,
-  "1/2-1/2": 135,
+  "1/2-1/2": 136,
   "1-0": 945
  },
  "out": {
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 926,
   "Nf3": 174,
-  "d4": 667,
+  "d4": 668,
   "Nc3": 32,
   "g3": 20,
   "d3": 4,
@@ -1461,7 +1461,7 @@
    "none": 0
   },
   "A48|Queen's Pawn Game: Barry Attack": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6107,25 +6107,6 @@
  },
  "recent": [
   {
-   "gid": "aypcqbf34su",
-   "d": "2026-12-14T13:28:11.899Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 172,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a7rta3ckgxk",
    "d": "2026-12-14T13:28:29.754Z",
    "c": {
@@ -8950,6 +8931,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kseqsrfrvw",
+   "d": "2026-12-14T14:18:16.939Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 224,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|Queen's Pawn Game: Barry Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
