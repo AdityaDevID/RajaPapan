@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T03:34:03.386Z",
- "games": 444,
- "api": 309,
- "finished": 390,
+ "updated": "2026-12-14T03:43:04.459Z",
+ "games": 445,
+ "api": 310,
+ "finished": 391,
  "abandoned": 54,
- "plies": 50039,
- "nodes": 2561,
+ "plies": 50217,
+ "nodes": 2562,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 195,
+  "0-1": 196,
   "1/2-1/2": 45,
   "1-0": 150
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 195,
+  "e4": 196,
   "Nf3": 40,
   "d4": 125,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 35,
+   "n": 36,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1782,25 +1782,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2ci8poaacn",
-   "d": "2026-12-13T20:43:06.623Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 109,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "azn8vtp37as",
    "d": "2026-12-13T20:45:35.444Z",
@@ -4646,6 +4627,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae8h7n2afrk",
+   "d": "2026-12-14T03:42:56.578Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 178,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
