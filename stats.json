@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:53:06.762Z",
- "games": 586,
- "api": 451,
- "finished": 532,
+ "updated": "2026-12-14T05:53:11.920Z",
+ "games": 587,
+ "api": 452,
+ "finished": 533,
  "abandoned": 54,
- "plies": 64269,
- "nodes": 3615,
+ "plies": 64339,
+ "nodes": 3626,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 263,
+  "0-1": 264,
   "1/2-1/2": 46,
   "1-0": 223
  },
@@ -88,7 +88,7 @@
   "f3": 1,
   "a3": 1,
   "e3": 1,
-  "b3": 1
+  "b3": 2
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -2385,28 +2385,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A01|Nimzo-Larsen Attack: Modern Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a20dz6w7vx51",
-   "d": "2026-12-14T03:12:29.558Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1erdt6rb9v2",
    "d": "2026-12-14T03:15:05.788Z",
@@ -5232,6 +5222,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dd148rr7is",
+   "d": "2026-12-14T05:53:05.362Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
