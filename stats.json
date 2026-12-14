@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:26:13.622Z",
- "games": 2114,
- "api": 1978,
- "finished": 2059,
+ "updated": "2026-12-14T14:26:26.702Z",
+ "games": 2115,
+ "api": 1979,
+ "finished": 2060,
  "abandoned": 55,
- "plies": 243265,
- "nodes": 14892,
+ "plies": 243328,
+ "nodes": 14895,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 964,
   "1/2-1/2": 141,
-  "1-0": 954
+  "1-0": 955
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 939,
   "Nf3": 174,
-  "d4": 679,
+  "d4": 680,
   "Nc3": 32,
   "g3": 21,
   "d3": 4,
@@ -4296,7 +4296,7 @@
    "none": 0
   },
   "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6124,25 +6124,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a29ekva8wazi",
-   "d": "2026-12-14T13:36:12.137Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 126,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D08|Queen's Gambit Declined: Albin Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "anylm2pzt6r",
    "d": "2026-12-14T13:37:31.116Z",
@@ -8968,6 +8949,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a7mqbkfyqz4",
+   "d": "2026-12-14T14:26:21.245Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
