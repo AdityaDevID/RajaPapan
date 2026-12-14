@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:28:27.980Z",
- "games": 1096,
- "api": 961,
- "finished": 1042,
+ "updated": "2026-12-14T08:29:07.826Z",
+ "games": 1097,
+ "api": 962,
+ "finished": 1043,
  "abandoned": 54,
- "plies": 121251,
- "nodes": 7636,
+ "plies": 121389,
+ "nodes": 7643,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 499,
+  "0-1": 500,
   "1/2-1/2": 73,
   "1-0": 470
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 481,
   "Nf3": 98,
-  "d4": 336,
+  "d4": 337,
   "Nc3": 15,
   "g3": 10,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4108,25 +4108,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a77o88eabye",
-   "d": "2026-12-14T07:39:54.408Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 86,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Knight Variation, Franco-Hiva Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20jt1qwdi03",
    "d": "2026-12-14T07:39:22.605Z",
@@ -6952,6 +6933,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Hillbilly Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dqs3uq5unf",
+   "d": "2026-12-14T08:29:04.301Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 138,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
