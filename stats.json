@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:04:49.263Z",
- "games": 1174,
- "api": 1039,
- "finished": 1120,
+ "updated": "2026-12-14T09:06:10.426Z",
+ "games": 1175,
+ "api": 1040,
+ "finished": 1121,
  "abandoned": 54,
- "plies": 131126,
- "nodes": 8198,
+ "plies": 131215,
+ "nodes": 8209,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 527,
   "1/2-1/2": 81,
-  "1-0": 512
+  "1-0": 513
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 525,
+  "e4": 526,
   "Nf3": 101,
   "d4": 357,
   "Nc3": 15,
@@ -4276,28 +4276,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Hippopotamus Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a242azds62oj",
-   "d": "2026-12-14T08:02:25.274Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 61,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Steiner Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1lfp5wwr7x3",
    "d": "2026-12-14T08:03:15.399Z",
@@ -7123,6 +7113,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aon68ttixgg",
+   "d": "2026-12-14T09:06:06.274Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Hippopotamus Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
