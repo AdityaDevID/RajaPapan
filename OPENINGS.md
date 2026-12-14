@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.41 WIB · 455 pembukaan berbeda dari 1.122 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.41 WIB · 455 pembukaan berbeda dari 1.123 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -11,10 +11,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 2 | D02 | Queen's Pawn Game: London System | **28** | 0 / 0 | 0 | 0 | 0 |
 | 3 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
 | 4 | D00 | Queen's Pawn Game | **17** | 2 / 0 | 0 | 0 | 1 |
-| 5 | A20 | English Opening: King's English Variation | **16** | 2 / 0 | 0 | 0 | 1 |
-| 6 | E10 | Indian Defense: Anti-Nimzo-Indian | **16** | 0 / 0 | 0 | 0 | 0 |
-| 7 | A06 | Zukertort Opening | **16** | 1 / 0 | 0 | 0 | 1 |
-| 8 | B12 | Caro-Kann Defense | **15** | 0 / 0 | 0 | 0 | 0 |
+| 5 | B12 | Caro-Kann Defense | **16** | 0 / 0 | 0 | 0 | 0 |
+| 6 | A20 | English Opening: King's English Variation | **16** | 2 / 0 | 0 | 0 | 1 |
+| 7 | E10 | Indian Defense: Anti-Nimzo-Indian | **16** | 0 / 0 | 0 | 0 | 0 |
+| 8 | A06 | Zukertort Opening | **16** | 1 / 0 | 0 | 0 | 1 |
 | 9 | C20 | King's Pawn Game | **15** | 0 / 0 | 0 | 0 | 0 |
 | 10 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 11 | A40 | Queen's Pawn Game | **13** | 0 / 0 | 0 | 0 | 0 |

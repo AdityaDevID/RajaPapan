@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:41:04.347Z",
- "games": 1122,
- "api": 987,
- "finished": 1068,
+ "updated": "2026-12-14T08:41:41.807Z",
+ "games": 1123,
+ "api": 988,
+ "finished": 1069,
  "abandoned": 54,
- "plies": 124587,
- "nodes": 7832,
+ "plies": 124622,
+ "nodes": 7840,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 508,
   "1/2-1/2": 77,
-  "1-0": 483
+  "1-0": 484
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 493,
+  "e4": 494,
   "Nf3": 100,
   "d4": 347,
   "Nc3": 15,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4189,25 +4189,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "afin1mwz4ku",
-   "d": "2026-12-14T07:46:01.801Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a4k3ptsgxro",
    "d": "2026-12-14T07:46:14.942Z",
@@ -7033,6 +7014,25 @@
     "col": "",
     "fm": "e4",
     "op": "B15|Caro-Kann Defense: Gurgenidze System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sad131ru80",
+   "d": "2026-12-14T08:41:38.427Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 35,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
