@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2267-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15971-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2268-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15980-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-696-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.267** |
-| 🔌 Di antaranya dari API publik | 2.131 |
-| ✅ Selesai | 2.212 |
+| 🎮 Total pertandingan | **2.268** |
+| 🔌 Di antaranya dari API publik | 2.132 |
+| ✅ Selesai | 2.213 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.971** |
-| ♟️ Total langkah dimainkan (semua game) | 262.667 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.980** |
+| ♟️ Total langkah dimainkan (semua game) | 262.727 |
 | 📖 Pembukaan berbeda yang muncul | 696 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 1.009× (44,5%)
-- `d4` — 728× (32,1%)
+- `d4` — 729× (32,1%)
 - `c4` — 187× (8,2%)
 - `Nf3` — 183× (8,1%)
 - `Nc3` — 34× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.26 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Hopton Attack | 60 |
 | 14 Des 2026, 22.26 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Symmetrical Variation | 76 |
 | 14 Des 2026, 22.25 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Lolli Variation | 79 |
 | 14 Des 2026, 22.25 WIB | ⚪ Putih menang | 🔌 API | French Defense: Schlechter Variation | 81 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.25 WIB | 🤝 Seri | 🔌 API | Zukertort Opening: Tennison Gambit | 173 |
 | 14 Des 2026, 22.24 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Chigorin Variation | 86 |
 | 14 Des 2026, 22.23 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 75 |
-| 14 Des 2026, 22.23 WIB | ⚫ Hitam menang | 🔌 API | King's Knight Opening: Normal Variation | 84 |
 
 ## 🗂️ Cara data disimpan
 

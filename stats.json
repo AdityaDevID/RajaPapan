@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:26:19.379Z",
- "games": 2267,
- "api": 2131,
- "finished": 2212,
+ "updated": "2026-12-14T15:26:46.882Z",
+ "games": 2268,
+ "api": 2132,
+ "finished": 2213,
  "abandoned": 55,
- "plies": 262667,
- "nodes": 15971,
+ "plies": 262727,
+ "nodes": 15980,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1028,
+  "0-1": 1029,
   "1/2-1/2": 153,
   "1-0": 1031
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1009,
   "Nf3": 183,
-  "d4": 728,
+  "d4": 729,
   "Nc3": 34,
   "g3": 26,
   "d3": 4,
@@ -2595,7 +2595,7 @@
    "none": 0
   },
   "A80|Dutch Defense: Hopton Attack": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6359,25 +6359,6 @@
  },
  "recent": [
   {
-   "gid": "asacq4selo1",
-   "d": "2026-12-14T14:26:46.321Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Zukertort Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2b3usi9evax",
    "d": "2026-12-14T14:26:52.520Z",
    "c": {
@@ -9202,6 +9183,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sg388kx57z",
+   "d": "2026-12-14T15:26:27.766Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 60,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Hopton Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
