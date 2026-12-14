@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:40:31.283Z",
- "games": 540,
- "api": 405,
- "finished": 486,
+ "updated": "2026-12-14T05:40:34.473Z",
+ "games": 541,
+ "api": 406,
+ "finished": 487,
  "abandoned": 54,
- "plies": 60271,
- "nodes": 3242,
+ "plies": 60492,
+ "nodes": 3251,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 243,
   "1/2-1/2": 46,
-  "1-0": 197
+  "1-0": 198
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 232,
+  "e4": 233,
   "Nf3": 50,
   "d4": 156,
   "Nc3": 4,
@@ -2196,28 +2196,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: Knight Variation, Franco-Hiva Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1nlyfhgd41k",
-   "d": "2026-12-14T01:13:19.947Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 198,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Ross Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2cj3zyt1e03",
    "d": "2026-12-14T01:14:55.786Z",
@@ -5050,6 +5040,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Kennedy Variation, de Smet Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "alf6ofadeot",
+   "d": "2026-12-14T05:40:06.307Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 221,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Knight Variation, Franco-Hiva Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
