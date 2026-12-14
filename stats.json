@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:40:07.696Z",
- "games": 538,
- "api": 403,
- "finished": 484,
+ "updated": "2026-12-14T05:40:10.064Z",
+ "games": 539,
+ "api": 404,
+ "finished": 485,
  "abandoned": 54,
- "plies": 60023,
- "nodes": 3226,
+ "plies": 60214,
+ "nodes": 3238,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 243,
   "1/2-1/2": 46,
-  "1-0": 195
+  "1-0": 196
  },
  "out": {
   "user": 2,
@@ -87,7 +87,8 @@
   "a4": 1,
   "f3": 1,
   "a3": 1,
-  "e3": 1
+  "e3": 1,
+  "b3": 1
  },
  "openings": {
   "B02|Alekhine Defense: Scandinavian Variation, Geschev Gambit": {
@@ -2186,28 +2187,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A01|Nimzo-Larsen Attack: Graz Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2evxuc6a2op",
-   "d": "2026-12-14T01:07:13.707Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a22il6weuk2v",
    "d": "2026-12-14T01:10:05.113Z",
@@ -5040,6 +5031,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Portuguese Gambit, Wuss Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afevmxjrtoc",
+   "d": "2026-12-14T05:40:05.104Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Graz Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
