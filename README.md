@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-740-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4890-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-741-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4898-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-322-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **740** |
-| 🔌 Di antaranya dari API publik | 605 |
-| ✅ Selesai | 686 |
+| 🎮 Total pertandingan | **741** |
+| 🔌 Di antaranya dari API publik | 606 |
+| ✅ Selesai | 687 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.890** |
-| ♟️ Total langkah dimainkan (semua game) | 80.311 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.898** |
+| ♟️ Total langkah dimainkan (semua game) | 80.406 |
 | 📖 Pembukaan berbeda yang muncul | 322 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 323× (43,6%)
-- `d4` — 219× (29,6%)
+- `d4` — 220× (29,7%)
 - `c4` — 76× (10,3%)
 - `Nf3` — 69× (9,3%)
 - `f4` — 12× (1,6%)
@@ -115,12 +115,13 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 17 | A40 | Queen's Pawn Game: Modern Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 18 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
 | 19 | A05 | Zukertort Opening | **7** | 0 / 0 | 0 | 0 | 0 |
-| 20 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 20 | A45 | Indian Defense: Accelerated London System | **6** | 0 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Accelerated London System | 95 |
 | 14 Des 2026, 13.36 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Dutch Variation | 76 |
 | 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 135 |
 | 14 Des 2026, 13.36 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Quiet System | 57 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.35 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense | 151 |
 | 14 Des 2026, 13.34 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation | 78 |
 | 14 Des 2026, 13.34 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, King's Knight Variation | 66 |
-| 14 Des 2026, 13.34 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 66 |
 
 ## 🗂️ Cara data disimpan
 
