@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2026-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14309-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2027-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14316-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-656-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.026** |
-| 🔌 Di antaranya dari API publik | 1.890 |
-| ✅ Selesai | 1.971 |
+| 🎮 Total pertandingan | **2.027** |
+| 🔌 Di antaranya dari API publik | 1.891 |
+| ✅ Selesai | 1.972 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.309** |
-| ♟️ Total langkah dimainkan (semua game) | 232.521 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.316** |
+| ♟️ Total langkah dimainkan (semua game) | 232.718 |
 | 📖 Pembukaan berbeda yang muncul | 656 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 901× (44,5%)
-- `d4` — 645× (31,8%)
+- `e4` — 901× (44,4%)
+- `d4` — 646× (31,9%)
 - `Nf3` — 170× (8,4%)
 - `c4` — 170× (8,4%)
 - `Nc3` — 30× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 20.57 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation | 197 |
 | 14 Des 2026, 20.57 WIB | ⚫ Hitam menang | 🔌 API | French Defense: St. George Defense | 100 |
 | 14 Des 2026, 20.57 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Scotch Variation, Oxford Gambit | 116 |
 | 14 Des 2026, 20.56 WIB | ⚪ Putih menang | 🔌 API | French Defense: Queen's Knight | 95 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 20.55 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Apocalypse Attack | 69 |
 | 14 Des 2026, 20.54 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Max Lange Defense | 82 |
 | 14 Des 2026, 20.54 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 65 |
-| 14 Des 2026, 20.53 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 88 |
 
 ## 🗂️ Cara data disimpan
 
