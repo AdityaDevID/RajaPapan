@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:57:16.772Z",
- "games": 2198,
- "api": 2062,
- "finished": 2143,
+ "updated": "2026-12-14T14:57:31.410Z",
+ "games": 2199,
+ "api": 2063,
+ "finished": 2144,
  "abandoned": 55,
- "plies": 254288,
- "nodes": 15519,
+ "plies": 254377,
+ "nodes": 15524,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 999,
   "1/2-1/2": 148,
-  "1-0": 996
+  "1-0": 997
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 973,
+  "e4": 974,
   "Nf3": 179,
   "d4": 710,
   "Nc3": 34,
@@ -6159,7 +6159,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Hanham Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6259,25 +6259,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a24o2fkxtw8p",
-   "d": "2026-12-14T14:04:15.893Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7jengoip64",
    "d": "2026-12-14T14:04:57.580Z",
@@ -9103,6 +9084,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Owen Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajuk5ln6ol9",
+   "d": "2026-12-14T14:56:55.976Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Hanham Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
