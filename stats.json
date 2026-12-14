@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:20:54.611Z",
- "games": 879,
- "api": 744,
- "finished": 825,
+ "updated": "2026-12-14T07:20:57.935Z",
+ "games": 880,
+ "api": 745,
+ "finished": 826,
  "abandoned": 54,
- "plies": 95576,
- "nodes": 5976,
+ "plies": 95657,
+ "nodes": 5986,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 391,
   "1/2-1/2": 59,
-  "1-0": 375
+  "1-0": 376
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 384,
   "Nf3": 78,
-  "d4": 265,
+  "d4": 266,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -1047,7 +1047,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3433,25 +3433,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2ftmg858n1d",
-   "d": "2026-12-14T06:34:09.817Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 95,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1wijn98quc8",
    "d": "2026-12-14T06:34:19.655Z",
@@ -6277,6 +6258,25 @@
     "col": "",
     "fm": "e4",
     "op": "B50|Sicilian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26cx6bd4n6y",
+   "d": "2026-12-14T07:20:45.139Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 81,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
