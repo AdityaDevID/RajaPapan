@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:09:45.938Z",
- "games": 2365,
- "api": 2229,
- "finished": 2310,
+ "updated": "2026-12-14T16:09:53.103Z",
+ "games": 2366,
+ "api": 2230,
+ "finished": 2311,
  "abandoned": 55,
- "plies": 274542,
- "nodes": 16657,
+ "plies": 274652,
+ "nodes": 16663,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1078,
+  "0-1": 1079,
   "1/2-1/2": 164,
   "1-0": 1068
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1059,
+  "e4": 1060,
   "Nf3": 188,
   "d4": 758,
   "Nc3": 34,
@@ -2991,7 +2991,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6494,25 +6494,6 @@
  },
  "recent": [
   {
-   "gid": "ajfnfiv86vo",
-   "d": "2026-12-14T15:04:34.252Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C03|French Defense: Tarrasch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a27ruu5promu",
    "d": "2026-12-14T15:05:58.325Z",
    "c": {
@@ -9337,6 +9318,25 @@
     "col": "",
     "fm": "d4",
     "op": "D32|Tarrasch Defense: Schara Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agjnd4jwhfu",
+   "d": "2026-12-14T16:09:48.845Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
