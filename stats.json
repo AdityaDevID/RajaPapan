@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:33:13.809Z",
- "games": 2282,
- "api": 2146,
- "finished": 2227,
+ "updated": "2026-12-14T15:33:27.807Z",
+ "games": 2283,
+ "api": 2147,
+ "finished": 2228,
  "abandoned": 55,
- "plies": 264197,
- "nodes": 16082,
+ "plies": 264265,
+ "nodes": 16088,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1037,
+  "0-1": 1038,
   "1/2-1/2": 155,
   "1-0": 1035
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1019,
+  "e4": 1020,
   "Nf3": 183,
   "d4": 732,
   "Nc3": 34,
@@ -3072,7 +3072,7 @@
    "none": 0
   },
   "C47|Four Knights Game": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "a126kdfgy3am",
-   "d": "2026-12-14T14:33:32.349Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 168,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Tartakower Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ajnrjhsi3sz",
    "d": "2026-12-14T14:33:36.425Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Wheeler Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sbpqk3vyts",
+   "d": "2026-12-14T15:33:23.882Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
