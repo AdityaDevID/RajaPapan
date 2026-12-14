@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:30:12.259Z",
- "games": 1236,
- "api": 1100,
- "finished": 1181,
+ "updated": "2026-12-14T09:30:34.910Z",
+ "games": 1237,
+ "api": 1101,
+ "finished": 1182,
  "abandoned": 55,
- "plies": 138225,
- "nodes": 8652,
+ "plies": 138349,
+ "nodes": 8660,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 558,
+  "0-1": 559,
   "1/2-1/2": 84,
   "1-0": 539
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 556,
+  "e4": 557,
   "Nf3": 104,
   "d4": 377,
   "Nc3": 16,
@@ -309,7 +309,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: MacLeod Attack": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4451,25 +4451,6 @@
  },
  "recent": [
   {
-   "gid": "a18tov1sb30t",
-   "d": "2026-12-14T08:25:09.952Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 166,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense, Romanishin Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1fo3zwmtf5k",
    "d": "2026-12-14T08:25:50.170Z",
    "c": {
@@ -7301,6 +7282,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Queen's Indian Accelerated",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "af96gv3p79f",
+   "d": "2026-12-14T09:30:31.149Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: MacLeod Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
