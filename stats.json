@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:39:04.079Z",
- "games": 533,
- "api": 398,
- "finished": 479,
+ "updated": "2026-12-14T05:39:16.424Z",
+ "games": 534,
+ "api": 399,
+ "finished": 480,
  "abandoned": 54,
- "plies": 59489,
- "nodes": 3186,
+ "plies": 59563,
+ "nodes": 3192,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 238,
+  "0-1": 239,
   "1/2-1/2": 46,
   "1-0": 195
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 228,
+  "e4": 229,
   "Nf3": 50,
   "d4": 155,
   "Nc3": 4,
@@ -2150,28 +2150,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C47|Four Knights Game: Gunsberg Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ofhuzv3og0",
-   "d": "2026-12-14T00:54:34.109Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a22agz098snk",
    "d": "2026-12-14T00:57:45.414Z",
@@ -5004,6 +4994,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A15|English Opening: Anglo-Indian Defense, King's Indian Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1gl79kcfny4",
+   "d": "2026-12-14T05:39:12.056Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Gunsberg Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
