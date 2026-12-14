@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1764-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12432-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1765-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-12438-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-610-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 19.28 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 19.29 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.764** |
-| 🔌 Di antaranya dari API publik | 1.628 |
-| ✅ Selesai | 1.709 |
+| 🎮 Total pertandingan | **1.765** |
+| 🔌 Di antaranya dari API publik | 1.629 |
+| ✅ Selesai | 1.710 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.432** |
-| ♟️ Total langkah dimainkan (semua game) | 201.003 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **12.438** |
+| ♟️ Total langkah dimainkan (semua game) | 201.086 |
 | 📖 Pembukaan berbeda yang muncul | 610 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 800× (45,4%)
+- `e4` — 801× (45,4%)
 - `d4` — 550× (31,2%)
 - `Nf3` — 148× (8,4%)
 - `c4` — 145× (8,2%)
@@ -97,7 +97,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
 | 1 | B01 | Scandinavian Defense: Marshall Variation | **49** | 0 / 0 | 0 | 0 | 0 |
-| 2 | B12 | Caro-Kann Defense | **40** | 0 / 0 | 0 | 0 | 0 |
+| 2 | B12 | Caro-Kann Defense | **41** | 0 / 0 | 0 | 0 | 0 |
 | 3 | D02 | Queen's Pawn Game: London System | **34** | 0 / 0 | 0 | 0 | 0 |
 | 4 | C20 | King's Pawn Game | **31** | 0 / 0 | 0 | 0 | 0 |
 | 5 | D00 | Queen's Pawn Game | **27** | 2 / 0 | 0 | 0 | 1 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 19.29 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 83 |
 | 14 Des 2026, 19.28 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game | 57 |
 | 14 Des 2026, 19.27 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Reversed Closed Sicilian | 81 |
 | 14 Des 2026, 19.27 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 128 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 19.26 WIB | 🤝 Seri | 🔌 API | English Opening: Caro-Kann Defensive System | 261 |
 | 14 Des 2026, 19.26 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack: Sicilian Variation | 71 |
 | 14 Des 2026, 19.25 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Barry Attack | 238 |
-| 14 Des 2026, 19.25 WIB | 🤝 Seri | 🔌 API | Nimzo-Larsen Attack: Polish Variation | 178 |
 
 ## 🗂️ Cara data disimpan
 
