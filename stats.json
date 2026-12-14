@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:01:10.166Z",
- "games": 1480,
- "api": 1344,
- "finished": 1425,
+ "updated": "2026-12-14T11:01:18.182Z",
+ "games": 1481,
+ "api": 1345,
+ "finished": 1426,
  "abandoned": 55,
- "plies": 167742,
- "nodes": 10443,
+ "plies": 167825,
+ "nodes": 10452,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 671,
   "1/2-1/2": 96,
-  "1-0": 658
+  "1-0": 659
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 672,
+  "e4": 673,
   "Nf3": 126,
   "d4": 454,
   "Nc3": 20,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5045,25 +5045,6 @@
  },
  "recent": [
   {
-   "gid": "a2c4ewwax8nn",
-   "d": "2026-12-14T10:08:58.789Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Dutch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a27ywikks946",
    "d": "2026-12-14T10:10:08.122Z",
    "c": {
@@ -7888,6 +7869,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3wsoy7dlxh",
+   "d": "2026-12-14T11:01:14.101Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
