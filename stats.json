@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:30:53.750Z",
- "games": 499,
- "api": 364,
- "finished": 445,
+ "updated": "2026-12-14T05:31:24.824Z",
+ "games": 500,
+ "api": 365,
+ "finished": 446,
  "abandoned": 54,
- "plies": 56538,
- "nodes": 2891,
+ "plies": 56591,
+ "nodes": 2900,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 221,
   "1/2-1/2": 46,
-  "1-0": 178
+  "1-0": 179
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 217,
   "Nf3": 47,
-  "d4": 143,
+  "d4": 144,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1969,28 +1969,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D45|Semi-Slav Defense: Main Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a11z53q8mpg3",
-   "d": "2026-12-13T23:12:43.984Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 174,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: Zukertort Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a209err8ytvk",
    "d": "2026-12-13T23:14:24.384Z",
@@ -4823,6 +4813,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "az1k6q2n3i9",
+   "d": "2026-12-14T05:31:20.363Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D45|Semi-Slav Defense: Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
