@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:55:14.197Z",
- "games": 2192,
- "api": 2056,
- "finished": 2137,
+ "updated": "2026-12-14T14:55:47.859Z",
+ "games": 2193,
+ "api": 2057,
+ "finished": 2138,
  "abandoned": 55,
- "plies": 253461,
- "nodes": 15479,
+ "plies": 253602,
+ "nodes": 15480,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 996,
   "1/2-1/2": 148,
-  "1-0": 993
+  "1-0": 994
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 970,
   "Nf3": 179,
-  "d4": 708,
+  "d4": 709,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -1470,7 +1470,7 @@
    "none": 0
   },
   "D07|Queen's Gambit Declined: Chigorin Defense": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6242,25 +6242,6 @@
  },
  "recent": [
   {
-   "gid": "a6u7h6g47wq",
-   "d": "2026-12-14T14:03:37.914Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Queen's Indian Accelerated",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1dnvuogq74k",
    "d": "2026-12-14T14:03:24.434Z",
    "c": {
@@ -9085,6 +9066,25 @@
     "col": "",
     "fm": "d4",
     "op": "E48|Nimzo-Indian Defense: Normal Variation, Classical Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a111lp7pxsha",
+   "d": "2026-12-14T14:55:42.299Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

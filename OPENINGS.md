@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 21.55 WIB · 683 pembukaan berbeda dari 2.192 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 21.55 WIB · 683 pembukaan berbeda dari 2.193 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -65,15 +65,15 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 56 | A50 | Indian Defense: Normal Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 57 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 58 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 59 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
-| 60 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 61 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
-| 62 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
-| 63 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
-| 64 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 65 | C44 | King's Knight Opening: Normal Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 66 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 67 | D07 | Queen's Gambit Declined: Chigorin Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 59 | D07 | Queen's Gambit Declined: Chigorin Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 60 | B01 | Scandinavian Defense | **8** | 1 / 0 | 0 | 0 | 0 |
+| 61 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 62 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |
+| 63 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
+| 64 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **8** | 1 / 0 | 0 | 0 | 1 |
+| 65 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 66 | C44 | King's Knight Opening: Normal Variation | **7** | 1 / 0 | 0 | 0 | 1 |
+| 67 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 68 | D02 | Queen's Pawn Game: Zukertort Variation | **7** | 0 / 1 | 0 | 0 | 1 |
 | 69 | B20 | Sicilian Defense: Myers Attack, with a4 | **7** | 0 / 0 | 0 | 0 | 0 |
 | 70 | C25 | Vienna Game: Max Lange Defense | **7** | 0 / 0 | 0 | 0 | 0 |
