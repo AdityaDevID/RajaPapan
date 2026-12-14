@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:29:36.661Z",
- "games": 908,
- "api": 773,
- "finished": 854,
+ "updated": "2026-12-14T07:29:43.867Z",
+ "games": 909,
+ "api": 774,
+ "finished": 855,
  "abandoned": 54,
- "plies": 99232,
- "nodes": 6215,
+ "plies": 99356,
+ "nodes": 6223,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 404,
+  "0-1": 405,
   "1/2-1/2": 59,
   "1-0": 391
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 392,
+  "e4": 393,
   "Nf3": 81,
   "d4": 276,
   "Nc3": 14,
@@ -3538,28 +3538,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C22|Center Game: Berger Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2f7oi9m6np3",
-   "d": "2026-12-14T06:42:33.134Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2737o0ej7cz",
    "d": "2026-12-14T06:41:57.014Z",
@@ -6385,6 +6375,25 @@
     "col": "",
     "fm": "c4",
     "op": "A56|Benoni Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aspctwriq9g",
+   "d": "2026-12-14T07:29:40.322Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C22|Center Game: Berger Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
