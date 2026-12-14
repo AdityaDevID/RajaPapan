@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:01:27.032Z",
- "games": 615,
- "api": 480,
- "finished": 561,
+ "updated": "2026-12-14T06:01:32.410Z",
+ "games": 616,
+ "api": 481,
+ "finished": 562,
  "abandoned": 54,
- "plies": 67374,
- "nodes": 3864,
+ "plies": 67649,
+ "nodes": 3873,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 276,
-  "1/2-1/2": 48,
+  "1/2-1/2": 49,
   "1-0": 237
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 266,
+  "e4": 267,
   "Nf3": 54,
   "d4": 184,
   "Nc3": 6,
@@ -2511,28 +2511,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C20|King's Pawn Game: King's Head Opening": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1jr4x7rpxa8",
-   "d": "2026-12-14T05:00:13.781Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 244,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A28|English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajs6n2b7njf",
    "d": "2026-12-14T05:01:47.767Z",
@@ -5358,6 +5348,25 @@
     "col": "",
     "fm": "d4",
     "op": "E60|Indian Defense: West Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arq9eu2t10e",
+   "d": "2026-12-14T06:01:27.354Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 275,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: King's Head Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
