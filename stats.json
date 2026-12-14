@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:07:24.062Z",
- "games": 2057,
- "api": 1921,
- "finished": 2002,
+ "updated": "2026-12-14T14:07:31.439Z",
+ "games": 2058,
+ "api": 1922,
+ "finished": 2003,
  "abandoned": 55,
- "plies": 236137,
- "nodes": 14516,
+ "plies": 236205,
+ "nodes": 14526,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 936,
+  "0-1": 937,
   "1/2-1/2": 133,
   "1-0": 933
  },
@@ -88,7 +88,7 @@
   "f3": 2,
   "a3": 2,
   "e3": 10,
-  "b3": 21,
+  "b3": 22,
   "Na3": 3
  },
  "openings": {
@@ -4755,7 +4755,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Polish Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6052,25 +6052,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aglms3vb74m",
-   "d": "2026-12-14T13:20:06.190Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 127,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C54|Italian Game: Classical Variation, with d5",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a5ggczv3ckm",
    "d": "2026-12-14T13:20:30.029Z",
@@ -8896,6 +8877,25 @@
     "col": "",
     "fm": "c4",
     "op": "A30|English Opening: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aoxuvckj552",
+   "d": "2026-12-14T14:07:22.423Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Polish Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
