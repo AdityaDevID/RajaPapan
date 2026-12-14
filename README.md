@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2068-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14603-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2069-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14608-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-664-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.068** |
-| 🔌 Di antaranya dari API publik | 1.932 |
-| ✅ Selesai | 2.013 |
+| 🎮 Total pertandingan | **2.069** |
+| 🔌 Di antaranya dari API publik | 1.933 |
+| ✅ Selesai | 2.014 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.603** |
-| ♟️ Total langkah dimainkan (semua game) | 237.530 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.608** |
+| ♟️ Total langkah dimainkan (semua game) | 237.770 |
 | 📖 Pembukaan berbeda yang muncul | 664 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 915× (44,2%)
-- `d4` — 663× (32,1%)
+- `e4` — 916× (44,3%)
+- `d4` — 663× (32%)
 - `c4` — 172× (8,3%)
 - `Nf3` — 171× (8,3%)
 - `Nc3` — 32× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.10 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | 240 |
 | 14 Des 2026, 21.10 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Czech-Indian | 121 |
 | 14 Des 2026, 21.09 WIB | 🤝 Seri | 🔌 API | Bishop's Opening | 232 |
 | 14 Des 2026, 21.09 WIB | 🤝 Seri | 🔌 API | Indian Defense: Accelerated London System | 284 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.08 WIB | ⚪ Putih menang | 🔌 API | Horwitz Defense | 69 |
 | 14 Des 2026, 21.08 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense: Two Knights Variation, Suttles Variation | 122 |
 | 14 Des 2026, 21.07 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation | 92 |
-| 14 Des 2026, 21.07 WIB | ⚫ Hitam menang | 🔌 API | Neo-Grünfeld Defense: with Nf3 | 90 |
 
 ## 🗂️ Cara data disimpan
 
