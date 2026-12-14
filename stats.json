@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T03:43:04.459Z",
- "games": 445,
- "api": 310,
- "finished": 391,
+ "updated": "2026-12-14T03:44:13.896Z",
+ "games": 446,
+ "api": 311,
+ "finished": 392,
  "abandoned": 54,
- "plies": 50217,
- "nodes": 2562,
+ "plies": 50305,
+ "nodes": 2569,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 196,
+  "0-1": 197,
   "1/2-1/2": 45,
   "1-0": 150
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 196,
-  "Nf3": 40,
+  "Nf3": 41,
   "d4": 125,
   "Nc3": 3,
   "g3": 3,
@@ -1268,7 +1268,7 @@
    "none": 0
   },
   "A05|Zukertort Opening": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1782,25 +1782,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "azn8vtp37as",
-   "d": "2026-12-13T20:45:35.444Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 138,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a29ebwyoi8ix",
    "d": "2026-12-13T20:46:29.825Z",
@@ -4646,6 +4627,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2bq49di6ejt",
+   "d": "2026-12-14T03:44:05.519Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A05|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
