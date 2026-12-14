@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:34:18.843Z",
- "games": 929,
- "api": 794,
- "finished": 875,
+ "updated": "2026-12-14T07:34:55.698Z",
+ "games": 930,
+ "api": 795,
+ "finished": 876,
  "abandoned": 54,
- "plies": 101833,
- "nodes": 6367,
+ "plies": 101898,
+ "nodes": 6373,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 414,
   "1/2-1/2": 59,
-  "1-0": 402
+  "1-0": 403
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 400,
-  "Nf3": 83,
+  "Nf3": 84,
   "d4": 284,
   "Nc3": 14,
   "g3": 5,
@@ -1992,7 +1992,7 @@
    "none": 0
   },
   "D05|Queen's Pawn Game: Colle System": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3631,25 +3631,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1bre9ht0fsu",
-   "d": "2026-12-14T06:50:23.821Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A13|English Opening: Agincourt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2e76iq624g2",
    "d": "2026-12-14T06:50:26.177Z",
@@ -6475,6 +6456,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Van Geet Opening: Berlin Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mtb3dlml1b",
+   "d": "2026-12-14T07:34:52.455Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D05|Queen's Pawn Game: Colle System",
     "rt": {},
     "acc": 0,
     "stars": 0,

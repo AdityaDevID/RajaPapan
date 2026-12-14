@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-929-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6367-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-930-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6373-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-393-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **929** |
-| 🔌 Di antaranya dari API publik | 794 |
-| ✅ Selesai | 875 |
+| 🎮 Total pertandingan | **930** |
+| 🔌 Di antaranya dari API publik | 795 |
+| ✅ Selesai | 876 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.367** |
-| ♟️ Total langkah dimainkan (semua game) | 101.833 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.373** |
+| ♟️ Total langkah dimainkan (semua game) | 101.898 |
 | 📖 Pembukaan berbeda yang muncul | 393 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 400× (43,1%)
-- `d4` — 284× (30,6%)
+- `e4` — 400× (43%)
+- `d4` — 284× (30,5%)
 - `c4` — 92× (9,9%)
-- `Nf3` — 83× (8,9%)
+- `Nf3` — 84× (9%)
 - `f4` — 17× (1,8%)
 - `Nc3` — 14× (1,5%)
 - `b4` — 7× (0,8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.34 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Colle System | 65 |
 | 14 Des 2026, 14.34 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening: Berlin Gambit | 57 |
 | 14 Des 2026, 14.34 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Accepted: Furman Variation | 162 |
 | 14 Des 2026, 14.33 WIB | ⚫ Hitam menang | 🔌 API | Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Heinola-Deppe Gambit | 130 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.32 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 227 |
 | 14 Des 2026, 14.32 WIB | ⚪ Putih menang | 🔌 API | Bird Opening: Dutch Variation | 61 |
 | 14 Des 2026, 14.32 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Kan Variation, Knight Variation | 37 |
-| 14 Des 2026, 14.32 WIB | ⚫ Hitam menang | 🔌 API | Bird Opening: Horsefly Defense | 120 |
 
 ## 🗂️ Cara data disimpan
 
