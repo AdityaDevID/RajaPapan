@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:20:42.280Z",
- "games": 2093,
- "api": 1957,
- "finished": 2038,
+ "updated": "2026-12-14T14:20:51.074Z",
+ "games": 2094,
+ "api": 1958,
+ "finished": 2039,
  "abandoned": 55,
- "plies": 240910,
- "nodes": 14758,
+ "plies": 241040,
+ "nodes": 14765,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 955,
+  "0-1": 956,
   "1/2-1/2": 137,
   "1-0": 946
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 929,
   "Nf3": 174,
-  "d4": 669,
+  "d4": 670,
   "Nc3": 32,
   "g3": 20,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6107,25 +6107,6 @@
  },
  "recent": [
   {
-   "gid": "a1iiu7hzln6",
-   "d": "2026-12-14T13:29:24.826Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12qdz99zhxc",
    "d": "2026-12-14T13:29:50.448Z",
    "c": {
@@ -8950,6 +8931,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2eh34c03d2i",
+   "d": "2026-12-14T14:20:29.037Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
