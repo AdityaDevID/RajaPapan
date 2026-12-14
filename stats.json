@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:06:43.138Z",
- "games": 635,
- "api": 500,
- "finished": 581,
+ "updated": "2026-12-14T06:06:49.176Z",
+ "games": 636,
+ "api": 501,
+ "finished": 582,
  "abandoned": 54,
- "plies": 69655,
- "nodes": 4027,
+ "plies": 69913,
+ "nodes": 4034,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 286,
-  "1/2-1/2": 50,
+  "1/2-1/2": 51,
   "1-0": 245
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 274,
+  "e4": 275,
   "Nf3": 56,
   "d4": 191,
   "Nc3": 6,
@@ -2611,28 +2611,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C42|Petrov's Defense: Stafford Gambit Accepted": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a26eeje3771c",
-   "d": "2026-12-14T05:27:40.709Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 49,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Declined Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1gom0n7ygzw",
    "d": "2026-12-14T05:27:47.558Z",
@@ -5458,6 +5448,25 @@
     "col": "",
     "fm": "g4",
     "op": "A00|Grob Opening: Grob Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a883ljcvrcl",
+   "d": "2026-12-14T06:06:45.657Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 258,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense: Stafford Gambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
