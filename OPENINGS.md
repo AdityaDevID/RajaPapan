@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.13 WIB · 737 pembukaan berbeda dari 2.528 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.14 WIB · 737 pembukaan berbeda dari 2.529 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -26,9 +26,9 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 17 | A13 | English Opening: Agincourt Defense | **22** | 1 / 0 | 0 | 0 | 1 |
 | 18 | A43 | Benoni Defense: French Benoni | **20** | 0 / 0 | 0 | 0 | 0 |
 | 19 | B00 | Nimzowitsch Defense: Mikenas Variation | **19** | 0 / 0 | 0 | 0 | 0 |
-| 20 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **19** | 0 / 0 | 0 | 0 | 0 |
-| 21 | A50 | Slav Indian | **19** | 0 / 0 | 0 | 0 | 0 |
-| 22 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **18** | 0 / 0 | 0 | 0 | 0 |
+| 20 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **19** | 0 / 0 | 0 | 0 | 0 |
+| 21 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **19** | 0 / 0 | 0 | 0 | 0 |
+| 22 | A50 | Slav Indian | **19** | 0 / 0 | 0 | 0 | 0 |
 | 23 | B20 | Sicilian Defense: Keres Variation | **18** | 0 / 0 | 0 | 0 | 0 |
 | 24 | B00 | Nimzowitsch Defense | **17** | 0 / 0 | 0 | 0 | 0 |
 | 25 | D02 | Queen's Pawn Game: Symmetrical Variation | **17** | 0 / 0 | 0 | 0 | 0 |
