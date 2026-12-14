@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:51:17.889Z",
- "games": 2464,
- "api": 2328,
- "finished": 2409,
+ "updated": "2026-12-14T16:51:29.214Z",
+ "games": 2465,
+ "api": 2329,
+ "finished": 2410,
  "abandoned": 55,
- "plies": 286414,
- "nodes": 17342,
+ "plies": 286483,
+ "nodes": 17347,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1114,
   "1/2-1/2": 172,
-  "1-0": 1123
+  "1-0": 1124
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1099,
+  "e4": 1100,
   "Nf3": 199,
   "d4": 789,
   "Nc3": 34,
@@ -2334,7 +2334,7 @@
    "none": 0
   },
   "C40|Gunderam Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6620,25 +6620,6 @@
  },
  "recent": [
   {
-   "gid": "a11pw3njjorh",
-   "d": "2026-12-14T15:47:33.705Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Hanham Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a138yqxbg1d3",
    "d": "2026-12-14T15:47:33.679Z",
    "c": {
@@ -9463,6 +9444,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Englund Gambit: Hartlaub-Charlick Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a14qqcfxkbiy",
+   "d": "2026-12-14T16:51:25.365Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 69,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Gunderam Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
