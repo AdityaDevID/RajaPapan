@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:17:24.023Z",
- "games": 1901,
- "api": 1765,
- "finished": 1846,
+ "updated": "2026-12-14T13:17:32.314Z",
+ "games": 1902,
+ "api": 1766,
+ "finished": 1847,
  "abandoned": 55,
- "plies": 217600,
- "nodes": 13408,
+ "plies": 217716,
+ "nodes": 13414,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 863,
+  "0-1": 864,
   "1/2-1/2": 123,
   "1-0": 860
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 857,
   "Nf3": 161,
-  "d4": 598,
+  "d4": 599,
   "Nc3": 28,
   "g3": 17,
   "d3": 4,
@@ -2379,7 +2379,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5765,25 +5765,6 @@
  },
  "recent": [
   {
-   "gid": "a10cbtwx25el",
-   "d": "2026-12-14T12:24:16.587Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 277,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ah25a8l5wk",
    "d": "2026-12-14T12:24:47.967Z",
    "c": {
@@ -8608,6 +8589,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2boj20e0ma3",
+   "d": "2026-12-14T13:17:28.193Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
