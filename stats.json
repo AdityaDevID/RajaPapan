@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:13:45.371Z",
- "games": 1339,
- "api": 1203,
- "finished": 1284,
+ "updated": "2026-12-14T10:14:20.726Z",
+ "games": 1340,
+ "api": 1204,
+ "finished": 1285,
  "abandoned": 55,
- "plies": 150426,
- "nodes": 9404,
+ "plies": 150676,
+ "nodes": 9410,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 599,
+  "0-1": 600,
   "1/2-1/2": 89,
   "1-0": 596
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 605,
-  "Nf3": 112,
+  "Nf3": 113,
   "d4": 410,
   "Nc3": 17,
   "g3": 13,
@@ -3585,7 +3585,7 @@
    "none": 0
   },
   "B43|Sicilian Defense: Kan Variation, Knight Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4756,25 +4756,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1lmwem78hzd",
-   "d": "2026-12-14T09:10:47.222Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 133,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1amprtssksp",
    "d": "2026-12-14T09:11:05.377Z",
@@ -7600,6 +7581,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avy1z7qddtb",
+   "d": "2026-12-14T10:14:16.963Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 250,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "B43|Sicilian Defense: Kan Variation, Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
