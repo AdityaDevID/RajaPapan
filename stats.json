@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:00:46.718Z",
- "games": 1164,
- "api": 1029,
- "finished": 1110,
+ "updated": "2026-12-14T09:01:17.261Z",
+ "games": 1165,
+ "api": 1030,
+ "finished": 1111,
  "abandoned": 54,
- "plies": 129881,
- "nodes": 8123,
+ "plies": 129928,
+ "nodes": 8129,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 522,
   "1/2-1/2": 81,
-  "1-0": 507
+  "1-0": 508
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 518,
+  "e4": 519,
   "Nf3": 101,
   "d4": 355,
   "Nc3": 15,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4270,25 +4270,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a8j7zgdp5oi",
-   "d": "2026-12-14T07:57:59.378Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ad8ggpheuun",
    "d": "2026-12-14T07:57:58.930Z",
@@ -7114,6 +7095,25 @@
     "col": "",
     "fm": "e4",
     "op": "C34|King's Gambit Accepted: MacLeod Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1f9d80fcr7b",
+   "d": "2026-12-14T09:01:13.896Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 47,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
