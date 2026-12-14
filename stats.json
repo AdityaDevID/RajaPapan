@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:16:19.699Z",
- "games": 2380,
- "api": 2244,
- "finished": 2325,
+ "updated": "2026-12-14T16:16:40.024Z",
+ "games": 2381,
+ "api": 2245,
+ "finished": 2326,
  "abandoned": 55,
- "plies": 276227,
- "nodes": 16770,
+ "plies": 276343,
+ "nodes": 16778,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1080,
+  "0-1": 1081,
   "1/2-1/2": 164,
   "1-0": 1081
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1064,
-  "Nf3": 190,
+  "Nf3": 191,
   "d4": 764,
   "Nc3": 34,
   "g3": 29,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 31,
+   "n": 32,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6503,25 +6503,6 @@
  },
  "recent": [
   {
-   "gid": "ad5m6gqnavt",
-   "d": "2026-12-14T15:12:50.147Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C26|Vienna Game: Falkbeer Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a23yftfch6m7",
    "d": "2026-12-14T15:12:55.493Z",
    "c": {
@@ -9346,6 +9327,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11xo45ta9e0",
+   "d": "2026-12-14T16:16:27.538Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
