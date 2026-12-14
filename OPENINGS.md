@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.26 WIB · 714 pembukaan berbeda dari 2.407 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.26 WIB · 714 pembukaan berbeda dari 2.408 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -60,18 +60,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 51 | C44 | King's Knight Opening: Normal Variation | **9** | 1 / 0 | 0 | 0 | 1 |
 | 52 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 53 | B00 | Nimzowitsch Defense: Kennedy Variation, de Smet Gambit | **9** | 0 / 0 | 0 | 0 | 0 |
-| 54 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
-| 55 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
-| 56 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
-| 57 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 58 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
-| 59 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 60 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
-| 61 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 62 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 63 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 64 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 65 | D07 | Queen's Gambit Declined: Chigorin Defense | **8** | 0 / 0 | 0 | 0 | 0 |
+| 54 | D07 | Queen's Gambit Declined: Chigorin Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 55 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
+| 56 | B01 | Scandinavian Defense | **9** | 1 / 0 | 0 | 0 | 0 |
+| 57 | B20 | Sicilian Defense: Myers Attack, with a4 | **9** | 0 / 0 | 0 | 0 | 0 |
+| 58 | D10 | Slav Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 59 | A03 | Bird Opening: Dutch Variation | **8** | 4 / 0 | 0 | 0 | 3 |
+| 60 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 61 | A11 | English Opening: Caro-Kann Defensive System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 62 | A28 | English Opening: King's English Variation, Four Knights Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 63 | A40 | Kangaroo Defense: Keres Defense, Transpositional Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 64 | B00 | Nimzowitsch Defense: Declined Variation | **8** | 0 / 0 | 0 | 0 | 0 |
+| 65 | B00 | Nimzowitsch Defense: Woodchuck Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 66 | D02 | Queen's Pawn Game: Zukertort Variation | **8** | 0 / 1 | 0 | 0 | 1 |
 | 67 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
 | 68 | B50 | Sicilian Defense | **8** | 1 / 0 | 0 | 0 | 1 |

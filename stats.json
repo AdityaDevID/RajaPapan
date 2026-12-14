@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:26:28.617Z",
- "games": 2407,
- "api": 2271,
- "finished": 2352,
+ "updated": "2026-12-14T16:26:47.096Z",
+ "games": 2408,
+ "api": 2272,
+ "finished": 2353,
  "abandoned": 55,
- "plies": 279173,
- "nodes": 16951,
+ "plies": 279317,
+ "nodes": 16956,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1094,
+  "0-1": 1095,
   "1/2-1/2": 166,
   "1-0": 1092
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1075,
   "Nf3": 194,
-  "d4": 773,
+  "d4": 774,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -1470,7 +1470,7 @@
    "none": 0
   },
   "D07|Queen's Gambit Declined: Chigorin Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6521,25 +6521,6 @@
  },
  "recent": [
   {
-   "gid": "a9yetk812ul",
-   "d": "2026-12-14T15:23:16.864Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Knight Opening: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2cov8tpfhaf",
    "d": "2026-12-14T15:23:25.327Z",
    "c": {
@@ -9364,6 +9345,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22htn37t2pk",
+   "d": "2026-12-14T16:26:38.817Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
