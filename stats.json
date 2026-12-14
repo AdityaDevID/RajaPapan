@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:29:21.683Z",
- "games": 2568,
- "api": 2432,
- "finished": 2513,
+ "updated": "2026-12-14T17:30:03.438Z",
+ "games": 2569,
+ "api": 2433,
+ "finished": 2514,
  "abandoned": 55,
- "plies": 300057,
- "nodes": 18011,
+ "plies": 300186,
+ "nodes": 18016,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1156,
   "1/2-1/2": 186,
-  "1-0": 1171
+  "1-0": 1172
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1147,
+  "e4": 1148,
   "Nf3": 205,
   "d4": 824,
   "Nc3": 36,
@@ -3738,7 +3738,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation, Hammer Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6800,25 +6800,6 @@
  },
  "recent": [
   {
-   "gid": "a1xktb1ildws",
-   "d": "2026-12-14T16:31:41.137Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A11|English Opening: Caro-Kann Defensive System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22ski4j85kf",
    "d": "2026-12-14T16:32:23.416Z",
    "c": {
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: St. George Defense, Three Pawn Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a3ra72gwid2",
+   "d": "2026-12-14T17:29:58.161Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 129,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation, Hammer Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
