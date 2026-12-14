@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:54:19.870Z",
- "games": 430,
- "api": 295,
- "finished": 376,
+ "updated": "2026-12-14T02:54:37.046Z",
+ "games": 431,
+ "api": 296,
+ "finished": 377,
  "abandoned": 54,
- "plies": 47792,
- "nodes": 2514,
+ "plies": 47862,
+ "nodes": 2515,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 189,
+  "0-1": 190,
   "1/2-1/2": 44,
   "1-0": 143
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 186,
+  "e4": 187,
   "Nf3": 40,
   "d4": 122,
   "Nc3": 3,
@@ -665,7 +665,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation": {
-   "n": 8,
+   "n": 9,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1755,25 +1755,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1jew84dekhn",
-   "d": "2026-12-13T20:07:40.708Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a18it5hiyl9m",
    "d": "2026-12-13T20:09:59.612Z",
@@ -4623,6 +4604,25 @@
     "acc": 84,
     "stars": 3,
     "pts": 185
+   }
+  },
+  {
+   "gid": "a2ce5dr04njm",
+   "d": "2026-12-14T02:54:28.685Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 70,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
    }
   }
  ]
