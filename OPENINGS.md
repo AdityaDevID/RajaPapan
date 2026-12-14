@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 00.27 WIB · 743 pembukaan berbeda dari 2.563 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 00.27 WIB · 744 pembukaan berbeda dari 2.564 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -681,74 +681,75 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 672 | C44 | Scotch Game: Scotch Gambit, Göring Gambit Declined | **1** | 0 / 0 | 0 | 0 | 0 |
 | 673 | C45 | Scotch Game: Steinitz Variation | **1** | 0 / 0 | 0 | 0 | 0 |
 | 674 | D45 | Semi-Slav Defense: Accelerated Meran Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 675 | D45 | Semi-Slav Defense: Main Line | **1** | 0 / 0 | 0 | 0 | 0 |
-| 676 | D48 | Semi-Slav Defense: Meran Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 677 | D49 | Semi-Slav Defense: Meran Variation, Sozin Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 678 | D30 | Semi-Slav Defense: Quiet Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 679 | B36 | Sicilian Defense: Accelerated Dragon, Maróczy Bind | **1** | 0 / 0 | 0 | 0 | 0 |
-| 680 | B34 | Sicilian Defense: Accelerated Dragon, Modern Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 681 | B20 | Sicilian Defense: Brick Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 682 | B25 | Sicilian Defense: Closed | **1** | 0 / 0 | 0 | 0 | 0 |
-| 683 | B20 | Sicilian Defense: Czerniak Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 684 | B72 | Sicilian Defense: Dragon Variation, Classical Variation, Amsterdam Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 685 | B45 | Sicilian Defense: Four Knights Variation, Exchange Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 686 | B40 | Sicilian Defense: French Variation, Westerinen Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 687 | B20 | Sicilian Defense: Grob Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 688 | B27 | Sicilian Defense: Hyperaccelerated Pterodactyl, Exchange Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 689 | B32 | Sicilian Defense: Kalashnikov Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 690 | B43 | Sicilian Defense: Kan Variation, Wing Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 691 | B43 | Sicilian Defense: Kan Variation, Wing Attack, Spraggett Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 692 | B33 | Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 693 | B40 | Sicilian Defense: Marshall Counterattack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 694 | B21 | Sicilian Defense: McDonnell Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 695 | B50 | Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order Accepted | **1** | 0 / 0 | 0 | 0 | 0 |
-| 696 | B30 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense | **1** | 1 / 0 | 0 | 1 | 0 |
-| 697 | B31 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 698 | B28 | Sicilian Defense: O'Kelly Variation, Aronin System | **1** | 0 / 0 | 0 | 0 | 0 |
-| 699 | B28 | Sicilian Defense: O'Kelly Variation, Maróczy Bind | **1** | 0 / 0 | 0 | 0 | 0 |
-| 700 | B28 | Sicilian Defense: O'Kelly Variation, Normal System | **1** | 0 / 0 | 0 | 0 | 0 |
-| 701 | B28 | Sicilian Defense: O'Kelly Variation, Normal System, Cortlever Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 702 | B28 | Sicilian Defense: O'Kelly Variation, Normal System, Smith-Morra Line | **1** | 0 / 0 | 0 | 0 | 0 |
-| 703 | B28 | Sicilian Defense: O'Kelly Variation, Normal System, Taimanov Line | **1** | 0 / 0 | 0 | 0 | 0 |
-| 704 | B28 | Sicilian Defense: O'Kelly Variation, Normal System, Zagorovsky Line | **1** | 0 / 0 | 0 | 0 | 0 |
-| 705 | B28 | Sicilian Defense: O'Kelly Variation, Venice System, Gambit Line | **1** | 0 / 0 | 0 | 0 | 0 |
-| 706 | B28 | Sicilian Defense: O'Kelly Variation, Wing Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 707 | B33 | Sicilian Defense: Open | **1** | 0 / 0 | 0 | 0 | 0 |
-| 708 | B40 | Sicilian Defense: Pin Variation, Koch Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 709 | B61 | Sicilian Defense: Richter-Rauzer Variation, Modern Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 710 | B66 | Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation, Early Deviations | **1** | 0 / 0 | 0 | 0 | 0 |
-| 711 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
-| 712 | B82 | Sicilian Defense: Scheveningen Variation, Tal Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 713 | B21 | Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 714 | B21 | Sicilian Defense: Smith-Morra Gambit Accepted, Pin Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 715 | D16 | Slav Defense: Alapin Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 716 | D11 | Slav Defense: Breyer Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 717 | D15 | Slav Defense: Schlechter Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 718 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
-| 719 | D34 | Tarrasch Defense: Prague Variation, Main Line | **1** | 0 / 0 | 0 | 0 | 0 |
-| 720 | D32 | Tarrasch Defense: Schara Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 721 | C46 | Three Knights Opening | **1** | 0 / 0 | 0 | 0 | 0 |
-| 722 | A46 | Torre Attack: Classical Defense, Nimzowitsch Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 723 | A45 | Trompowsky Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 724 | A00 | Van Geet Opening: Battambang Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 725 | A00 | Van Geet Opening: Düsseldorf Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 726 | A00 | Van Geet Opening: Hulsemann Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 727 | A00 | Van Geet Opening: Kluever Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 728 | A00 | Van Geet Opening: Liebig Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 729 | A00 | Van Geet Opening: Melleby Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 730 | A00 | Van Geet Opening: Myers Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 731 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
-| 732 | A00 | Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 733 | C27 | Vienna Game: Frankenstein-Dracula Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 734 | C25 | Vienna Game: Giraffe Attack | **1** | 0 / 0 | 0 | 0 | 0 |
-| 735 | C26 | Vienna Game: Mieses Variation, Erben Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 736 | C28 | Vienna Game: Stanley Variation, Three Knights Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 737 | B00 | Ware Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 738 | A04 | Zukertort Defense: Kingside Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 739 | A04 | Zukertort Opening: Arctic Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 740 | A04 | Zukertort Opening: Basman Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 741 | A04 | Zukertort Opening: Queen's Gambit Invitation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 742 | A06 | Zukertort Opening: Santasiere's Folly | **1** | 0 / 0 | 0 | 0 | 0 |
-| 743 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 675 | D46 | Semi-Slav Defense: Chigorin Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 676 | D45 | Semi-Slav Defense: Main Line | **1** | 0 / 0 | 0 | 0 | 0 |
+| 677 | D48 | Semi-Slav Defense: Meran Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 678 | D49 | Semi-Slav Defense: Meran Variation, Sozin Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 679 | D30 | Semi-Slav Defense: Quiet Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 680 | B36 | Sicilian Defense: Accelerated Dragon, Maróczy Bind | **1** | 0 / 0 | 0 | 0 | 0 |
+| 681 | B34 | Sicilian Defense: Accelerated Dragon, Modern Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 682 | B20 | Sicilian Defense: Brick Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 683 | B25 | Sicilian Defense: Closed | **1** | 0 / 0 | 0 | 0 | 0 |
+| 684 | B20 | Sicilian Defense: Czerniak Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 685 | B72 | Sicilian Defense: Dragon Variation, Classical Variation, Amsterdam Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 686 | B45 | Sicilian Defense: Four Knights Variation, Exchange Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 687 | B40 | Sicilian Defense: French Variation, Westerinen Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 688 | B20 | Sicilian Defense: Grob Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 689 | B27 | Sicilian Defense: Hyperaccelerated Pterodactyl, Exchange Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 690 | B32 | Sicilian Defense: Kalashnikov Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 691 | B43 | Sicilian Defense: Kan Variation, Wing Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 692 | B43 | Sicilian Defense: Kan Variation, Wing Attack, Spraggett Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 693 | B33 | Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 694 | B40 | Sicilian Defense: Marshall Counterattack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 695 | B21 | Sicilian Defense: McDonnell Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 696 | B50 | Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order Accepted | **1** | 0 / 0 | 0 | 0 | 0 |
+| 697 | B30 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Brooklyn Retreat Defense | **1** | 1 / 0 | 0 | 1 | 0 |
+| 698 | B31 | Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 699 | B28 | Sicilian Defense: O'Kelly Variation, Aronin System | **1** | 0 / 0 | 0 | 0 | 0 |
+| 700 | B28 | Sicilian Defense: O'Kelly Variation, Maróczy Bind | **1** | 0 / 0 | 0 | 0 | 0 |
+| 701 | B28 | Sicilian Defense: O'Kelly Variation, Normal System | **1** | 0 / 0 | 0 | 0 | 0 |
+| 702 | B28 | Sicilian Defense: O'Kelly Variation, Normal System, Cortlever Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 703 | B28 | Sicilian Defense: O'Kelly Variation, Normal System, Smith-Morra Line | **1** | 0 / 0 | 0 | 0 | 0 |
+| 704 | B28 | Sicilian Defense: O'Kelly Variation, Normal System, Taimanov Line | **1** | 0 / 0 | 0 | 0 | 0 |
+| 705 | B28 | Sicilian Defense: O'Kelly Variation, Normal System, Zagorovsky Line | **1** | 0 / 0 | 0 | 0 | 0 |
+| 706 | B28 | Sicilian Defense: O'Kelly Variation, Venice System, Gambit Line | **1** | 0 / 0 | 0 | 0 | 0 |
+| 707 | B28 | Sicilian Defense: O'Kelly Variation, Wing Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 708 | B33 | Sicilian Defense: Open | **1** | 0 / 0 | 0 | 0 | 0 |
+| 709 | B40 | Sicilian Defense: Pin Variation, Koch Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 710 | B61 | Sicilian Defense: Richter-Rauzer Variation, Modern Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 711 | B66 | Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation, Early Deviations | **1** | 0 / 0 | 0 | 0 | 0 |
+| 712 | B80 | Sicilian Defense: Scheveningen Variation | **1** | 1 / 0 | 0 | 0 | 1 |
+| 713 | B82 | Sicilian Defense: Scheveningen Variation, Tal Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 714 | B21 | Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 715 | B21 | Sicilian Defense: Smith-Morra Gambit Accepted, Pin Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 716 | D16 | Slav Defense: Alapin Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 717 | D11 | Slav Defense: Breyer Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 718 | D15 | Slav Defense: Schlechter Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 719 | B00 | St. George Defense: Zilbermints Gambit | **1** | 1 / 0 | 0 | 0 | 1 |
+| 720 | D34 | Tarrasch Defense: Prague Variation, Main Line | **1** | 0 / 0 | 0 | 0 | 0 |
+| 721 | D32 | Tarrasch Defense: Schara Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 722 | C46 | Three Knights Opening | **1** | 0 / 0 | 0 | 0 | 0 |
+| 723 | A46 | Torre Attack: Classical Defense, Nimzowitsch Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 724 | A45 | Trompowsky Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 725 | A00 | Van Geet Opening: Battambang Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 726 | A00 | Van Geet Opening: Düsseldorf Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 727 | A00 | Van Geet Opening: Hulsemann Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 728 | A00 | Van Geet Opening: Kluever Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 729 | A00 | Van Geet Opening: Liebig Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 730 | A00 | Van Geet Opening: Melleby Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 731 | A00 | Van Geet Opening: Myers Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 732 | A00 | Van Geet Opening: Napoleon Attack | **1** | 1 / 0 | 0 | 0 | 0 |
+| 733 | A00 | Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 734 | C27 | Vienna Game: Frankenstein-Dracula Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 735 | C25 | Vienna Game: Giraffe Attack | **1** | 0 / 0 | 0 | 0 | 0 |
+| 736 | C26 | Vienna Game: Mieses Variation, Erben Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 737 | C28 | Vienna Game: Stanley Variation, Three Knights Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 738 | B00 | Ware Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 739 | A04 | Zukertort Defense: Kingside Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 740 | A04 | Zukertort Opening: Arctic Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 741 | A04 | Zukertort Opening: Basman Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 742 | A04 | Zukertort Opening: Queen's Gambit Invitation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 743 | A06 | Zukertort Opening: Santasiere's Folly | **1** | 0 / 0 | 0 | 0 | 0 |
+| 744 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)

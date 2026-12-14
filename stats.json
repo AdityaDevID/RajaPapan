@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:27:19.737Z",
- "games": 2563,
- "api": 2427,
- "finished": 2508,
+ "updated": "2026-12-14T17:27:49.256Z",
+ "games": 2564,
+ "api": 2428,
+ "finished": 2509,
  "abandoned": 55,
- "plies": 299150,
- "nodes": 17975,
+ "plies": 299432,
+ "nodes": 17983,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 1155,
-  "1/2-1/2": 185,
+  "1/2-1/2": 186,
   "1-0": 1168
  },
  "out": {
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1145,
-  "Nf3": 204,
+  "Nf3": 205,
   "d4": 824,
   "Nc3": 35,
   "g3": 31,
@@ -6778,28 +6778,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D46|Semi-Slav Defense: Chigorin Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a27m1dxqtqx1",
-   "d": "2026-12-14T16:29:45.861Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack: Double Fianchetto",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a20bzdt09uol",
    "d": "2026-12-14T16:30:28.823Z",
@@ -9625,6 +9615,25 @@
     "col": "",
     "fm": "e4",
     "op": "C43|Petrov's Defense: Modern Attack, Center Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ax8mofeywy6",
+   "d": "2026-12-14T17:27:38.075Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 282,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D46|Semi-Slav Defense: Chigorin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
