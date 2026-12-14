@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:44:20.608Z",
- "games": 2604,
- "api": 2468,
- "finished": 2549,
+ "updated": "2026-12-14T17:44:28.247Z",
+ "games": 2605,
+ "api": 2469,
+ "finished": 2550,
  "abandoned": 55,
- "plies": 304795,
- "nodes": 18235,
+ "plies": 304909,
+ "nodes": 18242,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1174,
+  "0-1": 1175,
   "1/2-1/2": 188,
   "1-0": 1187
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1167,
+  "e4": 1168,
   "Nf3": 207,
   "d4": 833,
   "Nc3": 37,
@@ -138,7 +138,7 @@
    "none": 0
   },
   "B23|Sicilian Defense: Closed": {
-   "n": 10,
+   "n": 11,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -6854,25 +6854,6 @@
  },
  "recent": [
   {
-   "gid": "a1g5kwonf131",
-   "d": "2026-12-14T16:46:49.651Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 174,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|King's Pawn Game: Tayler Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1klanknoojl",
    "d": "2026-12-14T16:48:39.047Z",
    "c": {
@@ -9697,6 +9678,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1kcrm5fyel4",
+   "d": "2026-12-14T17:44:18.120Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,

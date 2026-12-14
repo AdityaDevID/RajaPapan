@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2604-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18235-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2605-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18242-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-751-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.604** |
-| 🔌 Di antaranya dari API publik | 2.468 |
-| ✅ Selesai | 2.549 |
+| 🎮 Total pertandingan | **2.605** |
+| 🔌 Di antaranya dari API publik | 2.469 |
+| ✅ Selesai | 2.550 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.235** |
-| ♟️ Total langkah dimainkan (semua game) | 304.795 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.242** |
+| ♟️ Total langkah dimainkan (semua game) | 304.909 |
 | 📖 Pembukaan berbeda yang muncul | 751 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.167× (44,8%)
+- `e4` — 1.168× (44,8%)
 - `d4` — 833× (32%)
 - `c4` — 214× (8,2%)
 - `Nf3` — 207× (7,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.44 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed | 114 |
 | 15 Des 2026, 00.44 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Accelerated London System | 72 |
 | 15 Des 2026, 00.44 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 42 |
 | 15 Des 2026, 00.44 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Normal Variation | 185 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.42 WIB | ⚫ Hitam menang | 🔌 API | Four Knights Game: Italian Variation | 70 |
 | 15 Des 2026, 00.42 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 158 |
 | 15 Des 2026, 00.42 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Indian Defense | 165 |
-| 15 Des 2026, 00.41 WIB | 🤝 Seri | 🔌 API | Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Vehre Variation | 233 |
 
 ## 🗂️ Cara data disimpan
 
