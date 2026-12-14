@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T02:14:59.387Z",
- "games": 414,
- "api": 280,
- "finished": 360,
+ "updated": "2026-12-14T02:17:51.739Z",
+ "games": 415,
+ "api": 281,
+ "finished": 361,
  "abandoned": 54,
- "plies": 45899,
- "nodes": 2457,
+ "plies": 46059,
+ "nodes": 2460,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
  "pointsSum": 16616,
  "results": {
   "*": 54,
-  "0-1": 180,
+  "0-1": 181,
   "1/2-1/2": 44,
   "1-0": 136
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 179,
-  "Nf3": 38,
+  "Nf3": 39,
   "d4": 118,
   "Nc3": 3,
   "g3": 3,
@@ -1232,7 +1232,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1728,25 +1728,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ahydyfhw0t",
-   "d": "2026-12-13T19:18:02.162Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Indian Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ar09wxjgpzs",
    "d": "2026-12-13T19:26:02.849Z",
@@ -4585,6 +4566,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Marshall Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yvlehhtrez",
+   "d": "2026-12-14T02:17:43.935Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 160,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
