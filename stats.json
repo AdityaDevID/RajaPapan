@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:43:50.440Z",
- "games": 963,
- "api": 828,
- "finished": 909,
+ "updated": "2026-12-14T07:43:54.699Z",
+ "games": 964,
+ "api": 829,
+ "finished": 910,
  "abandoned": 54,
- "plies": 105515,
- "nodes": 6626,
+ "plies": 105667,
+ "nodes": 6633,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 428,
+  "0-1": 429,
   "1/2-1/2": 60,
   "1-0": 421
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 415,
   "Nf3": 87,
-  "d4": 295,
+  "d4": 296,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -2082,7 +2082,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System, with e6": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3766,25 +3766,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1a4trplps4e",
-   "d": "2026-12-14T07:00:45.869Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b4",
-    "op": "A06|Zukertort Opening: Santasiere's Folly",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "awre6ecbdpz",
    "d": "2026-12-14T07:00:53.568Z",
@@ -6610,6 +6591,25 @@
     "col": "",
     "fm": "c4",
     "op": "A15|English Opening: Anglo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqyz9zhw7dx",
+   "d": "2026-12-14T07:43:51.239Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 152,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System, with e6",
     "rt": {},
     "acc": 0,
     "stars": 0,
