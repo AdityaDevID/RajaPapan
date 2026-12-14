@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-371-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2286-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-372-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2292-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-175-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 07.14 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 07.22 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **371** |
-| 🔌 Di antaranya dari API publik | 237 |
-| ✅ Selesai | 317 |
+| 🎮 Total pertandingan | **372** |
+| 🔌 Di antaranya dari API publik | 238 |
+| ✅ Selesai | 318 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.286** |
-| ♟️ Total langkah dimainkan (semua game) | 40.089 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.292** |
+| ♟️ Total langkah dimainkan (semua game) | 40.234 |
 | 📖 Pembukaan berbeda yang muncul | 175 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **124×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 157× (42,3%)
-- `d4` — 109× (29,4%)
-- `c4` — 44× (11,9%)
+- `e4` — 157× (42,2%)
+- `d4` — 110× (29,6%)
+- `c4` — 44× (11,8%)
 - `Nf3` — 32× (8,6%)
 - `f4` — 9× (2,4%)
 - `d3` — 4× (1,1%)
@@ -101,8 +101,8 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 3 | D02 | Queen's Pawn Game: London System | **11** | 0 / 0 | 0 | 0 | 0 |
 | 4 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **10** | 3 / 0 | 0 | 0 | 2 |
 | 5 | A20 | English Opening: King's English Variation | **8** | 2 / 0 | 0 | 0 | 1 |
-| 6 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **8** | 0 / 0 | 0 | 0 | 0 |
-| 7 | E10 | Indian Defense: Anti-Nimzo-Indian | **7** | 0 / 0 | 0 | 0 | 0 |
+| 6 | E10 | Indian Defense: Anti-Nimzo-Indian | **8** | 0 / 0 | 0 | 0 | 0 |
+| 7 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **8** | 0 / 0 | 0 | 0 | 0 |
 | 8 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 9 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 10 | B01 | Scandinavian Defense: Kiel Variation | **6** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 07.22 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Anti-Nimzo-Indian | 145 |
 | 14 Des 2026, 07.14 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 117 |
 | 14 Des 2026, 07.12 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Closed, Anti-Sveshnikov Variation | 222 |
 | 14 Des 2026, 07.08 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined | 69 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 07.00 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 187 |
 | 14 Des 2026, 06.57 WIB | ⚫ Hitam menang | 🔌 API | Benko Gambit Accepted: Yugoslav | 184 |
 | 14 Des 2026, 06.54 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation | 193 |
-| 14 Des 2026, 06.50 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 190 |
 
 ## 🗂️ Cara data disimpan
 

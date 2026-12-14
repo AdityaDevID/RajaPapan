@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:14:16.836Z",
- "games": 371,
- "api": 237,
- "finished": 317,
+ "updated": "2026-12-14T00:22:48.401Z",
+ "games": 372,
+ "api": 238,
+ "finished": 318,
  "abandoned": 54,
- "plies": 40089,
- "nodes": 2286,
+ "plies": 40234,
+ "nodes": 2292,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 162,
   "1/2-1/2": 40,
-  "1-0": 115
+  "1-0": 116
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 157,
   "Nf3": 32,
-  "d4": 109,
+  "d4": 110,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1286,7 +1286,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1665,25 +1665,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a20kwjazjvc1",
-   "d": "2026-12-13T17:05:15.907Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E20|Nimzo-Indian Defense: Kmoch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1c5zmbuvx3s",
    "d": "2026-12-13T17:06:50.704Z",
@@ -4522,6 +4503,25 @@
     "col": "",
     "fm": "e4",
     "op": "B01|Scandinavian Defense: Kiel Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mlmtg5spcp",
+   "d": "2026-12-14T00:22:39.086Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 145,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
