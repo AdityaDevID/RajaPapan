@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:59:29.200Z",
- "games": 1019,
- "api": 884,
- "finished": 965,
+ "updated": "2026-12-14T08:00:05.417Z",
+ "games": 1020,
+ "api": 885,
+ "finished": 966,
  "abandoned": 54,
- "plies": 112405,
- "nodes": 7042,
+ "plies": 112466,
+ "nodes": 7049,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 457,
   "1/2-1/2": 64,
-  "1-0": 444
+  "1-0": 445
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 449,
   "Nf3": 89,
-  "d4": 312,
+  "d4": 313,
   "Nc3": 14,
   "g3": 6,
   "d3": 4,
@@ -1470,7 +1470,7 @@
    "none": 0
   },
   "D07|Queen's Gambit Declined: Chigorin Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2fg2uus93xa",
-   "d": "2026-12-14T07:18:16.513Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A02|Bird Opening: From's Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a14yjj5e79uq",
    "d": "2026-12-14T07:18:32.384Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b46g28yrlk",
+   "d": "2026-12-14T08:00:01.772Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 61,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D07|Queen's Gambit Declined: Chigorin Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
