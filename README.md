@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2508-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17624-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2509-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17630-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-733-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.508** |
-| 🔌 Di antaranya dari API publik | 2.372 |
-| ✅ Selesai | 2.453 |
+| 🎮 Total pertandingan | **2.509** |
+| 🔌 Di antaranya dari API publik | 2.373 |
+| ✅ Selesai | 2.454 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.624** |
-| ♟️ Total langkah dimainkan (semua game) | 291.728 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.630** |
+| ♟️ Total langkah dimainkan (semua game) | 291.773 |
 | 📖 Pembukaan berbeda yang muncul | 733 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.121× (44,7%)
-- `d4` — 804× (32,1%)
+- `e4` — 1.122× (44,7%)
+- `d4` — 804× (32%)
 - `c4` — 207× (8,3%)
 - `Nf3` — 200× (8%)
 - `Nc3` — 34× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 00.04 WIB | ⚪ Putih menang | 🔌 API | Scotch Game: Lolli Variation | 45 |
 | 15 Des 2026, 00.04 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Löwenthal Variation | 104 |
 | 15 Des 2026, 00.04 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Stonewall Attack | 107 |
 | 15 Des 2026, 00.03 WIB | ⚪ Putih menang | 🔌 API | Horwitz Defense | 141 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 00.03 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 116 |
 | 15 Des 2026, 00.03 WIB | ⚪ Putih menang | 🔌 API | Alekhine Defense: The Squirrel | 175 |
 | 15 Des 2026, 00.02 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense | 105 |
-| 15 Des 2026, 00.02 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 67 |
 
 ## 🗂️ Cara data disimpan
 
