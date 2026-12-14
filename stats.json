@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:01:20.615Z",
- "games": 2496,
- "api": 2360,
- "finished": 2441,
+ "updated": "2026-12-14T17:01:30.280Z",
+ "games": 2497,
+ "api": 2361,
+ "finished": 2442,
  "abandoned": 55,
- "plies": 290274,
- "nodes": 17544,
+ "plies": 290340,
+ "nodes": 17552,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1128,
+  "0-1": 1129,
   "1/2-1/2": 175,
   "1-0": 1138
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1113,
+  "e4": 1114,
   "Nf3": 200,
   "d4": 801,
   "Nc3": 34,
@@ -4854,7 +4854,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Spike Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6664,25 +6664,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a26ioddape6v",
-   "d": "2026-12-14T16:01:27.404Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A48|London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a19i337is3k4",
    "d": "2026-12-14T16:03:00.794Z",
@@ -9508,6 +9489,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Mikenas Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1a296rrneq6",
+   "d": "2026-12-14T17:01:22.277Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Spike Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
