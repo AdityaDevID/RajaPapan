@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:53:45.932Z",
- "games": 589,
- "api": 454,
- "finished": 535,
+ "updated": "2026-12-14T05:54:16.051Z",
+ "games": 590,
+ "api": 455,
+ "finished": 536,
  "abandoned": 54,
- "plies": 64659,
- "nodes": 3642,
+ "plies": 64759,
+ "nodes": 3651,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 264,
+  "0-1": 265,
   "1/2-1/2": 46,
   "1-0": 225
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 255,
   "Nf3": 53,
-  "d4": 173,
+  "d4": 174,
   "Nc3": 5,
   "g3": 4,
   "d3": 4,
@@ -551,7 +551,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 3,
+   "n": 4,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2406,25 +2406,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a293xiqkegun",
-   "d": "2026-12-14T03:19:25.498Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B13|Caro-Kann Defense: Panov Attack, Modern Defense, Mieses Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1mf1pjj7gno",
    "d": "2026-12-14T03:22:59.227Z",
@@ -5250,6 +5231,25 @@
     "col": "",
     "fm": "e4",
     "op": "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27vfmfavh6a",
+   "d": "2026-12-14T05:54:12.794Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
