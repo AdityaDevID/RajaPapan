@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:45:36.584Z",
- "games": 2451,
- "api": 2315,
- "finished": 2396,
+ "updated": "2026-12-14T16:46:16.408Z",
+ "games": 2452,
+ "api": 2316,
+ "finished": 2397,
  "abandoned": 55,
- "plies": 284800,
- "nodes": 17255,
+ "plies": 285002,
+ "nodes": 17261,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1109,
+  "0-1": 1110,
   "1/2-1/2": 171,
   "1-0": 1116
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1092,
+  "e4": 1093,
   "Nf3": 196,
   "d4": 788,
   "Nc3": 34,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 36,
+   "n": 37,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6611,25 +6611,6 @@
  },
  "recent": [
   {
-   "gid": "a117w5ombcye",
-   "d": "2026-12-14T15:40:09.067Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense: Raphael Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a158apzq36fk",
    "d": "2026-12-14T15:40:17.811Z",
    "c": {
@@ -9454,6 +9435,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akvusrnna1y",
+   "d": "2026-12-14T16:46:11.748Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 202,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
