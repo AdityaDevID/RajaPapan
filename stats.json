@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:34:09.561Z",
- "games": 515,
- "api": 380,
- "finished": 461,
+ "updated": "2026-12-14T05:34:15.169Z",
+ "games": 516,
+ "api": 381,
+ "finished": 462,
  "abandoned": 54,
- "plies": 57979,
- "nodes": 3032,
+ "plies": 58065,
+ "nodes": 3040,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 228,
+  "0-1": 229,
   "1/2-1/2": 46,
   "1-0": 187
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 220,
+  "e4": 221,
   "Nf3": 49,
   "d4": 149,
   "Nc3": 4,
@@ -189,7 +189,7 @@
    "none": 1
   },
   "B23|Sicilian Defense: Closed, Traditional": {
-   "n": 3,
+   "n": 4,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -2044,25 +2044,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1awez2m63sd",
-   "d": "2026-12-14T00:01:39.772Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A22|English Opening: King's English Variation, Adhiban Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "avwn6ebo7we",
    "d": "2026-12-14T00:04:15.539Z",
@@ -4895,6 +4876,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van Geet Opening: Twyble Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28qt5ltmqz5",
+   "d": "2026-12-14T05:34:11.839Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B23|Sicilian Defense: Closed, Traditional",
     "rt": {},
     "acc": 0,
     "stars": 0,
