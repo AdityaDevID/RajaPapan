@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:51:52.545Z",
- "games": 2628,
- "api": 2492,
- "finished": 2573,
+ "updated": "2026-12-14T17:51:55.755Z",
+ "games": 2629,
+ "api": 2493,
+ "finished": 2574,
  "abandoned": 55,
- "plies": 307234,
- "nodes": 18408,
+ "plies": 307300,
+ "nodes": 18414,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1187,
+  "0-1": 1188,
   "1/2-1/2": 188,
   "1-0": 1198
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1177,
+  "e4": 1178,
   "Nf3": 209,
   "d4": 843,
   "Nc3": 37,
@@ -1821,7 +1821,7 @@
    "none": 0
   },
   "C20|King's Pawn Game": {
-   "n": 40,
+   "n": 41,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6881,25 +6881,6 @@
  },
  "recent": [
   {
-   "gid": "abf7wt4qr8v",
-   "d": "2026-12-14T16:55:17.793Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E06|Catalan Opening: Closed",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a11cn3u7gp42",
    "d": "2026-12-14T16:55:28.238Z",
    "c": {
@@ -9724,6 +9705,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Zukertort Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a217ufshwtfx",
+   "d": "2026-12-14T17:51:51.408Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 66,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
