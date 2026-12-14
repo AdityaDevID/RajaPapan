@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:37:32.095Z",
- "games": 2435,
- "api": 2299,
- "finished": 2380,
+ "updated": "2026-12-14T16:37:48.394Z",
+ "games": 2436,
+ "api": 2300,
+ "finished": 2381,
  "abandoned": 55,
- "plies": 283168,
- "nodes": 17141,
+ "plies": 283312,
+ "nodes": 17147,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1102,
+  "0-1": 1103,
   "1/2-1/2": 170,
   "1-0": 1108
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1084,
+  "e4": 1085,
   "Nf3": 196,
   "d4": 784,
   "Nc3": 34,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 58,
+   "n": 59,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6584,25 +6584,6 @@
  },
  "recent": [
   {
-   "gid": "a1rfqdfts9n4",
-   "d": "2026-12-14T15:34:54.429Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A11|Réti Opening: Anglo-Slav Variation, Gurevich System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a8ljao1hplb",
    "d": "2026-12-14T15:34:55.846Z",
    "c": {
@@ -9427,6 +9408,25 @@
     "col": "",
     "fm": "e4",
     "op": "B23|Sicilian Defense: Closed, Chameleon Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a10r09ouugb7",
+   "d": "2026-12-14T16:37:29.141Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
