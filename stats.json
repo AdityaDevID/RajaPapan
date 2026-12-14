@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:40:05.602Z",
- "games": 1412,
- "api": 1276,
- "finished": 1357,
+ "updated": "2026-12-14T10:40:12.848Z",
+ "games": 1413,
+ "api": 1277,
+ "finished": 1358,
  "abandoned": 55,
- "plies": 160052,
- "nodes": 9931,
+ "plies": 160212,
+ "nodes": 9936,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 629,
+  "0-1": 630,
   "1/2-1/2": 96,
   "1-0": 632
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 634,
+  "e4": 635,
   "Nf3": 120,
   "d4": 437,
   "Nc3": 19,
@@ -2829,7 +2829,7 @@
    "none": 0
   },
   "B40|Sicilian Defense: French Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4891,25 +4891,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "aqpqc517z2r",
-   "d": "2026-12-14T09:41:58.587Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A40|Zaire Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1t0jldm1fu0",
    "d": "2026-12-14T09:42:01.290Z",
@@ -7735,6 +7716,25 @@
     "col": "",
     "fm": "Nc3",
     "op": "A00|Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avzxo04csiy",
+   "d": "2026-12-14T10:40:08.841Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 160,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: French Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
