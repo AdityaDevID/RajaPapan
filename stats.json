@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:16:44.572Z",
- "games": 1533,
- "api": 1397,
- "finished": 1478,
+ "updated": "2026-12-14T11:17:28.383Z",
+ "games": 1534,
+ "api": 1398,
+ "finished": 1479,
  "abandoned": 55,
- "plies": 173248,
- "nodes": 10812,
+ "plies": 173442,
+ "nodes": 10818,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 696,
+  "0-1": 697,
   "1/2-1/2": 96,
   "1-0": 686
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 700,
+  "e4": 701,
   "Nf3": 129,
   "d4": 468,
   "Nc3": 21,
@@ -5131,28 +5131,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B21|Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1mtt9bdrr2y",
-   "d": "2026-12-14T10:30:52.639Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 77,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C40|Gunderam Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aatyickxetd",
    "d": "2026-12-14T10:31:26.522Z",
@@ -7978,6 +7968,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17qmrq5ecww",
+   "d": "2026-12-14T11:17:21.265Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 194,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation",
     "rt": {},
     "acc": 0,
     "stars": 0,
