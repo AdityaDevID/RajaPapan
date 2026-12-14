@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:58:42.274Z",
- "games": 1018,
- "api": 883,
- "finished": 964,
+ "updated": "2026-12-14T07:59:29.200Z",
+ "games": 1019,
+ "api": 884,
+ "finished": 965,
  "abandoned": 54,
- "plies": 112299,
- "nodes": 7037,
+ "plies": 112405,
+ "nodes": 7042,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 456,
+  "0-1": 457,
   "1/2-1/2": 64,
   "1-0": 444
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 448,
+  "e4": 449,
   "Nf3": 89,
   "d4": 312,
   "Nc3": 14,
@@ -2694,7 +2694,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Woodchuck Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3901,25 +3901,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1okorc8biaj",
-   "d": "2026-12-14T07:18:08.142Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fg2uus93xa",
    "d": "2026-12-14T07:18:16.513Z",
@@ -6745,6 +6726,25 @@
     "col": "",
     "fm": "d4",
     "op": "D11|Slav Defense: Quiet Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1pvfuhclojt",
+   "d": "2026-12-14T07:59:25.780Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Woodchuck Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
