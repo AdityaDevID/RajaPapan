@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:20:34.496Z",
- "games": 1545,
- "api": 1409,
- "finished": 1490,
+ "updated": "2026-12-14T11:20:46.603Z",
+ "games": 1546,
+ "api": 1410,
+ "finished": 1491,
  "abandoned": 55,
- "plies": 174780,
- "nodes": 10895,
+ "plies": 174855,
+ "nodes": 10902,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 704,
   "1/2-1/2": 97,
-  "1-0": 689
+  "1-0": 690
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 708,
+  "e4": 709,
   "Nf3": 129,
   "d4": 470,
   "Nc3": 22,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 17,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5171,25 +5171,6 @@
  },
  "recent": [
   {
-   "gid": "a23r4lqxbxoh",
-   "d": "2026-12-14T10:35:37.765Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aoev6da8cb6",
    "d": "2026-12-14T10:35:48.659Z",
    "c": {
@@ -8014,6 +7995,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Van Geet Opening: Berlin Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2027gp3g8px",
+   "d": "2026-12-14T11:20:37.909Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 75,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
