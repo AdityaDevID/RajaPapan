@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:05:23.672Z",
- "games": 1492,
- "api": 1356,
- "finished": 1437,
+ "updated": "2026-12-14T11:05:51.725Z",
+ "games": 1493,
+ "api": 1357,
+ "finished": 1438,
  "abandoned": 55,
- "plies": 168884,
+ "plies": 169097,
  "nodes": 10535,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 675,
   "1/2-1/2": 96,
-  "1-0": 666
+  "1-0": 667
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 679,
   "Nf3": 126,
-  "d4": 457,
+  "d4": 458,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -1182,7 +1182,7 @@
    "none": 0
   },
   "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5072,25 +5072,6 @@
  },
  "recent": [
   {
-   "gid": "a1jql301kefw",
-   "d": "2026-12-14T10:14:58.050Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 246,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b3",
-    "op": "A01|Nimzo-Larsen Attack: Polish Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a3m19y6un2f",
    "d": "2026-12-14T10:15:35.084Z",
    "c": {
@@ -7915,6 +7896,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: McDonnell Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yt2wayk3rv",
+   "d": "2026-12-14T11:05:47.828Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 213,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
