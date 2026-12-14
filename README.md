@@ -6,7 +6,7 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2424-blue)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2425-blue)
 ![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-17084-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-718-purple)
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.424** |
-| 🔌 Di antaranya dari API publik | 2.288 |
-| ✅ Selesai | 2.369 |
+| 🎮 Total pertandingan | **2.425** |
+| 🔌 Di antaranya dari API publik | 2.289 |
+| ✅ Selesai | 2.370 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
 | 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **17.084** |
-| ♟️ Total langkah dimainkan (semua game) | 281.951 |
+| ♟️ Total langkah dimainkan (semua game) | 282.045 |
 | 📖 Pembukaan berbeda yang muncul | 718 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -80,7 +80,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 - `e4` — 1.078× (44,5%)
 - `d4` — 781× (32,2%)
-- `c4` — 199× (8,2%)
+- `c4` — 200× (8,2%)
 - `Nf3` — 196× (8,1%)
 - `Nc3` — 34× (1,4%)
 - `g3` — 29× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.34 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: Classical Variation | 94 |
 | 14 Des 2026, 23.33 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Lazard Gambit | 121 |
 | 14 Des 2026, 23.33 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 63 |
 | 14 Des 2026, 23.33 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 107 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.31 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Caro-Kann Defensive System | 88 |
 | 14 Des 2026, 23.30 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Barry Attack, Grünfeld Variation | 102 |
 | 14 Des 2026, 23.30 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Raphael Variation | 53 |
-| 14 Des 2026, 23.30 WIB | ⚪ Putih menang | 🔌 API | English Opening: Anglo-Lithuanian Variation | 175 |
 
 ## 🗂️ Cara data disimpan
 
