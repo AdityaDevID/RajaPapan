@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:05:14.447Z",
- "games": 2051,
- "api": 1915,
- "finished": 1996,
+ "updated": "2026-12-14T14:05:27.298Z",
+ "games": 2052,
+ "api": 1916,
+ "finished": 1997,
  "abandoned": 55,
- "plies": 235537,
- "nodes": 14476,
+ "plies": 235639,
+ "nodes": 14483,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 934,
+  "0-1": 935,
   "1/2-1/2": 133,
   "1-0": 929
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 908,
+  "e4": 909,
   "Nf3": 171,
   "d4": 657,
   "Nc3": 31,
@@ -2946,7 +2946,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Kennedy Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6053,25 +6053,6 @@
  },
  "recent": [
   {
-   "gid": "a2boj20e0ma3",
-   "d": "2026-12-14T13:17:28.193Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ddlkpql0oe",
    "d": "2026-12-14T13:18:12.567Z",
    "c": {
@@ -8896,6 +8877,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a268w1kw1udb",
+   "d": "2026-12-14T14:05:21.944Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Kennedy Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
