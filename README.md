@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2709-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18958-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2710-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18967-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-765-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.709** |
-| 🔌 Di antaranya dari API publik | 2.573 |
-| ✅ Selesai | 2.654 |
+| 🎮 Total pertandingan | **2.710** |
+| 🔌 Di antaranya dari API publik | 2.574 |
+| ✅ Selesai | 2.655 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.958** |
-| ♟️ Total langkah dimainkan (semua game) | 316.794 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.967** |
+| ♟️ Total langkah dimainkan (semua game) | 316.968 |
 | 📖 Pembukaan berbeda yang muncul | 765 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -83,9 +83,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 - `c4` — 222× (8,2%)
 - `Nf3` — 221× (8,2%)
 - `Nc3` — 39× (1,4%)
+- `b3` — 33× (1,2%)
 - `g3` — 32× (1,2%)
 - `f4` — 32× (1,2%)
-- `b3` — 32× (1,2%)
 - `e3` — 14× (0,5%)
 - `b4` — 8× (0,3%)
 
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 01.19 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Modern Variation | 174 |
 | 15 Des 2026, 01.18 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Accelerated Panov Attack | 73 |
 | 15 Des 2026, 01.18 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 61 |
 | 15 Des 2026, 01.18 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Mikenas Variation | 59 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 01.17 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening: Dunst-Perrenet Gambit | 53 |
 | 15 Des 2026, 01.16 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Williams Variation | 275 |
 | 15 Des 2026, 01.16 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 71 |
-| 15 Des 2026, 01.16 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Scandinavian Variation, Exchange Variation, Marshall Gambit | 105 |
 
 ## 🗂️ Cara data disimpan
 

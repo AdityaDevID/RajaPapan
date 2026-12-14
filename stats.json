@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:19:29.811Z",
- "games": 2709,
- "api": 2573,
- "finished": 2654,
+ "updated": "2026-12-14T18:19:34.886Z",
+ "games": 2710,
+ "api": 2574,
+ "finished": 2655,
  "abandoned": 55,
- "plies": 316794,
- "nodes": 18958,
+ "plies": 316968,
+ "nodes": 18967,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1218,
+  "0-1": 1219,
   "1/2-1/2": 192,
   "1-0": 1244
  },
@@ -88,7 +88,7 @@
   "f3": 3,
   "a3": 2,
   "e3": 14,
-  "b3": 32,
+  "b3": 33,
   "Na3": 3
  },
  "openings": {
@@ -2388,7 +2388,7 @@
    "none": 0
   },
   "A01|Nimzo-Larsen Attack: Modern Variation": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6980,25 +6980,6 @@
  },
  "recent": [
   {
-   "gid": "a16smkvkcvdz",
-   "d": "2026-12-14T17:24:41.553Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 216,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1i8o666st9h",
    "d": "2026-12-14T17:25:06.241Z",
    "c": {
@@ -9823,6 +9804,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Accelerated Panov Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1t5rp03vg81",
+   "d": "2026-12-14T18:19:24.105Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 174,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b3",
+    "op": "A01|Nimzo-Larsen Attack: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
