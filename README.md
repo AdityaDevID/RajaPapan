@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-544-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3278-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-545-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3287-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-236-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **544** |
-| 🔌 Di antaranya dari API publik | 409 |
-| ✅ Selesai | 490 |
+| 🎮 Total pertandingan | **545** |
+| 🔌 Di antaranya dari API publik | 410 |
+| ✅ Selesai | 491 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.278** |
-| ♟️ Total langkah dimainkan (semua game) | 60.653 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.287** |
+| ♟️ Total langkah dimainkan (semua game) | 60.738 |
 | 📖 Pembukaan berbeda yang muncul | 236 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 234× (43%)
-- `d4` — 157× (28,9%)
-- `c4` — 64× (11,8%)
+- `e4` — 235× (43,1%)
+- `d4` — 157× (28,8%)
+- `c4` — 64× (11,7%)
 - `Nf3` — 51× (9,4%)
 - `f4` — 10× (1,8%)
 - `Nc3` — 4× (0,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.41 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 85 |
 | 14 Des 2026, 12.41 WIB | ⚪ Putih menang | 🔌 API | Kangaroo Defense: Keres Defense, Transpositional Variation | 63 |
 | 14 Des 2026, 12.40 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 58 |
 | 14 Des 2026, 12.40 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game: Mengarini's Opening | 40 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.39 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense: Portuguese Gambit, Wuss Variation | 68 |
 | 14 Des 2026, 12.39 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Knight Variation | 124 |
 | 14 Des 2026, 12.39 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense | 114 |
-| 14 Des 2026, 12.39 WIB | ⚫ Hitam menang | 🔌 API | Zaire Defense | 154 |
 
 ## 🗂️ Cara data disimpan
 
