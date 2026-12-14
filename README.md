@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2677-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18728-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2678-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18739-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-757-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.677** |
-| 🔌 Di antaranya dari API publik | 2.541 |
-| ✅ Selesai | 2.622 |
+| 🎮 Total pertandingan | **2.678** |
+| 🔌 Di antaranya dari API publik | 2.542 |
+| ✅ Selesai | 2.623 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.728** |
-| ♟️ Total langkah dimainkan (semua game) | 313.259 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.739** |
+| ♟️ Total langkah dimainkan (semua game) | 313.356 |
 | 📖 Pembukaan berbeda yang muncul | 757 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 01.09 WIB | ⚪ Putih menang | 🔌 API | Barnes Opening | 97 |
 | 15 Des 2026, 01.09 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game | 55 |
 | 15 Des 2026, 01.08 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Barry Attack | 92 |
 | 15 Des 2026, 01.08 WIB | ⚫ Hitam menang | 🔌 API | King's Indian Defense | 186 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 01.08 WIB | ⚪ Putih menang | 🔌 API | Nimzo-Indian Defense: St. Petersburg Variation | 77 |
 | 15 Des 2026, 01.07 WIB | 🤝 Seri | 🔌 API | French Defense: Normal Variation | 235 |
 | 15 Des 2026, 01.07 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Caro-Kann Defensive System | 78 |
-| 15 Des 2026, 01.07 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 75 |
 
 ## 🗂️ Cara data disimpan
 

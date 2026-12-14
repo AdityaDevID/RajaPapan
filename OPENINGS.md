@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.09 WIB · 757 pembukaan berbeda dari 2.677 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.09 WIB · 757 pembukaan berbeda dari 2.678 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -116,29 +116,29 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 107 | B20 | Sicilian Defense | **6** | 3 / 0 | 0 | 0 | 2 |
 | 108 | B40 | Sicilian Defense: French Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 109 | C25 | Vienna Game: Anderssen Defense | **6** | 0 / 0 | 0 | 0 | 0 |
-| 110 | C23 | Bishop's Opening: Boi Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 111 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
-| 112 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 113 | A80 | Dutch Defense: Hopton Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 114 | A40 | English Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 115 | A10 | English Opening: Anglo-Dutch Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 116 | A27 | English Opening: King's English Variation, Three Knights System | **5** | 0 / 0 | 0 | 0 | 0 |
-| 117 | A34 | English Opening: Symmetrical Variation, Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 118 | C40 | Gunderam Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 119 | C55 | Italian Game: Two Knights Defense | **5** | 3 / 0 | 0 | 0 | 1 |
-| 120 | C20 | King's Pawn Game: Leonardis Variation | **5** | 1 / 0 | 0 | 0 | 0 |
-| 121 | B00 | Nimzowitsch Defense: Franco-Nimzowitsch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 122 | C41 | Philidor Defense: Exchange Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 123 | D31 | Queen's Gambit Declined: Janowski Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 124 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
-| 125 | B40 | Sicilian Defense: Drazic Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 126 | B50 | Sicilian Defense: Modern Variations | **5** | 1 / 0 | 0 | 0 | 1 |
-| 127 | A40 | Slav Indian: Kudischewitsch Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 128 | A00 | Van Geet Opening: Reversed Nimzowitsch | **5** | 0 / 0 | 0 | 0 | 0 |
-| 129 | A04 | Zukertort Opening: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 130 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
-| 131 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **4** | 3 / 0 | 0 | 0 | 2 |
-| 132 | A00 | Barnes Opening | **4** | 2 / 0 | 0 | 0 | 1 |
+| 110 | A00 | Barnes Opening | **5** | 2 / 0 | 0 | 0 | 1 |
+| 111 | C23 | Bishop's Opening: Boi Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 112 | E00 | Catalan Opening | **5** | 0 / 0 | 0 | 0 | 0 |
+| 113 | E04 | Catalan Opening: Open Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 114 | A80 | Dutch Defense: Hopton Attack | **5** | 0 / 0 | 0 | 0 | 0 |
+| 115 | A40 | English Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 116 | A10 | English Opening: Anglo-Dutch Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 117 | A27 | English Opening: King's English Variation, Three Knights System | **5** | 0 / 0 | 0 | 0 | 0 |
+| 118 | A34 | English Opening: Symmetrical Variation, Normal Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 119 | C40 | Gunderam Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 120 | C55 | Italian Game: Two Knights Defense | **5** | 3 / 0 | 0 | 0 | 1 |
+| 121 | C20 | King's Pawn Game: Leonardis Variation | **5** | 1 / 0 | 0 | 0 | 0 |
+| 122 | B00 | Nimzowitsch Defense: Franco-Nimzowitsch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 123 | C41 | Philidor Defense: Exchange Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 124 | D31 | Queen's Gambit Declined: Janowski Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 125 | B01 | Scandinavian Defense: Panov Transfer | **5** | 1 / 0 | 0 | 0 | 0 |
+| 126 | B40 | Sicilian Defense: Drazic Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 127 | B50 | Sicilian Defense: Modern Variations | **5** | 1 / 0 | 0 | 0 | 1 |
+| 128 | A40 | Slav Indian: Kudischewitsch Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
+| 129 | A00 | Van Geet Opening: Reversed Nimzowitsch | **5** | 0 / 0 | 0 | 0 | 0 |
+| 130 | A04 | Zukertort Opening: Dutch Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 131 | A04 | Zukertort Opening: St. George Defense | **5** | 0 / 0 | 0 | 0 | 0 |
+| 132 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **4** | 3 / 0 | 0 | 0 | 2 |
 | 133 | A56 | Benoni Defense | **4** | 0 / 0 | 0 | 0 | 0 |
 | 134 | A02 | Bird Opening: From's Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
 | 135 | C23 | Bishop's Opening | **4** | 0 / 0 | 0 | 0 | 0 |
