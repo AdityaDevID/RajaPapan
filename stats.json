@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:42:33.260Z",
- "games": 1982,
- "api": 1846,
- "finished": 1927,
+ "updated": "2026-12-14T13:42:48.841Z",
+ "games": 1983,
+ "api": 1847,
+ "finished": 1928,
  "abandoned": 55,
- "plies": 227176,
- "nodes": 13976,
+ "plies": 227290,
+ "nodes": 13986,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 899,
+  "0-1": 900,
   "1/2-1/2": 128,
   "1-0": 900
  },
@@ -76,7 +76,7 @@
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
-  "f4": 25,
+  "f4": 26,
   "c4": 166,
   "Nh3": 1,
   "b4": 8,
@@ -2847,7 +2847,7 @@
    "none": 0
   },
   "A02|Bird Opening: From's Gambit": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5918,25 +5918,6 @@
  },
  "recent": [
   {
-   "gid": "a1pmyy6jywnz",
-   "d": "2026-12-14T12:54:28.862Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C39|King's Gambit Accepted: King's Knight's Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1vcv36zc9lk",
    "d": "2026-12-14T12:55:31.562Z",
    "c": {
@@ -8761,6 +8742,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense: Accelerated London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vahr9jwggu",
+   "d": "2026-12-14T13:42:44.518Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening: From's Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
