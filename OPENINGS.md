@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 15.01 WIB · 423 pembukaan berbeda dari 1.023 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 15.01 WIB · 423 pembukaan berbeda dari 1.024 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -39,17 +39,17 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 30 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 | 31 | D02 | Queen's Pawn Game: Anti-Torre | **6** | 1 / 0 | 0 | 1 | 0 |
 | 32 | B50 | Sicilian Defense | **6** | 1 / 0 | 0 | 0 | 1 |
-| 33 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
-| 34 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
-| 35 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A00 | Hungarian Opening | **5** | 1 / 0 | 0 | 0 | 1 |
-| 37 | B00 | Nimzowitsch Defense: Mikenas Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 38 | B00 | Nimzowitsch Defense: Woodchuck Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 39 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
-| 40 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
-| 41 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
-| 42 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
-| 43 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **5** | 1 / 0 | 0 | 0 | 1 |
+| 33 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **6** | 1 / 0 | 0 | 0 | 1 |
+| 34 | A50 | Slav Indian | **6** | 0 / 0 | 0 | 0 | 0 |
+| 35 | A06 | Zukertort Opening: Tennison Gambit | **6** | 1 / 1 | 0 | 0 | 1 |
+| 36 | A28 | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A00 | Hungarian Opening | **5** | 1 / 0 | 0 | 0 | 1 |
+| 38 | B00 | Nimzowitsch Defense: Mikenas Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 39 | B00 | Nimzowitsch Defense: Woodchuck Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 40 | A48 | Queen's Pawn Game: Barry Attack | **5** | 0 / 0 | 0 | 0 | 0 |
+| 41 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
+| 42 | B01 | Scandinavian Defense | **5** | 1 / 0 | 0 | 0 | 0 |
+| 43 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 44 | B21 | Sicilian Defense: Smith-Morra Gambit | **5** | 1 / 0 | 0 | 0 | 1 |
 | 45 | A00 | Van Geet Opening | **5** | 1 / 0 | 0 | 0 | 1 |
 | 46 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |

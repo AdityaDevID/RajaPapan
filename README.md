@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1023-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7070-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1024-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-7078-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-423-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.023** |
-| 🔌 Di antaranya dari API publik | 888 |
-| ✅ Selesai | 969 |
+| 🎮 Total pertandingan | **1.024** |
+| 🔌 Di antaranya dari API publik | 889 |
+| ✅ Selesai | 970 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.070** |
-| ♟️ Total langkah dimainkan (semua game) | 112.899 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **7.078** |
+| ♟️ Total langkah dimainkan (semua game) | 113.050 |
 | 📖 Pembukaan berbeda yang muncul | 423 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 451× (44,1%)
+- `e4` — 452× (44,1%)
 - `d4` — 314× (30,7%)
 - `c4` — 94× (9,2%)
 - `Nf3` — 89× (8,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 15.01 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 151 |
 | 14 Des 2026, 15.01 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Two Knights Variation | 96 |
 | 14 Des 2026, 15.00 WIB | ⚪ Putih menang | 🔌 API | King's Knight Opening | 69 |
 | 14 Des 2026, 15.00 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Knights Variation, Alburt-Miles Variation | 268 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.58 WIB | 🤝 Seri | 🔌 API | Nimzowitsch Defense | 235 |
 | 14 Des 2026, 14.57 WIB | ⚪ Putih menang | 🔌 API | Horwitz Defense | 61 |
 | 14 Des 2026, 14.57 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense | 56 |
-| 14 Des 2026, 14.57 WIB | ⚪ Putih menang | 🔌 API | Slav Defense: Modern Line | 69 |
 
 ## 🗂️ Cara data disimpan
 
