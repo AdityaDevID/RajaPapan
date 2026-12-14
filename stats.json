@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:56:25.683Z",
- "games": 798,
- "api": 663,
- "finished": 744,
+ "updated": "2026-12-14T06:56:35.221Z",
+ "games": 799,
+ "api": 664,
+ "finished": 745,
  "abandoned": 54,
- "plies": 87220,
- "nodes": 5342,
+ "plies": 87251,
+ "nodes": 5349,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 356,
   "1/2-1/2": 58,
-  "1-0": 330
+  "1-0": 331
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 349,
   "Nf3": 72,
-  "d4": 241,
+  "d4": 242,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -3187,28 +3187,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A50|Mexican Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a26b3os8vjww",
-   "d": "2026-12-14T06:10:27.586Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "asbwesbfuwd",
    "d": "2026-12-14T06:10:30.685Z",
@@ -6034,6 +6024,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1regsci8qih",
+   "d": "2026-12-14T06:56:31.881Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 31,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Mexican Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
