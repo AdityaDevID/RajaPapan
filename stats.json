@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:03:00.777Z",
- "games": 622,
- "api": 487,
- "finished": 568,
+ "updated": "2026-12-14T06:03:23.549Z",
+ "games": 623,
+ "api": 488,
+ "finished": 569,
  "abandoned": 54,
- "plies": 68394,
- "nodes": 3912,
+ "plies": 68522,
+ "nodes": 3922,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 279,
+  "0-1": 280,
   "1/2-1/2": 49,
   "1-0": 240
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 268,
+  "e4": 269,
   "Nf3": 55,
   "d4": 188,
   "Nc3": 6,
@@ -2538,28 +2538,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B10|Caro-Kann Defense: Accelerated Panov Attack, Pseudo-Scandinavian": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "afpqwmwkm0m",
-   "d": "2026-12-14T05:20:40.488Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 202,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A35|English Opening: Symmetrical Variation, Four Knights Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1qcnwbhhikb",
    "d": "2026-12-14T05:25:14.015Z",
@@ -5385,6 +5375,25 @@
     "col": "",
     "fm": "d4",
     "op": "D06|Queen's Gambit Declined: Austrian Defense, Haberditz Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ap91c8w54of",
+   "d": "2026-12-14T06:03:20.148Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 128,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack, Pseudo-Scandinavian",
     "rt": {},
     "acc": 0,
     "stars": 0,
