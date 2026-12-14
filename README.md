@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1607-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11334-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1608-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11339-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-574-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.607** |
-| 🔌 Di antaranya dari API publik | 1.471 |
-| ✅ Selesai | 1.552 |
+| 🎮 Total pertandingan | **1.608** |
+| 🔌 Di antaranya dari API publik | 1.472 |
+| ✅ Selesai | 1.553 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.334** |
-| ♟️ Total langkah dimainkan (semua game) | 182.279 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.339** |
+| ♟️ Total langkah dimainkan (semua game) | 182.373 |
 | 📖 Pembukaan berbeda yang muncul | 574 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 731× (45,5%)
-- `d4` — 494× (30,7%)
+- `d4` — 495× (30,8%)
 - `Nf3` — 138× (8,6%)
 - `c4` — 135× (8,4%)
 - `Nc3` — 22× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.40 WIB | ⚫ Hitam menang | 🔌 API | Old Indian Defense: Czech Variation, with Nc3 | 94 |
 | 14 Des 2026, 18.39 WIB | 🤝 Seri | 🔌 API | King's Pawn Game | 216 |
 | 14 Des 2026, 18.39 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 57 |
 | 14 Des 2026, 18.39 WIB | 🤝 Seri | 🔌 API | Queen's Indian Accelerated | 251 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.38 WIB | ⚫ Hitam menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | 84 |
 | 14 Des 2026, 18.38 WIB | 🤝 Seri | 🔌 API | King's Knight Opening: Normal Variation | 254 |
 | 14 Des 2026, 18.38 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 93 |
-| 14 Des 2026, 18.37 WIB | ⚪ Putih menang | 🔌 API | Owen Defense | 57 |
 
 ## 🗂️ Cara data disimpan
 
