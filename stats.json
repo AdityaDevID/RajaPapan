@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:16:38.399Z",
- "games": 2243,
- "api": 2107,
- "finished": 2188,
+ "updated": "2026-12-14T15:17:03.477Z",
+ "games": 2244,
+ "api": 2108,
+ "finished": 2189,
  "abandoned": 55,
- "plies": 259497,
- "nodes": 15827,
+ "plies": 259639,
+ "nodes": 15833,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1018,
+  "0-1": 1019,
   "1/2-1/2": 150,
   "1-0": 1020
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 996,
   "Nf3": 181,
-  "d4": 724,
+  "d4": 725,
   "Nc3": 34,
   "g3": 25,
   "d3": 4,
@@ -1938,7 +1938,7 @@
    "none": 0
   },
   "D31|Queen's Gambit Declined: Janowski Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6332,25 +6332,6 @@
  },
  "recent": [
   {
-   "gid": "a2eh34c03d2i",
-   "d": "2026-12-14T14:20:29.037Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1wgtpktsf7j",
    "d": "2026-12-14T14:20:51.043Z",
    "c": {
@@ -9175,6 +9156,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a29hl5lcazjb",
+   "d": "2026-12-14T15:16:54.800Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 142,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Janowski Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
