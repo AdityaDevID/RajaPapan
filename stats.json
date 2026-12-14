@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:33:33.835Z",
- "games": 2422,
- "api": 2286,
- "finished": 2367,
+ "updated": "2026-12-14T16:33:39.175Z",
+ "games": 2423,
+ "api": 2287,
+ "finished": 2368,
  "abandoned": 55,
- "plies": 281767,
- "nodes": 17071,
+ "plies": 281830,
+ "nodes": 17078,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1099,
   "1/2-1/2": 169,
-  "1-0": 1099
+  "1-0": 1100
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1077,
+  "e4": 1078,
   "Nf3": 196,
   "d4": 780,
   "Nc3": 34,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 57,
+   "n": 58,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6557,25 +6557,6 @@
  },
  "recent": [
   {
-   "gid": "a23axnsyymnq",
-   "d": "2026-12-14T15:28:31.079Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 138,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1n2t4ffecej",
    "d": "2026-12-14T15:25:05.478Z",
    "c": {
@@ -9400,6 +9381,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2b2oswojbdi",
+   "d": "2026-12-14T16:33:27.419Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
