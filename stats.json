@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:42:55.365Z",
- "games": 1267,
- "api": 1131,
- "finished": 1212,
+ "updated": "2026-12-14T09:43:37.274Z",
+ "games": 1268,
+ "api": 1132,
+ "finished": 1213,
  "abandoned": 55,
- "plies": 141966,
- "nodes": 8890,
+ "plies": 142079,
+ "nodes": 8898,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 569,
   "1/2-1/2": 85,
-  "1-0": 558
+  "1-0": 559
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 572,
   "Nf3": 106,
-  "d4": 384,
+  "d4": 385,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -1866,7 +1866,7 @@
    "none": 0
   },
   "A45|Indian Defense: Accelerated London System": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4567,25 +4567,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2bmhjled6l8",
-   "d": "2026-12-14T08:40:02.369Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 52,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C44|Scotch Game: Scotch Gambit, Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aakaz52eyen",
    "d": "2026-12-14T08:40:12.633Z",
@@ -7418,6 +7399,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aly0c4ymha7",
+   "d": "2026-12-14T09:43:31.077Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense: Accelerated London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
