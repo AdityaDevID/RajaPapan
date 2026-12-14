@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2215-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15651-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2216-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-15658-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-689-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.215** |
-| 🔌 Di antaranya dari API publik | 2.079 |
-| ✅ Selesai | 2.160 |
+| 🎮 Total pertandingan | **2.216** |
+| 🔌 Di antaranya dari API publik | 2.080 |
+| ✅ Selesai | 2.161 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.651** |
-| ♟️ Total langkah dimainkan (semua game) | 256.200 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **15.658** |
+| ♟️ Total langkah dimainkan (semua game) | 256.262 |
 | 📖 Pembukaan berbeda yang muncul | 689 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 981× (44,3%)
+- `e4` — 982× (44,3%)
 - `d4` — 714× (32,2%)
 - `c4` — 182× (8,2%)
 - `Nf3` — 180× (8,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.04 WIB | ⚫ Hitam menang | 🔌 API | French Defense: Tarrasch Variation | 62 |
 | 14 Des 2026, 22.03 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Dutch Variation | 78 |
 | 14 Des 2026, 22.03 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 76 |
 | 14 Des 2026, 22.03 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 162 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.01 WIB | ⚪ Putih menang | 🔌 API | Rat Defense: Small Center Defense | 43 |
 | 14 Des 2026, 21.59 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: O'Kelly Variation, Normal System, Zagorovsky Line | 117 |
 | 14 Des 2026, 21.59 WIB | 🤝 Seri | 🔌 API | English Opening: King's English Variation, Kramnik-Shirov Counterattack | 181 |
-| 14 Des 2026, 21.59 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Lazard Gambit | 66 |
 
 ## 🗂️ Cara data disimpan
 

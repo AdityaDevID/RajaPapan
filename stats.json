@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:04:05.206Z",
- "games": 2215,
- "api": 2079,
- "finished": 2160,
+ "updated": "2026-12-14T15:04:39.395Z",
+ "games": 2216,
+ "api": 2080,
+ "finished": 2161,
  "abandoned": 55,
- "plies": 256200,
- "nodes": 15651,
+ "plies": 256262,
+ "nodes": 15658,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1008,
+  "0-1": 1009,
   "1/2-1/2": 149,
   "1-0": 1003
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 981,
+  "e4": 982,
   "Nf3": 180,
   "d4": 714,
   "Nc3": 34,
@@ -6123,7 +6123,7 @@
    "none": 0
   },
   "C03|French Defense: Tarrasch Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6295,25 +6295,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a17pwst56wqv",
-   "d": "2026-12-14T14:09:03.086Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 284,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a90kv2v2d9s",
    "d": "2026-12-14T14:09:59.439Z",
@@ -9139,6 +9120,25 @@
     "col": "",
     "fm": "b3",
     "op": "A01|Nimzo-Larsen Attack: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajfnfiv86vo",
+   "d": "2026-12-14T15:04:34.252Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C03|French Defense: Tarrasch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
