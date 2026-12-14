@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-638-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4050-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-639-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4058-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-282-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **638** |
-| 🔌 Di antaranya dari API publik | 503 |
-| ✅ Selesai | 584 |
+| 🎮 Total pertandingan | **639** |
+| 🔌 Di antaranya dari API publik | 504 |
+| ✅ Selesai | 585 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.050** |
-| ♟️ Total langkah dimainkan (semua game) | 70.080 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.058** |
+| ♟️ Total langkah dimainkan (semua game) | 70.278 |
 | 📖 Pembukaan berbeda yang muncul | 282 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 276× (43,3%)
+- `e4` — 276× (43,2%)
 - `d4` — 191× (29,9%)
-- `c4` — 68× (10,7%)
-- `Nf3` — 56× (8,8%)
+- `c4` — 68× (10,6%)
+- `Nf3` — 57× (8,9%)
 - `f4` — 10× (1,6%)
 - `Nc3` — 7× (1,1%)
 - `b4` — 6× (0,9%)
@@ -110,17 +110,18 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 12 | A28 | English Opening: King's English Variation, Four Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 13 | A46 | Indian Defense: Knights Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 14 | C45 | Scotch Game: Romanishin Variation | **7** | 1 / 0 | 0 | 0 | 1 |
-| 15 | A05 | Zukertort Opening | **7** | 0 / 0 | 0 | 0 | 0 |
-| 16 | A45 | Indian Defense | **6** | 2 / 0 | 0 | 0 | 1 |
-| 17 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
-| 18 | C20 | King's Pawn Game | **6** | 0 / 0 | 0 | 0 | 0 |
-| 19 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
-| 20 | A06 | Zukertort Opening | **6** | 1 / 0 | 0 | 0 | 1 |
+| 15 | A06 | Zukertort Opening | **7** | 1 / 0 | 0 | 0 | 1 |
+| 16 | A05 | Zukertort Opening | **7** | 0 / 0 | 0 | 0 | 0 |
+| 17 | A45 | Indian Defense | **6** | 2 / 0 | 0 | 0 | 1 |
+| 18 | A05 | King's Indian Attack | **6** | 0 / 0 | 0 | 0 | 0 |
+| 19 | C20 | King's Pawn Game | **6** | 0 / 0 | 0 | 0 | 0 |
+| 20 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **6** | 0 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.07 WIB | 🤝 Seri | 🔌 API | Zukertort Opening | 198 |
 | 14 Des 2026, 13.06 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 61 |
 | 14 Des 2026, 13.07 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Chigorin Variation, Irish Gambit | 106 |
 | 14 Des 2026, 13.06 WIB | 🤝 Seri | 🔌 API | Petrov's Defense: Stafford Gambit Accepted | 258 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.05 WIB | 🤝 Seri | 🔌 API | Zukertort Opening | 268 |
 | 14 Des 2026, 13.05 WIB | ⚪ Putih menang | 🔌 API | Petrov's Defense | 93 |
 | 14 Des 2026, 13.04 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 70 |
-| 14 Des 2026, 13.05 WIB | ⚫ Hitam menang | 🔌 API | Sodium Attack | 58 |
 
 ## 🗂️ Cara data disimpan
 
