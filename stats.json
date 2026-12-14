@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:34:53.384Z",
- "games": 2579,
- "api": 2443,
- "finished": 2524,
+ "updated": "2026-12-14T17:35:35.722Z",
+ "games": 2580,
+ "api": 2444,
+ "finished": 2525,
  "abandoned": 55,
- "plies": 301401,
- "nodes": 18086,
+ "plies": 301534,
+ "nodes": 18089,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1161,
   "1/2-1/2": 186,
-  "1-0": 1177
+  "1-0": 1178
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1152,
   "Nf3": 207,
-  "d4": 825,
+  "d4": 826,
   "Nc3": 37,
   "g3": 31,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 41,
+   "n": 42,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6800,25 +6800,6 @@
  },
  "recent": [
   {
-   "gid": "a1xwf26b59qd",
-   "d": "2026-12-14T16:36:24.740Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 135,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D35|Queen's Gambit Declined: Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a17pyghast2j",
    "d": "2026-12-14T16:36:52.836Z",
    "c": {
@@ -9643,6 +9624,25 @@
     "col": "",
     "fm": "e4",
     "op": "C25|Vienna Game: Max Lange Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aad028cmshi",
+   "d": "2026-12-14T17:35:30.170Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 133,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
