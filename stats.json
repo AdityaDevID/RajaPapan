@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:03:46.093Z",
- "games": 2660,
- "api": 2524,
- "finished": 2605,
+ "updated": "2026-12-14T18:04:31.190Z",
+ "games": 2661,
+ "api": 2525,
+ "finished": 2606,
  "abandoned": 55,
- "plies": 311079,
- "nodes": 18624,
+ "plies": 311165,
+ "nodes": 18634,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1204,
+  "0-1": 1205,
   "1/2-1/2": 188,
   "1-0": 1213
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1188,
   "Nf3": 215,
-  "d4": 852,
+  "d4": 853,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -3468,7 +3468,7 @@
    "none": 0
   },
   "A43|Benoni Defense: Old Benoni": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "ac4llgfwl1o",
-   "d": "2026-12-14T17:05:25.535Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Accelerated London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a73ofu1akio",
    "d": "2026-12-14T17:05:41.806Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "d4",
     "op": "D41|Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aunnare72y6",
+   "d": "2026-12-14T18:04:26.089Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A43|Benoni Defense: Old Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
