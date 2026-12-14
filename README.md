@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2091-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14743-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2092-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14751-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-668-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.091** |
-| 🔌 Di antaranya dari API publik | 1.955 |
-| ✅ Selesai | 2.036 |
+| 🎮 Total pertandingan | **2.092** |
+| 🔌 Di antaranya dari API publik | 1.956 |
+| ✅ Selesai | 2.037 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.743** |
-| ♟️ Total langkah dimainkan (semua game) | 240.726 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.751** |
+| ♟️ Total langkah dimainkan (semua game) | 240.834 |
 | 📖 Pembukaan berbeda yang muncul | 668 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 927× (44,3%)
+- `e4` — 928× (44,4%)
 - `d4` — 669× (32%)
 - `Nf3` — 174× (8,3%)
 - `c4` — 174× (8,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.19 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 108 |
 | 14 Des 2026, 21.18 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense: Modern Variation | 49 |
 | 14 Des 2026, 21.18 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation | 244 |
 | 14 Des 2026, 21.18 WIB | 🤝 Seri | 🔌 API | Queen's Pawn Game: Barry Attack | 224 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.17 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 112 |
 | 14 Des 2026, 21.16 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 204 |
 | 14 Des 2026, 21.16 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game: Tayler Opening | 165 |
-| 14 Des 2026, 21.16 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Frankenstein-Dracula Variation | 50 |
 
 ## 🗂️ Cara data disimpan
 
