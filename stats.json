@@ -1,12 +1,12 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:45:51.029Z",
- "games": 560,
- "api": 425,
- "finished": 506,
+ "updated": "2026-12-14T05:45:56.348Z",
+ "games": 561,
+ "api": 426,
+ "finished": 507,
  "abandoned": 54,
- "plies": 62259,
+ "plies": 62380,
  "nodes": 3423,
  "accSum": 7283,
  "accN": 82,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 251,
   "1/2-1/2": 46,
-  "1-0": 209
+  "1-0": 210
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 243,
+  "e4": 244,
   "Nf3": 51,
   "d4": 162,
   "Nc3": 5,
@@ -1118,7 +1118,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Modern Variation, Gipslis Variation": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2298,25 +2298,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a10bbzh8zp0z",
-   "d": "2026-12-14T02:07:22.685Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A58|Benko Gambit Accepted: Fully Accepted Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a8mozg3nmnv",
    "d": "2026-12-14T02:10:30.532Z",
@@ -5149,6 +5130,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Czech-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2xkvi0sqml",
+   "d": "2026-12-14T05:45:49.008Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 121,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Modern Variation, Gipslis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
