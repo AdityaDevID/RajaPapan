@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:36:53.444Z",
- "games": 939,
- "api": 804,
- "finished": 885,
+ "updated": "2026-12-14T07:37:32.316Z",
+ "games": 940,
+ "api": 805,
+ "finished": 886,
  "abandoned": 54,
- "plies": 102865,
- "nodes": 6438,
+ "plies": 102973,
+ "nodes": 6448,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 416,
+  "0-1": 417,
   "1/2-1/2": 59,
   "1-0": 410
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 405,
   "Nf3": 86,
-  "d4": 286,
+  "d4": 287,
   "Nc3": 14,
   "g3": 5,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3676,25 +3676,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "an7ze08xrb7",
-   "d": "2026-12-14T06:54:22.543Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 160,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D01|Rapport-Jobava System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ar78vntim85",
    "d": "2026-12-14T06:54:24.054Z",
@@ -6520,6 +6501,25 @@
     "col": "",
     "fm": "e4",
     "op": "C44|Scotch Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "avqmolug36w",
+   "d": "2026-12-14T07:37:25.780Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
