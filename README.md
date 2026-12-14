@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1302-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9146-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1303-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9154-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-509-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.302** |
-| 🔌 Di antaranya dari API publik | 1.166 |
-| ✅ Selesai | 1.247 |
+| 🎮 Total pertandingan | **1.303** |
+| 🔌 Di antaranya dari API publik | 1.167 |
+| ✅ Selesai | 1.248 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.146** |
-| ♟️ Total langkah dimainkan (semua game) | 145.893 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.154** |
+| ♟️ Total langkah dimainkan (semua game) | 146.038 |
 | 📖 Pembukaan berbeda yang muncul | 509 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 588× (45,2%)
-- `d4` — 395× (30,3%)
-- `c4` — 114× (8,8%)
+- `e4` — 588× (45,1%)
+- `d4` — 396× (30,4%)
+- `c4` — 114× (8,7%)
 - `Nf3` — 108× (8,3%)
 - `f4` — 19× (1,5%)
 - `Nc3` — 17× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 16.57 WIB | ⚪ Putih menang | 🔌 API | Catalan Opening | 145 |
 | 14 Des 2026, 16.57 WIB | ⚫ Hitam menang | 🔌 API | Nimzo-Larsen Attack: Modern Variation | 64 |
 | 14 Des 2026, 16.56 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: London System | 114 |
 | 14 Des 2026, 16.56 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Normal Variation | 55 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 16.55 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan | 96 |
 | 14 Des 2026, 16.55 WIB | ⚪ Putih menang | 🔌 API | Philidor Defense: Hanham Variation, Delmar Variation | 63 |
 | 14 Des 2026, 16.54 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: St. George Defense | 117 |
-| 14 Des 2026, 16.54 WIB | ⚪ Putih menang | 🔌 API | Semi-Slav Defense: Accelerated Move Order | 73 |
 
 ## 🗂️ Cara data disimpan
 
