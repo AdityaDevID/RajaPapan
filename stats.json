@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:07:29.656Z",
- "games": 1499,
- "api": 1363,
- "finished": 1444,
+ "updated": "2026-12-14T11:07:35.622Z",
+ "games": 1500,
+ "api": 1364,
+ "finished": 1445,
  "abandoned": 55,
- "plies": 169884,
- "nodes": 10577,
+ "plies": 170076,
+ "nodes": 10583,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 680,
+  "0-1": 681,
   "1/2-1/2": 96,
   "1-0": 668
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 683,
   "Nf3": 126,
-  "d4": 459,
+  "d4": 460,
   "Nc3": 21,
   "g3": 13,
   "d3": 4,
@@ -2118,7 +2118,7 @@
    "none": 0
   },
   "A40|Horwitz Defense": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5081,25 +5081,6 @@
  },
  "recent": [
   {
-   "gid": "a157022n03j8",
-   "d": "2026-12-14T10:19:26.950Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 104,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E60|King's Indian Defense: Fianchetto Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "arrlvytk6ng",
    "d": "2026-12-14T10:20:06.945Z",
    "c": {
@@ -7924,6 +7905,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Declined Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ppofc2ymk1",
+   "d": "2026-12-14T11:07:28.757Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 192,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Horwitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
