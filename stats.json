@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:23:46.482Z",
- "games": 693,
- "api": 558,
- "finished": 639,
+ "updated": "2026-12-14T06:24:09.536Z",
+ "games": 694,
+ "api": 559,
+ "finished": 640,
  "abandoned": 54,
- "plies": 75524,
- "nodes": 4505,
+ "plies": 75589,
+ "nodes": 4512,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 308,
   "1/2-1/2": 54,
-  "1-0": 277
+  "1-0": 278
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 301,
+  "e4": 302,
   "Nf3": 60,
   "d4": 208,
   "Nc3": 9,
@@ -2827,28 +2827,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B40|Sicilian Defense: French Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a137uo2d3cmj",
-   "d": "2026-12-14T05:41:04.786Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 63,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1ezodytcogp",
    "d": "2026-12-14T05:41:06.651Z",
@@ -5674,6 +5664,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ci509xlihj",
+   "d": "2026-12-14T06:23:52.357Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 65,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: French Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
