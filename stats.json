@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:39:35.334Z",
- "games": 1973,
- "api": 1837,
- "finished": 1918,
+ "updated": "2026-12-14T13:39:54.797Z",
+ "games": 1974,
+ "api": 1838,
+ "finished": 1919,
  "abandoned": 55,
- "plies": 226169,
- "nodes": 13917,
+ "plies": 226263,
+ "nodes": 13925,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 894,
+  "0-1": 895,
   "1/2-1/2": 127,
   "1-0": 897
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 884,
   "Nf3": 166,
-  "d4": 625,
+  "d4": 626,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -2595,7 +2595,7 @@
    "none": 0
   },
   "A80|Dutch Defense: Hopton Attack": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5900,25 +5900,6 @@
  },
  "recent": [
   {
-   "gid": "a2rd97zbowf",
-   "d": "2026-12-14T12:50:53.668Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2cs8cn69lt2",
    "d": "2026-12-14T12:51:30.528Z",
    "c": {
@@ -8743,6 +8724,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ab4bibphksk",
+   "d": "2026-12-14T13:39:50.906Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 94,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Hopton Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
