@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:52:51.292Z",
- "games": 2185,
- "api": 2049,
- "finished": 2130,
+ "updated": "2026-12-14T14:53:11.325Z",
+ "games": 2186,
+ "api": 2050,
+ "finished": 2131,
  "abandoned": 55,
- "plies": 252305,
- "nodes": 15427,
+ "plies": 252473,
+ "nodes": 15434,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 992,
+  "0-1": 993,
   "1/2-1/2": 147,
   "1-0": 991
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 967,
+  "e4": 968,
   "Nf3": 179,
   "d4": 705,
   "Nc3": 34,
@@ -3117,7 +3117,7 @@
    "none": 0
   },
   "C40|Elephant Gambit": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6224,25 +6224,6 @@
  },
  "recent": [
   {
-   "gid": "a1q6g2erza88",
-   "d": "2026-12-14T14:00:47.142Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D05|Queen's Pawn Game: Colle System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12ie684l9r9",
    "d": "2026-12-14T14:00:51.521Z",
    "c": {
@@ -9067,6 +9048,25 @@
     "col": "",
     "fm": "d4",
     "op": "A46|Indian Defense: Spielmann-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1pizd4p9kao",
+   "d": "2026-12-14T14:53:06.768Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 168,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Elephant Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
