@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:32:43.316Z",
- "games": 2421,
- "api": 2285,
- "finished": 2366,
+ "updated": "2026-12-14T16:33:33.835Z",
+ "games": 2422,
+ "api": 2286,
+ "finished": 2367,
  "abandoned": 55,
- "plies": 281660,
- "nodes": 17062,
+ "plies": 281767,
+ "nodes": 17071,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1099,
   "1/2-1/2": 169,
-  "1-0": 1098
+  "1-0": 1099
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1077,
   "Nf3": 196,
-  "d4": 779,
+  "d4": 780,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 39,
+   "n": 40,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6557,25 +6557,6 @@
  },
  "recent": [
   {
-   "gid": "a1k19bseg2v5",
-   "d": "2026-12-14T15:28:21.480Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 98,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|St. George Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a23axnsyymnq",
    "d": "2026-12-14T15:28:31.079Z",
    "c": {
@@ -9400,6 +9381,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2cvc5h030o5",
+   "d": "2026-12-14T16:33:29.342Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 107,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
