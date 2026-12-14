@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:54:19.644Z",
- "games": 591,
- "api": 456,
- "finished": 537,
+ "updated": "2026-12-14T05:54:24.487Z",
+ "games": 592,
+ "api": 457,
+ "finished": 538,
  "abandoned": 54,
- "plies": 64820,
- "nodes": 3660,
+ "plies": 64920,
+ "nodes": 3670,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 265,
+  "0-1": 266,
   "1/2-1/2": 46,
   "1-0": 226
  },
@@ -77,7 +77,7 @@
   "g3": 4,
   "d3": 4,
   "f4": 10,
-  "c4": 67,
+  "c4": 68,
   "Nh3": 1,
   "b4": 5,
   "c3": 1,
@@ -2412,28 +2412,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A15|English Opening: Anglo-Indian Defense, King's Knight Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1kuncyo9e08",
-   "d": "2026-12-14T03:26:27.904Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 191,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2eon2tl86xg",
    "d": "2026-12-14T03:30:51.089Z",
@@ -5259,6 +5249,25 @@
     "col": "",
     "fm": "e4",
     "op": "B12|Caro-Kann Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ats76ejfwr9",
+   "d": "2026-12-14T05:54:16.861Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 100,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
