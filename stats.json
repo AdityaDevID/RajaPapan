@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:22:24.438Z",
- "games": 2254,
- "api": 2118,
- "finished": 2199,
+ "updated": "2026-12-14T15:22:36.197Z",
+ "games": 2255,
+ "api": 2119,
+ "finished": 2200,
  "abandoned": 55,
- "plies": 261148,
- "nodes": 15890,
+ "plies": 261244,
+ "nodes": 15896,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1022,
+  "0-1": 1023,
   "1/2-1/2": 152,
   "1-0": 1025
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 999,
+  "e4": 1000,
   "Nf3": 183,
   "d4": 728,
   "Nc3": 34,
@@ -1902,7 +1902,7 @@
    "none": 0
   },
   "C00|French Defense: Normal Variation": {
-   "n": 29,
+   "n": 30,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6341,25 +6341,6 @@
  },
  "recent": [
   {
-   "gid": "a2058b5lddgr",
-   "d": "2026-12-14T14:23:20.522Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B21|Sicilian Defense: Smith-Morra Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1f4sb0mxl9w",
    "d": "2026-12-14T14:23:44.646Z",
    "c": {
@@ -9184,6 +9165,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ac7aodrgcul",
+   "d": "2026-12-14T15:22:27.285Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: Normal Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
