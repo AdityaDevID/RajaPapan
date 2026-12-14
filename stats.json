@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:45:26.978Z",
- "games": 1434,
- "api": 1298,
- "finished": 1379,
+ "updated": "2026-12-14T10:46:28.755Z",
+ "games": 1435,
+ "api": 1299,
+ "finished": 1380,
  "abandoned": 55,
- "plies": 162533,
- "nodes": 10102,
+ "plies": 162648,
+ "nodes": 10111,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 642,
   "1/2-1/2": 96,
-  "1-0": 641
+  "1-0": 642
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 647,
-  "Nf3": 120,
+  "Nf3": 121,
   "d4": 441,
   "Nc3": 20,
   "g3": 13,
@@ -849,7 +849,7 @@
    "none": 0
   },
   "A06|Zukertort Opening": {
-   "n": 16,
+   "n": 17,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4946,25 +4946,6 @@
  },
  "recent": [
   {
-   "gid": "a1f65lmal5mp",
-   "d": "2026-12-14T09:51:20.365Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1zq0jntpciq",
    "d": "2026-12-14T09:52:58.668Z",
    "c": {
@@ -7789,6 +7770,25 @@
     "col": "",
     "fm": "c4",
     "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2f5j9vx4jbg",
+   "d": "2026-12-14T10:46:25.081Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "A06|Zukertort Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

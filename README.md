@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1434-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10102-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1435-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10111-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-539-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **14 Des 2026, 17.45 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **14 Des 2026, 17.46 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.434** |
-| 🔌 Di antaranya dari API publik | 1.298 |
-| ✅ Selesai | 1.379 |
+| 🎮 Total pertandingan | **1.435** |
+| 🔌 Di antaranya dari API publik | 1.299 |
+| ✅ Selesai | 1.380 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.102** |
-| ♟️ Total langkah dimainkan (semua game) | 162.533 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.111** |
+| ♟️ Total langkah dimainkan (semua game) | 162.648 |
 | 📖 Pembukaan berbeda yang muncul | 539 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,9 +79,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 647× (45,1%)
-- `d4` — 441× (30,8%)
+- `d4` — 441× (30,7%)
 - `c4` — 123× (8,6%)
-- `Nf3` — 120× (8,4%)
+- `Nf3` — 121× (8,4%)
 - `f4` — 21× (1,5%)
 - `Nc3` — 20× (1,4%)
 - `g3` — 13× (0,9%)
@@ -106,9 +106,9 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 8 | A45 | Indian Defense | **17** | 2 / 0 | 0 | 0 | 1 |
 | 9 | E10 | Indian Defense: Anti-Nimzo-Indian | **17** | 0 / 0 | 0 | 0 | 0 |
 | 10 | A40 | Queen's Pawn Game: Modern Defense | **17** | 0 / 0 | 0 | 0 | 0 |
-| 11 | A40 | Queen's Pawn Game | **16** | 0 / 0 | 0 | 0 | 0 |
-| 12 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
-| 13 | A06 | Zukertort Opening | **16** | 1 / 0 | 0 | 0 | 1 |
+| 11 | A06 | Zukertort Opening | **17** | 1 / 0 | 0 | 0 | 1 |
+| 12 | A40 | Queen's Pawn Game | **16** | 0 / 0 | 0 | 0 | 0 |
+| 13 | B01 | Scandinavian Defense: Modern Variation, Gipslis Variation | **16** | 0 / 0 | 0 | 0 | 0 |
 | 14 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
 | 15 | C00 | French Defense: Normal Variation | **15** | 0 / 0 | 0 | 0 | 0 |
 | 16 | A45 | Indian Defense: Accelerated London System | **15** | 0 / 0 | 0 | 0 | 0 |
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.46 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 115 |
 | 14 Des 2026, 17.45 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Reversed Closed Sicilian | 73 |
 | 14 Des 2026, 17.44 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Mengarini Variation | 101 |
 | 14 Des 2026, 17.44 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense: Budapest Gambit Accepted, Main Line | 114 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.43 WIB | ⚪ Putih menang | 🔌 API | Center Game: Ross Gambit | 99 |
 | 14 Des 2026, 17.43 WIB | ⚪ Putih menang | 🔌 API | Elephant Gambit: Paulsen Countergambit | 77 |
 | 14 Des 2026, 17.40 WIB | ⚫ Hitam menang | 🔌 API | Scandinavian Defense | 224 |
-| 14 Des 2026, 17.43 WIB | ⚪ Putih menang | 🔌 API | Bird Opening | 109 |
 
 ## 🗂️ Cara data disimpan
 
