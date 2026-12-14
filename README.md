@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-476-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2676-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-477-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-2686-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-194-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **476** |
-| 🔌 Di antaranya dari API publik | 341 |
-| ✅ Selesai | 422 |
+| 🎮 Total pertandingan | **477** |
+| 🔌 Di antaranya dari API publik | 342 |
+| ✅ Selesai | 423 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.676** |
-| ♟️ Total langkah dimainkan (semua game) | 54.424 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **2.686** |
+| ♟️ Total langkah dimainkan (semua game) | 54.498 |
 | 📖 Pembukaan berbeda yang muncul | 194 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 208× (43,7%)
-- `d4` — 134× (28,2%)
+- `e4` — 208× (43,6%)
+- `d4` — 135× (28,3%)
 - `c4` — 59× (12,4%)
-- `Nf3` — 45× (9,5%)
+- `Nf3` — 45× (9,4%)
 - `f4` — 9× (1,9%)
 - `d3` — 4× (0,8%)
 - `Nc3` — 3× (0,6%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.25 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 74 |
 | 14 Des 2026, 12.25 WIB | ⚪ Putih menang | 🔌 API | East Indian Defense | 79 |
 | 14 Des 2026, 12.25 WIB | 🤝 Seri | 🔌 API | King's Indian Attack | 215 |
 | 14 Des 2026, 12.25 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 52 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.08 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Caro-Kann Defensive System | 220 |
 | 14 Des 2026, 12.04 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 81 |
 | 14 Des 2026, 12.03 WIB | ⚪ Putih menang | 🔌 API | Indian Defense: Czech-Indian | 97 |
-| 14 Des 2026, 12.01 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 87 |
 
 ## 🗂️ Cara data disimpan
 

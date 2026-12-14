@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:25:47.810Z",
- "games": 476,
- "api": 341,
- "finished": 422,
+ "updated": "2026-12-14T05:25:53.289Z",
+ "games": 477,
+ "api": 342,
+ "finished": 423,
  "abandoned": 54,
- "plies": 54424,
- "nodes": 2676,
+ "plies": 54498,
+ "nodes": 2686,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 210,
+  "0-1": 211,
   "1/2-1/2": 46,
   "1-0": 166
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 208,
   "Nf3": 45,
-  "d4": 134,
+  "d4": 135,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -584,7 +584,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 2,
+   "n": 3,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -1836,25 +1836,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1oj0v8b47nk",
-   "d": "2026-12-13T22:00:41.713Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense, Queen's Indian Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a31ftdigjmi",
    "d": "2026-12-13T22:01:59.221Z",
@@ -4687,6 +4668,25 @@
     "col": "",
     "fm": "d4",
     "op": "A48|East Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akahwthos88",
+   "d": "2026-12-14T05:25:47.999Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
