@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:22:04.811Z",
- "games": 1079,
- "api": 944,
- "finished": 1025,
+ "updated": "2026-12-14T08:22:09.161Z",
+ "games": 1080,
+ "api": 945,
+ "finished": 1026,
  "abandoned": 54,
- "plies": 119351,
- "nodes": 7504,
+ "plies": 119555,
+ "nodes": 7514,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 54,
   "0-1": 489,
-  "1/2-1/2": 70,
+  "1/2-1/2": 71,
   "1-0": 466
  },
  "out": {
@@ -74,7 +74,7 @@
   "Nf3": 96,
   "d4": 331,
   "Nc3": 15,
-  "g3": 9,
+  "g3": 10,
   "d3": 4,
   "f4": 19,
   "c4": 96,
@@ -300,7 +300,7 @@
    "none": 1
   },
   "A00|Lasker Simul Special": {
-   "n": 2,
+   "n": 3,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4064,25 +4064,6 @@
  },
  "recent": [
   {
-   "gid": "a1mtb3dlml1b",
-   "d": "2026-12-14T07:34:52.455Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "D05|Queen's Pawn Game: Colle System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aihwn4ohxy4",
    "d": "2026-12-14T07:35:04.982Z",
    "c": {
@@ -6907,6 +6888,25 @@
     "col": "",
     "fm": "d4",
     "op": "D11|Slav Defense: Modern Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2gal8qwic7v",
+   "d": "2026-12-14T08:22:03.216Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 204,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g3",
+    "op": "A00|Lasker Simul Special",
     "rt": {},
     "acc": 0,
     "stars": 0,
