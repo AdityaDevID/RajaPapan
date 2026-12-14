@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:02:10.910Z",
- "games": 2498,
- "api": 2362,
- "finished": 2443,
+ "updated": "2026-12-14T17:02:41.126Z",
+ "games": 2499,
+ "api": 2363,
+ "finished": 2444,
  "abandoned": 55,
- "plies": 290405,
- "nodes": 17563,
+ "plies": 290472,
+ "nodes": 17568,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1129,
   "1/2-1/2": 175,
-  "1-0": 1139
+  "1-0": 1140
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1114,
+  "e4": 1115,
   "Nf3": 200,
   "d4": 801,
   "Nc3": 34,
@@ -2028,7 +2028,7 @@
    "none": 0
   },
   "A43|Benoni Defense: French Benoni": {
-   "n": 19,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6665,25 +6665,6 @@
  },
  "recent": [
   {
-   "gid": "asls23n4vok",
-   "d": "2026-12-14T16:03:13.963Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D01|Rapport-Jobava System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a191ruaj0nt5",
    "d": "2026-12-14T16:03:20.998Z",
    "c": {
@@ -9508,6 +9489,25 @@
     "col": "",
     "fm": "Nh3",
     "op": "A00|Amar Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a76n0yj3114",
+   "d": "2026-12-14T17:02:32.028Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 67,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "A43|Benoni Defense: French Benoni",
     "rt": {},
     "acc": 0,
     "stars": 0,
