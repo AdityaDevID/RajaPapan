@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:26:54.062Z",
- "games": 1758,
- "api": 1622,
- "finished": 1703,
+ "updated": "2026-12-14T12:26:59.625Z",
+ "games": 1759,
+ "api": 1623,
+ "finished": 1704,
  "abandoned": 55,
- "plies": 200352,
- "nodes": 12387,
+ "plies": 200523,
+ "nodes": 12393,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 798,
   "1/2-1/2": 111,
-  "1-0": 794
+  "1-0": 795
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 797,
   "Nf3": 148,
-  "d4": 548,
+  "d4": 549,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -5563,28 +5563,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D20|Queen's Gambit Accepted: Central Variation, McDonnell Defense, Somov Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "ajskrdlarig",
-   "d": "2026-12-14T11:40:34.837Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 67,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a27uqkxp6ahz",
    "d": "2026-12-14T11:40:53.245Z",
@@ -8410,6 +8400,25 @@
     "col": "",
     "fm": "c4",
     "op": "A11|English Opening: Caro-Kann Defensive System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9r1m6emfcl",
+   "d": "2026-12-14T12:26:56.005Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 171,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D20|Queen's Gambit Accepted: Central Variation, McDonnell Defense, Somov Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
