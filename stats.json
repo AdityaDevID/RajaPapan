@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:02:33.361Z",
- "games": 2346,
- "api": 2210,
- "finished": 2291,
+ "updated": "2026-12-14T16:02:46.488Z",
+ "games": 2347,
+ "api": 2211,
+ "finished": 2292,
  "abandoned": 55,
- "plies": 272162,
- "nodes": 16541,
+ "plies": 272326,
+ "nodes": 16547,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1071,
+  "0-1": 1072,
   "1/2-1/2": 162,
   "1-0": 1058
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1052,
   "Nf3": 187,
-  "d4": 749,
+  "d4": 750,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -4359,7 +4359,7 @@
    "none": 0
   },
   "A48|London System": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6466,25 +6466,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a9kfmf08gc2",
-   "d": "2026-12-14T14:56:55.967Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A70|Benoni Defense: Classical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a266n0jjizph",
    "d": "2026-12-14T14:57:11.947Z",
@@ -9310,6 +9291,25 @@
     "col": "",
     "fm": "c4",
     "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26ioddape6v",
+   "d": "2026-12-14T16:01:27.404Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 164,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
