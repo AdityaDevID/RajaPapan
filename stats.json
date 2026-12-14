@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:39:06.966Z",
- "games": 1602,
- "api": 1466,
- "finished": 1547,
+ "updated": "2026-12-14T11:39:11.895Z",
+ "games": 1603,
+ "api": 1467,
+ "finished": 1548,
  "abandoned": 55,
- "plies": 181515,
- "nodes": 11303,
+ "plies": 181639,
+ "nodes": 11310,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 732,
+  "0-1": 733,
   "1/2-1/2": 101,
   "1-0": 714
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 728,
+  "e4": 729,
   "Nf3": 138,
   "d4": 492,
   "Nc3": 22,
@@ -1965,7 +1965,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Mikenas Variation": {
-   "n": 12,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5252,25 +5252,6 @@
  },
  "recent": [
   {
-   "gid": "a18p6ptouai1",
-   "d": "2026-12-14T10:53:29.227Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 62,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E00|Catalan Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a12fa1y8yime",
    "d": "2026-12-14T10:53:36.419Z",
    "c": {
@@ -8095,6 +8076,25 @@
     "col": "",
     "fm": "c4",
     "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apsvpddv14o",
+   "d": "2026-12-14T11:39:04.619Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Mikenas Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
