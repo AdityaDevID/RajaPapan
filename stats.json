@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:25:10.856Z",
- "games": 2561,
- "api": 2425,
- "finished": 2506,
+ "updated": "2026-12-14T17:25:33.296Z",
+ "games": 2562,
+ "api": 2426,
+ "finished": 2507,
  "abandoned": 55,
- "plies": 298947,
- "nodes": 17962,
+ "plies": 299057,
+ "nodes": 17969,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1154,
+  "0-1": 1155,
   "1/2-1/2": 185,
   "1-0": 1167
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1143,
+  "e4": 1144,
   "Nf3": 204,
   "d4": 824,
   "Nc3": 35,
@@ -1668,7 +1668,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense: Advance Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "a6jks7v9vrg",
-   "d": "2026-12-14T16:29:19.281Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 253,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "a4",
-    "op": "A00|Ware Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ari1lbln44k",
    "d": "2026-12-14T16:29:23.578Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2f2pdq83fvj",
+   "d": "2026-12-14T17:25:22.890Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense: Advance Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
