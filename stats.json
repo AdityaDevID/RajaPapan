@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:05:00.167Z",
- "games": 1695,
- "api": 1559,
- "finished": 1640,
+ "updated": "2026-12-14T12:05:26.196Z",
+ "games": 1696,
+ "api": 1560,
+ "finished": 1641,
  "abandoned": 55,
- "plies": 192195,
- "nodes": 11948,
+ "plies": 192459,
+ "nodes": 11956,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 772,
+  "0-1": 773,
   "1/2-1/2": 108,
   "1-0": 760
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 771,
   "Nf3": 145,
-  "d4": 526,
+  "d4": 527,
   "Nc3": 24,
   "g3": 15,
   "d3": 4,
@@ -5446,28 +5446,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Englund Gambit: Hartlaub-Charlick Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2027gp3g8px",
-   "d": "2026-12-14T11:20:37.909Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ayjak6yes9a",
    "d": "2026-12-14T11:21:07.428Z",
@@ -8293,6 +8283,25 @@
     "col": "",
     "fm": "d4",
     "op": "E15|Queen's Indian Defense: Fianchetto Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28wxmxyia0c",
+   "d": "2026-12-14T12:05:22.533Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 264,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Englund Gambit: Hartlaub-Charlick Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
