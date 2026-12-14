@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:42:32.858Z",
- "games": 1265,
- "api": 1129,
- "finished": 1210,
+ "updated": "2026-12-14T09:42:38.822Z",
+ "games": 1266,
+ "api": 1130,
+ "finished": 1211,
  "abandoned": 55,
- "plies": 141782,
- "nodes": 8876,
+ "plies": 141892,
+ "nodes": 8882,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 567,
+  "0-1": 568,
   "1/2-1/2": 85,
   "1-0": 558
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 572,
   "Nf3": 106,
-  "d4": 383,
+  "d4": 384,
   "Nc3": 16,
   "g3": 10,
   "d3": 4,
@@ -4555,28 +4555,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D85|Grünfeld Defense: Exchange Variation, Modern Exchange Variation, Kramnik's Line": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a5lyn5gd26s",
-   "d": "2026-12-14T08:38:32.007Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Indian Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ajoto8tg9qs",
    "d": "2026-12-14T08:39:30.974Z",
@@ -7409,6 +7399,25 @@
     "col": "",
     "fm": "e3",
     "op": "A00|Van't Kruijs Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1cjbg0ehvs8",
+   "d": "2026-12-14T09:42:34.377Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D85|Grünfeld Defense: Exchange Variation, Modern Exchange Variation, Kramnik's Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
