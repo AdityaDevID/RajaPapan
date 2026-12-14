@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:29:21.257Z",
- "games": 2125,
- "api": 1989,
- "finished": 2070,
+ "updated": "2026-12-14T14:29:30.382Z",
+ "games": 2126,
+ "api": 1990,
+ "finished": 2071,
  "abandoned": 55,
- "plies": 244446,
- "nodes": 14974,
+ "plies": 244641,
+ "nodes": 14979,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 968,
   "1/2-1/2": 142,
-  "1-0": 960
+  "1-0": 961
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 946,
+  "e4": 947,
   "Nf3": 174,
   "d4": 682,
   "Nc3": 32,
@@ -3846,7 +3846,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Nimzowitsch Variation": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6151,25 +6151,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "apbnw2aihid",
-   "d": "2026-12-14T13:40:13.055Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 70,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "C02|French Defense: Advance Variation, Nimzowitsch Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1rgjczc1pyd",
    "d": "2026-12-14T13:40:55.808Z",
@@ -8995,6 +8976,25 @@
     "col": "",
     "fm": "e4",
     "op": "C41|Philidor Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1eakasj029x",
+   "d": "2026-12-14T14:29:25.544Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 195,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Nimzowitsch Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
