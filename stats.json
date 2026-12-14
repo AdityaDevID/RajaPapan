@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:06:35.929Z",
- "games": 1328,
- "api": 1192,
- "finished": 1273,
+ "updated": "2026-12-14T10:07:04.879Z",
+ "games": 1329,
+ "api": 1193,
+ "finished": 1274,
  "abandoned": 55,
- "plies": 149176,
- "nodes": 9320,
+ "plies": 149300,
+ "nodes": 9327,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 595,
+  "0-1": 596,
   "1/2-1/2": 87,
   "1-0": 591
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 600,
   "Nf3": 110,
-  "d4": 406,
+  "d4": 407,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -1938,7 +1938,7 @@
    "none": 0
   },
   "D31|Queen's Gambit Declined: Janowski Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4720,25 +4720,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1yqouvjrdx1",
-   "d": "2026-12-14T09:07:10.179Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C54|Italian Game: Classical Variation, Giuoco Pianissimo, with a6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a12zw8hn2nng",
    "d": "2026-12-14T09:07:17.280Z",
@@ -7571,6 +7552,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1dwr1o6xgn",
+   "d": "2026-12-14T10:07:01.596Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D31|Queen's Gambit Declined: Janowski Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
