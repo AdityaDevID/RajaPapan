@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:14:40.631Z",
- "games": 1723,
- "api": 1587,
- "finished": 1668,
+ "updated": "2026-12-14T12:14:50.409Z",
+ "games": 1724,
+ "api": 1588,
+ "finished": 1669,
  "abandoned": 55,
- "plies": 195788,
- "nodes": 12149,
+ "plies": 195851,
+ "nodes": 12154,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 788,
   "1/2-1/2": 109,
-  "1-0": 771
+  "1-0": 772
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 783,
+  "e4": 784,
   "Nf3": 146,
   "d4": 534,
   "Nc3": 25,
@@ -2235,7 +2235,7 @@
    "none": 0
   },
   "C40|King's Knight Opening": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5513,25 +5513,6 @@
  },
  "recent": [
   {
-   "gid": "apjxnrqzz2v",
-   "d": "2026-12-14T11:29:48.736Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "B13|Caro-Kann Defense: Exchange Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a18k3bb24857",
    "d": "2026-12-14T11:30:17.949Z",
    "c": {
@@ -8356,6 +8337,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: London System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vpxq7kaxaz",
+   "d": "2026-12-14T12:14:46.718Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 63,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|King's Knight Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
