@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:56:31.380Z",
- "games": 2022,
- "api": 1886,
- "finished": 1967,
+ "updated": "2026-12-14T13:56:38.337Z",
+ "games": 2023,
+ "api": 1887,
+ "finished": 1968,
  "abandoned": 55,
- "plies": 232070,
- "nodes": 14283,
+ "plies": 232210,
+ "nodes": 14291,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 918,
+  "0-1": 919,
   "1/2-1/2": 132,
   "1-0": 917
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 897,
+  "e4": 898,
   "Nf3": 170,
   "d4": 645,
   "Nc3": 30,
@@ -2208,7 +2208,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Mengarini's Opening": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5990,25 +5990,6 @@
  },
  "recent": [
   {
-   "gid": "a1cxfhwtsobt",
-   "d": "2026-12-14T13:08:37.272Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 102,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Yusupov-Rubinstein System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "aojjh3n0g83",
    "d": "2026-12-14T13:08:21.312Z",
    "c": {
@@ -8833,6 +8814,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Horwitz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a537s802dak",
+   "d": "2026-12-14T13:56:29.804Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 140,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Mengarini's Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,

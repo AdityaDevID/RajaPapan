@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.56 WIB · 655 pembukaan berbeda dari 2.022 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.56 WIB · 655 pembukaan berbeda dari 2.023 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -40,13 +40,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 31 | B21 | Sicilian Defense: Smith-Morra Gambit | **11** | 1 / 0 | 0 | 0 | 1 |
 | 32 | A80 | Dutch Defense | **10** | 2 / 0 | 0 | 0 | 2 |
 | 33 | A05 | King's Indian Attack | **10** | 0 / 0 | 0 | 0 | 0 |
-| 34 | D02 | Queen's Pawn Game: Symmetrical Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 35 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A00 | Van't Kruijs Opening | **10** | 0 / 0 | 0 | 0 | 0 |
-| 37 | A15 | English Opening: Anglo-Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
-| 38 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
-| 39 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
-| 40 | C20 | King's Pawn Game: Mengarini's Opening | **9** | 0 / 0 | 0 | 0 | 0 |
+| 34 | C20 | King's Pawn Game: Mengarini's Opening | **10** | 0 / 0 | 0 | 0 | 0 |
+| 35 | D02 | Queen's Pawn Game: Symmetrical Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 36 | B20 | Sicilian Defense: Keres Variation | **10** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A00 | Van't Kruijs Opening | **10** | 0 / 0 | 0 | 0 | 0 |
+| 38 | A15 | English Opening: Anglo-Indian Defense | **9** | 0 / 0 | 0 | 0 | 0 |
+| 39 | A30 | English Opening: Symmetrical Variation | **9** | 0 / 0 | 0 | 0 | 0 |
+| 40 | C00 | French Defense: St. George Defense, Three Pawn Attack | **9** | 0 / 0 | 0 | 0 | 0 |
 | 41 | E40 | Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | **9** | 0 / 0 | 0 | 0 | 0 |
 | 42 | D02 | Queen's Pawn Game: Anti-Torre | **9** | 1 / 0 | 0 | 1 | 0 |
 | 43 | A48 | Queen's Pawn Game: Barry Attack | **9** | 0 / 0 | 0 | 0 | 0 |
