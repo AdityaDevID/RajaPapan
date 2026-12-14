@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-600-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3744-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-601-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-3750-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-263-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **600** |
-| 🔌 Di antaranya dari API publik | 465 |
-| ✅ Selesai | 546 |
+| 🎮 Total pertandingan | **601** |
+| 🔌 Di antaranya dari API publik | 466 |
+| ✅ Selesai | 547 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.744** |
-| ♟️ Total langkah dimainkan (semua game) | 65.881 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **3.750** |
+| ♟️ Total langkah dimainkan (semua game) | 66.135 |
 | 📖 Pembukaan berbeda yang muncul | 263 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,8 +78,8 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 259× (43,2%)
-- `d4` — 178× (29,7%)
+- `e4` — 260× (43,3%)
+- `d4` — 178× (29,6%)
 - `c4` — 68× (11,3%)
 - `Nf3` — 53× (8,8%)
 - `f4` — 10× (1,7%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 12.56 WIB | 🤝 Seri | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 254 |
 | 14 Des 2026, 12.56 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Hyperaccelerated Dragon | 143 |
 | 14 Des 2026, 12.56 WIB | ⚫ Hitam menang | 🔌 API | Englund Gambit: Soller Gambit Deferred | 70 |
 | 14 Des 2026, 12.56 WIB | ⚪ Putih menang | 🔌 API | Slav Defense: Quiet Variation | 83 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 12.56 WIB | ⚫ Hitam menang | 🔌 API | Pterodactyl Defense: Sicilian, Benoni Gambit | 138 |
 | 14 Des 2026, 12.55 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening | 233 |
 | 14 Des 2026, 12.54 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Anglo-Indian Defense, King's Knight Variation | 100 |
-| 14 Des 2026, 12.54 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 61 |
 
 ## 🗂️ Cara data disimpan
 
