@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T08:40:48.172Z",
- "games": 1121,
- "api": 986,
- "finished": 1067,
+ "updated": "2026-12-14T08:41:04.347Z",
+ "games": 1122,
+ "api": 987,
+ "finished": 1068,
  "abandoned": 54,
- "plies": 124424,
- "nodes": 7826,
+ "plies": 124587,
+ "nodes": 7832,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 508,
   "1/2-1/2": 77,
-  "1-0": 482
+  "1-0": 483
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 492,
+  "e4": 493,
   "Nf3": 100,
   "d4": 347,
   "Nc3": 15,
@@ -777,7 +777,7 @@
    "none": 1
   },
   "B15|Caro-Kann Defense: Gurgenidze System": {
-   "n": 1,
+   "n": 2,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -4190,25 +4190,6 @@
  },
  "recent": [
   {
-   "gid": "a199cy5eqa7i",
-   "d": "2026-12-14T07:45:44.233Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "afin1mwz4ku",
    "d": "2026-12-14T07:46:01.801Z",
    "c": {
@@ -7033,6 +7014,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Wheeler Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ajfn131coe",
+   "d": "2026-12-14T08:41:00.574Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 163,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B15|Caro-Kann Defense: Gurgenidze System",
     "rt": {},
     "acc": 0,
     "stars": 0,
