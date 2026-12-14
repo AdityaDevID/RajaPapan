@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:23:02.434Z",
- "games": 2399,
- "api": 2263,
- "finished": 2344,
+ "updated": "2026-12-14T16:23:14.874Z",
+ "games": 2400,
+ "api": 2264,
+ "finished": 2345,
  "abandoned": 55,
- "plies": 278435,
- "nodes": 16899,
+ "plies": 278585,
+ "nodes": 16903,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1088,
+  "0-1": 1089,
   "1/2-1/2": 166,
   "1-0": 1090
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1074,
   "Nf3": 192,
-  "d4": 768,
+  "d4": 769,
   "Nc3": 34,
   "g3": 29,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 41,
+   "n": 42,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6521,25 +6521,6 @@
  },
  "recent": [
   {
-   "gid": "a1yovect8xu5",
-   "d": "2026-12-14T15:19:57.886Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 264,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A58|Benko Gambit Accepted: Fully Accepted Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "af58124kr5y",
    "d": "2026-12-14T15:20:57.358Z",
    "c": {
@@ -9364,6 +9345,25 @@
     "col": "",
     "fm": "e4",
     "op": "C05|French Defense: Tarrasch Variation, Closed Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amvzwrdqdsg",
+   "d": "2026-12-14T16:23:05.632Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
