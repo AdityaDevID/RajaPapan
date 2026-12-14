@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:17:00.906Z",
- "games": 2702,
- "api": 2566,
- "finished": 2647,
+ "updated": "2026-12-14T18:17:48.292Z",
+ "games": 2703,
+ "api": 2567,
+ "finished": 2648,
  "abandoned": 55,
- "plies": 316243,
- "nodes": 18909,
+ "plies": 316296,
+ "nodes": 18918,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1216,
   "1/2-1/2": 192,
-  "1-0": 1239
+  "1-0": 1240
  },
  "out": {
   "user": 2,
@@ -73,7 +73,7 @@
   "e4": 1200,
   "Nf3": 221,
   "d4": 871,
-  "Nc3": 38,
+  "Nc3": 39,
   "g3": 32,
   "d3": 4,
   "f4": 32,
@@ -6967,28 +6967,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Van Geet Opening: Dunst-Perrenet Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1m8rea7jq5k",
-   "d": "2026-12-14T17:22:58.464Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 113,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening: Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ao04v83r5al",
    "d": "2026-12-14T17:23:16.459Z",
@@ -9814,6 +9804,25 @@
     "col": "",
     "fm": "e4",
     "op": "B00|Nimzowitsch Defense: Williams Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1l0tkng7vr6",
+   "d": "2026-12-14T18:17:44.374Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Dunst-Perrenet Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
