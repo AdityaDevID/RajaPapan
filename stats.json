@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:31:52.919Z",
- "games": 917,
- "api": 782,
- "finished": 863,
+ "updated": "2026-12-14T07:32:17.437Z",
+ "games": 918,
+ "api": 783,
+ "finished": 864,
  "abandoned": 54,
- "plies": 100359,
- "nodes": 6274,
+ "plies": 100626,
+ "nodes": 6282,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 408,
   "1/2-1/2": 59,
-  "1-0": 396
+  "1-0": 397
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 396,
+  "e4": 397,
   "Nf3": 82,
   "d4": 280,
   "Nc3": 14,
@@ -3565,28 +3565,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B03|Alekhine Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a5x5m45pbd4",
-   "d": "2026-12-14T06:45:49.489Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 85,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A49|Indian Defense: Przepiorka Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a235xhqkc8bq",
    "d": "2026-12-14T06:46:12.600Z",
@@ -6412,6 +6402,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ap86qw4pc7d",
+   "d": "2026-12-14T07:32:14.119Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 267,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B03|Alekhine Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
