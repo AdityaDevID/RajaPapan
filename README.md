@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1672-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11775-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1673-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-11779-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-585-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.672** |
-| 🔌 Di antaranya dari API publik | 1.536 |
-| ✅ Selesai | 1.617 |
+| 🎮 Total pertandingan | **1.673** |
+| 🔌 Di antaranya dari API publik | 1.537 |
+| ✅ Selesai | 1.618 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.775** |
-| ♟️ Total langkah dimainkan (semua game) | 189.751 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **11.779** |
+| ♟️ Total langkah dimainkan (semua game) | 189.906 |
 | 📖 Pembukaan berbeda yang muncul | 585 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 763× (45,6%)
+- `e4` — 764× (45,7%)
 - `d4` — 518× (31%)
-- `Nf3` — 143× (8,6%)
+- `Nf3` — 143× (8,5%)
 - `c4` — 137× (8,2%)
 - `Nc3` — 22× (1,3%)
 - `f4` — 22× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.58 WIB | ⚪ Putih menang | 🔌 API | Vienna Game: Falkbeer Variation | 155 |
 | 14 Des 2026, 18.58 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Marshall Variation | 167 |
 | 14 Des 2026, 18.58 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Accepted: Normal Variation | 146 |
 | 14 Des 2026, 18.58 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Declined Variation | 125 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.57 WIB | ⚫ Hitam menang | 🔌 API | London System | 104 |
 | 14 Des 2026, 18.57 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 66 |
 | 14 Des 2026, 18.57 WIB | ⚫ Hitam menang | 🔌 API | Caro-Kann Defense | 100 |
-| 14 Des 2026, 18.57 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Accepted: Classical Defense, Main Line | 102 |
 
 ## 🗂️ Cara data disimpan
 
