@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T00:45:25.643Z",
- "games": 381,
- "api": 247,
- "finished": 327,
+ "updated": "2026-12-14T00:49:39.694Z",
+ "games": 382,
+ "api": 248,
+ "finished": 328,
  "abandoned": 54,
- "plies": 41502,
- "nodes": 2333,
+ "plies": 41723,
+ "nodes": 2335,
  "accSum": 7199,
  "accN": 81,
  "starsSum": 244,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 166,
   "1/2-1/2": 41,
-  "1-0": 120
+  "1-0": 121
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 161,
+  "e4": 162,
   "Nf3": 33,
   "d4": 112,
   "Nc3": 3,
@@ -1070,7 +1070,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Marshall Variation": {
-   "n": 24,
+   "n": 25,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1674,25 +1674,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1xp725sl639",
-   "d": "2026-12-13T17:34:05.216Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1hkah47s2wj",
    "d": "2026-12-13T17:39:02.144Z",
@@ -4531,6 +4512,25 @@
     "col": "",
     "fm": "c4",
     "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11mec16zlth",
+   "d": "2026-12-14T00:49:31.685Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 221,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense: Marshall Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
