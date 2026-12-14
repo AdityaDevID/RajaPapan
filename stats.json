@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:33:32.435Z",
- "games": 926,
- "api": 791,
- "finished": 872,
+ "updated": "2026-12-14T07:33:50.649Z",
+ "games": 927,
+ "api": 792,
+ "finished": 873,
  "abandoned": 54,
- "plies": 101484,
- "nodes": 6346,
+ "plies": 101614,
+ "nodes": 6353,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 412,
+  "0-1": 413,
   "1/2-1/2": 59,
   "1-0": 401
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 398,
+  "e4": 399,
   "Nf3": 83,
   "d4": 283,
   "Nc3": 14,
@@ -3601,28 +3601,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Heinola-Deppe Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a24k4rcts1hf",
-   "d": "2026-12-14T06:49:14.697Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 177,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Slav Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ad7tntzftco",
    "d": "2026-12-14T06:49:38.351Z",
@@ -6448,6 +6438,25 @@
     "col": "",
     "fm": "d4",
     "op": "D07|Queen's Gambit Declined: Chigorin Defense, Main Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mindrw168i",
+   "d": "2026-12-14T07:33:46.867Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Heinola-Deppe Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
