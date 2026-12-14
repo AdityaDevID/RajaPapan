@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2279-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16063-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2280-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16070-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-697-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.279** |
-| 🔌 Di antaranya dari API publik | 2.143 |
-| ✅ Selesai | 2.224 |
+| 🎮 Total pertandingan | **2.280** |
+| 🔌 Di antaranya dari API publik | 2.144 |
+| ✅ Selesai | 2.225 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.063** |
-| ♟️ Total langkah dimainkan (semua game) | 263.976 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.070** |
+| ♟️ Total langkah dimainkan (semua game) | 264.060 |
 | 📖 Pembukaan berbeda yang muncul | 697 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 1.017× (44,6%)
-- `d4` — 731× (32,1%)
+- `d4` — 732× (32,1%)
 - `c4` — 187× (8,2%)
 - `Nf3` — 183× (8%)
 - `Nc3` — 34× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 22.31 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense: Fianchetto Variation | 84 |
 | 14 Des 2026, 22.31 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 115 |
 | 14 Des 2026, 22.30 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Keres Variation | 66 |
 | 14 Des 2026, 22.30 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 117 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 22.28 WIB | ⚫ Hitam menang | 🔌 API | Hungarian Opening | 138 |
 | 14 Des 2026, 22.28 WIB | ⚫ Hitam menang | 🔌 API | St. George Defense | 98 |
 | 14 Des 2026, 22.28 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 49 |
-| 14 Des 2026, 22.28 WIB | ⚫ Hitam menang | 🔌 API | Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation | 78 |
 
 ## 🗂️ Cara data disimpan
 
