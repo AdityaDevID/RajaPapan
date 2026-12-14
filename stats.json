@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:21:58.747Z",
- "games": 1915,
- "api": 1779,
- "finished": 1860,
+ "updated": "2026-12-14T13:22:14.317Z",
+ "games": 1916,
+ "api": 1780,
+ "finished": 1861,
  "abandoned": 55,
- "plies": 219038,
- "nodes": 13510,
+ "plies": 219151,
+ "nodes": 13520,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 869,
   "1/2-1/2": 124,
-  "1-0": 867
+  "1-0": 868
  },
  "out": {
   "user": 2,
@@ -77,7 +77,7 @@
   "g3": 17,
   "d3": 4,
   "f4": 24,
-  "c4": 157,
+  "c4": 158,
   "Nh3": 1,
   "b4": 8,
   "c3": 2,
@@ -579,7 +579,7 @@
    "none": 1
   },
   "A20|English Opening: King's English Variation": {
-   "n": 23,
+   "n": 24,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -5801,25 +5801,6 @@
  },
  "recent": [
   {
-   "gid": "a1d2tcxbe0tu",
-   "d": "2026-12-14T12:29:25.536Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C41|Philidor Defense: Albin-Blackburne Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "awvul50jz3a",
    "d": "2026-12-14T12:29:57.195Z",
    "c": {
@@ -8644,6 +8625,25 @@
     "col": "",
     "fm": "d4",
     "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1zh6guein3j",
+   "d": "2026-12-14T13:22:08.730Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A20|English Opening: King's English Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
