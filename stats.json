@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:51:46.685Z",
- "games": 2184,
- "api": 2048,
- "finished": 2129,
+ "updated": "2026-12-14T14:52:51.292Z",
+ "games": 2185,
+ "api": 2049,
+ "finished": 2130,
  "abandoned": 55,
- "plies": 252190,
- "nodes": 15419,
+ "plies": 252305,
+ "nodes": 15427,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 992,
   "1/2-1/2": 147,
-  "1-0": 990
+  "1-0": 991
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 967,
   "Nf3": 179,
-  "d4": 704,
+  "d4": 705,
   "Nc3": 34,
   "g3": 24,
   "d3": 4,
@@ -5493,7 +5493,7 @@
    "none": 0
   },
   "A46|Indian Defense: Spielmann-Indian": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6223,25 +6223,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a15aw9jo32bv",
-   "d": "2026-12-14T14:00:26.849Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 110,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A15|English Opening: Anglo-Indian Defense, King's Indian Formation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1q6g2erza88",
    "d": "2026-12-14T14:00:47.142Z",
@@ -9067,6 +9048,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "B40|Sicilian Defense: French Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vtnrdyloqg",
+   "d": "2026-12-14T14:52:47.234Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 115,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A46|Indian Defense: Spielmann-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
