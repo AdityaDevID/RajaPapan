@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:18:49.701Z",
- "games": 2090,
- "api": 1954,
- "finished": 2035,
+ "updated": "2026-12-14T14:19:08.719Z",
+ "games": 2091,
+ "api": 1955,
+ "finished": 2036,
  "abandoned": 55,
- "plies": 240677,
- "nodes": 14736,
+ "plies": 240726,
+ "nodes": 14743,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 954,
   "1/2-1/2": 136,
-  "1-0": 945
+  "1-0": 946
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 926,
+  "e4": 927,
   "Nf3": 174,
   "d4": 669,
   "Nc3": 32,
@@ -4638,7 +4638,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense: Modern Variation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6106,25 +6106,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a259jibwjdem",
-   "d": "2026-12-14T13:28:45.007Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2afo86erg1o",
    "d": "2026-12-14T13:27:57.260Z",
@@ -8950,6 +8931,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16ng23jfi17",
+   "d": "2026-12-14T14:18:28.364Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 49,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
