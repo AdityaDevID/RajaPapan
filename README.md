@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1472-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10384-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1473-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10389-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-547-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.472** |
-| 🔌 Di antaranya dari API publik | 1.336 |
-| ✅ Selesai | 1.417 |
+| 🎮 Total pertandingan | **1.473** |
+| 🔌 Di antaranya dari API publik | 1.337 |
+| ✅ Selesai | 1.418 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.384** |
-| ♟️ Total langkah dimainkan (semua game) | 166.900 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.389** |
+| ♟️ Total langkah dimainkan (semua game) | 166.986 |
 | 📖 Pembukaan berbeda yang muncul | 547 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 666× (45,2%)
+- `e4` — 667× (45,3%)
 - `d4` — 453× (30,8%)
 - `Nf3` — 125× (8,5%)
 - `c4` — 124× (8,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Falkbeer Variation | 86 |
 | 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | King's Knight Opening | 122 |
 | 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | 70 |
 | 14 Des 2026, 17.59 WIB | ⚫ Hitam menang | 🔌 API | Philidor Defense: Exchange Variation | 130 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 17.57 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Kan Variation, Knight Variation | 152 |
 | 14 Des 2026, 17.57 WIB | ⚫ Hitam menang | 🔌 API | Danish Gambit Accepted: Svenonius Defense | 172 |
 | 14 Des 2026, 17.56 WIB | ⚫ Hitam menang | 🔌 API | Sicilian Defense: Smith-Morra Gambit | 52 |
-| 14 Des 2026, 17.56 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game | 147 |
 
 ## 🗂️ Cara data disimpan
 
