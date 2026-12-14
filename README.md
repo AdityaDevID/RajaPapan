@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2377-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16749-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2378-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-16755-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-712-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.377** |
-| 🔌 Di antaranya dari API publik | 2.241 |
-| ✅ Selesai | 2.322 |
+| 🎮 Total pertandingan | **2.378** |
+| 🔌 Di antaranya dari API publik | 2.242 |
+| ✅ Selesai | 2.323 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.749** |
-| ♟️ Total langkah dimainkan (semua game) | 275.913 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **16.755** |
+| ♟️ Total langkah dimainkan (semua game) | 276.004 |
 | 📖 Pembukaan berbeda yang muncul | 712 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.063× (44,7%)
+- `e4` — 1.064× (44,7%)
 - `d4` — 763× (32,1%)
 - `c4` — 193× (8,1%)
 - `Nf3` — 190× (8%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 23.15 WIB | ⚪ Putih menang | 🔌 API | French Defense: Paulsen Variation | 91 |
 | 14 Des 2026, 23.15 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 101 |
 | 14 Des 2026, 23.14 WIB | ⚪ Putih menang | 🔌 API | Hungarian Opening | 59 |
 | 14 Des 2026, 23.14 WIB | ⚪ Putih menang | 🔌 API | Dutch Defense: Fianchetto Attack | 79 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 23.13 WIB | ⚪ Putih menang | 🔌 API | French Defense: Classical, 4. Bg5 | 81 |
 | 14 Des 2026, 23.11 WIB | ⚪ Putih menang | 🔌 API | Modern Defense | 93 |
 | 14 Des 2026, 23.10 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 189 |
-| 14 Des 2026, 23.09 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening: Slav Invitation | 95 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:15:20.454Z",
- "games": 2377,
- "api": 2241,
- "finished": 2322,
+ "updated": "2026-12-14T16:15:25.869Z",
+ "games": 2378,
+ "api": 2242,
+ "finished": 2323,
  "abandoned": 55,
- "plies": 275913,
- "nodes": 16749,
+ "plies": 276004,
+ "nodes": 16755,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1079,
   "1/2-1/2": 164,
-  "1-0": 1079
+  "1-0": 1080
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1063,
+  "e4": 1064,
   "Nf3": 190,
   "d4": 763,
   "Nc3": 34,
@@ -3801,7 +3801,7 @@
    "none": 0
   },
   "C10|French Defense: Paulsen Variation": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6502,25 +6502,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1umb3i30fzd",
-   "d": "2026-12-14T15:10:36.467Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 134,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Horwitz Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "arppx2u7vse",
    "d": "2026-12-14T15:11:50.173Z",
@@ -9346,6 +9327,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A06|Zukertort Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2a1c0p1yjl9",
+   "d": "2026-12-14T16:15:19.751Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
