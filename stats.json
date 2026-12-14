@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:12:59.382Z",
- "games": 2527,
- "api": 2391,
- "finished": 2472,
+ "updated": "2026-12-14T17:13:12.235Z",
+ "games": 2528,
+ "api": 2392,
+ "finished": 2473,
  "abandoned": 55,
- "plies": 294422,
- "nodes": 17746,
+ "plies": 294527,
+ "nodes": 17754,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1140,
   "1/2-1/2": 180,
-  "1-0": 1152
+  "1-0": 1153
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1130,
+  "e4": 1131,
   "Nf3": 200,
   "d4": 811,
   "Nc3": 35,
@@ -6715,28 +6715,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C43|Petrov's Defense: Modern Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2a1c0p1yjl9",
-   "d": "2026-12-14T16:15:19.751Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 91,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C10|French Defense: Paulsen Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aipatxsupod",
    "d": "2026-12-14T16:15:35.548Z",
@@ -9562,6 +9552,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae9olqirlgn",
+   "d": "2026-12-14T17:13:04.195Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C43|Petrov's Defense: Modern Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
