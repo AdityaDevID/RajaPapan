@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:52:09.800Z",
- "games": 783,
- "api": 648,
- "finished": 729,
+ "updated": "2026-12-14T06:52:49.763Z",
+ "games": 784,
+ "api": 649,
+ "finished": 730,
  "abandoned": 54,
- "plies": 85374,
- "nodes": 5224,
+ "plies": 85515,
+ "nodes": 5232,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 348,
   "1/2-1/2": 57,
-  "1-0": 324
+  "1-0": 325
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 342,
+  "e4": 343,
   "Nf3": 71,
   "d4": 235,
   "Nc3": 10,
@@ -678,7 +678,7 @@
    "none": 1
   },
   "B01|Scandinavian Defense": {
-   "n": 4,
+   "n": 5,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -3109,25 +3109,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1jf1bgernjf",
-   "d": "2026-12-14T06:06:34.279Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 42,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense: Hopton Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a913yd7b4nt",
    "d": "2026-12-14T06:06:39.267Z",
@@ -5953,6 +5934,25 @@
     "col": "",
     "fm": "d4",
     "op": "D02|Queen's Pawn Game: Zukertort Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a46pkxr1o7s",
+   "d": "2026-12-14T06:52:46.371Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B01|Scandinavian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

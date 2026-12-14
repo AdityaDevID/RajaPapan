@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-783-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5224-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-784-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-5232-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-335-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **783** |
-| 🔌 Di antaranya dari API publik | 648 |
-| ✅ Selesai | 729 |
+| 🎮 Total pertandingan | **784** |
+| 🔌 Di antaranya dari API publik | 649 |
+| ✅ Selesai | 730 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.224** |
-| ♟️ Total langkah dimainkan (semua game) | 85.374 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **5.232** |
+| ♟️ Total langkah dimainkan (semua game) | 85.515 |
 | 📖 Pembukaan berbeda yang muncul | 335 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,7 +78,7 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 342× (43,7%)
+- `e4` — 343× (43,8%)
 - `d4` — 235× (30%)
 - `c4` — 80× (10,2%)
 - `Nf3` — 71× (9,1%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.52 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense | 141 |
 | 14 Des 2026, 13.52 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Zukertort Variation | 95 |
 | 14 Des 2026, 13.50 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense | 283 |
 | 14 Des 2026, 13.50 WIB | ⚪ Putih menang | 🔌 API | King's Indian Attack | 87 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.49 WIB | 🤝 Seri | 🔌 API | Slav Indian | 177 |
 | 14 Des 2026, 13.48 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 80 |
 | 14 Des 2026, 13.48 WIB | ⚪ Putih menang | 🔌 API | Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Brandics Gambit | 155 |
-| 14 Des 2026, 13.48 WIB | ⚫ Hitam menang | 🔌 API | Slav Indian | 100 |
 
 ## 🗂️ Cara data disimpan
 
