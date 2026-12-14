@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2668-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18679-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2669-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-18685-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-756-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.668** |
-| 🔌 Di antaranya dari API publik | 2.532 |
-| ✅ Selesai | 2.613 |
+| 🎮 Total pertandingan | **2.669** |
+| 🔌 Di antaranya dari API publik | 2.533 |
+| ✅ Selesai | 2.614 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.679** |
-| ♟️ Total langkah dimainkan (semua game) | 311.978 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **18.685** |
+| ♟️ Total langkah dimainkan (semua game) | 312.056 |
 | 📖 Pembukaan berbeda yang muncul | 756 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.189× (44,6%)
+- `e4` — 1.189× (44,5%)
 - `d4` — 856× (32,1%)
+- `Nf3` — 219× (8,2%)
 - `c4` — 219× (8,2%)
-- `Nf3` — 218× (8,2%)
 - `Nc3` — 37× (1,4%)
 - `g3` — 32× (1,2%)
 - `f4` — 32× (1,2%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 15 Des 2026, 01.07 WIB | ⚫ Hitam menang | 🔌 API | English Opening: Caro-Kann Defensive System | 78 |
 | 15 Des 2026, 01.07 WIB | ⚪ Putih menang | 🔌 API | Scandinavian Defense: Kiel Variation | 75 |
 | 15 Des 2026, 01.07 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 161 |
 | 15 Des 2026, 01.07 WIB | ⚫ Hitam menang | 🔌 API | Dutch Defense | 74 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 15 Des 2026, 01.05 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Ragozin Defense | 101 |
 | 15 Des 2026, 01.04 WIB | ⚫ Hitam menang | 🔌 API | Benoni Defense: Old Benoni | 86 |
 | 15 Des 2026, 01.03 WIB | ⚪ Putih menang | 🔌 API | Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation | 149 |
-| 15 Des 2026, 01.02 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Keres Variation | 225 |
 
 ## 🗂️ Cara data disimpan
 
