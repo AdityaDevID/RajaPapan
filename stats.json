@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:41:31.398Z",
- "games": 755,
- "api": 620,
- "finished": 701,
+ "updated": "2026-12-14T06:41:56.416Z",
+ "games": 756,
+ "api": 621,
+ "finished": 702,
  "abandoned": 54,
- "plies": 82068,
- "nodes": 5014,
+ "plies": 82123,
+ "nodes": 5022,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 338,
   "1/2-1/2": 55,
-  "1-0": 308
+  "1-0": 309
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 329,
   "Nf3": 69,
-  "d4": 224,
+  "d4": 225,
   "Nc3": 10,
   "g3": 5,
   "d3": 4,
@@ -3016,28 +3016,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "D16|Slav Defense: Alapin Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ftg5buamfy",
-   "d": "2026-12-14T05:58:42.869Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 159,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D06|Queen's Gambit Declined: Marshall Defense, Tan Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "at8hfhknm0p",
    "d": "2026-12-14T05:59:03.195Z",
@@ -5863,6 +5853,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Queen's Pawn Game",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aftbjlgmcms",
+   "d": "2026-12-14T06:41:52.796Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 55,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D16|Slav Defense: Alapin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
