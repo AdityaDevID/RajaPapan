@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:37:45.783Z",
- "games": 1967,
- "api": 1831,
- "finished": 1912,
+ "updated": "2026-12-14T13:38:02.029Z",
+ "games": 1968,
+ "api": 1832,
+ "finished": 1913,
  "abandoned": 55,
- "plies": 225660,
- "nodes": 13868,
+ "plies": 225745,
+ "nodes": 13872,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 893,
   "1/2-1/2": 127,
-  "1-0": 892
+  "1-0": 893
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 882,
+  "e4": 883,
   "Nf3": 166,
   "d4": 625,
   "Nc3": 29,
@@ -5878,28 +5878,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B25|Sicilian Defense: Closed": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1sabz1a0580",
-   "d": "2026-12-14T12:49:07.083Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 195,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Bronstein Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aui3btbztot",
    "d": "2026-12-14T12:49:12.952Z",
@@ -8725,6 +8715,25 @@
     "col": "",
     "fm": "e4",
     "op": "B28|Sicilian Defense: O'Kelly Variation, Normal System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16ev2xo7120",
+   "d": "2026-12-14T13:37:58.004Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 85,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B25|Sicilian Defense: Closed",
     "rt": {},
     "acc": 0,
     "stars": 0,
