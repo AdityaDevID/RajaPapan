@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:17:11.844Z",
- "games": 2085,
- "api": 1949,
- "finished": 2030,
+ "updated": "2026-12-14T14:17:20.177Z",
+ "games": 2086,
+ "api": 1950,
+ "finished": 2031,
  "abandoned": 55,
- "plies": 239852,
- "nodes": 14706,
+ "plies": 240043,
+ "nodes": 14714,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 953,
   "1/2-1/2": 135,
-  "1-0": 942
+  "1-0": 943
  },
  "out": {
   "user": 2,
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 925,
-  "Nf3": 173,
+  "Nf3": 174,
   "d4": 667,
   "Nc3": 32,
   "g3": 20,
@@ -3279,7 +3279,7 @@
    "none": 0
   },
   "D11|Slav Defense: Modern Line": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6097,25 +6097,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a44hyo4cze2",
-   "d": "2026-12-14T13:27:38.567Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A40|Queen's Pawn Game: Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1mdhba6vjc9",
    "d": "2026-12-14T13:27:48.991Z",
@@ -8941,6 +8922,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6shw8tmn8d",
+   "d": "2026-12-14T14:17:07.217Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D11|Slav Defense: Modern Line",
     "rt": {},
     "acc": 0,
     "stars": 0,

@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-2085-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14706-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-2086-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-14714-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-667-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **2.085** |
-| 🔌 Di antaranya dari API publik | 1.949 |
-| ✅ Selesai | 2.030 |
+| 🎮 Total pertandingan | **2.086** |
+| 🔌 Di antaranya dari API publik | 1.950 |
+| ✅ Selesai | 2.031 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.706** |
-| ♟️ Total langkah dimainkan (semua game) | 239.852 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **14.714** |
+| ♟️ Total langkah dimainkan (semua game) | 240.043 |
 | 📖 Pembukaan berbeda yang muncul | 667 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 925× (44,4%)
+- `e4` — 925× (44,3%)
 - `d4` — 667× (32%)
-- `Nf3` — 173× (8,3%)
+- `Nf3` — 174× (8,3%)
 - `c4` — 173× (8,3%)
 - `Nc3` — 32× (1,5%)
 - `f4` — 28× (1,3%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 21.17 WIB | ⚪ Putih menang | 🔌 API | Slav Defense: Modern Line | 191 |
 | 14 Des 2026, 21.17 WIB | ⚫ Hitam menang | 🔌 API | Modern Defense | 112 |
 | 14 Des 2026, 21.16 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening | 204 |
 | 14 Des 2026, 21.16 WIB | ⚪ Putih menang | 🔌 API | King's Pawn Game: Tayler Opening | 165 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 21.14 WIB | ⚪ Putih menang | 🔌 API | Queen's Pawn Game: Modern Defense | 89 |
 | 14 Des 2026, 21.13 WIB | ⚪ Putih menang | 🔌 API | Philidor Defense | 197 |
 | 14 Des 2026, 21.13 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 97 |
-| 14 Des 2026, 21.13 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game: Modern Defense | 126 |
 
 ## 🗂️ Cara data disimpan
 
