@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:31:08.524Z",
- "games": 719,
- "api": 584,
- "finished": 665,
+ "updated": "2026-12-14T06:31:13.623Z",
+ "games": 720,
+ "api": 585,
+ "finished": 666,
  "abandoned": 54,
- "plies": 78319,
- "nodes": 4711,
+ "plies": 78396,
+ "nodes": 4719,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 321,
   "1/2-1/2": 55,
-  "1-0": 289
+  "1-0": 290
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 314,
+  "e4": 315,
   "Nf3": 63,
   "d4": 214,
   "Nc3": 9,
@@ -2899,28 +2899,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|French Defense: St. George Defense, Sanky-George Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1ogpumw264d",
-   "d": "2026-12-14T05:48:17.661Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B50|Sicilian Defense: Modern Variations, Anti-Qxd4 Move Order",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "ae3ol6k25mm",
    "d": "2026-12-14T05:48:39.278Z",
@@ -5746,6 +5736,25 @@
     "col": "",
     "fm": "e4",
     "op": "C30|King's Gambit Declined: Petrov's Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a123x5xoesmk",
+   "d": "2026-12-14T06:31:05.965Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 77,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|French Defense: St. George Defense, Sanky-George Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
