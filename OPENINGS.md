@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.48 WIB · 334 pembukaan berbeda dari 776 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.49 WIB · 334 pembukaan berbeda dari 777 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -41,20 +41,20 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 32 | D02 | Queen's Pawn Game: Symmetrical Variation | **5** | 0 / 0 | 0 | 0 | 0 |
 | 33 | B01 | Scandinavian Defense: Icelandic-Palme Gambit | **5** | 0 / 0 | 0 | 0 | 0 |
 | 34 | B27 | Sicilian Defense: Hyperaccelerated Dragon | **5** | 1 / 0 | 0 | 0 | 1 |
-| 35 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 36 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
-| 37 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
-| 38 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
-| 39 | C00 | French Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
-| 40 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
-| 41 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
-| 42 | D30 | Queen's Gambit Declined | **4** | 0 / 0 | 0 | 0 | 0 |
-| 43 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
-| 44 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
-| 45 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
-| 46 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
-| 47 | B21 | Sicilian Defense: Smith-Morra Gambit | **4** | 1 / 0 | 0 | 0 | 1 |
-| 48 | A50 | Slav Indian | **4** | 0 / 0 | 0 | 0 | 0 |
+| 35 | A50 | Slav Indian | **5** | 0 / 0 | 0 | 0 | 0 |
+| 36 | B02 | Alekhine Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 37 | A02 | Bird Opening | **4** | 2 / 0 | 0 | 0 | 2 |
+| 38 | A80 | Dutch Defense | **4** | 2 / 0 | 0 | 0 | 2 |
+| 39 | A17 | English Opening: Anglo-Indian Defense, Hedgehog System | **4** | 0 / 0 | 0 | 0 | 0 |
+| 40 | C00 | French Defense: Normal Variation | **4** | 0 / 0 | 0 | 0 | 0 |
+| 41 | A00 | Hungarian Opening | **4** | 1 / 0 | 0 | 0 | 1 |
+| 42 | A50 | Mexican Defense: Horsefly Gambit | **4** | 0 / 0 | 0 | 0 | 0 |
+| 43 | D30 | Queen's Gambit Declined | **4** | 0 / 0 | 0 | 0 | 0 |
+| 44 | B01 | Scandinavian Defense | **4** | 1 / 0 | 0 | 0 | 0 |
+| 45 | B01 | Scandinavian Defense: Panov Transfer | **4** | 1 / 0 | 0 | 0 | 0 |
+| 46 | B20 | Sicilian Defense | **4** | 3 / 0 | 0 | 0 | 2 |
+| 47 | B23 | Sicilian Defense: Closed, Traditional | **4** | 3 / 0 | 0 | 0 | 3 |
+| 48 | B21 | Sicilian Defense: Smith-Morra Gambit | **4** | 1 / 0 | 0 | 0 | 1 |
 | 49 | A00 | Van Geet Opening | **4** | 1 / 0 | 0 | 0 | 1 |
 | 50 | B02 | Alekhine Defense: Scandinavian Variation, Geschev Gambit | **3** | 3 / 0 | 0 | 0 | 2 |
 | 51 | A00 | Barnes Opening | **3** | 2 / 0 | 0 | 0 | 1 |
