@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:08:25.504Z",
- "games": 2363,
- "api": 2227,
- "finished": 2308,
+ "updated": "2026-12-14T16:08:55.449Z",
+ "games": 2364,
+ "api": 2228,
+ "finished": 2309,
  "abandoned": 55,
- "plies": 274396,
- "nodes": 16643,
+ "plies": 274472,
+ "nodes": 16652,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1076,
+  "0-1": 1077,
   "1/2-1/2": 164,
   "1-0": 1068
  },
@@ -82,7 +82,7 @@
   "b4": 8,
   "c3": 2,
   "h4": 4,
-  "g4": 5,
+  "g4": 6,
   "h3": 3,
   "a4": 1,
   "f3": 2,
@@ -6472,28 +6472,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A00|Grob Opening: Spike, Hurst Attack": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "atyxmf0mdus",
-   "d": "2026-12-14T15:03:21.539Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B06|Modern Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2d8yw6awdd6",
    "d": "2026-12-14T15:03:56.318Z",
@@ -9319,6 +9309,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aigyk9h31sw",
+   "d": "2026-12-14T16:08:51.070Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 76,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "g4",
+    "op": "A00|Grob Opening: Spike, Hurst Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
