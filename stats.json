@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T12:57:28.431Z",
- "games": 1843,
- "api": 1707,
- "finished": 1788,
+ "updated": "2026-12-14T12:57:56.305Z",
+ "games": 1844,
+ "api": 1708,
+ "finished": 1789,
  "abandoned": 55,
- "plies": 210396,
- "nodes": 13022,
+ "plies": 210557,
+ "nodes": 13027,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 836,
   "1/2-1/2": 119,
-  "1-0": 833
+  "1-0": 834
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 832,
   "Nf3": 159,
-  "d4": 576,
+  "d4": 577,
   "Nc3": 25,
   "g3": 17,
   "d3": 4,
@@ -1956,7 +1956,7 @@
    "none": 0
   },
   "A50|Slav Indian": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a2g3tvk8r8xh",
-   "d": "2026-12-14T12:04:51.947Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 88,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E62|King's Indian Defense: Fianchetto Variation, Delayed Fianchetto",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "af4s3uh8uu3",
    "d": "2026-12-14T12:04:47.439Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "f4",
     "op": "A03|Bird Opening: Dutch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ar9kttplu4b",
+   "d": "2026-12-14T12:57:51.765Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 161,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Slav Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
