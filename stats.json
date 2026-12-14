@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:29:26.886Z",
- "games": 492,
- "api": 357,
- "finished": 438,
+ "updated": "2026-12-14T05:29:39.834Z",
+ "games": 493,
+ "api": 358,
+ "finished": 439,
  "abandoned": 54,
- "plies": 55691,
- "nodes": 2824,
+ "plies": 55859,
+ "nodes": 2835,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 217,
+  "0-1": 218,
   "1/2-1/2": 46,
   "1-0": 175
  },
@@ -79,7 +79,7 @@
   "f4": 9,
   "c4": 59,
   "Nh3": 1,
-  "b4": 3,
+  "b4": 4,
   "c3": 1,
   "h4": 2,
   "g4": 2,
@@ -1809,7 +1809,7 @@
    "none": 0
   },
   "A00|Polish Opening": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1936,25 +1936,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a33qkqitnss",
-   "d": "2026-12-13T22:47:43.029Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 261,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a15suxar9qp0",
    "d": "2026-12-13T22:50:43.134Z",
@@ -4787,6 +4768,25 @@
     "col": "",
     "fm": "e4",
     "op": "B61|Sicilian Defense: Richter-Rauzer Variation, Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1pp9hc4utvx",
+   "d": "2026-12-14T05:29:29.053Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 168,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "b4",
+    "op": "A00|Polish Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
