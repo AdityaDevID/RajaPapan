@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T09:53:32.185Z",
- "games": 1290,
- "api": 1154,
- "finished": 1235,
+ "updated": "2026-12-14T09:53:34.759Z",
+ "games": 1291,
+ "api": 1155,
+ "finished": 1236,
  "abandoned": 55,
- "plies": 144571,
- "nodes": 9048,
+ "plies": 144836,
+ "nodes": 9056,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -15,7 +15,7 @@
  "results": {
   "*": 55,
   "0-1": 577,
-  "1/2-1/2": 85,
+  "1/2-1/2": 86,
   "1-0": 573
  },
  "out": {
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 585,
+  "e4": 586,
   "Nf3": 106,
   "d4": 390,
   "Nc3": 16,
@@ -4636,28 +4636,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B12|Caro-Kann Defense: Modern Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "az6y2f5lumn",
-   "d": "2026-12-14T08:50:21.445Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 239,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Normal Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "antaucdox9g",
    "d": "2026-12-14T08:51:13.879Z",
@@ -7490,6 +7480,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense: Standard Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1d7joj7pt5r",
+   "d": "2026-12-14T09:53:01.879Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 265,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense: Modern Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
