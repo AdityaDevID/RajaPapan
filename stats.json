@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:05:47.891Z",
- "games": 2662,
- "api": 2526,
- "finished": 2607,
+ "updated": "2026-12-14T18:06:04.214Z",
+ "games": 2663,
+ "api": 2527,
+ "finished": 2608,
  "abandoned": 55,
- "plies": 311266,
- "nodes": 18641,
+ "plies": 311438,
+ "nodes": 18647,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1205,
+  "0-1": 1206,
   "1/2-1/2": 188,
   "1-0": 1214
  },
@@ -71,7 +71,7 @@
  },
  "firstMoves": {
   "e4": 1188,
-  "Nf3": 215,
+  "Nf3": 216,
   "d4": 854,
   "Nc3": 37,
   "g3": 32,
@@ -1992,7 +1992,7 @@
    "none": 0
   },
   "D05|Queen's Pawn Game: Colle System": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6899,25 +6899,6 @@
  },
  "recent": [
   {
-   "gid": "a13zszanyzsj",
-   "d": "2026-12-14T17:05:42.719Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 74,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D11|Slav Defense: Modern Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1pmb0jp9mhn",
    "d": "2026-12-14T17:06:19.679Z",
    "c": {
@@ -9742,6 +9723,25 @@
     "col": "",
     "fm": "d4",
     "op": "D38|Queen's Gambit Declined: Ragozin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aow7cuswxzg",
+   "d": "2026-12-14T18:05:35.836Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 172,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nf3",
+    "op": "D05|Queen's Pawn Game: Colle System",
     "rt": {},
     "acc": 0,
     "stars": 0,

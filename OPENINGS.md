@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 15 Des 2026, 01.05 WIB · 756 pembukaan berbeda dari 2.662 pertandingan._
+_Diperbarui otomatis · 15 Des 2026, 01.06 WIB · 756 pembukaan berbeda dari 2.663 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -80,18 +80,18 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 71 | C00 | French Defense: St. George Defense | **8** | 0 / 0 | 0 | 0 | 0 |
 | 72 | A48 | London System | **8** | 0 / 0 | 0 | 0 | 0 |
 | 73 | A50 | Queen's Indian Accelerated | **8** | 0 / 0 | 0 | 0 | 0 |
-| 74 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
-| 75 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
-| 76 | D11 | Slav Defense: Modern Line | **8** | 0 / 0 | 0 | 0 | 0 |
-| 77 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
-| 78 | A06 | Zukertort Opening: Tennison Gambit | **8** | 1 / 1 | 0 | 0 | 1 |
-| 79 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
-| 80 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 81 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
-| 82 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
-| 83 | C41 | Philidor Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 84 | D38 | Queen's Gambit Declined: Ragozin Defense | **7** | 0 / 0 | 0 | 0 | 0 |
-| 85 | D05 | Queen's Pawn Game: Colle System | **7** | 0 / 0 | 0 | 0 | 0 |
+| 74 | D05 | Queen's Pawn Game: Colle System | **8** | 0 / 0 | 0 | 0 | 0 |
+| 75 | C45 | Scotch Game: Romanishin Variation | **8** | 1 / 0 | 0 | 0 | 1 |
+| 76 | B23 | Sicilian Defense: Closed, Traditional | **8** | 3 / 0 | 0 | 0 | 3 |
+| 77 | D11 | Slav Defense: Modern Line | **8** | 0 / 0 | 0 | 0 | 0 |
+| 78 | A00 | Van Geet Opening | **8** | 1 / 0 | 0 | 0 | 1 |
+| 79 | A06 | Zukertort Opening: Tennison Gambit | **8** | 1 / 1 | 0 | 0 | 1 |
+| 80 | A81 | Dutch Defense: Fianchetto Attack | **7** | 0 / 0 | 0 | 0 | 0 |
+| 81 | C10 | French Defense: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 82 | C00 | French Defense: Queen's Knight | **7** | 0 / 0 | 0 | 0 | 0 |
+| 83 | E33 | Nimzo-Indian Defense: Classical Variation, Zurich Variation | **7** | 0 / 0 | 0 | 0 | 0 |
+| 84 | C41 | Philidor Defense | **7** | 0 / 0 | 0 | 0 | 0 |
+| 85 | D38 | Queen's Gambit Declined: Ragozin Defense | **7** | 0 / 0 | 0 | 0 | 0 |
 | 86 | B32 | Sicilian Defense: Open | **7** | 0 / 0 | 0 | 0 | 0 |
 | 87 | C26 | Vienna Game: Falkbeer Variation | **7** | 0 / 0 | 0 | 0 | 0 |
 | 88 | C25 | Vienna Game: Paulsen Variation | **7** | 0 / 0 | 0 | 0 | 0 |
