@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T18:09:34.579Z",
- "games": 2679,
- "api": 2543,
- "finished": 2624,
+ "updated": "2026-12-14T18:09:41.097Z",
+ "games": 2680,
+ "api": 2544,
+ "finished": 2625,
  "abandoned": 55,
- "plies": 313410,
- "nodes": 18744,
+ "plies": 313574,
+ "nodes": 18753,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1211,
+  "0-1": 1212,
   "1/2-1/2": 190,
   "1-0": 1223
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1193,
   "Nf3": 219,
-  "d4": 861,
+  "d4": 862,
   "Nc3": 37,
   "g3": 32,
   "d3": 4,
@@ -2622,7 +2622,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Chigorin Variation, Irish Gambit": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6917,25 +6917,6 @@
  },
  "recent": [
   {
-   "gid": "av1viq708rn",
-   "d": "2026-12-14T17:14:11.863Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Queen's Indian Accelerated",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a26i6ylzwv0y",
    "d": "2026-12-14T17:14:27.566Z",
    "c": {
@@ -9760,6 +9741,25 @@
     "col": "",
     "fm": "e4",
     "op": "C54|Italian Game: Giuoco Piano, Cracow Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qgry8s7ftu",
+   "d": "2026-12-14T18:09:36.911Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 164,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Chigorin Variation, Irish Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
