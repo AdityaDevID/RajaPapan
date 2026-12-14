@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.20 WIB · 713 pembukaan berbeda dari 2.392 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.21 WIB · 713 pembukaan berbeda dari 2.393 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -39,8 +39,8 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 30 | A30 | English Opening: Symmetrical Variation | **14** | 0 / 0 | 0 | 0 | 0 |
 | 31 | A00 | Hungarian Opening | **14** | 1 / 0 | 0 | 0 | 1 |
 | 32 | C40 | King's Knight Opening | **14** | 0 / 0 | 0 | 0 | 0 |
-| 33 | C40 | Elephant Gambit | **13** | 0 / 0 | 0 | 0 | 0 |
-| 34 | B01 | Scandinavian Defense: Kiel Variation | **13** | 0 / 0 | 0 | 0 | 0 |
+| 33 | B01 | Scandinavian Defense: Kiel Variation | **14** | 0 / 0 | 0 | 0 | 0 |
+| 34 | C40 | Elephant Gambit | **13** | 0 / 0 | 0 | 0 | 0 |
 | 35 | A15 | English Opening: Anglo-Indian Defense | **12** | 0 / 0 | 0 | 0 | 0 |
 | 36 | C00 | French Defense: St. George Defense, Three Pawn Attack | **12** | 0 / 0 | 0 | 0 | 0 |
 | 37 | B06 | Modern Defense | **12** | 0 / 0 | 0 | 0 | 0 |
