@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:15:44.690Z",
- "games": 2240,
- "api": 2104,
- "finished": 2185,
+ "updated": "2026-12-14T15:16:01.051Z",
+ "games": 2241,
+ "api": 2105,
+ "finished": 2186,
  "abandoned": 55,
- "plies": 259104,
- "nodes": 15807,
+ "plies": 259177,
+ "nodes": 15812,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1018,
   "1/2-1/2": 150,
-  "1-0": 1017
+  "1-0": 1018
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 995,
+  "e4": 996,
   "Nf3": 181,
   "d4": 723,
   "Nc3": 34,
@@ -6310,28 +6310,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "B72|Sicilian Defense: Dragon Variation, Classical Variation, Amsterdam Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a16ng23jfi17",
-   "d": "2026-12-14T14:18:28.364Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 49,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense: Modern Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aaq0jvwxszg",
    "d": "2026-12-14T14:19:10.244Z",
@@ -9157,6 +9147,25 @@
     "col": "",
     "fm": "Nf3",
     "op": "A05|King's Indian Attack: Symmetrical Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aghrgb2biyt",
+   "d": "2026-12-14T15:15:55.515Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 73,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B72|Sicilian Defense: Dragon Variation, Classical Variation, Amsterdam Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
