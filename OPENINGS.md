@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 23.13 WIB · 711 pembukaan berbeda dari 2.373 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 23.14 WIB · 712 pembukaan berbeda dari 2.374 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -710,13 +710,14 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 701 | C27 | Vienna Game: Frankenstein-Dracula Variation | **1** | 0 / 0 | 0 | 0 | 0 |
 | 702 | C25 | Vienna Game: Giraffe Attack | **1** | 0 / 0 | 0 | 0 | 0 |
 | 703 | C26 | Vienna Game: Mieses Variation, Erben Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 704 | B00 | Ware Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 705 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 706 | A04 | Zukertort Defense: Kingside Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 707 | A04 | Zukertort Opening: Arctic Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 708 | A04 | Zukertort Opening: Basman Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 709 | A04 | Zukertort Opening: Queen's Gambit Invitation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 710 | A06 | Zukertort Opening: Santasiere's Folly | **1** | 0 / 0 | 0 | 0 | 0 |
-| 711 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 704 | C28 | Vienna Game: Stanley Variation, Three Knights Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 705 | B00 | Ware Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 706 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 707 | A04 | Zukertort Defense: Kingside Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 708 | A04 | Zukertort Opening: Arctic Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 709 | A04 | Zukertort Opening: Basman Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 710 | A04 | Zukertort Opening: Queen's Gambit Invitation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 711 | A06 | Zukertort Opening: Santasiere's Folly | **1** | 0 / 0 | 0 | 0 | 0 |
+| 712 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)

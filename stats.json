@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T16:13:47.165Z",
- "games": 2373,
- "api": 2237,
- "finished": 2318,
+ "updated": "2026-12-14T16:14:17.874Z",
+ "games": 2374,
+ "api": 2238,
+ "finished": 2319,
  "abandoned": 55,
- "plies": 275537,
- "nodes": 16717,
+ "plies": 275674,
+ "nodes": 16723,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1079,
   "1/2-1/2": 164,
-  "1-0": 1075
+  "1-0": 1076
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1062,
+  "e4": 1063,
   "Nf3": 189,
   "d4": 762,
   "Nc3": 34,
@@ -6490,28 +6490,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C28|Vienna Game: Stanley Variation, Three Knights Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1zfompoxbe3",
-   "d": "2026-12-14T15:10:10.766Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 128,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a7j164yu0m6",
    "d": "2026-12-14T15:10:11.990Z",
@@ -9337,6 +9327,25 @@
     "col": "",
     "fm": "e4",
     "op": "C00|French Defense: Normal Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a20zn31pytpe",
+   "d": "2026-12-14T16:14:13.465Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C28|Vienna Game: Stanley Variation, Three Knights Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
