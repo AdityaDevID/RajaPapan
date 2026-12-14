@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:34:37.272Z",
- "games": 2139,
- "api": 2003,
- "finished": 2084,
+ "updated": "2026-12-14T14:34:55.465Z",
+ "games": 2140,
+ "api": 2004,
+ "finished": 2085,
  "abandoned": 55,
- "plies": 246161,
- "nodes": 15076,
+ "plies": 246211,
+ "nodes": 15084,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 974,
+  "0-1": 975,
   "1/2-1/2": 143,
   "1-0": 967
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 955,
   "Nf3": 174,
-  "d4": 685,
+  "d4": 686,
   "Nc3": 33,
   "g3": 23,
   "d3": 4,
@@ -588,7 +588,7 @@
    "none": 1
   },
   "D00|Queen's Pawn Game": {
-   "n": 34,
+   "n": 35,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -6179,25 +6179,6 @@
  },
  "recent": [
   {
-   "gid": "a22a5xpq8dyx",
-   "d": "2026-12-14T13:44:27.385Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 90,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D15|Slav Defense: Schlechter Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a21myiew6s1j",
    "d": "2026-12-14T13:45:48.845Z",
    "c": {
@@ -9022,6 +9003,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aiu2qpr6fwq",
+   "d": "2026-12-14T14:34:41.451Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 50,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
