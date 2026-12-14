@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:06:37.620Z",
- "games": 1866,
- "api": 1730,
- "finished": 1811,
+ "updated": "2026-12-14T13:07:14.463Z",
+ "games": 1867,
+ "api": 1731,
+ "finished": 1812,
  "abandoned": 55,
- "plies": 213166,
- "nodes": 13180,
+ "plies": 213278,
+ "nodes": 13187,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 844,
+  "0-1": 845,
   "1/2-1/2": 120,
   "1-0": 847
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 839,
+  "e4": 840,
   "Nf3": 159,
   "d4": 587,
   "Nc3": 27,
@@ -2487,7 +2487,7 @@
    "none": 0
   },
   "C00|Rat Defense: Small Center Defense": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5702,25 +5702,6 @@
  },
  "recent": [
   {
-   "gid": "a1koga10adbi",
-   "d": "2026-12-14T12:13:10.902Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 94,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "ac58yrl0n50",
    "d": "2026-12-14T12:13:36.240Z",
    "c": {
@@ -8545,6 +8526,25 @@
     "col": "",
     "fm": "c4",
     "op": "A20|English Opening: King's English Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1z23yledyh0",
+   "d": "2026-12-14T13:07:07.600Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|Rat Defense: Small Center Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
