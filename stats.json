@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T11:10:09.675Z",
- "games": 1510,
- "api": 1374,
- "finished": 1455,
+ "updated": "2026-12-14T11:10:52.692Z",
+ "games": 1511,
+ "api": 1375,
+ "finished": 1456,
  "abandoned": 55,
- "plies": 171086,
- "nodes": 10647,
+ "plies": 171154,
+ "nodes": 10654,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 685,
+  "0-1": 686,
   "1/2-1/2": 96,
   "1-0": 674
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 690,
   "Nf3": 126,
-  "d4": 463,
+  "d4": 464,
   "Nc3": 21,
   "g3": 13,
   "d3": 4,
@@ -1947,7 +1947,7 @@
    "none": 0
   },
   "A53|Old Indian Defense": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5090,25 +5090,6 @@
  },
  "recent": [
   {
-   "gid": "a2cnrcjt677l",
-   "d": "2026-12-14T10:24:25.473Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 161,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A06|Nimzo-Larsen Attack: Classical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a129wkm0n66x",
    "d": "2026-12-14T10:25:01.327Z",
    "c": {
@@ -7933,6 +7914,25 @@
     "col": "",
     "fm": "e4",
     "op": "A43|Benoni Defense: French Benoni",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1hj09cjul0k",
+   "d": "2026-12-14T11:10:49.076Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A53|Old Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,

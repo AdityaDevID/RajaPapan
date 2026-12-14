@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-1510-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10647-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-1511-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-10654-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-555-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **1.510** |
-| 🔌 Di antaranya dari API publik | 1.374 |
-| ✅ Selesai | 1.455 |
+| 🎮 Total pertandingan | **1.511** |
+| 🔌 Di antaranya dari API publik | 1.375 |
+| ✅ Selesai | 1.456 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.647** |
-| ♟️ Total langkah dimainkan (semua game) | 171.086 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **10.654** |
+| ♟️ Total langkah dimainkan (semua game) | 171.154 |
 | 📖 Pembukaan berbeda yang muncul | 555 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -79,7 +79,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## ♟️ Langkah pertama (Putih)
 
 - `e4` — 690× (45,7%)
-- `d4` — 463× (30,7%)
+- `d4` — 464× (30,7%)
 - `Nf3` — 126× (8,3%)
 - `c4` — 126× (8,3%)
 - `Nc3` — 21× (1,4%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 18.10 WIB | ⚫ Hitam menang | 🔌 API | Old Indian Defense | 68 |
 | 14 Des 2026, 18.10 WIB | ⚪ Putih menang | 🔌 API | Benoni Defense: French Benoni | 83 |
 | 14 Des 2026, 18.09 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: Open | 51 |
 | 14 Des 2026, 18.09 WIB | ⚫ Hitam menang | 🔌 API | Queen's Pawn Game | 84 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 18.08 WIB | ⚫ Hitam menang | 🔌 API | Vienna Game: Falkbeer Variation | 74 |
 | 14 Des 2026, 18.08 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 137 |
 | 14 Des 2026, 18.07 WIB | ⚫ Hitam menang | 🔌 API | Tarrasch Defense | 158 |
-| 14 Des 2026, 18.07 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense: O'Kelly Variation, Yerevan System | 91 |
 
 ## 🗂️ Cara data disimpan
 
