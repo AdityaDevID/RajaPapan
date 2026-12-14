@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:34:59.096Z",
- "games": 1959,
- "api": 1823,
- "finished": 1904,
+ "updated": "2026-12-14T13:35:22.541Z",
+ "games": 1960,
+ "api": 1824,
+ "finished": 1905,
  "abandoned": 55,
- "plies": 224600,
- "nodes": 13814,
+ "plies": 224741,
+ "nodes": 13821,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 889,
   "1/2-1/2": 127,
-  "1-0": 888
+  "1-0": 889
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 879,
   "Nf3": 166,
-  "d4": 620,
+  "d4": 621,
   "Nc3": 29,
   "g3": 17,
   "d3": 4,
@@ -1236,7 +1236,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: London System": {
-   "n": 37,
+   "n": 38,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5873,25 +5873,6 @@
  },
  "recent": [
   {
-   "gid": "a14a054l59ph",
-   "d": "2026-12-14T12:45:19.209Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 180,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "h3",
-    "op": "A00|Clemenz Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1ze7hhwr2gg",
    "d": "2026-12-14T12:45:26.538Z",
    "c": {
@@ -8716,6 +8697,25 @@
     "col": "",
     "fm": "e4",
     "op": "B21|Sicilian Defense: Smith-Morra Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12csdt6thrc",
+   "d": "2026-12-14T13:35:13.239Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: London System",
     "rt": {},
     "acc": 0,
     "stars": 0,
