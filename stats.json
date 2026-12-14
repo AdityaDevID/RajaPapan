@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:42:27.793Z",
- "games": 757,
- "api": 622,
- "finished": 703,
+ "updated": "2026-12-14T06:42:34.037Z",
+ "games": 758,
+ "api": 623,
+ "finished": 704,
  "abandoned": 54,
- "plies": 82207,
- "nodes": 5032,
+ "plies": 82348,
+ "nodes": 5041,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 339,
   "1/2-1/2": 55,
-  "1-0": 309
+  "1-0": 310
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 330,
+  "e4": 331,
   "Nf3": 69,
   "d4": 225,
   "Nc3": 10,
@@ -3034,28 +3034,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C23|Bishop's Opening: Calabrese Countergambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a2aeemg5ad03",
-   "d": "2026-12-14T05:59:01.073Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1cdg2r79vq0",
    "d": "2026-12-14T05:59:13.498Z",
@@ -5881,6 +5871,25 @@
     "col": "",
     "fm": "e4",
     "op": "B06|Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a199ge2v1ho0",
+   "d": "2026-12-14T06:42:30.798Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 141,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C23|Bishop's Opening: Calabrese Countergambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
