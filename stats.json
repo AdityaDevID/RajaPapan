@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T05:26:32.132Z",
- "games": 481,
- "api": 346,
- "finished": 427,
+ "updated": "2026-12-14T05:26:53.969Z",
+ "games": 482,
+ "api": 347,
+ "finished": 428,
  "abandoned": 54,
- "plies": 54787,
- "nodes": 2725,
+ "plies": 54898,
+ "nodes": 2734,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 214,
   "1/2-1/2": 46,
-  "1-0": 167
+  "1-0": 168
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 209,
   "Nf3": 47,
-  "d4": 135,
+  "d4": 136,
   "Nc3": 3,
   "g3": 3,
   "d3": 4,
@@ -1851,28 +1851,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "A40|Kangaroo Defense: Keres Defense, Transpositional Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "aipbosfqx17",
-   "d": "2026-12-13T22:10:52.313Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 149,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "A06|Zukertort Opening: Tennison Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aso1qaxzdp4",
    "d": "2026-12-13T22:13:07.233Z",
@@ -4705,6 +4695,25 @@
     "col": "",
     "fm": "g4",
     "op": "A00|Grob Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1w307hkghmh",
+   "d": "2026-12-14T05:26:35.248Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Kangaroo Defense: Keres Defense, Transpositional Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
