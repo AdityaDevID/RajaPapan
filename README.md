@@ -7,8 +7,8 @@ Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
 ![Pertandingan](https://img.shields.io/badge/pertandingan-1357-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9541-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-524-purple)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-9536-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-523-purple)
 
 </div>
 
@@ -34,9 +34,9 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 | 🔌 Di antaranya dari API publik | 1.221 |
 | ✅ Selesai | 1.302 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.541** |
-| ♟️ Total langkah dimainkan (semua game) | 152.921 |
-| 📖 Pembukaan berbeda yang muncul | 524 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **9.536** |
+| ♟️ Total langkah dimainkan (semua game) | 153.001 |
+| 📖 Pembukaan berbeda yang muncul | 523 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -78,8 +78,8 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 610× (45%)
-- `d4` — 420× (31%)
+- `e4` — 611× (45%)
+- `d4` — 419× (30,9%)
 - `c4` — 115× (8,5%)
 - `Nf3` — 113× (8,3%)
 - `f4` — 20× (1,5%)
@@ -92,7 +92,7 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 524 pembukaan →](OPENINGS.md)**
+**[Lihat semua 523 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -121,7 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
-| 14 Des 2026, 17.23 WIB | 🤝 Seri | 🔌 API | Queen's Indian Defense: Kasparov-Petrosian Variation, Romanishin Attack | 195 |
+| 14 Des 2026, 17.23 WIB | ⚪ Putih menang | 🔌 API | Sicilian Defense | 275 |
 | 14 Des 2026, 17.23 WIB | ⚫ Hitam menang | 🔌 API | Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit | 130 |
 | 14 Des 2026, 17.22 WIB | ⚫ Hitam menang | 🔌 API | Borg Defense: Borg Gambit | 150 |
 | 14 Des 2026, 17.21 WIB | ⚪ Putih menang | 🔌 API | King's Knight Opening: Normal Variation | 71 |
