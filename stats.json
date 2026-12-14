@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:53:15.297Z",
- "games": 785,
- "api": 650,
- "finished": 731,
+ "updated": "2026-12-14T06:53:29.364Z",
+ "games": 786,
+ "api": 651,
+ "finished": 732,
  "abandoned": 54,
- "plies": 85724,
- "nodes": 5241,
+ "plies": 85807,
+ "nodes": 5249,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 348,
   "1/2-1/2": 57,
-  "1-0": 326
+  "1-0": 327
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 344,
+  "e4": 345,
   "Nf3": 71,
   "d4": 235,
   "Nc3": 10,
@@ -3106,28 +3106,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C26|Vienna Game: Mengarini Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a883ljcvrcl",
-   "d": "2026-12-14T06:06:45.657Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 258,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C42|Petrov's Defense: Stafford Gambit Accepted",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a16w15no8pdl",
    "d": "2026-12-14T06:07:00.036Z",
@@ -5953,6 +5943,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Keres Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2ch8foj2ngk",
+   "d": "2026-12-14T06:53:25.463Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 83,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C26|Vienna Game: Mengarini Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,

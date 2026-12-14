@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 13.53 WIB · 335 pembukaan berbeda dari 785 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 13.53 WIB · 336 pembukaan berbeda dari 786 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -335,12 +335,13 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 326 | A00 | Van Geet Opening: Tübingen Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
 | 327 | A00 | Van't Kruijs Opening | **1** | 0 / 0 | 0 | 0 | 0 |
 | 328 | C25 | Vienna Game: Max Lange Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 329 | C25 | Vienna Game: Paulsen Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 330 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
-| 331 | A40 | Zaire Defense | **1** | 0 / 0 | 0 | 0 | 0 |
-| 332 | A04 | Zukertort Opening | **1** | 0 / 0 | 0 | 0 | 0 |
-| 333 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
-| 334 | A04 | Zukertort Opening: Ross Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
-| 335 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 329 | C26 | Vienna Game: Mengarini Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 330 | C25 | Vienna Game: Paulsen Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 331 | A00 | Ware Opening | **1** | 1 / 0 | 0 | 0 | 1 |
+| 332 | A40 | Zaire Defense | **1** | 0 / 0 | 0 | 0 | 0 |
+| 333 | A04 | Zukertort Opening | **1** | 0 / 0 | 0 | 0 | 0 |
+| 334 | A04 | Zukertort Opening: Queenside Fianchetto Variation | **1** | 0 / 0 | 0 | 0 | 0 |
+| 335 | A04 | Zukertort Opening: Ross Gambit | **1** | 0 / 0 | 0 | 0 | 0 |
+| 336 | A04 | Zukertort Opening: Wade Defense | **1** | 0 / 0 | 0 | 0 | 0 |
 
 [← Kembali ke README](README.md) · [AdityaDevID/RajaPapan](https://github.com/AdityaDevID/RajaPapan)
