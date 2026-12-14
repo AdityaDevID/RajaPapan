@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:52:40.066Z",
- "games": 1452,
- "api": 1316,
- "finished": 1397,
+ "updated": "2026-12-14T10:53:33.225Z",
+ "games": 1453,
+ "api": 1317,
+ "finished": 1398,
  "abandoned": 55,
- "plies": 164610,
- "nodes": 10242,
+ "plies": 164672,
+ "nodes": 10248,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 653,
+  "0-1": 654,
   "1/2-1/2": 96,
   "1-0": 648
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 655,
   "Nf3": 123,
-  "d4": 447,
+  "d4": 448,
   "Nc3": 20,
   "g3": 13,
   "d3": 4,
@@ -3171,7 +3171,7 @@
    "none": 0
   },
   "E00|Catalan Opening": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4990,25 +4990,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1i7dym33eqj",
-   "d": "2026-12-14T09:57:29.497Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E00|Catalan Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a224f6v141a4",
    "d": "2026-12-14T09:57:45.366Z",
@@ -7834,6 +7815,25 @@
     "col": "",
     "fm": "d4",
     "op": "D00|Blackmar-Diemer Gambit: Netherlands Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18p6ptouai1",
+   "d": "2026-12-14T10:53:29.227Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 62,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E00|Catalan Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
