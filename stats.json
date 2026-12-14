@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T17:24:48.958Z",
- "games": 2560,
- "api": 2424,
- "finished": 2505,
+ "updated": "2026-12-14T17:25:10.856Z",
+ "games": 2561,
+ "api": 2425,
+ "finished": 2506,
  "abandoned": 55,
- "plies": 298830,
- "nodes": 17955,
+ "plies": 298947,
+ "nodes": 17962,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 1154,
   "1/2-1/2": 185,
-  "1-0": 1166
+  "1-0": 1167
  },
  "out": {
   "user": 2,
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1143,
   "Nf3": 204,
-  "d4": 823,
+  "d4": 824,
   "Nc3": 35,
   "g3": 31,
   "d3": 4,
@@ -552,7 +552,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 31,
+   "n": 32,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -6773,25 +6773,6 @@
  },
  "recent": [
   {
-   "gid": "aycviue97o5",
-   "d": "2026-12-14T16:28:39.914Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 282,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A84|Dutch Defense: Krause Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a6jks7v9vrg",
    "d": "2026-12-14T16:29:19.281Z",
    "c": {
@@ -9616,6 +9597,25 @@
     "col": "",
     "fm": "e4",
     "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1i8o666st9h",
+   "d": "2026-12-14T17:25:06.241Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 117,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
