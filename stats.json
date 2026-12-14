@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:01:32.410Z",
- "games": 616,
- "api": 481,
- "finished": 562,
+ "updated": "2026-12-14T06:01:40.538Z",
+ "games": 617,
+ "api": 482,
+ "finished": 563,
  "abandoned": 54,
- "plies": 67649,
- "nodes": 3873,
+ "plies": 67753,
+ "nodes": 3882,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 276,
+  "0-1": 277,
   "1/2-1/2": 49,
   "1-0": 237
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 267,
   "Nf3": 54,
-  "d4": 184,
+  "d4": 185,
   "Nc3": 6,
   "g3": 4,
   "d3": 4,
@@ -551,7 +551,7 @@
    "none": 1
   },
   "A45|Indian Defense": {
-   "n": 5,
+   "n": 6,
    "w": 2,
    "b": 0,
    "user": 0,
@@ -2523,25 +2523,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "ajs6n2b7njf",
-   "d": "2026-12-14T05:01:47.767Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 87,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Marshall Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a29vuzkwj2kv",
    "d": "2026-12-14T05:03:34.172Z",
@@ -5367,6 +5348,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: King's Head Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1mznyfwwhnh",
+   "d": "2026-12-14T06:01:37.037Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 104,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
