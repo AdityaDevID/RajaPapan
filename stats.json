@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:00:13.652Z",
- "games": 611,
- "api": 476,
- "finished": 557,
+ "updated": "2026-12-14T06:00:37.904Z",
+ "games": 612,
+ "api": 477,
+ "finished": 558,
  "abandoned": 54,
- "plies": 67023,
- "nodes": 3828,
+ "plies": 67128,
+ "nodes": 3837,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 275,
   "1/2-1/2": 48,
-  "1-0": 234
+  "1-0": 235
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 264,
+  "e4": 265,
   "Nf3": 53,
   "d4": 183,
   "Nc3": 6,
@@ -2484,28 +2484,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C00|Rat Defense: Small Center Defense": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a1tnv3bgnq5m",
-   "d": "2026-12-14T04:50:32.230Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 220,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D02|Queen's Pawn Game: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "aeapqhx04r5",
    "d": "2026-12-14T04:51:36.841Z",
@@ -5331,6 +5321,25 @@
     "col": "",
     "fm": "e4",
     "op": "C20|King's Pawn Game: Leonardis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1stiip0b8qc",
+   "d": "2026-12-14T06:00:28.572Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C00|Rat Defense: Small Center Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
