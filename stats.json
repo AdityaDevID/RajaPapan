@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T10:17:26.492Z",
- "games": 1347,
- "api": 1211,
- "finished": 1292,
+ "updated": "2026-12-14T10:18:27.369Z",
+ "games": 1348,
+ "api": 1212,
+ "finished": 1293,
  "abandoned": 55,
- "plies": 151655,
- "nodes": 9465,
+ "plies": 151773,
+ "nodes": 9472,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 601,
+  "0-1": 602,
   "1/2-1/2": 92,
   "1-0": 599
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 607,
   "Nf3": 113,
-  "d4": 413,
+  "d4": 414,
   "Nc3": 17,
   "g3": 13,
   "d3": 4,
@@ -1524,7 +1524,7 @@
    "none": 0
   },
   "E61|King's Indian Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4775,25 +4775,6 @@
  },
  "recent": [
   {
-   "gid": "aqqyx9mslq4",
-   "d": "2026-12-14T09:15:41.527Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E90|King's Indian Defense: Normal Variation, Rare Defenses",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a2a5569lpoh",
    "d": "2026-12-14T09:15:42.845Z",
    "c": {
@@ -7618,6 +7599,25 @@
     "col": "",
     "fm": "d4",
     "op": "D20|Queen's Gambit Accepted: Schwartz Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11rj47c5blt",
+   "d": "2026-12-14T10:18:23.451Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 118,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E61|King's Indian Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
