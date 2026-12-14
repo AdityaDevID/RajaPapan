@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T13:16:30.675Z",
- "games": 1899,
- "api": 1763,
- "finished": 1844,
+ "updated": "2026-12-14T13:16:55.526Z",
+ "games": 1900,
+ "api": 1764,
+ "finished": 1845,
  "abandoned": 55,
- "plies": 217420,
- "nodes": 13392,
+ "plies": 217529,
+ "nodes": 13399,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 863,
   "1/2-1/2": 123,
-  "1-0": 858
+  "1-0": 859
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 856,
+  "e4": 857,
   "Nf3": 160,
   "d4": 598,
   "Nc3": 28,
@@ -5752,28 +5752,18 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C20|Center Game": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
-  {
-   "gid": "a3v1ehg3wym",
-   "d": "2026-12-14T12:23:51.312Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E00|Catalan Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a2fahxkgjw0h",
    "d": "2026-12-14T12:23:54.436Z",
@@ -8599,6 +8589,25 @@
     "col": "",
     "fm": "e4",
     "op": "B20|Sicilian Defense: Czerniak Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "assjl6lfcso",
+   "d": "2026-12-14T13:16:49.645Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 109,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|Center Game",
     "rt": {},
     "acc": 0,
     "stars": 0,
