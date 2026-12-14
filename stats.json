@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:40:23.067Z",
- "games": 2303,
- "api": 2167,
- "finished": 2248,
+ "updated": "2026-12-14T15:41:00.612Z",
+ "games": 2304,
+ "api": 2168,
+ "finished": 2249,
  "abandoned": 55,
- "plies": 266639,
- "nodes": 16228,
+ "plies": 266707,
+ "nodes": 16234,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1048,
+  "0-1": 1049,
   "1/2-1/2": 156,
   "1-0": 1044
  },
@@ -72,7 +72,7 @@
  "firstMoves": {
   "e4": 1030,
   "Nf3": 185,
-  "d4": 737,
+  "d4": 738,
   "Nc3": 34,
   "g3": 28,
   "d3": 4,
@@ -1434,7 +1434,7 @@
    "none": 0
   },
   "D02|Queen's Pawn Game: Symmetrical Variation": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6386,25 +6386,6 @@
  },
  "recent": [
   {
-   "gid": "aw4medi385b",
-   "d": "2026-12-14T14:40:05.495Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 174,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack: Sicilian Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a1rmbzmbtre2",
    "d": "2026-12-14T14:40:15.675Z",
    "c": {
@@ -9229,6 +9210,25 @@
     "col": "",
     "fm": "e4",
     "op": "C57|Italian Game: Two Knights Defense, Traxler Counterattack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ajo030s7aep",
+   "d": "2026-12-14T15:40:56.654Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 68,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D02|Queen's Pawn Game: Symmetrical Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
