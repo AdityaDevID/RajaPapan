@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-670-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4319-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-671-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-4328-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-297-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **670** |
-| 🔌 Di antaranya dari API publik | 535 |
-| ✅ Selesai | 616 |
+| 🎮 Total pertandingan | **671** |
+| 🔌 Di antaranya dari API publik | 536 |
+| ✅ Selesai | 617 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.319** |
-| ♟️ Total langkah dimainkan (semua game) | 73.282 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **4.328** |
+| ♟️ Total langkah dimainkan (semua game) | 73.321 |
 | 📖 Pembukaan berbeda yang muncul | 297 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,10 +78,10 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 288× (43%)
+- `e4` — 289× (43,1%)
 - `d4` — 201× (30%)
 - `c4` — 71× (10,6%)
-- `Nf3` — 58× (8,7%)
+- `Nf3` — 58× (8,6%)
 - `f4` — 11× (1,6%)
 - `Nc3` — 9× (1,3%)
 - `b4` — 6× (0,9%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 13.16 WIB | ⚪ Putih menang | 🔌 API | Caro-Kann Defense | 39 |
 | 14 Des 2026, 13.16 WIB | ⚫ Hitam menang | 🔌 API | Indian Defense | 160 |
 | 14 Des 2026, 13.16 WIB | 🤝 Seri | 🔌 API | Van Geet Opening: Tübingen Gambit | 111 |
 | 14 Des 2026, 13.16 WIB | ⚪ Putih menang | 🔌 API | Kádas Opening | 73 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 13.14 WIB | ⚪ Putih menang | 🔌 API | French Defense: Normal Variation | 93 |
 | 14 Des 2026, 13.14 WIB | ⚪ Putih menang | 🔌 API | English Opening: Symmetrical Variation | 63 |
 | 14 Des 2026, 13.14 WIB | ⚫ Hitam menang | 🔌 API | English Defense | 108 |
-| 14 Des 2026, 13.13 WIB | ⚫ Hitam menang | 🔌 API | King's Pawn Game | 68 |
 
 ## 🗂️ Cara data disimpan
 

@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T06:16:35.685Z",
- "games": 670,
- "api": 535,
- "finished": 616,
+ "updated": "2026-12-14T06:16:49.510Z",
+ "games": 671,
+ "api": 536,
+ "finished": 617,
  "abandoned": 54,
- "plies": 73282,
- "nodes": 4319,
+ "plies": 73321,
+ "nodes": 4328,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 54,
   "0-1": 300,
   "1/2-1/2": 53,
-  "1-0": 263
+  "1-0": 264
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 288,
+  "e4": 289,
   "Nf3": 58,
   "d4": 201,
   "Nc3": 9,
@@ -1911,7 +1911,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2767,25 +2767,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a1qxflo6gthr",
-   "d": "2026-12-14T05:35:23.815Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 100,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "B27|Pterodactyl Defense: Sicilian, Anhanguera",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "al242w9qyqp",
    "d": "2026-12-14T05:35:53.335Z",
@@ -5611,6 +5592,25 @@
     "col": "",
     "fm": "d4",
     "op": "A45|Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1o3yvidj17y",
+   "d": "2026-12-14T06:16:46.074Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 39,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
