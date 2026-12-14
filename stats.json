@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T15:36:14.688Z",
- "games": 2289,
- "api": 2153,
- "finished": 2234,
+ "updated": "2026-12-14T15:36:21.646Z",
+ "games": 2290,
+ "api": 2154,
+ "finished": 2235,
  "abandoned": 55,
- "plies": 265078,
- "nodes": 16135,
+ "plies": 265232,
+ "nodes": 16142,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 1041,
+  "0-1": 1042,
   "1/2-1/2": 155,
   "1-0": 1038
  },
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 1021,
+  "e4": 1022,
   "Nf3": 185,
   "d4": 732,
   "Nc3": 34,
@@ -2406,7 +2406,7 @@
    "none": 0
   },
   "B12|Caro-Kann Defense": {
-   "n": 55,
+   "n": 56,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6368,25 +6368,6 @@
  },
  "recent": [
   {
-   "gid": "aiu2qpr6fwq",
-   "d": "2026-12-14T14:34:41.451Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 50,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "adrxfil3yub",
    "d": "2026-12-14T14:35:21.997Z",
    "c": {
@@ -9211,6 +9192,25 @@
     "col": "",
     "fm": "g3",
     "op": "A00|Hungarian Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qnalxdiht9",
+   "d": "2026-12-14T15:36:11.903Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 154,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B12|Caro-Kann Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
