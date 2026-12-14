@@ -1,6 +1,6 @@
 # 📖 Semua pembukaan yang pernah muncul
 
-_Diperbarui otomatis · 14 Des 2026, 20.32 WIB · 640 pembukaan berbeda dari 1.950 pertandingan._
+_Diperbarui otomatis · 14 Des 2026, 20.32 WIB · 640 pembukaan berbeda dari 1.951 pertandingan._
 
 "Kamu Putih / Hitam" = berapa kali pemain (lawan bot) memegang warna itu saat pembukaan ini terjadi.
 Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
@@ -27,10 +27,10 @@ Nama dan kode ECO berasal dari [lichess-org/chess-openings](https://github.com/l
 | 18 | B10 | Caro-Kann Defense | **16** | 0 / 0 | 0 | 0 | 0 |
 | 19 | B00 | Nimzowitsch Defense | **16** | 0 / 0 | 0 | 0 | 0 |
 | 20 | B00 | Nimzowitsch Defense: Mikenas Variation | **16** | 0 / 0 | 0 | 0 | 0 |
-| 21 | A43 | Benoni Defense: French Benoni | **15** | 0 / 0 | 0 | 0 | 0 |
-| 22 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
-| 23 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **15** | 0 / 0 | 0 | 0 | 0 |
-| 24 | A05 | Zukertort Opening | **15** | 0 / 0 | 0 | 0 | 0 |
+| 21 | A05 | Zukertort Opening | **16** | 0 / 0 | 0 | 0 | 0 |
+| 22 | A43 | Benoni Defense: French Benoni | **15** | 0 / 0 | 0 | 0 | 0 |
+| 23 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **15** | 3 / 0 | 0 | 0 | 2 |
+| 24 | D00 | Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | **15** | 0 / 0 | 0 | 0 | 0 |
 | 25 | A50 | Slav Indian | **13** | 0 / 0 | 0 | 0 | 0 |
 | 26 | B01 | Scandinavian Defense: Kiel Variation | **12** | 0 / 0 | 0 | 0 | 0 |
 | 27 | E61 | King's Indian Defense | **11** | 0 / 0 | 0 | 0 | 0 |
