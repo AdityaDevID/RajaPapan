@@ -1,13 +1,13 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T14:34:27.288Z",
- "games": 2138,
- "api": 2002,
- "finished": 2083,
+ "updated": "2026-12-14T14:34:37.272Z",
+ "games": 2139,
+ "api": 2003,
+ "finished": 2084,
  "abandoned": 55,
- "plies": 246050,
- "nodes": 15068,
+ "plies": 246161,
+ "nodes": 15076,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
@@ -16,7 +16,7 @@
   "*": 55,
   "0-1": 974,
   "1/2-1/2": 143,
-  "1-0": 966
+  "1-0": 967
  },
  "out": {
   "user": 2,
@@ -70,7 +70,7 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 954,
+  "e4": 955,
   "Nf3": 174,
   "d4": 685,
   "Nc3": 33,
@@ -2460,7 +2460,7 @@
    "none": 0
   },
   "B20|Sicilian Defense: Keres Variation": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6179,25 +6179,6 @@
  },
  "recent": [
   {
-   "gid": "aquvzjohfot",
-   "d": "2026-12-14T13:44:10.657Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 80,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D00|Queen's Pawn Game",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
    "gid": "a22a5xpq8dyx",
    "d": "2026-12-14T13:44:27.385Z",
    "c": {
@@ -9022,6 +9003,25 @@
     "col": "",
     "fm": "e4",
     "op": "B10|Caro-Kann Defense: Labahn Attack, Polish Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aeavjiop9jm",
+   "d": "2026-12-14T14:34:24.098Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 111,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B20|Sicilian Defense: Keres Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
