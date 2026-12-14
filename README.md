@@ -6,8 +6,8 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-924-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6330-orange)
+![Pertandingan](https://img.shields.io/badge/pertandingan-925-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-6340-orange)
 ![Pembukaan](https://img.shields.io/badge/pembukaan-389-purple)
 
 </div>
@@ -30,12 +30,12 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **924** |
-| 🔌 Di antaranya dari API publik | 789 |
-| ✅ Selesai | 870 |
+| 🎮 Total pertandingan | **925** |
+| 🔌 Di antaranya dari API publik | 790 |
+| ✅ Selesai | 871 |
 | 🚪 Ditinggalkan di tengah jalan | 54 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.330** |
-| ♟️ Total langkah dimainkan (semua game) | 101.316 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **6.340** |
+| ♟️ Total langkah dimainkan (semua game) | 101.400 |
 | 📖 Pembukaan berbeda yang muncul | 389 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
@@ -78,9 +78,9 @@ Pemain memegang Putih **125×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 398× (43,1%)
+- `e4` — 398× (43%)
 - `d4` — 282× (30,5%)
-- `c4` — 92× (10%)
+- `c4` — 92× (9,9%)
 - `Nf3` — 83× (9%)
 - `f4` — 17× (1,8%)
 - `Nc3` — 14× (1,5%)
@@ -121,6 +121,7 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
+| 14 Des 2026, 14.33 WIB | ⚫ Hitam menang | 🔌 API | Van't Kruijs Opening | 84 |
 | 14 Des 2026, 14.33 WIB | ⚪ Putih menang | 🔌 API | Slav Indian | 57 |
 | 14 Des 2026, 14.32 WIB | ⚪ Putih menang | 🔌 API | Zukertort Opening | 227 |
 | 14 Des 2026, 14.32 WIB | ⚪ Putih menang | 🔌 API | Bird Opening: Dutch Variation | 61 |
@@ -130,7 +131,6 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 14 Des 2026, 14.32 WIB | ⚪ Putih menang | 🔌 API | Alekhine Defense | 267 |
 | 14 Des 2026, 14.31 WIB | ⚪ Putih menang | 🔌 API | Indian Defense | 173 |
 | 14 Des 2026, 14.31 WIB | ⚪ Putih menang | 🔌 API | Semi-Slav Defense: Meran Variation, Sozin Variation | 83 |
-| 14 Des 2026, 14.31 WIB | ⚪ Putih menang | 🔌 API | French Defense: St. George Defense, Three Pawn Attack | 203 |
 
 ## 🗂️ Cara data disimpan
 

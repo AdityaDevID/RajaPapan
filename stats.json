@@ -1,20 +1,20 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-14T07:33:08.941Z",
- "games": 924,
- "api": 789,
- "finished": 870,
+ "updated": "2026-12-14T07:33:14.717Z",
+ "games": 925,
+ "api": 790,
+ "finished": 871,
  "abandoned": 54,
- "plies": 101316,
- "nodes": 6330,
+ "plies": 101400,
+ "nodes": 6340,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 54,
-  "0-1": 410,
+  "0-1": 411,
   "1/2-1/2": 59,
   "1-0": 401
  },
@@ -87,7 +87,7 @@
   "a4": 1,
   "f3": 2,
   "a3": 1,
-  "e3": 1,
+  "e3": 2,
   "b3": 4,
   "Na3": 3
  },
@@ -2091,7 +2091,7 @@
    "none": 0
   },
   "A00|Van't Kruijs Opening": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3595,25 +3595,6 @@
   }
  },
  "recent": [
-  {
-   "gid": "a2alq9w6s3t",
-   "d": "2026-12-14T06:48:37.305Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 155,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Brandics Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
   {
    "gid": "a1kunqdhe0yr",
    "d": "2026-12-14T06:48:41.963Z",
@@ -6439,6 +6420,25 @@
     "col": "",
     "fm": "d4",
     "op": "A50|Slav Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aysjzvtn2zc",
+   "d": "2026-12-14T07:33:09.579Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 84,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening",
     "rt": {},
     "acc": 0,
     "stars": 0,
