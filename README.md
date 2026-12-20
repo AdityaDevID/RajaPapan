@@ -6,14 +6,14 @@
 Setiap langkah dicatat, dinilai, dan dibuka untuk siapa saja yang ingin belajar.
 
 ![Lisensi](https://img.shields.io/badge/data-CC0%201.0-brightgreen)
-![Pertandingan](https://img.shields.io/badge/pertandingan-3717-blue)
-![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-23416-orange)
-![Pembukaan](https://img.shields.io/badge/pembukaan-1036-purple)
+![Pertandingan](https://img.shields.io/badge/pertandingan-3994-blue)
+![Langkah dipelajari](https://img.shields.io/badge/langkah%20dipelajari-23782-orange)
+![Pembukaan](https://img.shields.io/badge/pembukaan-1101-purple)
 
 </div>
 
 > 🔄 **README ini diperbarui otomatis** oleh server setiap ada pertandingan baru yang tersimpan.
-> Terakhir diperbarui: **20 Des 2026, 20.34 WIB**. Jangan diedit manual, nanti tertimpa.
+> Terakhir diperbarui: **20 Des 2026, 21.09 WIB**. Jangan diedit manual, nanti tertimpa.
 >
 > 📦 **Unduh dataset lengkap** (JSONL + PGN) di [Releases](https://github.com/AdityaDevID/RajaPapan/releases), dibuat otomatis tiap 100 game.
 
@@ -30,13 +30,13 @@ Yang disimpan hanya data catur (langkah, penilaian, hasil, level, pembukaan). **
 
 | | |
 |:--|--:|
-| 🎮 Total pertandingan | **3.717** |
-| 🔌 Di antaranya dari API publik | 3.581 |
-| ✅ Selesai | 3.662 |
+| 🎮 Total pertandingan | **3.994** |
+| 🔌 Di antaranya dari API publik | 3.858 |
+| ✅ Selesai | 3.939 |
 | 🚪 Ditinggalkan di tengah jalan | 55 |
-| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **23.416** |
-| ♟️ Total langkah dimainkan (semua game) | 442.934 |
-| 📖 Pembukaan berbeda yang muncul | 1.036 |
+| 🧠 Langkah dipelajari (urutan langkah unik, kedalaman ≤ 12) | **23.782** |
+| ♟️ Total langkah dimainkan (semua game) | 479.950 |
+| 📖 Pembukaan berbeda yang muncul | 1.101 |
 | 🎯 Rata-rata akurasi pemain (game selesai) | 89% |
 | ⭐ Rata-rata bintang | 3,0 / 5 |
 | 📅 Mulai tercatat | 12 Des 2026, 14.08 WIB |
@@ -78,21 +78,21 @@ Pemain memegang Putih **126×** dan Hitam **10×**.
 
 ## ♟️ Langkah pertama (Putih)
 
-- `e4` — 1.669× (44,9%)
-- `d4` — 1.188× (32%)
-- `c4` — 275× (7,4%)
-- `Nf3` — 258× (6,9%)
-- `Nc3` — 57× (1,5%)
-- `g3` — 50× (1,3%)
-- `b3` — 49× (1,3%)
-- `f4` — 44× (1,2%)
-- `b4` — 26× (0,7%)
-- `g4` — 23× (0,6%)
+- `e4` — 1.787× (44,7%)
+- `d4` — 1.280× (32%)
+- `c4` — 300× (7,5%)
+- `Nf3` — 272× (6,8%)
+- `Nc3` — 61× (1,5%)
+- `b3` — 55× (1,4%)
+- `g3` — 52× (1,3%)
+- `f4` — 48× (1,2%)
+- `b4` — 28× (0,7%)
+- `g4` — 27× (0,7%)
 
 ## 📖 Pembukaan yang sudah dimainkan
 
 Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering (20 teratas).
-**[Lihat semua 1.036 pembukaan →](OPENINGS.md)**
+**[Lihat semua 1.101 pembukaan →](OPENINGS.md)**
 
 | # | ECO | Pembukaan | Muncul | Kamu Putih / Hitam | Menang pemain | Seri | Menang bot |
 |--:|:--:|:--|--:|:--:|--:|--:|--:|
@@ -104,33 +104,33 @@ Pembukaan yang muncul di pertandingan melawan bot, urut dari yang paling sering 
 | 6 | C20 | King's Pawn Game | **42** | 0 / 0 | 0 | 0 | 0 |
 | 7 | A40 | Horwitz Defense | **39** | 0 / 0 | 0 | 0 | 0 |
 | 8 | C00 | French Defense: Normal Variation | **38** | 0 / 0 | 0 | 0 | 0 |
-| 9 | E10 | Indian Defense: Anti-Nimzo-Indian | **37** | 0 / 0 | 0 | 0 | 0 |
+| 9 | E10 | Indian Defense: Anti-Nimzo-Indian | **38** | 0 / 0 | 0 | 0 | 0 |
 | 10 | A06 | Zukertort Opening | **37** | 1 / 0 | 0 | 0 | 1 |
 | 11 | A45 | Indian Defense | **34** | 2 / 0 | 0 | 0 | 1 |
 | 12 | A40 | Queen's Pawn Game | **34** | 0 / 0 | 0 | 0 | 0 |
 | 13 | A20 | English Opening: King's English Variation | **33** | 2 / 0 | 0 | 0 | 1 |
 | 14 | A45 | Indian Defense: Accelerated London System | **30** | 0 / 0 | 0 | 0 | 0 |
-| 15 | B10 | Caro-Kann Defense | **25** | 0 / 0 | 0 | 0 | 0 |
-| 16 | A13 | English Opening: Agincourt Defense | **25** | 1 / 0 | 0 | 0 | 1 |
-| 17 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **25** | 3 / 0 | 0 | 0 | 2 |
-| 18 | B20 | Sicilian Defense: Keres Variation | **25** | 0 / 0 | 0 | 0 | 0 |
-| 19 | E61 | King's Indian Defense | **23** | 0 / 0 | 0 | 0 | 0 |
-| 20 | D56 | Queen's Gambit Declined: Lasker Defense | **23** | 0 / 0 | 0 | 0 | 0 |
+| 15 | E61 | King's Indian Defense | **27** | 0 / 0 | 0 | 0 | 0 |
+| 16 | A13 | English Opening: Agincourt Defense | **26** | 1 / 0 | 0 | 0 | 1 |
+| 17 | B10 | Caro-Kann Defense | **25** | 0 / 0 | 0 | 0 | 0 |
+| 18 | C49 | Four Knights Game: Spanish Variation, Double Spanish | **25** | 3 / 0 | 0 | 0 | 2 |
+| 19 | B20 | Sicilian Defense: Keres Variation | **25** | 0 / 0 | 0 | 0 | 0 |
+| 20 | D07 | Queen's Gambit Declined: Chigorin Defense | **24** | 0 / 0 | 0 | 0 | 0 |
 
 ## 🕒 Pertandingan terbaru
 
 | Waktu | Hasil | Level | Pembukaan | Langkah |
 |:--|:--|:--|:--|--:|
-| 20 Des 2026, 20.32 WIB | ⚪ Putih menang | 🔌 API | Pterodactyl Defense: Queen Pterodactyl, Quiet Line | 187 |
-| 20 Des 2026, 20.31 WIB | ⚪ Putih menang | 🔌 API | Amar Opening: Paris Gambit | 45 |
-| 20 Des 2026, 20.31 WIB | ⚫ Hitam menang | 🔌 API | Zukertort Opening: Queenside Fianchetto Variation | 176 |
-| 20 Des 2026, 20.31 WIB | 🤝 Seri | 🔌 API | Petrov's Defense: Classical Attack, Mason-Showalter Variation | 83 |
-| 20 Des 2026, 20.31 WIB | 🤝 Seri | 🔌 API | Amar Opening: Paris Gambit | 163 |
-| 20 Des 2026, 20.31 WIB | ⚪ Putih menang | 🔌 API | Italian Game: Giuoco Pianissimo | 95 |
-| 20 Des 2026, 20.31 WIB | ⚪ Putih menang | 🔌 API | Carr Defense: Zilbermints Gambit | 163 |
-| 20 Des 2026, 20.31 WIB | 🤝 Seri | 🔌 API | Nimzo-Indian Defense: Three Knights Variation | 108 |
-| 20 Des 2026, 20.31 WIB | ⚪ Putih menang | 🔌 API | Italian Game: Giuoco Pianissimo | 111 |
-| 20 Des 2026, 20.31 WIB | ⚪ Putih menang | 🔌 API | English Opening: King's English Variation, Four Knights Variation, Flexible Line | 67 |
+| 20 Des 2026, 21.06 WIB | ⚪ Putih menang | 🔌 API | Philidor Defense: Nimzowitsch Variation, Klein Variation | 151 |
+| 20 Des 2026, 21.05 WIB | 🤝 Seri | 🔌 API | Ware Opening: Meadow Hay Trap | 132 |
+| 20 Des 2026, 21.05 WIB | 🤝 Seri | 🔌 API | French Defense: Rubinstein Variation | 127 |
+| 20 Des 2026, 21.04 WIB | ⚪ Putih menang | 🔌 API | Philidor Defense: Nimzowitsch Variation, Klein Variation | 157 |
+| 20 Des 2026, 21.04 WIB | 🤝 Seri | 🔌 API | Caro-Kann Defense: Panov Attack, Modern Defense | 108 |
+| 20 Des 2026, 21.04 WIB | ⚫ Hitam menang | 🔌 API | King's Gambit Accepted: Lolli Gambit | 114 |
+| 20 Des 2026, 21.04 WIB | 🤝 Seri | 🔌 API | Pirc Defense: Austrian Attack | 179 |
+| 20 Des 2026, 21.03 WIB | ⚪ Putih menang | 🔌 API | Benko Gambit Accepted: Yugoslav | 141 |
+| 20 Des 2026, 21.03 WIB | ⚪ Putih menang | 🔌 API | Van Geet Opening: Grünfeld Defense, Steiner Gambit | 229 |
+| 20 Des 2026, 21.03 WIB | ⚫ Hitam menang | 🔌 API | Italian Game: Jerome Gambit | 136 |
 
 ## 🗂️ Cara data disimpan
 
