@@ -1,22 +1,22 @@
 {
  "v": 1,
  "since": "2026-12-12T07:08:29.142Z",
- "updated": "2026-12-22T07:51:28.715Z",
- "games": 15074,
- "api": 14938,
- "finished": 15019,
+ "updated": "2026-12-22T08:24:32.606Z",
+ "games": 15253,
+ "api": 15117,
+ "finished": 15198,
  "abandoned": 55,
- "plies": 1968668,
- "nodes": 42025,
+ "plies": 1992237,
+ "nodes": 42202,
  "accSum": 7283,
  "accN": 82,
  "starsSum": 247,
  "pointsSum": 16801,
  "results": {
   "*": 55,
-  "0-1": 5254,
-  "1/2-1/2": 3823,
-  "1-0": 5942
+  "0-1": 5315,
+  "1/2-1/2": 3884,
+  "1-0": 5999
  },
  "out": {
   "user": 2,
@@ -70,24 +70,24 @@
   "brilliant": 10
  },
  "firstMoves": {
-  "e4": 6864,
+  "e4": 6944,
   "Nf3": 732,
-  "d4": 4852,
-  "Nc3": 259,
+  "d4": 4912,
+  "Nc3": 263,
   "g3": 140,
-  "d3": 48,
-  "f4": 195,
-  "c4": 1093,
+  "d3": 50,
+  "f4": 199,
+  "c4": 1114,
   "Nh3": 25,
-  "b4": 170,
+  "b4": 171,
   "c3": 12,
-  "h4": 80,
-  "g4": 132,
+  "h4": 82,
+  "g4": 133,
   "h3": 31,
   "a4": 69,
-  "f3": 49,
+  "f3": 51,
   "a3": 55,
-  "e3": 76,
+  "e3": 78,
   "b3": 152,
   "Na3": 40
  },
@@ -327,7 +327,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Double Spanish": {
-   "n": 109,
+   "n": 112,
    "w": 3,
    "b": 0,
    "user": 0,
@@ -489,7 +489,7 @@
    "none": 2
   },
   "C45|Scotch Game: Schmidt Variation": {
-   "n": 52,
+   "n": 53,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -642,7 +642,7 @@
    "none": 1
   },
   "A13|English Opening: Agincourt Defense": {
-   "n": 61,
+   "n": 63,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -705,7 +705,7 @@
    "none": 1
   },
   "C20|King's Pawn Game: Leonardis Variation": {
-   "n": 11,
+   "n": 13,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1110,7 +1110,7 @@
    "none": 0
   },
   "A11|English Opening: Caro-Kann Defensive System": {
-   "n": 23,
+   "n": 24,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1128,7 +1128,7 @@
    "none": 0
   },
   "C36|King's Gambit Accepted: Modern Defense": {
-   "n": 12,
+   "n": 14,
    "w": 0,
    "b": 1,
    "user": 0,
@@ -1155,7 +1155,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Old Sicilian": {
-   "n": 33,
+   "n": 34,
    "w": 1,
    "b": 0,
    "user": 0,
@@ -1164,7 +1164,7 @@
    "none": 1
   },
   "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line": {
-   "n": 31,
+   "n": 33,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1245,7 +1245,7 @@
    "none": 0
   },
   "A17|English Opening: Anglo-Indian Defense, Hedgehog System": {
-   "n": 32,
+   "n": 33,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1290,7 +1290,7 @@
    "none": 0
   },
   "E10|Indian Defense: Anti-Nimzo-Indian": {
-   "n": 89,
+   "n": 93,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1308,7 +1308,7 @@
    "none": 0
   },
   "D38|Queen's Gambit Declined: Ragozin Defense": {
-   "n": 87,
+   "n": 88,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1470,7 +1470,7 @@
    "none": 0
   },
   "D07|Queen's Gambit Declined: Chigorin Defense": {
-   "n": 95,
+   "n": 96,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1551,7 +1551,7 @@
    "none": 0
   },
   "A25|English Opening: King's English Variation, Reversed Closed Sicilian": {
-   "n": 25,
+   "n": 26,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -1758,7 +1758,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation, Symmetrical Variation": {
-   "n": 36,
+   "n": 38,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2010,7 +2010,7 @@
    "none": 0
   },
   "A40|Queen's Pawn Game: Modern Defense": {
-   "n": 60,
+   "n": 62,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2397,7 +2397,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2433,7 +2433,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2496,7 +2496,7 @@
    "none": 0
   },
   "C00|French Defense: St. George Defense": {
-   "n": 16,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2559,7 +2559,7 @@
    "none": 0
   },
   "B32|Sicilian Defense: Open": {
-   "n": 16,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2604,7 +2604,7 @@
    "none": 0
   },
   "A00|Grob Opening: Grob Gambit": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2622,7 +2622,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Chigorin Variation, Irish Gambit": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2757,7 +2757,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Tübingen Gambit": {
-   "n": 15,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2811,7 +2811,7 @@
    "none": 0
   },
   "B34|Sicilian Defense: Accelerated Dragon, Modern Variation": {
-   "n": 11,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -2955,7 +2955,7 @@
    "none": 0
   },
   "A56|Benoni Defense": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3135,7 +3135,7 @@
    "none": 0
   },
   "D01|Rapport-Jobava System": {
-   "n": 14,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3261,7 +3261,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Exchange Variation": {
-   "n": 30,
+   "n": 32,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3567,7 +3567,7 @@
    "none": 0
   },
   "B03|Alekhine Defense": {
-   "n": 25,
+   "n": 29,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -3585,7 +3585,7 @@
    "none": 0
   },
   "B43|Sicilian Defense: Kan Variation, Knight Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4089,7 +4089,7 @@
    "none": 0
   },
   "A54|Old Indian Defense: Two Knights Variation": {
-   "n": 9,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4341,7 +4341,7 @@
    "none": 0
   },
   "E90|King's Indian Defense: Normal Variation, Rare Defenses": {
-   "n": 82,
+   "n": 85,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4440,7 +4440,7 @@
    "none": 0
   },
   "A57|Benko Gambit": {
-   "n": 22,
+   "n": 24,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4728,7 +4728,7 @@
    "none": 0
   },
   "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Richter Gambit": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -4881,7 +4881,7 @@
    "none": 0
   },
   "A00|Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation": {
-   "n": 7,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5223,7 +5223,7 @@
    "none": 0
   },
   "C10|French Defense: Hecht-Reefschläger Variation": {
-   "n": 77,
+   "n": 79,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5241,7 +5241,7 @@
    "none": 0
   },
   "B00|Owen Defense": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -5682,7 +5682,7 @@
    "none": 0
   },
   "A12|Réti Opening: Anglo-Slav Variation, Torre System": {
-   "n": 7,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6024,7 +6024,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Hulsemann Gambit": {
-   "n": 15,
+   "n": 17,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6582,7 +6582,7 @@
    "none": 0
   },
   "D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation": {
-   "n": 5,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6771,7 +6771,7 @@
    "none": 0
   },
   "C43|Petrov's Defense: Modern Attack, Center Attack": {
-   "n": 1,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -6843,7 +6843,7 @@
    "none": 0
   },
   "C47|Four Knights Game: Italian Variation": {
-   "n": 13,
+   "n": 15,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7086,7 +7086,7 @@
    "none": 0
   },
   "A00|Kádas Opening: Kádas Gambit": {
-   "n": 16,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7194,7 +7194,7 @@
    "none": 0
   },
   "E50|Nimzo-Indian Defense": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7221,7 +7221,7 @@
    "none": 0
   },
   "A00|Polish Opening: Schuehler Gambit": {
-   "n": 18,
+   "n": 19,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7347,7 +7347,7 @@
    "none": 0
   },
   "A40|Polish Defense: Spassky Gambit Accepted": {
-   "n": 18,
+   "n": 20,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7383,7 +7383,7 @@
    "none": 0
   },
   "A00|Barnes Opening: Gedult Gambit": {
-   "n": 26,
+   "n": 28,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7554,7 +7554,7 @@
    "none": 0
   },
   "C42|Petrov's Defense: French Attack": {
-   "n": 11,
+   "n": 13,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7671,7 +7671,7 @@
    "none": 0
   },
   "A30|English Opening: Wing Gambit": {
-   "n": 12,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7698,7 +7698,7 @@
    "none": 0
   },
   "E11|Bogo-Indian Defense: Haiti Variation": {
-   "n": 75,
+   "n": 77,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7743,7 +7743,7 @@
    "none": 0
   },
   "C56|Italian Game: Two Knights Defense, Max Lange Attack": {
-   "n": 6,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7806,7 +7806,7 @@
    "none": 0
   },
   "B00|Rat Defense: Fuller Gambit": {
-   "n": 21,
+   "n": 22,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7833,7 +7833,7 @@
    "none": 0
   },
   "D33|Tarrasch Defense: Prague Variation": {
-   "n": 26,
+   "n": 28,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7887,7 +7887,7 @@
    "none": 0
   },
   "A00|Mieses Opening: Venezolana Variation": {
-   "n": 16,
+   "n": 18,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -7995,7 +7995,7 @@
    "none": 0
   },
   "D15|Slav Defense: Geller Gambit": {
-   "n": 58,
+   "n": 60,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -8211,7 +8211,7 @@
    "none": 0
   },
   "A03|Bird Opening: Williams-Zilbermints Gambit": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -8670,7 +8670,7 @@
    "none": 0
   },
   "A03|Bird Opening: Dutch Variation, Dudweiler Gambit": {
-   "n": 7,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -8724,7 +8724,7 @@
    "none": 0
   },
   "C25|Vienna Gambit, with Max Lange Defense: Knight Variation": {
-   "n": 26,
+   "n": 27,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -9507,7 +9507,7 @@
    "none": 0
   },
   "A00|Van Geet Opening: Sicilian Two Knights": {
-   "n": 13,
+   "n": 14,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -9723,7 +9723,7 @@
    "none": 0
   },
   "E85|King's Indian Defense: Sämisch Variation, Orthodox Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -10119,7 +10119,7 @@
    "none": 0
   },
   "A48|London System, with Bd3": {
-   "n": 6,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -10155,7 +10155,7 @@
    "none": 0
   },
   "D43|Semi-Slav Defense: Moscow Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -10182,7 +10182,7 @@
    "none": 0
   },
   "D00|Queen's Pawn Game: Chigorin Variation, Shaviliuk Gambit": {
-   "n": 6,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -10317,7 +10317,7 @@
    "none": 0
   },
   "A26|English Opening: King's English Variation, Closed System, Full Symmetry": {
-   "n": 2,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -10452,7 +10452,7 @@
    "none": 0
   },
   "C41|Philidor Defense: Philidor Gambit": {
-   "n": 8,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -10668,7 +10668,7 @@
    "none": 0
   },
   "A52|Indian Defense: Budapest Gambit Accepted, Main Line, Adler Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -10785,7 +10785,7 @@
    "none": 0
   },
   "A66|Benoni Defense: Pawn Storm Variation": {
-   "n": 7,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -11424,7 +11424,7 @@
    "none": 0
   },
   "C10|French Defense: Marshall Gambit": {
-   "n": 2,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -11487,7 +11487,7 @@
    "none": 0
   },
   "A36|English Opening: Symmetrical Variation, Two Knights, Fianchetto Variation": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -11685,7 +11685,7 @@
    "none": 0
   },
   "C23|Bishop's Opening: Philidor Counterattack": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -12216,7 +12216,7 @@
    "none": 0
   },
   "C30|King's Gambit Declined: Classical Variation": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -12270,7 +12270,7 @@
    "none": 0
   },
   "C60|Ruy Lopez: Cozio Defense, Paulsen Variation": {
-   "n": 4,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -12576,7 +12576,7 @@
    "none": 0
   },
   "B21|Sicilian Defense: Smith-Morra Gambit Declined, Dubois Variation": {
-   "n": 10,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -12585,7 +12585,7 @@
    "none": 0
   },
   "B01|Scandinavian Defense: Boehnke Gambit": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -12621,7 +12621,7 @@
    "none": 0
   },
   "C35|King's Gambit Accepted: Cunningham Defense": {
-   "n": 4,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -12747,7 +12747,7 @@
    "none": 0
   },
   "A53|Old Indian Defense: Janowski Variation, Main Line": {
-   "n": 7,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -12846,7 +12846,7 @@
    "none": 0
   },
   "A50|Indian Defense: Medusa Gambit": {
-   "n": 8,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -13305,7 +13305,7 @@
    "none": 0
   },
   "D92|Grünfeld Defense: Three Knights Variation, Hungarian Attack": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -13692,7 +13692,7 @@
    "none": 0
   },
   "A83|Dutch Defense: Staunton Gambit": {
-   "n": 7,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -14070,7 +14070,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Napoleon Attack": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -14115,7 +14115,7 @@
    "none": 0
   },
   "A04|Zukertort Opening: Speelsmet Gambit": {
-   "n": 14,
+   "n": 16,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -14277,7 +14277,7 @@
    "none": 0
   },
   "C00|French Defense: Baeuerle Gambit": {
-   "n": 8,
+   "n": 9,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -14439,7 +14439,7 @@
    "none": 0
   },
   "C36|King's Gambit Accepted: Abbazia Defense": {
-   "n": 11,
+   "n": 12,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -14889,7 +14889,7 @@
    "none": 0
   },
   "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation, with Nf6": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -15033,7 +15033,7 @@
    "none": 0
   },
   "B51|Sicilian Defense: Moscow Variation": {
-   "n": 8,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -15555,7 +15555,7 @@
    "none": 0
   },
   "E12|Queen's Indian Defense: Kasparov Variation": {
-   "n": 9,
+   "n": 10,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -15573,7 +15573,7 @@
    "none": 0
   },
   "C49|Four Knights Game: Spanish Variation": {
-   "n": 10,
+   "n": 11,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -15969,7 +15969,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Accelerated Panov Attack, Van Weersel Attack": {
-   "n": 6,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -16086,7 +16086,7 @@
    "none": 0
   },
   "B10|Caro-Kann Defense: Hillbilly Attack, Schaeffer Gambit": {
-   "n": 4,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -16473,7 +16473,7 @@
    "none": 0
   },
   "C20|Portuguese Opening": {
-   "n": 6,
+   "n": 7,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -16896,7 +16896,7 @@
    "none": 0
   },
   "A02|Bird Opening: Double Duck Formation": {
-   "n": 2,
+   "n": 3,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -17130,7 +17130,7 @@
    "none": 0
   },
   "D06|Queen's Gambit Declined: Zilbermints Gambit": {
-   "n": 4,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -17256,7 +17256,7 @@
    "none": 0
   },
   "C20|King's Pawn Game: Tortoise Opening": {
-   "n": 3,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -17337,7 +17337,7 @@
    "none": 0
   },
   "C25|Vienna Game: Hamppe-Meitner Variation": {
-   "n": 4,
+   "n": 5,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -17418,7 +17418,7 @@
    "none": 0
   },
   "C51|Italian Game: Evans Gambit, Stone-Ware Variation": {
-   "n": 5,
+   "n": 6,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -17535,7 +17535,7 @@
    "none": 0
   },
   "A80|Dutch Defense: Omega-Isis Gambit": {
-   "n": 2,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -18255,7 +18255,7 @@
    "none": 0
   },
   "B00|Owen Defense: Unicorn Variation": {
-   "n": 6,
+   "n": 8,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -18525,7 +18525,7 @@
    "none": 0
   },
   "B40|Sicilian Defense: Alapin Variation, Sherzer Variation": {
-   "n": 2,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -19110,7 +19110,7 @@
    "none": 0
   },
   "A45|Queen's Pawn Game: Chigorin Variation": {
-   "n": 2,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -19407,7 +19407,7 @@
    "none": 0
   },
   "C40|Latvian Gambit Accepted: Main Line": {
-   "n": 2,
+   "n": 4,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -19569,7 +19569,7 @@
    "none": 0
   },
   "A17|English Opening: Anglo-Indian Defense": {
-   "n": 1,
+   "n": 2,
    "w": 0,
    "b": 0,
    "user": 0,
@@ -19585,41 +19585,94 @@
    "draw": 0,
    "bot": 0,
    "none": 0
+  },
+  "C33|King's Gambit Accepted: Bishop's Gambit, Steinitz Defense": {
+   "n": 2,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "E56|Nimzo-Indian Defense: Normal Variation, Gligoric System, Bernstein Defense": {
+   "n": 2,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "A25|English Opening: King's English Variation, Hungarian Attack": {
+   "n": 2,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "D06|Queen's Gambit Declined: Austrian Defense, Gusev Countergambit": {
+   "n": 2,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "C47|Four Knights Game: Scotch Variation, Krause Gambit": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "D22|Queen's Gambit Accepted: Alekhine Defense, Alatortsev Variation": {
+   "n": 3,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "B17|Caro-Kann Defense: Karpov Variation, Smyslov Variation": {
+   "n": 1,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
+  },
+  "D81|Grünfeld Defense: Russian Variation, Accelerated Variation": {
+   "n": 2,
+   "w": 0,
+   "b": 0,
+   "user": 0,
+   "draw": 0,
+   "bot": 0,
+   "none": 0
   }
  },
  "recent": [
   {
-   "gid": "a1842tfu0yuv",
-   "d": "2026-12-22T07:23:28.790Z",
+   "gid": "an4f77nchoa",
+   "d": "2026-12-22T07:55:03.953Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "h4",
-    "op": "A00|Kádas Opening: Koola-Koola Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1vgunttl1n6",
-   "d": "2026-12-22T07:23:32.242Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
+    "p": 44,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "d4",
-    "op": "D40|Queen's Gambit Declined: Semi-Tarrasch Defense, Symmetrical Variation",
+    "fm": "e4",
+    "op": "C35|King's Gambit Accepted: Cunningham Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -19627,18 +19680,18 @@
    }
   },
   {
-   "gid": "auqirdcshxh",
-   "d": "2026-12-22T07:23:39.377Z",
+   "gid": "ahdz3nje44d",
+   "d": "2026-12-22T07:55:10.391Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 149,
+    "p": 127,
     "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B04|Alekhine Defense: Modern Variation, Schmid Variation",
+    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Richter Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -19646,18 +19699,56 @@
    }
   },
   {
-   "gid": "a27xdj9f73ga",
-   "d": "2026-12-22T07:23:44.757Z",
+   "gid": "a296o6lv7m6z",
+   "d": "2026-12-22T07:55:12.184Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 60,
+    "p": 140,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A12|Réti Opening: Anglo-Slav Variation, Torre System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1e2syc5rxyd",
+   "d": "2026-12-22T07:55:29.481Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 124,
     "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A03|Bird Opening: Dutch Variation, Dudweiler Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqvbxibvrrr",
+   "d": "2026-12-22T07:55:34.462Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 71,
+    "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "C60|Ruy Lopez: Vinogradov Variation",
+    "op": "B32|Sicilian Defense: Open",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -19665,189 +19756,18 @@
    }
   },
   {
-   "gid": "a2441zmi2tpk",
-   "d": "2026-12-22T07:24:01.445Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 168,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E43|Nimzo-Indian Defense: St. Petersburg Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1c8j6bpv1ub",
-   "d": "2026-12-22T07:24:11.072Z",
+   "gid": "aoh7j3zmq5u",
+   "d": "2026-12-22T07:55:53.955Z",
    "c": {
     "api": 1,
     "f": 1,
     "p": 139,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "am0r38zlblb",
-   "d": "2026-12-22T07:24:13.773Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 118,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A41|Rat Defense: English Rat, Lisbon Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a3ea61r5ukl",
-   "d": "2026-12-22T07:24:24.367Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a20i88h7ojqf",
-   "d": "2026-12-22T07:24:25.751Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 120,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Portsmouth Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "akzk6sr3lnd",
-   "d": "2026-12-22T07:24:43.566Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E12|Queen's Indian Defense: Kasparov-Petrosian Variation, Marco Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1hmry5l4qzv",
-   "d": "2026-12-22T07:24:49.607Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 126,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D41|Queen's Gambit Declined: Semi-Tarrasch Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a11pf36snnnt",
-   "d": "2026-12-22T07:25:05.972Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 121,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A46|Indian Defense: London System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1b96f1nhsi1",
-   "d": "2026-12-22T07:25:07.972Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 146,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Queen's Pawn Game: Veresov, Richter Attack",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "atolwm542ve",
-   "d": "2026-12-22T07:25:19.443Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
     "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B51|Sicilian Defense: Moscow Variation, Dorfman Gambit",
+    "op": "C40|Latvian Gambit Accepted: Main Line",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -19855,18 +19775,18 @@
    }
   },
   {
-   "gid": "a1hvqubga9jr",
-   "d": "2026-12-22T07:25:21.660Z",
+   "gid": "aw9ehit8jnr",
+   "d": "2026-12-22T07:56:11.871Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 91,
+    "p": 128,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "C25|Vienna Gambit, with Max Lange Defense: Knight Variation",
+    "op": "C60|Ruy Lopez: Cozio Defense, Paulsen Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -19874,113 +19794,18 @@
    }
   },
   {
-   "gid": "axenx8q236s",
-   "d": "2026-12-22T07:25:28.773Z",
+   "gid": "a1fsdp9brhpd",
+   "d": "2026-12-22T07:56:19.994Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 142,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E97|King's Indian Defense: Orthodox Variation, Aronin-Taimanov Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2bo5ung0yn6",
-   "d": "2026-12-22T07:25:37.637Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E62|King's Indian Defense: Fianchetto Variation, Carlsbad Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2fif86o8ziq",
-   "d": "2026-12-22T07:25:38.642Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 56,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C25|Vienna Gambit, with Max Lange Defense: Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a28pd1slwjkw",
-   "d": "2026-12-22T07:25:57.273Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 150,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B10|Caro-Kann Defense: Labahn Attack, Polish Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "adxstggbf8g",
-   "d": "2026-12-22T07:26:13.571Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B32|Sicilian Defense: Nimzo-American Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "avtj3z9ejd6",
-   "d": "2026-12-22T07:26:19.541Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 144,
+    "p": 233,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "d4",
-    "op": "D00|Blackmar-Diemer Gambit Declined: Gedult Defense",
+    "op": "D00|Queen's Pawn Game: Chigorin Variation, Shaviliuk Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -19988,46 +19813,8 @@
    }
   },
   {
-   "gid": "a269c2h5hdih",
-   "d": "2026-12-22T07:26:25.175Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 180,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C37|King's Gambit Accepted: Muzio Gambit, Sarratt Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "ab66z6c0epb",
-   "d": "2026-12-22T07:26:38.969Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 168,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C50|Italian Game: Giuoco Pianissimo",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a28xq9gy49c5",
-   "d": "2026-12-22T07:27:10.693Z",
+   "gid": "a17xnhmve5vc",
+   "d": "2026-12-22T07:56:33.277Z",
    "c": {
     "api": 1,
     "f": 1,
@@ -20037,7 +19824,7 @@
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Symmetrical Variation",
+    "op": "C20|King's Pawn Game: Leonardis Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -20045,18 +19832,18 @@
    }
   },
   {
-   "gid": "ao4yi5jk6jk",
-   "d": "2026-12-22T07:27:14.680Z",
+   "gid": "ahvq84yw1yy",
+   "d": "2026-12-22T07:56:59.696Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 218,
-    "r": "1/2-1/2",
+    "p": 131,
+    "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B12|Caro-Kann Defense: Massachusetts Defense",
+    "op": "C33|King's Gambit Accepted: Bishop's Gambit, Steinitz Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -20064,94 +19851,18 @@
    }
   },
   {
-   "gid": "a1t59kib63uu",
-   "d": "2026-12-22T07:27:26.688Z",
+   "gid": "a1z8z1q76q04",
+   "d": "2026-12-22T07:57:02.676Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 122,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C00|French Defense: Alapin Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1xp8gz08imz",
-   "d": "2026-12-22T07:27:31.995Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 190,
+    "p": 156,
     "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "e4",
-    "op": "C20|Portuguese Opening",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1zbtghtwcjy",
-   "d": "2026-12-22T07:27:37.295Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 193,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation, Symmetrical Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1e4859dzvp9",
-   "d": "2026-12-22T07:27:59.771Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 154,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C21|Center Game: Kieseritzky Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "achbbostpvb",
-   "d": "2026-12-22T07:28:04.278Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 155,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
     "fm": "d4",
-    "op": "A40|Pterodactyl Defense: Fianchetto, Queen Pteranodon",
+    "op": "E56|Nimzo-Indian Defense: Normal Variation, Gligoric System, Bernstein Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -20159,18 +19870,18 @@
    }
   },
   {
-   "gid": "arnhtufenlb",
-   "d": "2026-12-22T07:28:14.464Z",
+   "gid": "a1eyw5g5xlgn",
+   "d": "2026-12-22T07:57:04.679Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 125,
+    "p": 111,
     "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "e4",
-    "op": "C20|Portuguese Opening",
+    "fm": "c4",
+    "op": "A12|Réti Opening: Anglo-Slav Variation, Torre System",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -20178,56 +19889,18 @@
    }
   },
   {
-   "gid": "agdo9anfuis",
-   "d": "2026-12-22T07:28:27.660Z",
+   "gid": "a1yjqfs3acma",
+   "d": "2026-12-22T07:57:33.575Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 143,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C49|Four Knights Game: Spanish Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "aqb4mnmq3az",
-   "d": "2026-12-22T07:28:37.591Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D27|Queen's Gambit Accepted: Classical Defense, Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1pehij8hz1n",
-   "d": "2026-12-22T07:28:55.066Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 89,
+    "p": 166,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B04|Alekhine Defense: Modern Variation, Schmid Variation",
+    "op": "B40|Sicilian Defense: Alapin Variation, Sherzer Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -20235,37 +19908,18 @@
    }
   },
   {
-   "gid": "amfmi4p8wfr",
-   "d": "2026-12-22T07:28:58.959Z",
+   "gid": "a1ym66gsciar",
+   "d": "2026-12-22T07:57:38.070Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 169,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C30|King's Gambit Declined: Classical, Soldatenkov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "avtb8ftvciu",
-   "d": "2026-12-22T07:29:08.364Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 141,
+    "p": 31,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "A82|Rat Defense: Balogh Defense",
+    "op": "B03|Alekhine Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -20273,259 +19927,12 @@
    }
   },
   {
-   "gid": "a2dajkvmoa8o",
-   "d": "2026-12-22T07:29:35.573Z",
+   "gid": "a1avfmnoxr6f",
+   "d": "2026-12-22T07:57:49.950Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D30|Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a28nfpx9w2gx",
-   "d": "2026-12-22T07:29:45.462Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 103,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A53|Old Indian Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1dei2tfif5k",
-   "d": "2026-12-22T07:29:50.282Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nc3",
-    "op": "A00|Van Geet Opening: Laroche Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2dcqoy1uugu",
-   "d": "2026-12-22T07:29:50.759Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C30|King's Gambit Declined: Classical, Soldatenkov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "axuk6vmky9p",
-   "d": "2026-12-22T07:30:07.588Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 52,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Zukertort Opening: Lisitsyn Gambit Deferred",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "al57m77666a",
-   "d": "2026-12-22T07:30:43.810Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 169,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A45|Indian Defense: Gibbins-Weidenhagen Gambit, Stummer Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a27oatloxvg1",
-   "d": "2026-12-22T07:31:06.233Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 233,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D97|Grünfeld Defense: Russian Variation, Levenfish Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a9dolc9bdfl",
-   "d": "2026-12-22T07:32:02.740Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 173,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B12|Caro-Kann Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "ai7fo9qzu21",
-   "d": "2026-12-22T07:32:21.680Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 65,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C60|Ruy Lopez: Fianchetto Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1vhzq6sv22h",
-   "d": "2026-12-22T07:32:29.081Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B17|Caro-Kann Defense: Karpov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a15tm7b9gz0y",
-   "d": "2026-12-22T07:32:49.864Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 137,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A04|Zukertort Opening: Speelsmet Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "akegl551f3r",
-   "d": "2026-12-22T07:33:02.860Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 180,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: Kramnik Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "ag77jigh9np",
-   "d": "2026-12-22T07:33:13.743Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 119,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "h4",
-    "op": "A00|Kádas Opening: Schneider Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1eo2s6exww8",
-   "d": "2026-12-22T07:33:15.116Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 195,
+    "p": 171,
     "r": "1-0",
     "o": "none",
     "lv": "",
@@ -20539,18 +19946,18 @@
    }
   },
   {
-   "gid": "a1h3t2gpqbrt",
-   "d": "2026-12-22T07:33:16.064Z",
+   "gid": "a10c91pxheou",
+   "d": "2026-12-22T07:57:58.395Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 90,
+    "p": 152,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack, with Bf5",
+    "fm": "d4",
+    "op": "A48|London System, with Bd3",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -20558,12 +19965,886 @@
    }
   },
   {
-   "gid": "a22nz3cqn0qm",
-   "d": "2026-12-22T07:33:16.955Z",
+   "gid": "a21uc9zyo185",
+   "d": "2026-12-22T07:58:13.407Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 203,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f4",
+    "op": "A03|Bird Opening: Dutch Variation, Dudweiler Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amuburr28eo",
+   "d": "2026-12-22T07:58:22.947Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Zilbermints Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a192r316v0sw",
+   "d": "2026-12-22T07:58:36.881Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 163,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a92xy2wwx8u",
+   "d": "2026-12-22T07:58:57.389Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 204,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ai2tca33ns0",
+   "d": "2026-12-22T07:59:02.346Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 122,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D15|Slav Defense: Geller Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "acqr8qz8awm",
+   "d": "2026-12-22T07:59:11.082Z",
    "c": {
     "api": 1,
     "f": 1,
     "p": 161,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C43|Petrov's Defense: Modern Attack, Center Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19zq9a6w4st",
+   "d": "2026-12-22T07:59:29.642Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Chigorin Variation, Irish Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11dcdhssou2",
+   "d": "2026-12-22T07:59:35.468Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C56|Italian Game: Two Knights Defense, Max Lange Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a160fu86ljoi",
+   "d": "2026-12-22T07:59:57.361Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B51|Sicilian Defense: Moscow Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afv9pjwlrey",
+   "d": "2026-12-22T07:59:59.655Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 133,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Omega-Isis Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a135cit2fto4",
+   "d": "2026-12-22T08:00:04.778Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 210,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A57|Benko Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ac6qg93i5r6",
+   "d": "2026-12-22T08:00:13.966Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Gambit, with Max Lange Defense: Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1w8f65yj7z8",
+   "d": "2026-12-22T08:00:36.463Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|Portuguese Opening",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "agik1cf0ux7",
+   "d": "2026-12-22T08:00:38.181Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 169,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qpfm7tsahe",
+   "d": "2026-12-22T08:00:38.768Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 79,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit Declined, Dubois Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1f8xhg423pw",
+   "d": "2026-12-22T08:00:50.475Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 154,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C60|Ruy Lopez: Cozio Defense, Paulsen Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a28m8a8u81bi",
+   "d": "2026-12-22T08:00:57.758Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 144,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1j4zppy4try",
+   "d": "2026-12-22T08:01:11.966Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 102,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Philidor Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a150eh16uph5",
+   "d": "2026-12-22T08:01:28.076Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 160,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D00|Queen's Pawn Game: Chigorin Variation, Shaviliuk Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a6gy32asoy7",
+   "d": "2026-12-22T08:01:43.171Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 158,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D15|Slav Defense: Geller Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1xhi3zyb17f",
+   "d": "2026-12-22T08:01:44.446Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 134,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A25|English Opening: King's English Variation, Hungarian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a4i658zb52a",
+   "d": "2026-12-22T08:01:48.273Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 113,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1f4izng4q35",
+   "d": "2026-12-22T08:01:55.392Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 207,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Austrian Defense, Gusev Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qt37li5rt7",
+   "d": "2026-12-22T08:02:03.662Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 49,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Owen Defense: Unicorn Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1adbmnvintj",
+   "d": "2026-12-22T08:02:09.146Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 130,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E90|King's Indian Defense: Normal Variation, Rare Defenses",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "akeg8hwo4v0",
+   "d": "2026-12-22T08:02:23.757Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dnp8m4klzw",
+   "d": "2026-12-22T08:02:40.979Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 106,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B00|Owen Defense: Unicorn Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1qwv4aixtar",
+   "d": "2026-12-22T08:02:45.558Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 140,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1jvui0qwah3",
+   "d": "2026-12-22T08:02:50.167Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 110,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Old Sicilian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a21zd08ujfff",
+   "d": "2026-12-22T08:02:56.147Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d3",
+    "op": "A00|Mieses Opening: Venezolana Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a16310b7gt29",
+   "d": "2026-12-22T08:03:12.981Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 96,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A66|Benoni Defense: Pawn Storm Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "argh1kheyu9",
+   "d": "2026-12-22T08:03:25.680Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 131,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C36|King's Gambit Accepted: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ugz0f0tmea",
+   "d": "2026-12-22T08:03:39.302Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 142,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Italian Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aqiivlymnfy",
+   "d": "2026-12-22T08:03:52.070Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 158,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E11|Bogo-Indian Defense: Haiti Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "alh1a50yye8",
+   "d": "2026-12-22T08:03:58.773Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 129,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A66|Benoni Defense: Pawn Storm Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1sv3akie6d4",
+   "d": "2026-12-22T08:04:09.903Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 191,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A57|Benko Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1o30u3gm9oe",
+   "d": "2026-12-22T08:04:23.259Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 190,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C47|Four Knights Game: Scotch Variation, Krause Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1j9c3c9lcw2",
+   "d": "2026-12-22T08:04:28.375Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C56|Italian Game: Two Knights Defense, Max Lange Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a11j3eross66",
+   "d": "2026-12-22T08:04:28.756Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C40|Latvian Gambit Accepted: Main Line",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2c9priqj8r8",
+   "d": "2026-12-22T08:04:52.869Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 80,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C35|King's Gambit Accepted: Cunningham Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2betukfcj9q",
+   "d": "2026-12-22T08:04:54.488Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "as6i3fkt849",
+   "d": "2026-12-22T08:04:55.169Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "atdmde6vgxw",
+   "d": "2026-12-22T08:04:57.154Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 159,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A83|Dutch Defense: Staunton Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ax9ryc0o874",
+   "d": "2026-12-22T08:05:00.878Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 103,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E56|Nimzo-Indian Defense: Normal Variation, Gligoric System, Bernstein Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a52ckxmg5wt",
+   "d": "2026-12-22T08:05:20.040Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 74,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A25|English Opening: King's English Variation, Hungarian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1iogzxf33y6",
+   "d": "2026-12-22T08:05:37.248Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B03|Alekhine Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arl1nszto8l",
+   "d": "2026-12-22T08:05:44.761Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
     "r": "1-0",
     "o": "none",
     "lv": "",
@@ -20577,996 +20858,8 @@
    }
   },
   {
-   "gid": "a25kdjquy5ua",
-   "d": "2026-12-22T07:33:35.808Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Colle System: Rhamphorhynchus Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a25zrxvri3gv",
-   "d": "2026-12-22T07:33:53.464Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 115,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A37|English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2ueh2gqp7c",
-   "d": "2026-12-22T07:34:06.045Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 139,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A56|Benoni Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a25jzihoggnz",
-   "d": "2026-12-22T07:34:13.248Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E12|Queen's Indian Defense: Kasparov Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "aw3gyvi7o5y",
-   "d": "2026-12-22T07:34:14.496Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 134,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E94|King's Indian Defense: Orthodox Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2508p71txcx",
-   "d": "2026-12-22T07:34:48.766Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Milner-Barry Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "aclrsgdml61",
-   "d": "2026-12-22T07:34:50.627Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 154,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1chvhwzg4vl",
-   "d": "2026-12-22T07:35:02.592Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Welling Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1cdd0pcae9o",
-   "d": "2026-12-22T07:35:06.595Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "ay8q6fpaodc",
-   "d": "2026-12-22T07:35:20.369Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 51,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C16|French Defense: Winawer Variation, Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2ekha1u06u8",
-   "d": "2026-12-22T07:35:22.365Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 64,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B02|Alekhine Defense: Welling Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1npdbigy1vu",
-   "d": "2026-12-22T07:35:25.453Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 194,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C51|Italian Game: Evans Gambit, Stone-Ware Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2djt7phi6ov",
-   "d": "2026-12-22T07:35:28.845Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B28|Sicilian Defense: O'Kelly Variation, Venice System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a6j5ajn1a0f",
-   "d": "2026-12-22T07:35:30.016Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 108,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A15|English Opening: Anglo-Indian Defense, King's Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2d65c9e4lu4",
-   "d": "2026-12-22T07:35:35.444Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 53,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C16|French Defense: Winawer Variation, Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "af5nj6ejvfa",
-   "d": "2026-12-22T07:35:57.578Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 107,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Main Line, Alekhine Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1wb4zee259t",
-   "d": "2026-12-22T07:36:07.796Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A80|Dutch Defense: Janzen-Korchnoi Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "aacvx80ntqe",
-   "d": "2026-12-22T07:36:13.479Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 112,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "azqctunnfd8",
-   "d": "2026-12-22T07:36:21.498Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 129,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A16|English Opening: Anglo-Indian Defense, Queen's Knight Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "aqs3iuca3ta",
-   "d": "2026-12-22T07:36:28.862Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 92,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b4",
-    "op": "A00|Polish Opening: Schuehler Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a24jelzkmc0x",
-   "d": "2026-12-22T07:36:35.550Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 188,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E01|Catalan Opening: Open Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a26n8wr3y6gf",
-   "d": "2026-12-22T07:36:54.270Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 166,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Brandics Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1uatsybv97r",
-   "d": "2026-12-22T07:36:57.103Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 105,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A37|English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a5a5ntqm851",
-   "d": "2026-12-22T07:37:17.580Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 139,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D03|Queen's Pawn Game: Torre Attack, Gossip Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a28kn6sv0jxt",
-   "d": "2026-12-22T07:37:21.586Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 127,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B01|Scandinavian Defense: Boehnke Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2cmh31drne1",
-   "d": "2026-12-22T07:37:24.089Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 116,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Brandics Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "aiuoaq9p9jz",
-   "d": "2026-12-22T07:37:32.277Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 220,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "f4",
-    "op": "A03|Bird Opening: Williams-Zilbermints Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1b84wrytmot",
-   "d": "2026-12-22T07:37:48.354Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 141,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Closed, Anti-Sveshnikov Variation, with Nf6",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a26iwh7sb1u6",
-   "d": "2026-12-22T07:38:08.268Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening: Lemberger Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2dwkqfdvbim",
-   "d": "2026-12-22T07:38:14.444Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 81,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Porcupine Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1yaagggi9gk",
-   "d": "2026-12-22T07:38:14.952Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 162,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d3",
-    "op": "A00|Mieses Opening: Venezolana Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a13d0c08mok8",
-   "d": "2026-12-22T07:38:16.240Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 153,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b4",
-    "op": "A00|Polish Opening: Outflank Variation, Schuehler Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a276rhex3qao",
-   "d": "2026-12-22T07:38:30.509Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 166,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A56|Benoni Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1j32koansyc",
-   "d": "2026-12-22T07:38:37.761Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 93,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C60|Ruy Lopez: Fianchetto Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "amyivmblxrf",
-   "d": "2026-12-22T07:38:41.740Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 76,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Old Sicilian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2arsiqy76sz",
-   "d": "2026-12-22T07:39:04.884Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E01|Catalan Opening: Open Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2akpnto7puc",
-   "d": "2026-12-22T07:39:07.624Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 172,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A04|Colle System: Rhamphorhynchus Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "az0wp9cz43",
-   "d": "2026-12-22T07:39:22.351Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 160,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b4",
-    "op": "A00|Polish Opening: Bugayev Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1mvehgz76ph",
-   "d": "2026-12-22T07:39:36.974Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 222,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "g4",
-    "op": "A00|Grob Opening: Grob Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "aaid5ep4uuu",
-   "d": "2026-12-22T07:39:38.204Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 166,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D08|Queen's Gambit Declined: Albin Countergambit, Tartakower Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "atifqwq119o",
-   "d": "2026-12-22T07:40:00.550Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 123,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C24|Bishop's Opening: Vienna Hybrid",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1qqwq6f2i9l",
-   "d": "2026-12-22T07:40:03.383Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 152,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B00|Owen Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a210q8ntz2s7",
-   "d": "2026-12-22T07:40:12.488Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 181,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "asgnx1lnx5a",
-   "d": "2026-12-22T07:40:20.770Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 72,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d3",
-    "op": "A00|Mieses Opening: Venezolana Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a24oyumf4bns",
-   "d": "2026-12-22T07:40:21.554Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 59,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b4",
-    "op": "A00|Polish Opening: Schuehler Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2gdba41xze6",
-   "d": "2026-12-22T07:40:28.777Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 151,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D08|Queen's Gambit Declined: Albin Countergambit, Tartakower Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "azq3uwy5fe3",
-   "d": "2026-12-22T07:40:32.676Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 178,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B40|Sicilian Defense: Kramnik Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1f3iw5expxu",
-   "d": "2026-12-22T07:40:53.363Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 75,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E94|King's Indian Defense: Orthodox Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1iwodftmha6",
-   "d": "2026-12-22T07:41:05.655Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "h4",
-    "op": "A00|Kádas Opening: Schneider Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a298algumojw",
-   "d": "2026-12-22T07:41:06.381Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 145,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D38|Queen's Gambit Declined: Ragozin Defense",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2e0h4qsw6go",
-   "d": "2026-12-22T07:41:11.367Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 157,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Queen's Indian Accelerated",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1m50cfamvzq",
-   "d": "2026-12-22T07:41:18.843Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 163,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C50|Italian Game: Giuoco Pianissimo",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a17eh5jcovxd",
-   "d": "2026-12-22T07:41:46.951Z",
+   "gid": "a50z2m62q7k",
+   "d": "2026-12-22T08:06:19.070Z",
    "c": {
     "api": 1,
     "f": 1,
@@ -21575,8 +20868,8 @@
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "c4",
-    "op": "A22|English Opening: King's English, Erbenheimer Gambit",
+    "fm": "e4",
+    "op": "C43|Petrov's Defense: Modern Attack, Center Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21584,18 +20877,37 @@
    }
   },
   {
-   "gid": "a1k2t40oiggm",
-   "d": "2026-12-22T07:41:49.170Z",
+   "gid": "a1yxn994m3qp",
+   "d": "2026-12-22T08:06:29.772Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 87,
+    "p": 168,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A17|English Opening: Anglo-Indian Defense, Hedgehog System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "am8lszgchdx",
+   "d": "2026-12-22T08:06:38.684Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 218,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B28|Sicilian Defense: O'Kelly Variation, Yerevan System",
+    "op": "B10|Caro-Kann Defense: Hillbilly Attack, Schaeffer Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21603,18 +20915,37 @@
    }
   },
   {
-   "gid": "a14l13e9rx24",
-   "d": "2026-12-22T07:41:59.159Z",
+   "gid": "a9d6v6qbj1d",
+   "d": "2026-12-22T08:06:39.148Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 147,
-    "r": "1-0",
+    "p": 38,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "D33|Tarrasch Defense: Prague Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1dr78gploi8",
+   "d": "2026-12-22T08:06:47.441Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 45,
+    "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B28|Sicilian Defense: O'Kelly Variation, Venice System",
+    "op": "B21|Sicilian Defense: Smith-Morra Gambit Declined, Dubois Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21622,75 +20953,18 @@
    }
   },
   {
-   "gid": "aj0t2h7g2jd",
-   "d": "2026-12-22T07:42:12.958Z",
+   "gid": "adzznmzn1ax",
+   "d": "2026-12-22T08:06:56.258Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 202,
+    "p": 31,
     "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D07|Queen's Gambit Declined: Chigorin Defense, Main Line, Alekhine Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a5q8gz27svo",
-   "d": "2026-12-22T07:42:26.762Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 54,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "auuns3xhi9",
-   "d": "2026-12-22T07:42:37.154Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 124,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "c4",
-    "op": "A11|English Opening: Caro-Kann Defensive System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "ay2soyzbhfo",
-   "d": "2026-12-22T07:42:41.478Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 150,
-    "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B00|Rat Defense: Fuller Gambit",
+    "op": "C43|Petrov's Defense: Modern Attack, Center Attack",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21698,18 +20972,18 @@
    }
   },
   {
-   "gid": "acjk3o82tu6",
-   "d": "2026-12-22T07:42:49.710Z",
+   "gid": "aqzoxqnq5l9",
+   "d": "2026-12-22T08:07:00.071Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 167,
+    "p": 123,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "d4",
-    "op": "A80|Dutch Defense: Janzen-Korchnoi Gambit",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21717,18 +20991,18 @@
    }
   },
   {
-   "gid": "a2faiq9mwr5u",
-   "d": "2026-12-22T07:43:19.549Z",
+   "gid": "abql1zxxky3",
+   "d": "2026-12-22T08:07:05.383Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 105,
+    "p": 77,
     "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "d4",
-    "op": "A80|Dutch Defense: Janzen-Korchnoi Gambit",
+    "op": "A45|Queen's Pawn Game: Chigorin Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21736,18 +21010,18 @@
    }
   },
   {
-   "gid": "a6nb0lnx3zo",
-   "d": "2026-12-22T07:43:22.307Z",
+   "gid": "a1q23iuq82gz",
+   "d": "2026-12-22T08:07:33.165Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 147,
-    "r": "1-0",
+    "p": 102,
+    "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "d4",
-    "op": "D43|Semi-Slav Defense: Moscow Variation",
+    "fm": "e4",
+    "op": "C36|King's Gambit Accepted: Modern Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21755,37 +21029,18 @@
    }
   },
   {
-   "gid": "a1980awctpym",
-   "d": "2026-12-22T07:43:22.774Z",
+   "gid": "abkerq7es95",
+   "d": "2026-12-22T08:07:37.176Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 151,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "D03|Queen's Pawn Game: Torre Attack, Gossip Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "asx032wty1",
-   "d": "2026-12-22T07:43:27.784Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 130,
-    "r": "0-1",
+    "p": 166,
+    "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "c4",
-    "op": "A22|English Opening: King's English, Erbenheimer Gambit",
+    "op": "D33|Tarrasch Defense: Prague Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21793,8 +21048,8 @@
    }
   },
   {
-   "gid": "a13wgogyvp3a",
-   "d": "2026-12-22T07:43:46.148Z",
+   "gid": "a15m3gtai3k5",
+   "d": "2026-12-22T08:07:46.839Z",
    "c": {
     "api": 1,
     "f": 1,
@@ -21803,8 +21058,8 @@
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "e4",
-    "op": "B30|Sicilian Defense: Old Sicilian",
+    "fm": "d4",
+    "op": "A56|Benoni Defense",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21812,37 +21067,18 @@
    }
   },
   {
-   "gid": "a7v59rqa0vh",
-   "d": "2026-12-22T07:43:55.479Z",
+   "gid": "ag3k593gt6t",
+   "d": "2026-12-22T08:07:58.287Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 113,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A07|King's Indian Attack, with Bf5",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "ankurdvea07",
-   "d": "2026-12-22T07:43:57.665Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 232,
+    "p": 145,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "d4",
-    "op": "D25|Queen's Gambit Accepted: Winawer Defense",
+    "op": "D22|Queen's Gambit Accepted: Alekhine Defense, Alatortsev Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21850,56 +21086,18 @@
    }
   },
   {
-   "gid": "a15ggqc25m5f",
-   "d": "2026-12-22T07:43:59.146Z",
+   "gid": "av80ckxkpk1",
+   "d": "2026-12-22T08:08:01.879Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 123,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A53|Old Indian Defense: Janowski Variation, Main Line",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1du86gqxjuf",
-   "d": "2026-12-22T07:44:19.776Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 163,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A04|Zukertort Opening: Speelsmet Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1i5dse3uiys",
-   "d": "2026-12-22T07:44:21.256Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 122,
+    "p": 202,
     "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "c4",
-    "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
+    "fm": "d4",
+    "op": "A40|Polish Defense: Spassky Gambit Accepted",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21907,8 +21105,388 @@
    }
   },
   {
-   "gid": "a1v1243gysas",
-   "d": "2026-12-22T07:44:44.547Z",
+   "gid": "awbthp0r9sw",
+   "d": "2026-12-22T08:08:06.385Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 58,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A40|Queen's Pawn Game: Modern Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a27zfuavdeke",
+   "d": "2026-12-22T08:08:16.985Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Double Spanish",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25avxzbic9f",
+   "d": "2026-12-22T08:08:19.764Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 62,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense: French Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aw40dnskesi",
+   "d": "2026-12-22T08:08:44.765Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 129,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Philidor Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "arowpy9bzc9",
+   "d": "2026-12-22T08:08:54.391Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 156,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D22|Queen's Gambit Accepted: Alekhine Defense, Alatortsev Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "amv2cqtbytb",
+   "d": "2026-12-22T08:08:59.771Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C43|Petrov's Defense: Modern Attack, Center Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1uspxokdf3j",
+   "d": "2026-12-22T08:09:16.547Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 86,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B32|Sicilian Defense: Open",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1f6qvhx6jy8",
+   "d": "2026-12-22T08:09:23.449Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 177,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Indian Defense: Medusa Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a22hss8udewj",
+   "d": "2026-12-22T08:09:25.698Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 213,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "h4",
+    "op": "A00|Kádas Opening: Kádas Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q4ejajlx1n",
+   "d": "2026-12-22T08:09:39.993Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 142,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B03|Alekhine Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1haz7yft1jb",
+   "d": "2026-12-22T08:09:48.848Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 116,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1yveyzaui06",
+   "d": "2026-12-22T08:09:53.067Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A83|Dutch Defense: Staunton Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ao5xe69plf4",
+   "d": "2026-12-22T08:09:53.490Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 91,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A48|London System, with Bd3",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1t0exr7kk70",
+   "d": "2026-12-22T08:10:16.856Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B03|Alekhine Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a25kd11qrv61",
+   "d": "2026-12-22T08:10:22.549Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 114,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A54|Old Indian Defense: Two Knights Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "apw3sbr54ir",
+   "d": "2026-12-22T08:10:47.751Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 184,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Hulsemann Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1niydknh8pj",
+   "d": "2026-12-22T08:10:50.477Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 151,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Hecht-Reefschläger Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a159fl5b68xd",
+   "d": "2026-12-22T08:10:52.898Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 181,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C10|French Defense: Marshall Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a18povnogaj5",
+   "d": "2026-12-22T08:11:07.964Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 53,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Zilbermints Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "an8bhnrg86n",
+   "d": "2026-12-22T08:11:10.955Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 165,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C25|Vienna Game: Hamppe-Meitner Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1oiwco95v3z",
+   "d": "2026-12-22T08:11:36.500Z",
    "c": {
     "api": 1,
     "f": 1,
@@ -21918,7 +21496,7 @@
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "op": "C10|French Defense: Marshall Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21926,18 +21504,18 @@
    }
   },
   {
-   "gid": "a1z8sor7d0vo",
-   "d": "2026-12-22T07:44:53.368Z",
+   "gid": "ars2uhgibky",
+   "d": "2026-12-22T08:11:40.256Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 179,
+    "p": 220,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B15|Caro-Kann Defense: Tartakower Variation",
+    "op": "C47|Four Knights Game: Italian Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21945,18 +21523,37 @@
    }
   },
   {
-   "gid": "aj6qtyfw902",
-   "d": "2026-12-22T07:44:54.393Z",
+   "gid": "a1ax79y3skkq",
+   "d": "2026-12-22T08:11:50.969Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 157,
+    "p": 141,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C42|Petrov's Defense: French Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ad5bs2wlbao",
+   "d": "2026-12-22T08:11:57.753Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 127,
     "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "Nf3",
-    "op": "A08|Zukertort Opening: Reversed Grünfeld",
+    "fm": "e4",
+    "op": "C10|French Defense: Hecht-Reefschläger Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21964,8 +21561,274 @@
    }
   },
   {
-   "gid": "a1fgsrwpv29n",
-   "d": "2026-12-22T07:44:56.083Z",
+   "gid": "a1ug60hh1ey5",
+   "d": "2026-12-22T08:12:09.283Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 217,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Hulsemann Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2dl5tyyasv5",
+   "d": "2026-12-22T08:12:10.211Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 88,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "h4",
+    "op": "A00|Kádas Opening: Kádas Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1r3nxn1nsn6",
+   "d": "2026-12-22T08:12:20.252Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A13|English Opening: Agincourt Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a26zf14f1gwx",
+   "d": "2026-12-22T08:12:42.566Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 145,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C36|King's Gambit Accepted: Abbazia Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ag8es6r60h1",
+   "d": "2026-12-22T08:12:55.481Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 133,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D06|Queen's Gambit Declined: Austrian Defense, Gusev Countergambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a262fhlypdk6",
+   "d": "2026-12-22T08:13:08.267Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 163,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A45|Queen's Pawn Game: Chigorin Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2bk4ersl8p4",
+   "d": "2026-12-22T08:13:09.069Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 195,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d3",
+    "op": "A00|Mieses Opening: Venezolana Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1q3xr3op61w",
+   "d": "2026-12-22T08:13:09.287Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 137,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A80|Dutch Defense: Omega-Isis Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a17onf3uykp8",
+   "d": "2026-12-22T08:13:11.877Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 82,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Leonardis Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "asm05oew60s",
+   "d": "2026-12-22T08:13:59.587Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 147,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A50|Indian Defense: Medusa Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a19h8h3f5d7t",
+   "d": "2026-12-22T08:14:01.065Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 170,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2kmfveyek3",
+   "d": "2026-12-22T08:14:01.449Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 150,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B34|Sicilian Defense: Accelerated Dragon, Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1l68kzy20o7",
+   "d": "2026-12-22T08:14:09.790Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 236,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C49|Four Knights Game: Spanish Variation, Symmetrical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "afeffipp4po",
+   "d": "2026-12-22T08:14:26.543Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 72,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B34|Sicilian Defense: Accelerated Dragon, Modern Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1tuz1v9ii4s",
+   "d": "2026-12-22T08:14:33.406Z",
    "c": {
     "api": 1,
     "f": 1,
@@ -21975,7 +21838,7 @@
     "lv": "",
     "col": "",
     "fm": "c4",
-    "op": "A16|English Opening: Anglo-Indian Defense, Queen's Knight Variation",
+    "op": "A26|English Opening: King's English Variation, Closed System, Full Symmetry",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -21983,18 +21846,18 @@
    }
   },
   {
-   "gid": "a6sbwyxl1vh",
-   "d": "2026-12-22T07:45:12.880Z",
+   "gid": "a1dq2yii32ox",
+   "d": "2026-12-22T08:14:49.289Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 80,
-    "r": "1/2-1/2",
+    "p": 154,
+    "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "e4",
-    "op": "B20|Sicilian Defense: Myers Attack, with a4",
+    "op": "B10|Caro-Kann Defense: Hillbilly Attack, Schaeffer Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22002,37 +21865,18 @@
    }
   },
   {
-   "gid": "a4mh84we3rt",
-   "d": "2026-12-22T07:45:22.170Z",
+   "gid": "a154i1bvu8lx",
+   "d": "2026-12-22T08:15:14.580Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 90,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "A50|Queen's Indian Accelerated",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a26htev948e5",
-   "d": "2026-12-22T07:45:36.886Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 125,
+    "p": 87,
     "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "Nf3",
-    "op": "A08|Zukertort Opening: Reversed Grünfeld",
+    "fm": "e4",
+    "op": "B40|Sicilian Defense: Alapin Variation, Sherzer Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22040,18 +21884,18 @@
    }
   },
   {
-   "gid": "a28ens39p9gq",
-   "d": "2026-12-22T07:45:38.108Z",
+   "gid": "a21osach3tc3",
+   "d": "2026-12-22T08:15:17.177Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 145,
-    "r": "1-0",
+    "p": 138,
+    "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "d4",
-    "op": "D15|Slav Defense: Geller Gambit",
+    "op": "E11|Bogo-Indian Defense: Haiti Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22059,18 +21903,18 @@
    }
   },
   {
-   "gid": "a1djiih6gwys",
-   "d": "2026-12-22T07:46:02.774Z",
+   "gid": "az94brxmn3w",
+   "d": "2026-12-22T08:15:51.035Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 131,
+    "p": 106,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "c4",
-    "op": "A17|English Opening: Anglo-Indian Defense",
+    "op": "A12|Réti Opening: Anglo-Slav Variation, Torre System",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22078,13 +21922,165 @@
    }
   },
   {
-   "gid": "a7tydnjuirr",
-   "d": "2026-12-22T07:46:05.273Z",
+   "gid": "a1diymmpemnm",
+   "d": "2026-12-22T08:16:17.138Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 82,
+    "p": 87,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1pr7tr25a58",
+   "d": "2026-12-22T08:16:21.365Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 108,
     "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "c4",
+    "op": "A25|English Opening: King's English Variation, Reversed Closed Sicilian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ay6ivlgnvaj",
+   "d": "2026-12-22T08:16:47.681Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 158,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E50|Nimzo-Indian Defense",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2829j7a7od7",
+   "d": "2026-12-22T08:16:53.853Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 174,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D01|Rapport-Jobava System",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "awa4vi4mppm",
+   "d": "2026-12-22T08:17:10.206Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 140,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "A52|Indian Defense: Budapest Gambit Accepted, Main Line, Adler Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1bawngbtoo5",
+   "d": "2026-12-22T08:17:19.080Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 105,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D92|Grünfeld Defense: Three Knights Variation, Hungarian Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2iekjtr211",
+   "d": "2026-12-22T08:17:31.545Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 229,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "E10|Indian Defense: Anti-Nimzo-Indian",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1obi0kkaftg",
+   "d": "2026-12-22T08:17:48.281Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 155,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Sicilian Two Knights",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1jnab72u3e",
+   "d": "2026-12-22T08:17:57.072Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 139,
+    "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
@@ -22097,18 +22093,113 @@
    }
   },
   {
-   "gid": "a1g0r4oigpk3",
-   "d": "2026-12-22T07:46:10.382Z",
+   "gid": "a90qecwsesx",
+   "d": "2026-12-22T08:18:09.107Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 64,
+    "p": 136,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C20|King's Pawn Game: Napoleon Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "aa9tghtx9gu",
+   "d": "2026-12-22T08:18:28.747Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 112,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack, Van Weersel Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1l2pftism6t",
+   "d": "2026-12-22T08:18:33.261Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 181,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B17|Caro-Kann Defense: Karpov Variation, Smyslov Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1ee5p74bwt4",
+   "d": "2026-12-22T08:18:38.903Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 214,
+    "r": "0-1",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B43|Sicilian Defense: Kan Variation, Knight Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1raom76zyra",
+   "d": "2026-12-22T08:18:56.845Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 97,
     "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B10|Caro-Kann Defense: Accelerated Panov Attack, Van Weersel Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a9u5fejye86",
+   "d": "2026-12-22T08:19:08.598Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 163,
+    "r": "1-0",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "c4",
-    "op": "E06|Catalan Opening: Closed",
+    "op": "A36|English Opening: Symmetrical Variation, Two Knights, Fianchetto Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22116,113 +22207,18 @@
    }
   },
   {
-   "gid": "a1ous7161gct",
-   "d": "2026-12-22T07:46:12.542Z",
+   "gid": "a18mqc7s49hy",
+   "d": "2026-12-22T08:19:17.137Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 150,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "B28|Sicilian Defense: O'Kelly Variation, Yerevan System",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a2ashxaqsym",
-   "d": "2026-12-22T07:46:24.054Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 143,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "b4",
-    "op": "A00|Polish Opening: Bugayev Advance Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a4buvnnbuo5",
-   "d": "2026-12-22T07:46:43.268Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 131,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C31|King's Gambit Declined: Falkbeer Countergambit, Milner-Barry Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "ak732eux5tt",
-   "d": "2026-12-22T07:46:53.672Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 84,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C33|King's Gambit Accepted: Bishop's Gambit, Cozio Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a112hy8wv3yl",
-   "d": "2026-12-22T07:46:59.885Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 138,
-    "r": "0-1",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "Nf3",
-    "op": "A05|Zukertort Opening: Lemberger Gambit",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "as93s44hclb",
-   "d": "2026-12-22T07:47:09.879Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 164,
+    "p": 122,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "d4",
-    "op": "A60|Benoni Defense: Modern Variation, Snake Variation",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22230,46 +22226,8 @@
    }
   },
   {
-   "gid": "a2fctnkez158",
-   "d": "2026-12-22T07:47:16.742Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 179,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "d4",
-    "op": "E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a9smbmi83ff",
-   "d": "2026-12-22T07:47:27.362Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 99,
-    "r": "1-0",
-    "o": "none",
-    "lv": "",
-    "col": "",
-    "fm": "e4",
-    "op": "C33|King's Gambit Accepted: Bishop's Gambit, Cozio Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a1ejkbsx25hj",
-   "d": "2026-12-22T07:47:38.542Z",
+   "gid": "a1soat7cnqrv",
+   "d": "2026-12-22T08:19:23.653Z",
    "c": {
     "api": 1,
     "f": 1,
@@ -22278,27 +22236,8 @@
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "c4",
-    "op": "A10|English Opening: Porcupine Variation",
-    "rt": {},
-    "acc": 0,
-    "stars": 0,
-    "pts": 0
-   }
-  },
-  {
-   "gid": "a24nmuvaahc",
-   "d": "2026-12-22T07:47:43.241Z",
-   "c": {
-    "api": 1,
-    "f": 1,
-    "p": 184,
-    "r": "1/2-1/2",
-    "o": "none",
-    "lv": "",
-    "col": "",
     "fm": "d4",
-    "op": "A80|Dutch Defense: Janzen-Korchnoi Gambit",
+    "op": "D81|Grünfeld Defense: Russian Variation, Accelerated Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22306,18 +22245,18 @@
    }
   },
   {
-   "gid": "aeokno9k1ih",
-   "d": "2026-12-22T07:47:52.172Z",
+   "gid": "a1np7i8pvofg",
+   "d": "2026-12-22T08:19:49.063Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 70,
+    "p": 132,
     "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening: Reversed Norwegian Defense",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22325,18 +22264,18 @@
    }
   },
   {
-   "gid": "awwaxts76qk",
-   "d": "2026-12-22T07:48:15.390Z",
+   "gid": "a107ujllm8kn",
+   "d": "2026-12-22T08:19:49.254Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 169,
-    "r": "1-0",
+    "p": 100,
+    "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "e4",
-    "op": "C50|Italian Game: Giuoco Pianissimo",
+    "fm": "e3",
+    "op": "A00|Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22344,18 +22283,18 @@
    }
   },
   {
-   "gid": "a1529cjyi3xf",
-   "d": "2026-12-22T07:48:17.065Z",
+   "gid": "a1tx1umbqjxy",
+   "d": "2026-12-22T08:20:05.846Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 89,
-    "r": "1/2-1/2",
+    "p": 198,
+    "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "e4",
-    "op": "C20|King's Pawn Game: Tortoise Opening",
+    "fm": "d4",
+    "op": "E85|King's Indian Defense: Sämisch Variation, Orthodox Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22363,18 +22302,18 @@
    }
   },
   {
-   "gid": "a1nmjzuzherv",
-   "d": "2026-12-22T07:48:23.704Z",
+   "gid": "a1406v9xpftf",
+   "d": "2026-12-22T08:20:07.566Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 208,
+    "p": 172,
     "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
     "fm": "d4",
-    "op": "A60|Benoni Defense: Modern Variation, Snake Variation",
+    "op": "D22|Queen's Gambit Accepted: Alekhine Defense, Alatortsev Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22382,8 +22321,65 @@
    }
   },
   {
-   "gid": "a1a93c0mlyik",
-   "d": "2026-12-22T07:48:24.468Z",
+   "gid": "a2d2c5nrgo57",
+   "d": "2026-12-22T08:20:10.569Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 135,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "d4",
+    "op": "D81|Grünfeld Defense: Russian Variation, Accelerated Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a2djsrx6dq5c",
+   "d": "2026-12-22T08:20:25.256Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 98,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f3",
+    "op": "A00|Barnes Opening: Gedult Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1tnbe12foe0",
+   "d": "2026-12-22T08:20:38.266Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 35,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "Nc3",
+    "op": "A00|Van Geet Opening: Tübingen Gambit",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "ae8ruw1zso3",
+   "d": "2026-12-22T08:20:45.870Z",
    "c": {
     "api": 1,
     "f": 1,
@@ -22392,8 +22388,27 @@
     "o": "none",
     "lv": "",
     "col": "",
+    "fm": "f4",
+    "op": "A02|Bird Opening: Double Duck Formation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1945g8opa81",
+   "d": "2026-12-22T08:20:58.542Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 132,
+    "r": "1/2-1/2",
+    "o": "none",
+    "lv": "",
+    "col": "",
     "fm": "e4",
-    "op": "C24|Bishop's Opening: Vienna Hybrid",
+    "op": "C45|Scotch Game: Schmidt Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22401,18 +22416,18 @@
    }
   },
   {
-   "gid": "a1pisde7xx1u",
-   "d": "2026-12-22T07:48:33.378Z",
+   "gid": "a18jot2ea3fu",
+   "d": "2026-12-22T08:21:04.264Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 114,
-    "r": "0-1",
+    "p": 223,
+    "r": "1/2-1/2",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "g3",
-    "op": "A00|Hungarian Opening: Reversed Norwegian Defense",
+    "fm": "e4",
+    "op": "C41|Philidor Defense: Exchange Variation",
     "rt": {},
     "acc": 0,
     "stars": 0,
@@ -22420,18 +22435,75 @@
    }
   },
   {
-   "gid": "a1kr9ckbhz3n",
-   "d": "2026-12-22T07:48:45.160Z",
+   "gid": "a1dw8rtmgyux",
+   "d": "2026-12-22T08:21:12.360Z",
    "c": {
     "api": 1,
     "f": 1,
-    "p": 106,
+    "p": 80,
     "r": "0-1",
     "o": "none",
     "lv": "",
     "col": "",
-    "fm": "d4",
-    "op": "D15|Slav Defense: Geller Gambit",
+    "fm": "e4",
+    "op": "B00|Nimzowitsch Defense: Franco-Nimzowitsch Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1vrhqi3ghzg",
+   "d": "2026-12-22T08:21:13.149Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 179,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "B30|Sicilian Defense: Nyezhmetdinov-Rossolimo Attack",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a1y56iqcyrkq",
+   "d": "2026-12-22T08:21:28.499Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 89,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "e4",
+    "op": "C30|King's Gambit Declined: Classical Variation",
+    "rt": {},
+    "acc": 0,
+    "stars": 0,
+    "pts": 0
+   }
+  },
+  {
+   "gid": "a12cv8ixvbcx",
+   "d": "2026-12-22T08:21:35.060Z",
+   "c": {
+    "api": 1,
+    "f": 1,
+    "p": 153,
+    "r": "1-0",
+    "o": "none",
+    "lv": "",
+    "col": "",
+    "fm": "f3",
+    "op": "A00|Barnes Opening: Gedult Gambit",
     "rt": {},
     "acc": 0,
     "stars": 0,
